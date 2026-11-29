@@ -22,12 +22,12 @@ def page(fname, title, desc, body, noindex=False, on=None):
     open(fname, 'w', encoding='utf-8').write(head + '<main>' + body + '</main>' + foot)
 
 page('free-starter-kit.html', 'Free Calm Mama Starter Kit',
- 'Get the free Calm Mama Starter Kit: 4 printable cards for gentler, calmer days with your children — phrases, Sunnah calm-down steps, bedtime routine and a weekly planner.',
+ 'Get the free Calm Mama Starter Kit: 4 printable cards for gentler, calmer days — phrases, Sunnah calm-down steps, a bedtime routine and a weekly planner.',
  f'''<section class="wrap art" style="max-width:980px"><div class="kit"><img class="cover" src="img/cover.jpg" alt="Hearts Before Habits" style="max-width:300px"><div>
 <div class="kick">FREE GIFT</div><h1>The Calm Mama Starter Kit</h1>
 <p class="lead">Four printable cards for gentler, calmer days with your children. Stick them on the fridge and start with just one.</p>
 <ul class="chk"><li><b>10 Phrases Every Child Needs to Hear</b> — words that build confidence and faith</li><li><b>7 Sunnah Steps Before You Raise Your Voice</b> — what to do in the heat of the moment</li><li><b>A Calm Bedtime Routine</b> — ten minutes, with du'as</li><li><b>Your One Step This Week</b> — a simple planner so change actually sticks</li></ul>
-<div class="signup" hidden style="margin-top:20px"><h3>Where should I send it?</h3>{SIGNUP_FORM}</div>
+<div class="signup" hidden style="margin-top:20px"><h2>Where should I send it?</h2>{SIGNUP_FORM}</div>
 <p class="needs-signup-off sm" id="soon">The free kit sign-up opens very soon. In the meantime, enjoy the <a href="printables.html">free printables</a> and <a href="articles.html">articles</a>.</p>
 </div></div></section>
 <script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}}}});</script>''', on='free-starter-kit.html')

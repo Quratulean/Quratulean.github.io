@@ -48,7 +48,8 @@ def shell():
 def page(fname, title, desc, body, noindex=False, on=None, og=None):
     head, foot = shell()
     t, d = html.escape(title), html.escape(desc)
-    head = re.sub(r'<title>.*?</title>', f'<title>{t} — Islamic Parenting 101</title>', head, flags=re.S)
+    full = f'{t} — Islamic Parenting 101'
+    head = re.sub(r'<title>.*?</title>', f'<title>{full if len(full) <= 62 else t}</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{d}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{t}">', head)
     head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{d}">', head)
@@ -90,7 +91,7 @@ page('privacy.html', 'Privacy Policy', 'How Islamic Parenting 101 collects, uses
 <h2>Children</h2><p>This website is written for parents. It is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
 <h2>Changes</h2><p>We may update this policy; the date at the top shows the latest version.</p></section>''')
 
-page('disclaimer.html', 'Disclaimer & Affiliate Disclosure', 'Disclaimer and affiliate disclosure for Islamic Parenting 101.', f'''
+page('disclaimer.html', 'Disclaimer & Affiliate Disclosure', 'General guidance disclaimer and Amazon affiliate disclosure for Islamic Parenting 101 — how we handle ads, links and religious guidance.', f'''
 <section class="wrap art"><div class="kick">LEGAL</div><h1>Disclaimer &amp; Affiliate Disclosure</h1><p class="sm">Last updated: {UPDATED}</p>
 <h2>General and religious guidance</h2><p>Articles on this site share general educational and spiritual guidance for parents. They are not medical, psychological or legal advice, and they are not religious rulings (fatwa). For questions of fiqh, please ask a qualified scholar; for health, development or safety concerns, please speak to a qualified professional. Quran and hadith are quoted with their sources so you can check them.</p>
 <h2>Affiliate disclosure</h2><p>Islamic Parenting 101 is a participant in the <b>Amazon Services LLC Associates Program</b>, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. <b>As an Amazon Associate I earn from qualifying purchases.</b> This costs you nothing extra. I only recommend things I believe are genuinely useful for Muslim families.</p>
@@ -141,11 +142,11 @@ page('resources.html', 'Recommended Islamic Books & Resources for Muslim Kids',
      'Hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
 <section class="wrap art"><div class="kick">RECOMMENDED</div><h1>Islamic Books &amp; Resources for Muslim Kids</h1>
 <p class="lead">The kinds of books and tools that make faith feel warm and real at home, grouped by age. Start with one — a cozy book at bedtime does more than a shelf full of unread ones.</p>
-<p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Learn more</a>.</i></p>
+<p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
 {cards}
 <div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>And for you: Hearts Before Habits</b><p>A gentle Islamic parenting guide with scripts, du'as and a 30-day plan.</p><a class="btn" href="book.html">See the book</a></div></div></section>''', on=None)
 
-page('refund-policy.html', 'Refund Policy', 'Refund policy for printables bought from Islamic Parenting 101.', f'''
+page('refund-policy.html', 'Refund Policy', 'Refund policy for printables and digital products bought from Islamic Parenting 101 — what to do if a purchase is not right for your family.', f'''
 <section class="wrap art"><div class="kick">LEGAL</div><h1>Refund Policy</h1><p class="sm">Last updated: {UPDATED}</p>
 <p>Our printables are digital downloads, delivered by email and as an instant download link right after you pay.</p>
 <h2>If something is wrong</h2><p>If a file will not open, prints badly, or is not what the product page described, write to us through the <a href="contact.html">contact page</a> within <b>14 days</b> of buying, with your order email. We will fix it or send a new file, and if we cannot, we will give you a full refund.</p>
@@ -165,7 +166,7 @@ INSIDE = [('Family intentions & pre-Ramadan checklist', 'Start calm, two weeks b
           ('Last ten nights planner', 'A small, special plan for each night.'),
           ('Kids pages', 'Word search with answers, colouring page, My Ramadan journal and a Ramadan Star award.')]
 page('ramadan-planner.html', 'Ramadan Family Planner & Kids Activity Pack (Printable)',
-     'A 19-page printable Ramadan planner for Muslim moms with kids activities: good-deeds calendar, fasting and salah trackers, Quran tracker, du\'as, word search and more. A4 and US Letter.', f'''
+     'A 19-page printable Ramadan planner for Muslim moms: good-deeds calendar, fasting and salah trackers, Quran tracker, du\'as and kids activities.', f'''
 <section class="wrap art" style="max-width:1000px"><div class="kick">RAMADAN 2027 · PRINTABLE PACK</div>
 <h1>Our Family Ramadan Planner &amp; Kids Activity Pack</h1>
 <p class="lead">19 gentle, printable pages to plan a calm Ramadan — and help your children <b>love</b> the blessed month, not just get through it.</p>
@@ -212,6 +213,23 @@ for f in sorted(glob.glob('*.html')):
     s = s.replace('<img src="img/logo.png" alt="Islamic Parenting 101 logo">', '<img src="img/logo-v2.jpg" alt="Islamic Parenting 101 logo" width="46" height="46">')
     s = re.sub(r'<!--SITEHEAD-->.*?<!--/SITEHEAD-->\n?', '', s, flags=re.S)
     s = s.replace('</head>', site_head() + '\n</head>', 1)
+    # social + indexation hygiene (idempotent; covers pages built by any tool).
+    # These tags are *normalized*, not merely added: about.html is the shell
+    # template every generator copies, so it carries og:url/og:type/canonical
+    # for about.html itself — an "add if missing" pass would leave each page
+    # claiming to be about.html (and duplicate publish.py's own tags).
+    s = re.sub(r'<meta property="og:image" content="(?!https?:)([^"]+)">',
+               lambda m: f'<meta property="og:image" content="{BASE}/{m.group(1)}">', s)
+    url = (BASE + '/') if f == 'index.html' else f'{BASE}/{f}'
+    s = re.sub(r'<meta property="og:url" content="[^"]*">\n?', '', s)
+    s = s.replace('</head>', f'<meta property="og:url" content="{url}">\n</head>', 1)
+    ogtypes = re.findall(r'<meta property="og:type" content="([^"]*)">', s)
+    s = re.sub(r'<meta property="og:type" content="[^"]*">\n?', '', s)
+    keep = 'article' if 'article' in ogtypes else 'website'
+    s = s.replace('</head>', f'<meta property="og:type" content="{keep}">\n</head>', 1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">\n?', '', s)
+    if '<meta name="robots" content="noindex' not in s and f != '404.html':
+        s = s.replace('</head>', f'<link rel="canonical" href="{url}">\n</head>', 1)
     if f == '404.html':  # served from any path, so links must be absolute
         s = re.sub(r'(href|src)="(?!https?:|#|/|mailto:)([^"]+)"', r'\1="/\2"', s)
     open(f, 'w', encoding='utf-8').write(s)

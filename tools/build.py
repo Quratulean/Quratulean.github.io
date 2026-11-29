@@ -106,8 +106,8 @@ page('printables.html', 'Free Islamic Parenting Printables — Islamic Parenting
  'Free printable Salah tracker and good-deeds checklist for Muslim kids.',
  '''<section class="wrap"><h1 class="c">Free Printables</h1><p class="c lead">Print at home — free for personal and family use.</p>
 <div class="cards">
-<a class="card" href="printables/salah-tracker.pdf" download><div class="ph">✓</div><div><h3>30-Day Salah Tracker</h3><p>Color one box for each day all five prayers are done. A gentle, visual way to build the habit.</p><span class="dl">Download PDF</span></div></a>
-<a class="card" href="printables/good-deeds-checklist.pdf" download><div class="ph">♡</div><div><h3>Daily Good Deeds Checklist</h3><p>Seven small, beautiful deeds for kids to tick off every day.</p><span class="dl">Download PDF</span></div></a>
+<a class="card" href="printables/salah-tracker.pdf" download><div class="ph">✓</div><div><h2>30-Day Salah Tracker</h2><p>Color one box for each day all five prayers are done. A gentle, visual way to build the habit.</p><span class="dl">Download PDF</span></div></a>
+<a class="card" href="printables/good-deeds-checklist.pdf" download><div class="ph">♡</div><div><h2>Daily Good Deeds Checklist</h2><p>Seven small, beautiful deeds for kids to tick off every day.</p><span class="dl">Download PDF</span></div></a>
 </div></section>''')
 
 # ---------- about

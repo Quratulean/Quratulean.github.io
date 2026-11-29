@@ -48,7 +48,8 @@ def shell():
 
 def set_meta(head, title, desc, img, url):
     t = html.escape(title); d = html.escape(desc)
-    head = re.sub(r'<title>.*?</title>', f'<title>{t} — Islamic Parenting 101</title>', head, flags=re.S)
+    full = f'{t} — Islamic Parenting 101'
+    head = re.sub(r'<title>.*?</title>', f'<title>{full if len(full) <= 62 else t}</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{d}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{t}">', head)
     head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{d}">', head)
@@ -62,9 +63,17 @@ def set_meta(head, title, desc, img, url):
 def slugify(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
+def fix_tables(body):
+    # axe td-has-header: screen readers need to know which cells are headers.
+    # Markdown emits bare <th>/<td>; give every header cell scope="col" and
+    # promote the first cell of each body row to a scope="row" header.
+    body = re.sub(r'<th>', '<th scope="col">', body)
+    body = re.sub(r'(<tr>\s*)<td>(.*?)</td>', r'\1<th scope="row">\2</th>', body, flags=re.S)
+    return body
+
 def build_post(meta, body_md, registry):
     md = markdown.Markdown(extensions=['extra', 'sane_lists', 'smarty'])
-    body = md.convert(body_md)
+    body = fix_tables(md.convert(body_md))
     # ids on h2 for the table of contents
     toc = []
     def add_id(m):
@@ -134,7 +143,7 @@ def build_post(meta, body_md, registry):
     main = f'''<article class="wrap art">
 <div class="kick">{html.escape(meta.get("kicker", "ISLAMIC PARENTING"))}</div>
 {top_box}<h1>{html.escape(meta["title"])}</h1>
-<p class="byline">By {AUTHOR} · {date.strftime("%B %-d, %Y")} · {mins} min read <a class="pinit" href="{html.escape(pin)}" target="_blank" rel="noopener">Save to Pinterest</a></p>
+<p class="byline">By {AUTHOR} · {date.strftime("%B")} {date.day}, {date.year} · {mins} min read <a class="pinit" href="{html.escape(pin)}" target="_blank" rel="noopener">Save to Pinterest</a></p>
 {hero}{toc_html}
 {body}
 {share}

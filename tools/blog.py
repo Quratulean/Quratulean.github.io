@@ -37,7 +37,8 @@ def mins(a):
 
 
 def date_txt(a):
-    return datetime.date.fromisoformat(a['date']).strftime('%b %-d, %Y')
+    d = datetime.date.fromisoformat(a['date'])
+    return f'{d.strftime("%b")} {d.day}, {d.year}'
 
 
 def shell():
@@ -63,14 +64,14 @@ def page(fname, title, desc, body, on='articles.html'):
     open(fname, 'w', encoding='utf-8').write(head + '<main>' + body + '</main>' + foot)
 
 
-def card(a, big=False):
+def card(a, big=False, lvl=3):
     tp = topic_of(a)
     img = (f'<img src="{a["image"]}" alt="" width="1200" height="800" loading="{"eager" if big else "lazy"}">'
            if a.get('image') else '<div class="ph">☾</div>')
     search = html.escape((a['title'] + ' ' + a['description']).lower())
     return (f'<a class="card{" featured" if big else ""}" href="{a["slug"]}.html" data-guide="{tp}" data-text="{search}">{img}<div>'
             f'<span class="chip">{html.escape(TNAME.get(tp, "Islamic Parenting"))}</span>'
-            f'<h3>{html.escape(a["title"])}</h3><p>{html.escape(a["description"])}</p>'
+            f'<h{lvl}>{html.escape(a["title"])}</h{lvl}><p>{html.escape(a["description"])}</p>'
             f'<span class="meta">{date_txt(a)} · {mins(a)} min read</span></div></a>')
 
 
@@ -112,8 +113,8 @@ def guide_card(a):
 hero_imgs = [a.get('image') for a in guides[:3] if a.get('image')]
 collage = ''.join(f'<img class="h{i}" src="{im}" alt="" width="1200" height="800">' for i, im in enumerate(hero_imgs))
 PET = ''.join(f'<i style="left:{l}%;animation-delay:-{d}s;animation-duration:{t}s;--s:{sc}"></i>' for l, d, t, sc in [(6,0,14,1),(18,5,17,.7),(31,9,15,.9),(47,2,19,.6),(63,7,16,1.1),(78,11,18,.8),(90,4,15,.7)])
-page('index.html', 'Islamic Parenting 101 — Gentle Islamic Parenting for Muslim Moms',
-     'Gentle, practical Islamic parenting for Muslim moms: help from the Quran and Sunnah on salah, Ramadan, discipline without yelling and raising children who love Allah. Free printables and guides.', f'''
+page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
+     'Gentle, practical Islamic parenting for Muslim moms: Quran and Sunnah help on salah, Ramadan, discipline without yelling and raising kids who love Allah.', f'''
 <section class="hero home"><div class="flor" aria-hidden="true"></div><div class="petals" aria-hidden="true">{PET}</div>
 <div class="wrap hg"><div><div class="kick">FOR MUSLIM MOMS</div>
 <h1>Raise children who love Allah — from the heart.</h1>
@@ -164,7 +165,7 @@ page('articles.html', 'Blog — Islamic Parenting 101', 'Every post on the Islam
 <div class="wrap blog"><div class="main">
 <label class="search"><span class="sr">Search posts</span><input type="search" id="q" placeholder="Search posts — e.g. fajr, tantrums, Ramadan" autocomplete="off"></label>
 {FILTERS}<p class="none" id="none" hidden>No posts match that yet. Try another word, or <a href="contact.html">ask me to write about it</a>.</p>
-<!--CARDS--><div class="cards two">{''.join(card(a) for a in REG)}</div><!--/CARDS-->
+<!--CARDS--><div class="cards two">{''.join(card(a, lvl=2) for a in REG)}</div><!--/CARDS-->
 </div>{sidebar()}</div>''')
 
 # ---------- topic pages

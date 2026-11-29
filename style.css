@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--brown);font-family:Lato,system-ui,sans-serif;font-size:18px;line-height:1.65}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--terra)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .c{text-align:center}
@@ -54,7 +54,7 @@ ol.big li{margin-bottom:10px}
 .logo-big{width:150px;margin:0 auto 10px}
 footer{background:#efe3d4;margin-top:60px;padding:34px 0;font-size:15px}
 .fl{display:flex;gap:14px;align-items:center}.fl img{width:56px}
-.fr{margin-top:14px}.sm{font-size:13px;color:#7a6a5a}
+.fr{margin-top:14px}.fr a{color:#964732}.sm{font-size:13px;color:#6e6052}
 @media (max-width:800px){.hg,.book{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.cover{max-width:260px}.cta{flex-direction:column;text-align:center}}
 @media (max-width:480px){.grid4{grid-template-columns:1fr}body{font-size:17px}}
 
@@ -99,7 +99,11 @@ footer{background:#efe3d4;margin-top:60px;padding:34px 0;font-size:15px}
 
 /* hub & guide boxes */
 .guidebox{background:var(--blush);border-radius:30px;display:inline-block;padding:6px 16px;font-size:15px;font-weight:700;margin:0 0 8px}
-.guidebox a{text-decoration:none}
+.guidebox a{color:#964732;text-decoration:none}
+/* MailerLite injects its own title + intro into the embedded form that repeat
+   ours word for word. Hide them so the box shows one heading — this also keeps
+   the heading outline sequential (h1 > h2 > h3) for screen readers. */
+.signup .ml-form-embedContent > h4, .signup .ml-form-embedContent > p{display:none}
 .hub{background:#fff;border:2px solid var(--blush);border-radius:20px;padding:10px 26px 20px;margin-top:40px}
 .hub ul{list-style:none;padding:0;margin:0}.hub li{padding:12px 0;border-bottom:1px solid #f0e4d6}.hub li:last-child{border:0}
 .hub span{font-size:15px;color:#6a5a4e}
@@ -125,11 +129,11 @@ footer{background:#efe3d4;margin-top:60px;padding:34px 0;font-size:15px}
 .feature img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:22px;box-shadow:0 10px 0 #eadfcf,0 14px 34px #3b2a2018}
 .card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center}
 .card>div{display:flex;flex-direction:column;flex:1}
-.card h3{margin:.35em 0 .2em;line-height:1.25}
+.card h2,.card h3{font-size:22px;margin:.35em 0 .2em;line-height:1.25}
 .card .more{margin-top:auto;padding-top:10px;font-weight:900;font-size:15px;color:var(--terra)}
 .card:hover .more{text-decoration:underline}
 .card[hidden]{display:none}
-.chip{align-self:flex-start;background:var(--blush);color:var(--terra);font-weight:900;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:30px}
+.chip{align-self:flex-start;background:var(--blush);color:#964732;font-weight:900;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:30px}
 .lead{max-width:620px;margin:-6px auto 20px;color:#6a5a4e}
 .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 10px}
 .filters button{font:inherit;font-weight:700;font-size:15px;cursor:pointer;background:#fff;color:var(--brown);border:2px solid #e2d3c0;border-radius:30px;padding:8px 18px;transition:background .2s,border-color .2s}
@@ -170,7 +174,7 @@ footer .legal a{color:inherit}
 .authorbox{display:flex;gap:16px;align-items:center;background:#fff;border-radius:20px;padding:18px 20px;box-shadow:0 5px 0 #eadfcf;margin:10px 0 24px}
 .authorbox img{width:80px;height:80px;border-radius:50%;flex:0 0 80px}.authorbox p{margin:.2em 0 0;font-size:16px}
 @media (max-width:900px){.blog{grid-template-columns:1fr}.side{position:static}.card.featured{grid-template-columns:1fr}}
-@media (max-width:600px){.cards.two,.tiles{grid-template-columns:1fr}.card.featured h3{font-size:24px}}
+@media (max-width:600px){.cards.two,.tiles{grid-template-columns:1fr}.card.featured h2,.card.featured h3{font-size:24px}}
 @media (max-width:800px){.book>*{min-width:0}.cover.big{max-width:min(260px,100%);margin:0 auto}}
 /* phone menu, reading bar, back to top, gift invite (2026-11) */
 .brand img{border-radius:50%}footer .fl img{border-radius:50%}
