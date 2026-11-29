@@ -146,7 +146,7 @@ page('index.html', 'Islamic Parenting 101 — Gentle Islamic Parenting for Musli
 <section class="wrap hsec"><div class="kick c">MADE FOR YOUR FAMILY</div><h2 class="c">Planners &amp; books</h2>
 <div class="shop2">
 <a class="prod" href="ramadan-planner.html"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner and Kids Activity Pack" width="1200" height="800" loading="lazy"><div><span class="chip">Printable · $7</span><b>Ramadan Family Planner &amp; Kids Activity Pack</b><p>19 pages to plan a calm, joyful Ramadan: good-deeds calendar, fasting and salah trackers, du'as and kids' activities.</p><span class="more">See inside →</span></div></a>
-<a class="prod" href="book.html"><div class="bookimg"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"></div><div><span class="chip">Book · Coming to Amazon</span><b>Hearts Before Habits</b><p>The complete guide to the 4 C's, with scripts for hard moments, du'as for your children and a 30-day plan.</p><span class="more">About the book →</span></div></a>
+<a class="prod" href="book.html"><div class="bookimg"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"></div><div><span class="chip">Book · Kindle on Amazon</span><b>Hearts Before Habits</b><p>The complete guide to the 4 C's, with scripts for hard moments, du'as for your children and a 30-day plan.</p><span class="more">About the book →</span></div></a>
 </div></section>
 
 <section class="wrap hsec"><div class="aboutrow"><img src="img/tabasum.jpg" alt="Illustration of a mother in hijab reading to her child" width="200" height="200" loading="lazy">
