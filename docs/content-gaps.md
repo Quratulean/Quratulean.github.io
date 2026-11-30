@@ -1,0 +1,23 @@
+# Content gap analysis (30 Nov 2026)
+Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, salah, Fajr, Quran at home, duas, Allah, burnout, phrases, sleep, Ramadan, fasting, praying-with-kids. Method: SERP reviews (no volume data; Semrush out of units). Sources: [sibling/teens/lying/Eid review](https://productivemuslim.com/productive-parenting-sibling-rivalry/), [screen-time review](https://www.getnafs.com/blog/screen-time-for-kids-islam/), [Ramadan activities review](https://rahmly.com/guides/ramadan-activities-for-kids/).
+
+## Gaps, ranked (value = fits audience pains + thin/commercial competition + planner/book tie-in)
+| # | Gap (article) | Why it's open | Slug | When |
+|---|---|---|---|---|
+| 1 | **Ramadan activities by age** | Crowded by free printables, but few combine age plan + Sunnah + fasting reality. Tie-in: sells the $7 planner directly. Season is NOW | `ramadan-activities-for-kids-by-age` | wk 4 |
+| 2 | **Muslim mom guilt / ibadah guilt** | Only essays; no minimum-day plan | `muslim-mom-guilt-ibadah` | wk 2 |
+| 3 | **Child refuses Quran** | Academy blogs sell classes; no home diagnostic | `child-refuses-quran-class` | wk 3 |
+| 4 | **Screen time for Muslim kids** | Results are app-maker marketing; thin Islamic reasoning. Honest angle: no ruling on minutes; salah-anchored routine; WHO/AAP-type limits as guides | `screen-time-muslim-kids` | wk 5 |
+| 5 | **Sibling rivalry in Islam** | Few practical scripts; Yusuf story + fairness between children (Bukhari/Muslim, gift hadith) | `sibling-rivalry-islamic-parenting` | wk 6 |
+| 6 | **Eid with kids** | Only craft lists; no parenting piece (traditions, gifts, overwhelm). Peak Mar 2027 | `eid-with-kids` | Feb |
+| 7 | **Taraweeh/Ramadan with toddlers (moms)** | Almost no coverage found | `taraweeh-with-toddlers` | wk 5 |
+| 8 | **Strict vs gentle** | Mothers agonise; "firm on values, gentle on child" | `how-strict-should-muslim-parents-be` | wk 7 |
+| 9 | **Raising Muslim kids in the West / fitting in** | Identity pain is real | `raising-muslim-kids-in-the-west` | wk 8 |
+| 10 | **Teens & trust (lying, hiding)** | Mostly generic; thin sourced Islamic content | `parenting-muslim-teens` | Mar |
+| Later | picky eating, separation anxiety, praise | general-parenting + Sunnah angle | - | Mar+ |
+
+## Fix plan
+1. Write in the order above (Ramadan first: seasonal and sells the planner).
+2. For each article: one real-source check on any hadith (skip unsourced claims; several blogs repeat uncited narrations).
+3. Interlink: each new article links up to its pillar + 2 siblings + planner/book; add a link to `praying-with-kids-around-you` from Salah, Fajr and burnout articles.
+4. After 4 weeks, drop gaps that show 0 impressions in Search Console.

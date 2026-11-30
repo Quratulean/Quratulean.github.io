@@ -60,5 +60,5 @@ Working rule from the owner: do everything online; don't pile files on her compu
 4. Google Search Console + sitemap submission; later, domain islamicparenting101.com.
 5. Weekly Monday report (also a scheduled task in her Claude account) — now covers Pinterest analytics (unlock after a few weeks of data).
 
-See `docs/audience.md` (research) and `docs/content-plan-dec-feb.md` (Dec–Feb plan).
+See `docs/research-weeks1-3.md` (SERP research) and `docs/content-gaps.md` (ranked gap list, write in that order), `docs/audience.md` (research) and `docs/content-plan-dec-feb.md` (Dec–Feb plan).
 See `docs/` for the content plan and the Amazon sales outlook, and the project doc `claude/publishing-and-launch-status.md` for the live KDP state.
