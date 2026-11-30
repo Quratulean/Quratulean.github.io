@@ -161,6 +161,25 @@ def icon(name):
 def svg(name):
     return f'<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">{icon(name)}</svg>'
 
+
+# slug -> (big pin headline, benefit line) for the tall Pinterest pin: outcome + number, short words
+PIN = {
+    'gentle-parenting-in-islam': ('Gentle Parenting in Islam', 'The complete guide for Muslim moms'),
+    'islamic-parenting-guide': ('Islamic Parenting, Simply Explained', 'The 4 C\'s: a calm, step-by-step plan'),
+    'how-to-stop-yelling-at-your-kids': ('Stop Yelling: 7 Sunnah Steps', 'Calm words your kids will actually hear'),
+    'how-to-discipline-a-child-in-islam': ('Gentle Discipline That Works', 'Firm, fair and rooted in the Sunnah'),
+    'toddler-tantrums-islamic-parenting': ('Calm Through Tantrums', 'What to say and do, from the Sunnah'),
+    'daily-duas-for-kids': ('12 Daily Duas Kids Can Learn', 'Easy, short and ready to print'),
+    'muslim-mom-burnout': ('Tired Muslim Mom? Rest Without Guilt', '9 gentle ways to recover'),
+    'teach-kids-about-allah': ('Teach Kids About Allah', 'With love, not fear'),
+    'phrases-every-child-needs-to-hear': ('10 Phrases Every Child Needs to Hear', 'Words that build a secure heart'),
+    'teaching-salah-by-age': ('Teach Salah by Age', 'A gentle plan from 3 to 13'),
+    'get-kids-up-for-fajr': ('Fajr Without a Fight', 'Simple steps for kids who hate mornings'),
+    'teach-quran-to-kids-at-home': ('Teach Quran at Home', 'A calm daily routine, no tears'),
+    'ramadan-with-kids': ('Ramadan With Kids', 'The complete guide: plans, du\'as, ideas'),
+    'teach-kids-to-fast-ramadan': ('Teach Kids to Fast', 'A gentle plan by age, with suhoor ideas'),
+}
+
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">'
 
 def page(slug, headline, kicker, ic, tint, tall):
@@ -169,11 +188,12 @@ def page(slug, headline, kicker, ic, tint, tall):
            (flower(70, 70, 34, C['blush']) + flower(930, 1330, 30, C['blush']) + sprig(20, 150, 40, 1.4) + sprig(840, 1320, 200, 1.3))
     W, H = (1000, 1500) if tall else (1200, 800)
     if tall:
-        body = f'''<div class="blob" style="left:110px;top:90px;width:780px;height:780px"></div>
-<div class="art" style="left:140px;top:110px;width:720px;height:720px">{svg(ic)}</div>
-<div class="txt" style="left:80px;right:80px;top:930px;text-align:center">
-<div class="kick">{html.escape(kicker)}</div><h1 style="font-size:92px">{html.escape(headline)}</h1>
-<p class="tag">Heart first. Habit second.</p></div>
+        ph, sub = PIN.get(slug, (headline, 'Heart first. Habit second.'))
+        body = f'''<div class="blob" style="left:170px;top:70px;width:660px;height:660px"></div>
+<div class="art" style="left:215px;top:115px;width:570px;height:570px">{svg(ic)}</div>
+<div class="txt" style="left:70px;right:70px;top:790px;text-align:center">
+<div class="kick">{html.escape(kicker)}</div><h1 style="font-size:{104 if len(ph) < 30 else 88}px;line-height:1.04;text-wrap:balance">{html.escape(ph)}</h1>
+<div class="rule"></div><p class="sub">{html.escape(sub)}</p></div>
 <div class="foot">Read the full guide · islamicparenting101.com</div>'''
     else:
         body = f'''<div class="blob" style="left:620px;top:80px;width:540px;height:540px"></div>
@@ -190,7 +210,7 @@ body{{background:{C['cream'] if tall else '#FFFDF9'};position:relative;font-fami
 h1{{font-family:'Playfair Display',serif;font-weight:800;font-size:72px;line-height:1.08}}
 .tag{{font-family:'Playfair Display',serif;font-style:italic;font-size:{36 if tall else 30}px;color:{C['sage']};margin-top:22px}}
 .brand{{margin-top:40px;font-weight:900;font-size:22px;color:{C['teal']};border-top:3px solid {C['mustard']};padding-top:14px;width:max-content}}
-.foot{{position:absolute;left:0;right:0;bottom:0;height:120px;background:{C['terra']};color:#fff;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}}
+.rule{{width:140px;height:6px;background:{C['mustard']};margin:34px auto 28px}}.sub{{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:40px;line-height:1.25;color:{C['sage']}}}\n.foot{{position:absolute;left:0;right:260px;bottom:0;height:110px;background:{C['terra']};color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;padding-left:60px;border-top-right-radius:60px}}
 </style></head><body><svg class="deco" viewBox="0 0 {W} {H}">{deco}</svg>{body}</body></html>'''
 
 def meta_of(path):
