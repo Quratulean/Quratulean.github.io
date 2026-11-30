@@ -28,6 +28,7 @@ ART = {
     'teaching-salah-by-age': ('Teaching Salah by Age', 'mats', 'blush'),
     'get-kids-up-for-fajr': ('Fajr Without a Fight', 'sunrise', 'sand'),
     'teach-quran-to-kids-at-home': ('Teaching Quran at Home', 'quran', 'mint'),
+    'how-much-sleep-does-my-child-need': ('How Much Sleep Does Your Child Need?', 'night', 'mint'),
     'ramadan-with-kids': ('Ramadan with Kids', 'lantern', 'sand'),
     'teach-kids-to-fast-ramadan': ('First Fasts, Gently', 'dates', 'blush'),
 }
@@ -177,6 +178,7 @@ PIN = {
     'get-kids-up-for-fajr': ('Fajr Without a Fight', 'Simple steps for kids who hate mornings'),
     'teach-quran-to-kids-at-home': ('Teach Quran at Home', 'A calm daily routine, no tears'),
     'ramadan-with-kids': ('Ramadan With Kids', 'The complete guide: plans, du\'as, ideas'),
+    'how-much-sleep-does-my-child-need': ('Sleep Needs by Age', 'Hours your child needs, and a calm bedtime routine'),
     'teach-kids-to-fast-ramadan': ('Teach Kids to Fast', 'A gentle plan by age, with suhoor ideas'),
 }
 
