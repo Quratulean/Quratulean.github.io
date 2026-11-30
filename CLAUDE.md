@@ -9,6 +9,7 @@ Working rule from the owner: do everything online; don't pile files on her compu
 - `pinterest-project-manager` — status, weekly report, pin pipeline, posting to Pinterest.
 - `pinterest-viral-pins` — design pins (render.js / animate.js).
 - `islamic-parenting-design` — design any non-pin visual (printables, trackers, worksheets, badges, certificates, infographics, email headers, social graphics, logo variants), using the published "Islamic Parenting 101" design system. Templates in its `templates/`.
+- `growth-sales-manager` — the overseer and sales expert: weekly review, funnel fixes, sales copy and offers, owner tasks; keeps `docs/sales-log.md`.
 - `islamic-parenting-seo` — keyword research, on-page audit (one-command checker inside), technical SEO, domain move steps, Pinterest SEO, AdSense/affiliate readiness.
 
 ## Site system
