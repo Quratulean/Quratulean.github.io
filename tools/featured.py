@@ -196,7 +196,8 @@ def page(slug, headline, kicker, ic, tint, tall):
 <div class="txt" style="left:70px;right:70px;top:790px;text-align:center">
 <div class="kick">{html.escape(kicker)}</div><h1 style="font-size:{104 if len(ph) < 30 else 88}px;line-height:1.04;text-wrap:balance">{html.escape(ph)}</h1>
 <div class="rule"></div><p class="sub">{html.escape(sub)}</p></div>
-<div class="foot">Read the full guide · islamicparenting101.com</div>'''
+<div class="cta">Read the free guide  →</div>
+<div class="foot">islamicparenting101.com</div>'''
     else:
         body = f'''<div class="blob" style="left:620px;top:80px;width:540px;height:540px"></div>
 <div class="art" style="left:645px;top:105px;width:490px;height:490px">{svg(ic)}</div>
@@ -212,7 +213,7 @@ body{{background:{C['cream'] if tall else '#FFFDF9'};position:relative;font-fami
 h1{{font-family:'Playfair Display',serif;font-weight:800;font-size:72px;line-height:1.08}}
 .tag{{font-family:'Playfair Display',serif;font-style:italic;font-size:{36 if tall else 30}px;color:{C['sage']};margin-top:22px}}
 .brand{{margin-top:40px;font-weight:900;font-size:22px;color:{C['teal']};border-top:3px solid {C['mustard']};padding-top:14px;width:max-content}}
-.rule{{width:140px;height:6px;background:{C['mustard']};margin:34px auto 28px}}.sub{{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:40px;line-height:1.25;color:{C['sage']}}}\n.foot{{position:absolute;left:0;right:260px;bottom:0;height:110px;background:{C['terra']};color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;padding-left:60px;border-top-right-radius:60px}}
+.rule{{width:140px;height:6px;background:{C['mustard']};margin:34px auto 28px}}.sub{{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:40px;line-height:1.25;color:{C['sage']}}}\n.cta{{position:absolute;left:50%;transform:translateX(-50%);bottom:150px;background:{C['terra']};color:#fff;font-weight:900;font-size:40px;padding:26px 64px;border-radius:70px;box-shadow:0 8px 0 {C['mustard']};white-space:nowrap}}\n.foot{{position:absolute;left:0;right:260px;bottom:0;height:110px;background:{C['terra']};color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;padding-left:60px;border-top-right-radius:60px}}
 </style></head><body><svg class="deco" viewBox="0 0 {W} {H}">{deco}</svg>{body}</body></html>'''
 
 def meta_of(path):
