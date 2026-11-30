@@ -8,3 +8,4 @@ Add one row per review. Numbers come from the owner or dashboards, never guessed
 ## Standing facts
 - Funnel: Pinterest/Google → article → free starter kit (email) → planner ($7, Payhip https://payhip.com/b/Cj8vS) → book (Kindle $4.99 / paperback $14.99).
 - Owner tasks open (30 Nov): send MailerLite launch email; personal message to 10–20 people; create Facebook Page + reconnect in Zapier; Search Console/Bing indexing; directory submissions; click-check paperback link.
+- 2026-11-30: owner CANNOT message people personally. Plan relies on Pinterest, SEO, email list (launch email to 2 subscribers), Facebook Page, directories. Realistic December income is therefore lower than $210–220; be honest in reports.
