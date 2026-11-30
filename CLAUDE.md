@@ -48,7 +48,7 @@ Working rule from the owner: do everything online; don't pile files on her compu
 - Scheduled task "Post daily Pinterest pin" (trig_01SkptkeMEhU4TnNWULzw7gc) runs daily ~10:17 Asia/Kolkata starting 2026-11-25 and posts the next unposted pin from a 13-pin queue (yelling, phrases, duas, quote, fajr, mama, quran, tantrums, burnout, allah, discipline, guide, phrases article pin), then idles. Idempotent: checks the board before posting.
 
 ## Paid product
-- Payhip product: https://payhip.com/b/Cj8vS (stored as `_payhip_url_pending_payments` in tools/site.json). As of 2026-11-24 the owner had NOT connected PayPal/Stripe in Payhip, so `shop_url` stays empty (button says "launching soon"). Once she confirms payments are connected, set `shop_url` to that URL, rebuild, push.
+- Payhip product: https://payhip.com/b/Cj8vS (stored as `_payhip_url_pending_payments` in tools/site.json). Owner confirmed payments connected 2026-11-30; `shop_url` is SET to that URL and the Ramadan page buy button is live. Payhip banner/cover images: `img/payhip/`. MailerLite launch campaign "Book launch + Ramadan Planner" is a DRAFT to group Starter Kit (only 2 subscribers on 2026-11-30); owner sends it.
 - **Ramadan Family Planner & Kids Activity Pack** (19 pages, A4 + Letter, $7). Source: `tools/ramadan_pack.py <out_dir>` then `node tools/render_pack.js <out_dir>`. The PDFs are the product: NEVER commit them to this public repo; the owner uploads them to the shop (Payhip planned). Sales page `ramadan-planner.html` (built by `tools/site.py`); its buy button uses `shop_url` in `tools/site.json` (empty = "launching soon" → free kit sign-up). Previews in `img/shop/`. Ramadan articles show a promo box (publish.py).
 
 ## Open work
