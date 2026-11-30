@@ -1,10 +1,11 @@
 # Launch messages (ready to send) — written 2026-11-30
 
-Links: Kindle https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 · Ramadan Planner https://payhip.com/b/Cj8vS · Site https://islamicparenting101.com
+Links: Paperback ($14.99) https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20 · Kindle https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 · Ramadan Planner https://payhip.com/b/Cj8vS · Site https://islamicparenting101.com
 Rules: no paid or swapped reviews (Amazon forbids it); send personally, one by one, not as a mass blast; send the planner line only once Payhip payments are connected.
 
 ## 1. WhatsApp / personal message (copy, personalise the first line)
-Assalamu alaikum [name]! I have some news I'm really happy about: my book "Hearts Before Habits" is now on Amazon. It is a gentle Islamic parenting guide for mothers, with scripts for hard moments, du'as for children and a 30-day plan. The Kindle edition is $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+Assalamu alaikum [name]! I have some news I'm really happy about: my book "Hearts Before Habits" is now on Amazon. It is a gentle Islamic parenting guide for mothers, with scripts for hard moments, du'as for children and a 30-day plan. Paperback ($14.99): https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20
+Kindle ($4.99): https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
 If you know a mother who could use it, please forward this to her. And if you read it, an honest review on Amazon would mean the world to me. Jazakum Allahu khayran!
 
 ## 2. Add-on line for the Ramadan Planner (only when payments work)
@@ -20,7 +21,8 @@ You joined for the Calm Mama Starter Kit, and I wanted you to be the first to he
 
 It is for the days when you remind your child to pray and they ignore you, when you promise yourself you'll stay calm and then raise your voice again. Inside you'll find the 4 C's (Connection, Character, Consciousness, Correction), scripts for hard moments, du'as for your children and a 30-day plan.
 
-[Get the Kindle edition on Amazon, $4.99] -> https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+[Get the paperback on Amazon, $14.99] -> https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20
+[Get the Kindle edition, $4.99] -> https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
 
 Ramadan 2027 is coming in early February. If you'd like a gentle plan for it, my printable Family Ramadan Planner & Kids Activity Pack is here: https://payhip.com/b/Cj8vS
 
@@ -36,9 +38,9 @@ Assalamu alaikum! I hope the book is helping. If you have a minute, an honest re
 ## 5. No WhatsApp? Use these instead (2026-11-30)
 **Personal email (from her own Gmail, one person at a time, or BCC small groups of people she knows):**
 Subject: My book is on Amazon, Hearts Before Habits
-Assalamu alaikum [name], I'm happy to share that my Islamic parenting book "Hearts Before Habits" is now on Amazon (Kindle, $4.99): https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 . If you know a mother who could use it, please pass this on. An honest review would mean a lot. Jazakum Allahu khayran, Tabasum
+Assalamu alaikum [name], I'm happy to share that my Islamic parenting book "Hearts Before Habits" is now on Amazon (paperback $14.99: https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20 or Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 ). If you know a mother who could use it, please pass this on. An honest review would mean a lot. Jazakum Allahu khayran, Tabasum
 
 **Facebook / Instagram / Telegram / any group she is already in (follow each group's rules on promotion):**
-Alhamdulillah, my first book is out: "Hearts Before Habits", a gentle Islamic parenting guide for mothers. Scripts for hard moments, du'as for children and a 30-day plan. Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 . Free parenting articles and printables: https://islamicparenting101.com
+Alhamdulillah, my first book is out: "Hearts Before Habits", a gentle Islamic parenting guide for mothers. Scripts for hard moments, du'as for children and a 30-day plan. Paperback $14.99: https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20 · Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 . Free parenting articles and printables: https://islamicparenting101.com
 
 **Free reach (no contacts needed):** MailerLite email (section 3), the book pin on Pinterest, a link to the book in her email signature, and the free starter kit page on every pin.
