@@ -97,6 +97,61 @@ The Prophet ﷺ also recited the last three surahs of the Quran (Al-Ikhlas, Al-F
 
 The Prophet ﷺ said that the du'a of a parent for their child is among the du'as that are answered (Sunan at-Tirmidhi and Sunan Abi Dawud, graded hasan). Make your own du'a for them by name, especially in sujood and at night. And teach them that they can ask Allah for anything, in any language.
 
+## A 12-Week Plan to Learn One Du'a at a Time
+
+Twelve du'as feel like a lot. Twelve weeks feel easy. Here is a simple plan you can start this week:
+
+- **Weeks 1–3:** Bismillah before eating, Alhamdulillah after eating, and the du'a before sleeping. These happen every single day, so they stick fast.
+- **Weeks 4–6:** Leaving and entering the home, and the du'a for entering the bathroom. Say them *with* your child at the door.
+- **Weeks 7–9:** The du'a for wearing clothes, for looking in the mirror and for seeing rain or hearing thunder. Link each one to a daily moment.
+- **Weeks 10–12:** Du'as for travel, for forgiveness and for parents. These need a calm moment, so use the car or bedtime.
+
+Each week, say the du'a *with* your child, once, at the right moment. Do not quiz. At the end of the week, give a high-five and say, "Allah loves it when you remember Him."
+
+## How to Make Du'as Stick: Five Simple Tricks
+
+1. **Attach it to something that already happens.** A du'a joined to a daily habit (meals, shoes, bed) needs no extra reminder.
+2. **Use a visual cue.** Put a small card on the fridge, the front door or beside the bed. Children read pictures faster than words.
+3. **Sing or chant it.** Rhythm helps young children memorise. A short melody turns a sentence into a game.
+4. **Tell the story behind it.** "The Prophet ﷺ taught us to say this when..." gives the du'a a purpose and a person to love.
+5. **Let them teach someone.** A child who explains the du'a to a younger sibling or a grandparent learns it twice as deeply.
+
+## What to Do When Your Child Forgets or Refuses
+
+Forgetting is normal. Refusing is also normal, especially around ages 3 and 4, when children love saying "no."
+
+- **Stay calm.** A du'a forced in anger teaches the wrong feeling. If you are unsure how to stay patient, read [How to Stop Yelling at Your Kids](how-to-stop-yelling-at-your-kids.html).
+- **Say it yourself, out loud, cheerfully.** Children copy what they see and hear.
+- **Give a choice.** "Do you want to say it, or shall we say it together?"
+- **Try again at the next natural moment.** There is no deadline.
+
+## Frequently Asked Questions
+
+### What is the best age to start teaching du'as?
+Children can listen to du'as from the first months of life, and many begin repeating short ones at around age 2 or 3. Start with the shortest, such as Bismillah, and let them join in at their own pace.
+
+### Does my child need to say the Arabic perfectly?
+No. Aim for gentle accuracy, not perfection. A teacher or a reliable recitation source can correct the pronunciation over time, so avoid correcting harshly in the moment.
+
+### Is it okay to make du'a in my own language too?
+Yes. Allah understands every language, and speaking to Him in words your child understands builds closeness. Teach the Arabic of the established du'as alongside the meaning in your own language.
+
+### How many du'as should my child know?
+There is no number. A few du'as said with love are better than many said without understanding.
+
+### Can I make du'a for my child out loud in front of them?
+Yes, and it is one of the most powerful things you can do. Children who hear their parents ask Allah to protect and guide them feel safe and loved.
+
+## Du'as from the Quran to Make for Your Children
+
+Alongside the short daily du'as your child learns, the Quran gives us words to ask Allah for *them*. You can say these quietly after prayer or at bedtime:
+
+- **Quran 25:74:** "Our Lord, grant us from among our spouses and offspring comfort to our eyes, and make us leaders for the righteous." A du'a for a peaceful, God-conscious family.
+- **Quran 14:40:** "My Lord, make me an establisher of prayer, and from my descendants. Our Lord, accept my supplication." The du'a of Ibrahim (AS), asking that prayer continues in his children.
+- **Quran 46:15:** "...and make righteous for me my offspring." A short request for children who walk the right path.
+
+Make these du'as in your own words as well. Many mothers find that asking Allah for their children each day softens their own heart, and the tone of the whole home.
+
 ## Common Mistakes
 
 - **Teaching too many at once.** One at a time.
