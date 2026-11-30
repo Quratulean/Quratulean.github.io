@@ -105,6 +105,18 @@ Ten minutes of cuddles, a story, or a quiet "What made you happy today?" fills y
 
 Parents often tell us, "My child will not wake for Fajr." Before you fight the morning, look at the night. A child who goes to sleep at 10:30 pm cannot comfortably wake at 5:15 am. The easiest way to a happy Fajr is an **earlier bedtime**, not a harder wake-up. Our guide on [how to get kids up for Fajr without a fight](get-kids-up-for-fajr.html) shows a gentle routine, and the right amount of sleep is where it begins.
 
+## Helpful Things for Better Sleep
+
+<div class="tip"><b>Recommended for this routine:</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=blackout+curtains+kids+room&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Blackout curtains for early-morning light</a></li>
+<li><a href="https://www.amazon.com/s?k=white+noise+machine+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A white-noise machine for noisy homes and shared rooms</a></li>
+<li><a href="https://www.amazon.com/s?k=kids+sleep+trainer+clock+ok+to+wake&tag=islamicparent-20" target="_blank" rel="sponsored noopener">An &quot;ok to wake&quot; clock that shows little ones when it is morning</a></li>
+<li><a href="https://www.amazon.com/s?k=kids+night+light&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A soft night light for children who fear the dark</a></li>
+<li><a href="https://www.amazon.com/s?k=muslim+bedtime+duas+book+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Islamic bedtime stories and du'a books for kids</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. See my <a href="resources.html">recommended resources</a>.</small></div>
+
 ## A Sample Evening for a 5-Year-Old
 
 Adjust the times to your family's Isha and your child's needs. Here is a gentle pattern that works for many households:
