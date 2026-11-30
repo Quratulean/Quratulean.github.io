@@ -1,5 +1,5 @@
 ---
-title: How Much Sleep Does My Child Need? Age Chart and Bedtime Tips
+title: How Much Sleep Does My Child Need? Age Chart, Bedtime Tips
 description: How much sleep does a child need by age? See the recommended hours from newborn to teen, signs of too little sleep and a gentle Muslim bedtime routine.
 date: 2026-11-30
 kicker: PARENTING SCIENCE

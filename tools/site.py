@@ -230,6 +230,19 @@ for f in sorted(glob.glob('*.html')):
     s = re.sub(r'<link rel="canonical" href="[^"]*">\n?', '', s)
     if '<meta name="robots" content="noindex' not in s and f != '404.html':
         s = s.replace('</head>', f'<link rel="canonical" href="{url}">\n</head>', 1)
+    # structured data for pages that carry none of their own (articles and the
+    # home page ship their own Article/WebSite schema; skip those, and skip
+    # noindex pages where it would do nothing).
+    if ('application/ld+json' not in s and '<meta name="robots" content="noindex' not in s
+            and f != '404.html'):
+        _t = re.search(r'<title>([^<]*)</title>', s)
+        _d = re.search(r'<meta name="description" content="([^"]*)">', s)
+        if _t and _d:
+            _web = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
+                               "name": html.unescape(_t.group(1)),
+                               "description": html.unescape(_d.group(1)),
+                               "url": url}, ensure_ascii=False)
+            s = s.replace('</head>', f'<script type="application/ld+json">{_web}</script>\n</head>', 1)
     if f == '404.html':  # served from any path, so links must be absolute
         s = re.sub(r'(href|src)="(?!https?:|#|/|mailto:)([^"]+)"', r'\1="/\2"', s)
     open(f, 'w', encoding='utf-8').write(s)

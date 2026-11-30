@@ -1,5 +1,5 @@
 ---
-title: Gentle Parenting in Islam: The Complete Guide for Muslim Moms
+title: Gentle Parenting in Islam: Complete Guide for Muslim Moms
 description: Gentle parenting in Islam explained — what the Quran and Sunnah teach about mercy, boundaries and discipline, with real scripts for everyday moments.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
