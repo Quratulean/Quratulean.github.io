@@ -113,6 +113,45 @@ If your child cries because they couldn't finish: "I'm proud of you for trying. 
 
 You're doing double duty: fasting yourself while caring for kids. Plan simple meals, ask for help, rest when you can, and remember that your patience is worship. See [How to Stop Yelling at Your Kids](how-to-stop-yelling-at-your-kids.html) if afternoon tempers get short. If you're pregnant, nursing, ill or recovering, ask your doctor and a qualified scholar about your own situation.
 
+## A Sample Practice-Fast Day (Age 8)
+
+Use this as a template, then adjust to your child's energy and your family's rhythm.
+
+- **Suhoor:** oats with banana and nuts, a boiled egg, water. Say the intention together and keep it calm and cosy, not rushed.
+- **Morning:** school work, reading or outdoor play while energy is high.
+- **Midday:** a quiet craft, a Quran story or a nap. This is where most children feel it most, so protect this window.
+- **Afternoon:** help you cook or lay the table. Children love being given a real job at iftar.
+- **Maghrib:** break the fast together with dates and water, then pray. Let your child choose the first date.
+- **Evening:** a short debrief. Ask, "What was the hardest part? What made it easier?" Their answers tell you what to adjust next time.
+
+## The Hadith Behind "Fasting Is Not Only About Food"
+
+The Prophet ﷺ said, "Fasting is a shield" (Sahih al-Bukhari and Sahih Muslim). He also said that whoever does not give up false speech and acting upon it, Allah has no need of his giving up food and drink (Sahih al-Bukhari). Use this with older children: fasting is also about kind words, patience with siblings and guarding the tongue. A child who learns this at 9 carries it for life. Make it a family goal: "Today we fast with our mouths and our manners too."
+
+## Teaching the Iftar Du'a
+
+Teach one short du'a at a time. A well-known narration from Abu Dawud reports that when the Prophet ﷺ broke his fast he would say: "Dhahaba az-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha Allah", meaning, "The thirst has gone, the veins are moistened and the reward is confirmed, if Allah wills." Write it on a card and put it by the dates so your child can read it at Maghrib. Keep it joyful: a child who links the du'a with the happy moment of iftar will remember it.
+
+## Frequently Asked Questions
+
+### At what age must a child fast in Islam?
+Fasting becomes obligatory at puberty. The Prophet ﷺ said the pen is lifted from a child until they reach puberty (Sunan Abi Dawud and Sunan at-Tirmidhi). Before then, fasting is voluntary practice that you encourage gently.
+
+### Is it okay if my child only fasts half a day?
+Yes. Gradual practice is exactly what the companions did. A half-day fast done happily is worth more than a full fast that ends in tears.
+
+### What if my child breaks the fast by accident?
+For a child below the age of obligation there is no penalty or make-up fast. Reassure them calmly, "That's okay, you tried." For rulings about older children or specific situations, ask a qualified scholar.
+
+### What should my child drink at suhoor?
+Water, plus milk or a smoothie if they like it. Avoid very sugary drinks, which can lead to a quick energy crash and more thirst.
+
+### Should I wake a young child for suhoor?
+You can, if they want to join and have slept enough. Some families let younger children skip suhoor and simply start a shorter practice fast later in the morning. Sleep matters for growing children.
+
+### My child's siblings fast but they can't. How do I handle it?
+Say plainly that everyone's body is different and Allah loves every effort. Give them their own special role, such as setting out the dates or announcing the adhan time, so they feel part of the month.
+
 ## Your One Step This Week
 
 Choose *one* thing: plan a "practice day" for the coming weekend, or make a suhoor plate with your child. Keep it light and fun.
