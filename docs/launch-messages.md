@@ -32,3 +32,13 @@ Islamic Parenting 101 · Heart first. Habit second.
 
 ## 4. Review request (send two weeks after someone buys)
 Assalamu alaikum! I hope the book is helping. If you have a minute, an honest review on Amazon (even two lines) helps other mothers find it. Jazakillahu khayran.
+
+## 5. No WhatsApp? Use these instead (2026-11-30)
+**Personal email (from her own Gmail, one person at a time, or BCC small groups of people she knows):**
+Subject: My book is on Amazon, Hearts Before Habits
+Assalamu alaikum [name], I'm happy to share that my Islamic parenting book "Hearts Before Habits" is now on Amazon (Kindle, $4.99): https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 . If you know a mother who could use it, please pass this on. An honest review would mean a lot. Jazakum Allahu khayran, Tabasum
+
+**Facebook / Instagram / Telegram / any group she is already in (follow each group's rules on promotion):**
+Alhamdulillah, my first book is out: "Hearts Before Habits", a gentle Islamic parenting guide for mothers. Scripts for hard moments, du'as for children and a 30-day plan. Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 . Free parenting articles and printables: https://islamicparenting101.com
+
+**Free reach (no contacts needed):** MailerLite email (section 3), the book pin on Pinterest, a link to the book in her email signature, and the free starter kit page on every pin.
