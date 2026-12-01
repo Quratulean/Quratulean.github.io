@@ -1,0 +1,141 @@
+# The Book $500 System — 1 to 30 December 2026
+
+Standalone document, written 1 Dec 2026. Lives apart from `docs/money-plan-december.md`
+(all-sources plan) and `docs/sales-log.md` (other session's log) — this system tracks **book
+royalties only**. Planner/affiliate income stays in the money plan.
+
+**Goal: $500 from *Hearts Before Habits* by 30 Dec 2026.**
+Links: Kindle $4.99 https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 ·
+Paperback $14.99 https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20
+
+---
+
+## 1. The math (honest)
+
+| Format | Price | Royalty to you | Copies needed if it carries $500 alone |
+|---|---|---|---|
+| Kindle | $4.99 | ~$3.49 (70%) | 144 |
+| Paperback | $14.99 | ~$6.10 | 83 |
+| **Blended (40 pb + 75 Kindle = $506)** | — | — | **115 copies** |
+
+That is ~27 copies a week for four weeks. From a site one month old with a two-person
+email list, 115 copies is a **stretch** — this document exists to give that stretch its best
+possible shot, and the checkpoints in §4 will say plainly on 14 Dec whether it is happening.
+No invented numbers, ever: the only figures that go in §6 come from your KDP dashboard.
+
+**Why it can work anyway:** reviews and shares compound (a book with 5 reviews converts 3–5×
+better than 0), December is gift season, and every article you already rank for ends in a
+book CTA. The machine below is mostly built — the missing engine is *you posting publicly*,
+15 minutes a day.
+
+---
+
+## 2. The machine — what runs without you
+
+| Engine | Status | Watch |
+|---|---|---|
+| Pinterest daily pin → article → book box | ✅ running (task, ~10:17 IST daily) | ⚠️ **queue drains ~7 Dec** — extend it then, or the engine stops |
+| Daily IndexNow ping → Bing/Yandex/DuckDuckGo | ✅ new Zapier workflow (1 Dec), fires 9:00 UTC daily | none |
+| MailerLite welcome series (4 emails, day 0/2/4/7) | ✅ active | ⚠️ **email 4 has no book link yet** (owner task T2) |
+| 16 articles → book CTA box on every one → book page | ✅ live, both buy buttons work | — |
+| GA4 **outbound_click** event on every Amazon/payhip click | ✅ added 1 Dec — GA4 → Engage → Events shows which pages produce buy-clicks | use it on 14 Dec to cut what doesn't work |
+
+Everything above needs **zero daily effort**. The system's actual work split:
+
+- **You:** 15 min/day public posting + weekly numbers (§5)
+- **Claude:** funnel fixes, new pin variants, week's post copy, checkpoint review, this file's §6
+- **Together:** 4 checkpoints a week (§4)
+
+---
+
+## 3. Offer rule
+
+**One offer per message.** Pin → article → one CTA. The book is the offer of this document;
+the planner is sold in its own messages (money plan). Never both buttons in one post.
+Voice: problem-first, her words (docs/audience.md), no scarcity tricks, no income claims,
+no reviews unless a real reader wrote them (Amazon forbids paid/swapped reviews).
+
+---
+
+## 4. Calendar & checkpoints (Sun = review day)
+
+| Week | Moves | Sunday checkpoint (cumulative) | If behind |
+|---|---|---|---|
+| **W1: 1–7 Dec — LAUNCH** | T1 send launch broadcast (today); T3 group wave 1 (2 groups, Thu–Sat, rotate copy in §5); pin queue: check 5 Dec | **7 Dec ≥ $40** | broadcast again to any new subs; add 2 more groups |
+| **W2: 8–14 Dec — SPREAD** | group wave 2 (different groups, incl. your FB Page); mid-week value post ("what's inside"); ask any known buyers for honest reviews | **14 Dec ≥ $120** | double down on whichever channel produced GA4 book_clicks; drop groups with zero clicks |
+| **W3: 15–21 Dec — GIFT ANGLE** | review-ask broadcast (real reviews only); gift framing ("a book for a mama who's trying"); new pins for the top article | **21 Dec ≥ $250** | re-plan honestly: push paperback-as-gift hard in W4 |
+| **W4: 22–30 Dec — FINAL PUSH** | daily Page posts 26–30 (gift/New-Year/Ramadan-prep angle); last call post 29 Dec; final KDP tally 30 Dec | **30 Dec = $500?** | record the real number either way — it calibrates January |
+
+---
+
+## 5. Your daily 15 minutes (the whole job)
+
+1. **One public post today** — a group you're already in or your FB Page. Rotate the copy in §7.
+   Follow each group's promo rules; value-first, book link last.
+2. **Reply** to any comment (comments = free reach).
+3. **Glance the KDP sales dashboard** — note the number (or screenshot it to Claude weekly).
+4. Confirm yesterday's pin posted (check the task's last report).
+
+That's it. Everything else in the system runs itself.
+
+---
+
+## 6. Tracking (this file's own — never guessed, only from your dashboards)
+
+| Date | Copies (Kindle / PB) | Royalty est. | GA4 book_clicks | List size | Note |
+|---|---|---|---|---|---|
+| 1 Dec | — | — | tracking live | 2 | system built; broadcast ready to send |
+| | | | | | |
+
+---
+
+## 7. Post copy rotation (paste-ready, one per day, alternate groups/Page)
+
+**P1 — launch (groups that allow promotion):**
+Alhamdulillah, my first book is out: "Hearts Before Habits", a gentle Islamic parenting guide for mothers — scripts for hard moments, du'as for your children, and a 30-day plan. Paperback $14.99: https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20 · Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 — free parenting articles here: https://islamicparenting101.com
+
+**P2 — problem-led (value groups, check rules before linking):**
+"If you keep promising yourself you'll stay calm and then yell again… you're not failing, you're running on empty." That's the chapter that started my book — the 4 C's (Connection, Character, Consciousness, Correction) with exact words for hard moments. Hearts Before Habits, Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+
+**P3 — what's inside:**
+What's in Hearts Before Habits: the 4 C's framework, scripts for the moments that test you (tantrums, salah refusals, sibling fights), du'as for your children, and a 30-day plan you can actually keep. 76 pages, paperback $14.99: https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20
+
+**P4 — low-cost entry (money note: Kindle is the volume seller):**
+Less than a coffee: Hearts Before Habits on Kindle, $4.99 — the whole 4 C's guide with scripts for hard moments and a 30-day plan: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+
+**P5 — share ask (Page, mid-week):**
+If a mama you know is having a hard week with her kids, send her this — free articles every week at https://islamicparenting101.com and the book is here when she wants the whole guide: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+
+**P6 — Ramadan prep tie-in (W3–W4):**
+Ramadan 2027 arrives in early February. The book's 30-day plan is how many mothers start: Hearts Before Habits, Kindle $4.99: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+
+---
+
+## 8. This week's owner tasks (paste each into Claude in Chrome, one at a time)
+
+**T1 — send the launch email (today):**
+```
+Open MailerLite → Campaigns → open the draft "Book launch + Ramadan Planner" → check both Amazon links and the Payhip link inside → Send it now to group "Starter Kit". Then reply here with the send confirmation.
+```
+Send back: the confirmation screenshot (or "sent").
+
+**T2 — fix welcome email 4 (takes 2 minutes):**
+```
+Open MailerLite → Automation → "Welcome Series - Calm Mama Starter Kit" → email 4 (day 7) → insert the book link line: 'Hearts Before Habits is on Amazon: Kindle $4.99 https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 · Paperback $14.99 https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20' → save.
+```
+Send back: "saved" once it's in.
+
+**T3 — first group posts (Thu–Sat, 2 groups you're already in):**
+```
+Open Facebook → go to two parenting/muslim-mom groups you're a member of → if the group allows promotion, post text P1 from docs/book-500-system.md (or P2 in groups that prefer value posts) → if a group forbids links, share the article https://islamicparenting101.com/how-to-stop-yelling-at-your-kids.html instead.
+```
+Send back: which groups you posted in (Claude tracks it here).
+
+**Nothing else is asked of you this week.**
+
+---
+
+## 9. Next week (W2) — already defined
+T4: 2 new groups + your FB Page post · T5: KDP screenshot for §6 · T6: confirm pin queue was
+extended (ask your Claude session to add 10 fresh pins to the daily task). Claude meanwhile:
+new pin variants for the top-clicked article (from GA4), and the 7 Dec checkpoint review here.

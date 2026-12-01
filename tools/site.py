@@ -33,7 +33,14 @@ def site_head():
     if CFG.get('ga4_id'):
         g = CFG['ga4_id']
         parts.append(f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>\n'
-                     f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{g}');</script>")
+                     f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{g}');</script>\n"
+                     # sales tracking: outbound_click with link_type=book|shop so GA4 shows
+                     # which pages produce Amazon/Payhip clicks (book-500-system, §2)
+                     "<script>document.addEventListener('click',function(e){var t=e.target,"
+                     "a=t&&t.closest?t.closest('a'):null;if(!a||!window.gtag)return;var u=a.href,n=null;"
+                     "if(u.indexOf('amazon.')>-1&&(u.indexOf('/dp/')>-1||u.indexOf('/gp/product/')>-1))n='book';"
+                     "else if(u.indexOf('payhip.com')>-1)n='shop';"
+                     "if(n)gtag('event','outbound_click',{link_url:u,link_type:n});},true);</script>")
     parts.append(f'<link rel="alternate" type="application/rss+xml" title="Islamic Parenting 101" href="{BASE}/feed.xml">')
     return '<!--SITEHEAD-->' + '\n'.join(parts) + '<!--/SITEHEAD-->'
 
@@ -195,6 +202,11 @@ POSTS = {a['slug'] + '.html' for a in json.load(open('articles.json', encoding='
 
 MENU = ('<button class="menubtn" type="button" aria-label="Open menu" aria-expanded="false">'
         '<span></span><span></span><span></span></button>')
+# sitewide book announcement bar (docs/book-500-system.md): one offer, under the header,
+# injected before <main> with markers so the pass stays idempotent; skipped on book.html
+ANNBAR = ('<!--ANNBAR--><div class="annbar"><span>Hearts Before Habits is here — '
+          'the gentle Islamic parenting guide for Muslim moms</span>'
+          '<a href="book.html">Kindle $4.99 · Paperback $14.99 →</a></div><!--/ANNBAR-->\n')
 ICONS = ('<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">'
          '<link rel="apple-touch-icon" href="/img/icon-180.png">')
 
@@ -213,6 +225,10 @@ for f in sorted(glob.glob('*.html')):
     s = s.replace('<img src="img/logo.png" alt="Islamic Parenting 101 logo">', '<img src="img/logo-v2.jpg" alt="Islamic Parenting 101 logo" width="46" height="46">')
     s = re.sub(r'<!--SITEHEAD-->.*?<!--/SITEHEAD-->\n?', '', s, flags=re.S)
     s = s.replace('</head>', site_head() + '\n</head>', 1)
+    # book announcement bar under the header (skip the book page itself)
+    s = re.sub(r'<!--ANNBAR-->.*?<!--/ANNBAR-->\n?', '', s, flags=re.S)
+    if f != 'book.html' and '<main>' in s:
+        s = s.replace('<main>', ANNBAR + '<main>', 1)
     # social + indexation hygiene (idempotent; covers pages built by any tool).
     # These tags are *normalized*, not merely added: about.html is the shell
     # template every generator copies, so it carries og:url/og:type/canonical
