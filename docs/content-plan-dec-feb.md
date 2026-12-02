@@ -32,3 +32,13 @@ Goal chain: pins/articles → email list → $7 Ramadan Planner (peak: Dec–Feb
 
 ## Honest numbers
 Content compounds slowly: expect Google traffic from these new pages only after 2–3 months; Pinterest ramps in 4–8 weeks. December income will come from the existing network, the email list and Pinterest-to-planner, not new SEO.
+
+## Update 2 Dec: Ramadan seasonal keyword cluster (written first, per Search Console/GA4 advice)
+Published 2 Dec 2026 (cluster under `ramadan-with-kids`): `ramadan-planner-for-kids` (ramadan planner for kids, ramadan tracker), `ramadan-activities-for-muslim-kids` (ramadan activities for muslim kids, by age), `ramadan-family-routine` (daily schedule, suhoor, taraweeh). The two newer ones are ~1,400 words: expand to ~1,900 in the next review.
+Next in the same cluster (high intent, low competition, rank in weeks): ramadan-gift-ideas-for-kids, eid-activities-for-kids, ramadan-countdown-calendar-for-kids, ramadan-meal-plan-for-families, ramadan-for-toddlers.
+
+## Pinterest: 5 pins/day (from 2 Dec)
+- 3 designs per article (A = main, B = dark question hook, C = blush "save for later") = 57 pins, about 11 days of unique pins. Regenerate with `python3 tools/featured.py` and `python3 tools/pin_variants.py`.
+- Order: Ramadan articles and planner first (seasonal peak), then all others; one pin per article per day at most, different design each time, board matched to topic.
+- Animated pins: MP4 (1080x1920) made with `.claude/skills/pinterest-viral-pins/animate.js`. Zapier `create_pin` only takes images, so videos are uploaded by the owner via a Claude in Chrome task or Pinterest's scheduler.
+- Follower growth (no personal outreach): consistent pinning, keyword-rich titles/descriptions, board covers and descriptions, join 3-5 relevant group boards, follow relevant accounts/boards (small numbers only, never mass follow/unfollow), rich pins, a free printable pin 1 in 4 to grow the email list.
