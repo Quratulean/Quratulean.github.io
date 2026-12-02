@@ -32,11 +32,10 @@ no fake reviews · no personal outreach · honest numbers only · problem-first,
 
 | Automation | Schedule | What it does | Status |
 |---|---|---|---|
-| **Daily Facebook run** (OpenCode automation) | 11:00 IST daily | Picks next group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post → verifies live → logs to §6 | ✅ live |
+| **Daily Facebook run** (OpenCode automation) | 11:00 IST daily | Picks next group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post → verifies live → logs to §6 | ✅ live (first run done manually 2 Dec; automation from 3 Dec) |
 | Daily Pinterest pin | ~10:17 IST | Article pin → book CTA box | ✅ running (queue drains ~7 Dec — extend) |
 | Daily IndexNow (Zapier) | 09:00 UTC | 33 URLs pinged to Bing/Yandex/DuckDuckGo | ✅ running |
-| **Page post Zap** (Zapier) | daily 17:00 IST | Facebook Pages `page_post` — posts from the Page copy bank (§5) | 🔓 needs her 1-click connect (T1) |
-| **Instagram post Zap** (Zapier) | Mon/Wed/Fri 17:00 IST | Instagram `publish_media_v2` — cross-posts the same visual + caption | 🔓 needs same connect (T1) |
+| **Instagram cross-post Zap** (Zapier) | Mon/Wed/Fri 17:00 IST | Instagram `publish_media_v2` — cross-posts the day's visual + caption (the daily run owns the Page post; no double-posting) | 🔓 needs her 1-click connect (T1) |
 | Page metrics read (Zapier) | weekly Sunday | `page_post_metrics` → followers + post reach numbers land in §6 | after T1 |
 
 **What automation can never do (and why the strategy compensates):** Facebook has no
@@ -92,7 +91,7 @@ bad day. Hearts Before Habits: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicp
 
 ---
 
-## 5. Page & Instagram calendar (posted by the Zaps after T1)
+## 5. Page & Instagram calendar (Page posts run daily via §2's automation; IG via the Zap after T1)
 
 **Page pillars:** Mon value script · Tue story · Wed book (pitch) · Thu du'a/printable
 giveaway · Fri reel/animation · Sat community question · Sun rest/review.
@@ -125,8 +124,10 @@ animation *is* the brand.
 | A4 | Page-turn reveal of the book + real interior spread + price | ownership simulation: seeing the inside = "I already have it" | 10s |
 | A5 | Du'a card animation (Arabic fades in, transliteration, meaning) with soft nasheed-free ambience | reciprocity + sacred value; saves/shares are the algorithm fuel | 15s |
 
-Pipeline: Claude generates each as a 1080×1920 MP4, owner downloads and posts (or the
-Zap publishes it once IG connect is live). One animation per week minimum; A1 first.
+Pipeline: Claude renders each as a 1080×1920 MP4 with `tools/make_reel.py` (pure code — no
+video-model credits needed), then posts it as a Page Reel from the browser (or the Zap
+publishes it once the IG connect is live). One animation per week minimum.
+**A1: DONE 2 Dec — published as Page Reel, verified in search.**
 
 ---
 
@@ -134,7 +135,8 @@ Zap publishes it once IG connect is live). One animation per week minimum; A1 fi
 
 | Date | Page followers | IG followers | Group posts (n) | GA4 book_clicks | KDP royalty | Note |
 |---|---|---|---|---|---|---|
-| 2 Dec | 8 | — | 1 (USA Muslim Parents Hub ✓) + Page post ✓ | tracking live | $0 | system built, Zaps staged |
+| 2 Dec | 8 | — | 1 (USA Muslim Parents Hub ✓ verified in search) | tracking live | $0 | system built, Zaps staged |
+| 2 Dec | 8 | — | — (Page day) | — | — | Page text post published ✓ ("Your post has been published") + **first animated Reel published ✓** (A1 kinetic type, 0:14, verified in search) — generator: `tools/make_reel.py` |
 | | | | | | | |
 
 ---
