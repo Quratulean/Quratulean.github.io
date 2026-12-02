@@ -3,6 +3,8 @@
 Standalone document, written 2 Dec 2026. Companion to `docs/book-500-system.md` (royalty
 math & checkpoints) — this file is the **social engine**: what posts, where, when, why it
 converts, and the automations that run it. Owns the Facebook Page + Instagram growth goal.
+**§10 = the research pass** (who's already winning in this niche, their numbers, and the
+2026 algorithm facts the plan is built on).
 
 **Goals**
 1. Sell *Hearts Before Habits* through Facebook groups + Page (feeding the $500-by-28-Feb target).
@@ -96,6 +98,9 @@ bad day. Hearts Before Habits: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicp
 **Page pillars:** Mon value script · Tue story · Wed book (pitch) · Thu du'a/printable
 giveaway · Fri reel/animation · Sat community question · Sun rest/review.
 Instagram = same visual + caption, links in bio only (IG captions don't hyperlink).
+**Timing (§10.2 rule 10):** group run + Page post land **11:30am IST** (the 11am–1pm
+"lunch" peak) · IG cross-post Zap at **5:00pm IST** (the 5–7pm evening window) — both
+chosen from 2026 engagement data, not guesswork.
 
 **Page copy bank (ready for the Zap):**
 - **Mon:** "The exact words I use when my child refuses to pray: 'You don't have to feel
@@ -170,3 +175,84 @@ Send back: the confirmation screenshot.
 - GA4 `outbound_click` with `link_type: book` — which posts/pages actually drive clicks
 - First review on Amazon by 21 Dec (W3 checkpoint in book-500-system.md)
 - If a group removes a post or restricts links → remove it from §3 permanently
+
+---
+
+## 10. Research pass (2 Dec 2026): who's already doing this, and what the 2026 data says
+
+Sources: live Facebook/Instagram search, Social Insider & Sprout Social 2025 benchmarks
+(via TrueFuture Media), Pulpi.ai Facebook Organic Growth 2026, Cropink/Later 2025 studies.
+
+### 10.1 Benchmark — the accounts already winning in this niche
+
+**Facebook Pages (search "islamic parenting"):**
+
+| Page | Followers | What they do right |
+|---|---|---|
+| Islamic Parenting Network | **121K** | Founded 2011 (15 yrs of consistency), links own site, Educational Consultant category, 98% recommend (21 reviews), video-led |
+| Islamic Parenting (IslamicParenting101) | **48K** | Education website category — authority label, big email/site asset behind it |
+| Islamic Parenting Guide | 8.2K | Long-form education |
+| Islamic Parenting Tips | 4.3K | Short tips |
+| Islamic Parenting Page | 1.2K | Community |
+| **Ours** | **8** | Only one in the top 15 with an actual **book** + free site with 33 pages |
+
+**Instagram (muslim mom / parenting):** `@_holisticmuslimah` 86K (604 posts, follows only
+29), `@muslimmamas` 21K (2,098 posts), `@muslimmummy` 7.1K (5,971 posts), `@the.muslimmom`
+8K (44 posts, faceless niche page). Pattern: **high volume + faceless + broadcast** — the
+winners post constantly and barely follow anyone back.
+
+**What this tells us:** nobody in the top of this niche is doing daily value +
+psychology-driven animation + a book funnel. The 121K page grew on consistency + video
+since 2011. Our unfair advantages: a real book, 33 pages of free SEO content, and a daily
+posting machine they don't have. We don't need to out-post them — we need 100 real
+followers who trust us.
+
+### 10.2 The 2026 rules the plan is built on (from the data)
+
+**Facebook**
+1. Page reach for small Pages is near zero on its own — **reach lives in Groups + Reels**
+   (hence §3's daily group run and §6's animations).
+2. Facebook **suppresses external links** in reach ranking → never post a bare link as the
+   whole post; upload video natively, put links in the first comment or in body text after
+   the hook.
+3. **Text + single-image "community" posts** (questions, opinions, stories) outperform
+   promotional posts dramatically → §5's Sat question post is a reach play, not filler.
+4. A **branded Group** gets far more organic reach than a Page — create
+   "Islamic Parenting 101 — Parents" once the Page passes ~50 followers (owner task, Q1).
+5. Reply to every comment within 24 hours — early engagement is the ranking signal.
+
+**Instagram**
+6. Reels get **2.25× the reach of photos**; carousels get the most *saves*; static = least.
+   Mix: **3–4 Reels + 2–3 carousels + 1–2 static per week** (our A1–A5 pipeline + cross-post Zap).
+7. **Under-5K accounts average 3.79% engagement vs 0.9% for 200K+** — small is the
+   advantage. Don't imitate mega-accounts.
+8. **The first 3 seconds decide everything:** up to 50% of viewers drop off there; Reels
+   with >60% 3-second hold get **5–10× more reach**. → Every animation must open on the
+   hook text in ≤1.5s, movement in the first 0.5s, no logo intro (already §6's rule).
+9. Optimal length: 7–15s for hooks/trending, 15–30s for tips, 30–60s for teaching.
+   Completion rate beats length — a 12s reel at 80% watch beats a 60s reel at 30%.
+10. Best posting windows: **11am–1pm and 5–7pm local**; highest average views 10pm–12am.
+    → Page/IG posts land 5:30pm IST; the daily run posts to groups at 11:30am.
+11. Face-in-frame lifts retention 35% — we're faceless, so compensate with **constant
+    motion + burned-in text** (already the house style).
+
+**Book selling**
+12. Authors in 2026 sell through groups treated as *communities, not broadcast channels*:
+    value-first posts where promo is banned (our T2 copy), full pitch only where allowed.
+
+### 10.3 The growth plan (how 8 → 100 by 28 Feb)
+
+| Lever | Mechanism | Expected contribution | When |
+|---|---|---|---|
+| **L1 Daily group run** (§3) | Value/pitch posts in 10 groups → bio/Page link → profile visit → follow | the main source: 1–3 follows/day on good days | running now (3 Dec) |
+| **L2 Reels 3×/week** (§6) | A1–A5 animations, hook ≤1.5s, native upload (rule 2) → Reels are the only surface that reaches non-followers | +2–5 per reel that lands; a single good one can do +20 | A1 done; A2 next |
+| **L3 Community posts** (§5) | Sat question + Tue story — text posts get reach the promo posts don't; reply to every comment in 24h (rule 5) | +1–2/week | weekly |
+| **L4 Invite loop** | Owner T2 invites friends; **every** new follower gets a welcome comment, not a DM | +20–40 one-time | owner task |
+| **L5 Cross-post to IG** (§2) | Same visual Mon/Wed/Fri via Zap → IG is the second discovery engine | +1–2/week | after T1 |
+| **L6 Own Group (Q1)** | Branded group = durable reach the algorithm favors (rule 4); members get the book offer first | compounding, Feb | when Page ≥50 |
+
+**Rules that keep it honest:** no follow-for-follow, no buying followers, no DM outreach
+(she can't message anyway), every follower comes from content that helped someone.
+
+**Weekly check (§9):** if L1 gives zero new followers two weeks running → swap group list;
+if Reels give zero reach → the hook is the problem, fix the first 1.5s before making more.
