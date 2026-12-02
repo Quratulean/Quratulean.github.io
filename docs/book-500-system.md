@@ -1,10 +1,14 @@
-# The Book $500 System — 1 to 30 December 2026
+# The Book $500 System — December 2026 to February 2027
 
 Standalone document, written 1 Dec 2026. Lives apart from `docs/money-plan-december.md`
 (all-sources plan) and `docs/sales-log.md` (other session's log) — this system tracks **book
 royalties only**. Planner/affiliate income stays in the money plan.
 
-**Goal: $500 from *Hearts Before Habits* by 30 Dec 2026.**
+**Revised goal (owner + Claude, 1 Dec 2026): $500 in book royalties by 28 Feb 2027 — timed
+to the Ramadan window (Ramadan ≈ 8 Feb) — with December producing its first real sales.**
+(The original target of $500 by 30 Dec 2026 was assessed at ~5–10% odds: zero indexed
+traffic, a 2-person list, 0 reviews and no personal outreach cannot produce 115 copies in
+30 days. The December part of this plan now builds the assets that sell in Jan–Feb.)
 Links: Kindle $4.99 https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20 ·
 Paperback $14.99 https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20
 
@@ -18,10 +22,19 @@ Paperback $14.99 https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20
 | Paperback | $14.99 | ~$6.10 | 83 |
 | **Blended (40 pb + 75 Kindle = $506)** | — | — | **115 copies** |
 
-That is ~27 copies a week for four weeks. From a site one month old with a two-person
-email list, 115 copies is a **stretch** — this document exists to give that stretch its best
-possible shot, and the checkpoints in §4 will say plainly on 14 Dec whether it is happening.
-No invented numbers, ever: the only figures that go in §6 come from your KDP dashboard.
+That is ~8 copies a week across the 14 weeks to 28 Feb — but not spread evenly: December
+will not carry it. The honest phasing:
+
+- **December (setup + first sales):** pages get indexed (IndexNow is live), the launch
+  broadcast goes out, group posts run daily, reviews start arriving, GA4 shows what converts.
+  Realistic December book income: **$0–150** — that is a *successful* December, not a failed one.
+- **January (compounding):** articles start ranking, guest-post links land, the pin queue
+  grows, reviews make the book page convert. Steady trickle begins.
+- **February (Ramadan push):** searches for Islamic parenting and Ramadan prep peak, the
+  P6 copy runs daily, the list has grown — this is where the bulk of the $500 lands.
+
+No invented numbers, ever: the only figures that go in §6 come from your KDP dashboard, and
+if a checkpoint is missed the note says so plainly.
 
 **Why it can work anyway:** reviews and shares compound (a book with 5 reviews converts 3–5×
 better than 0), December is gift season, and every article you already rank for ends in a
@@ -57,14 +70,29 @@ no reviews unless a real reader wrote them (Amazon forbids paid/swapped reviews)
 
 ---
 
-## 4. Calendar & checkpoints (Sun = review day)
+## 4. Calendar & checkpoints (Sunday = review day; cumulative royalty, honest numbers only)
 
-| Week | Moves | Sunday checkpoint (cumulative) | If behind |
+### Phase 1 — December: setup + first sales
+| Week | Moves | Checkpoint (cumulative) | If behind |
 |---|---|---|---|
-| **W1: 1–7 Dec — LAUNCH** | T1 send launch broadcast (today); T3 group wave 1 (2 groups, Thu–Sat, rotate copy in §5); pin queue: check 5 Dec | **7 Dec ≥ $40** | broadcast again to any new subs; add 2 more groups |
-| **W2: 8–14 Dec — SPREAD** | group wave 2 (different groups, incl. your FB Page); mid-week value post ("what's inside"); ask any known buyers for honest reviews | **14 Dec ≥ $120** | double down on whichever channel produced GA4 book_clicks; drop groups with zero clicks |
-| **W3: 15–21 Dec — GIFT ANGLE** | review-ask broadcast (real reviews only); gift framing ("a book for a mama who's trying"); new pins for the top article | **21 Dec ≥ $250** | re-plan honestly: push paperback-as-gift hard in W4 |
-| **W4: 22–30 Dec — FINAL PUSH** | daily Page posts 26–30 (gift/New-Year/Ramadan-prep angle); last call post 29 Dec; final KDP tally 30 Dec | **30 Dec = $500?** | record the real number either way — it calibrates January |
+| **W1: 1–7 Dec — LAUNCH** | T1 send launch broadcast (today); T3 group wave 1 (2 groups, Thu–Sat, rotate §7 copy); pin queue: check 5 Dec | **7 Dec ≥ $20 or first sale** | keep going — December's job is assets, not revenue |
+| **W2: 8–14 Dec — SPREAD** | group wave 2 (different groups, incl. your FB Page); mid-week "what's inside" post; first GA4 read: which pages earn book_clicks | **14 Dec ≥ $50** | double down on the channel that produced clicks; drop zero-click groups |
+| **W3: 15–21 Dec — TRUST** | review-ask broadcast (real reviews only); new pins for the top-clicked article | **21 Dec ≥ $80** | reviews convert harder than posts now — aim for 3–5 real ones |
+| **W4: 22–31 Dec — GIFT** | gift framing posts 26–30; last call 30 Dec; KDP tally 31 Dec | **31 Dec: $0–150 *plus* indexed ✓ reviews ✓ list growing ✓** | any December number is a starting line, not a verdict |
+
+### Phase 2 — January: compounding (no heroics — Phase 1's work starts accruing)
+| Week | Moves | Checkpoint |
+|---|---|---|
+| **1–11 Jan** | new + expanded articles live (content plan); guest posts publish → backlinks land; pin queue extended | **11 Jan ≥ $120** |
+| **12–25 Jan** | second broadcast to the grown list ("Ramadan is 5 weeks away"); group posts resume | **25 Jan ≥ $200** |
+| **26 Jan–1 Feb** | pre-Ramadan warmup: P6 copy daily; planner-season traffic (separate plan) lifts the articles → book CTA | **1 Feb ≥ $250** |
+
+### Phase 3 — February: Ramadan push (Ramadan ≈ 8 Feb) — where the $500 lands
+| Week | Moves | Checkpoint |
+|---|---|---|
+| **2–7 Feb** | final pre-Ramadan push: P6 daily, broadcast #3 ("start Ramadan with the 30-day plan"), fresh book pins | **7 Feb ≥ $300** |
+| **8–21 Feb — RAMADAN** | daily P6 + value posts; list and search traffic at peak — the highest-converting fortnight of the year for this book | **15 Feb ≥ $400** |
+| **22–28 Feb — LAST CALL** | final posts, thank-you broadcast, honest tally 28 Feb | **28 Feb = $500** — if short, the system continues unchanged into March; nothing built is wasted |
 
 ---
 
@@ -82,10 +110,12 @@ That's it. Everything else in the system runs itself.
 
 ## 6. Tracking (this file's own — never guessed, only from your dashboards)
 
-| Date | Copies (Kindle / PB) | Royalty est. | GA4 book_clicks | List size | Note |
-|---|---|---|---|---|---|
-| 1 Dec | — | — | tracking live | 2 | system built; broadcast ready to send |
-| | | | | | |
+One row per review. Sunday reviews fill it; KDP screenshot once a month minimum.
+
+| Date | Cumulative royalty (K + PB copies) | GA4 book_clicks | List size | Note |
+|---|---|---|---|---|
+| 1 Dec | $0 (0 + 0) | tracking live | 2 | system built; broadcast ready; revised goal: $500 by 28 Feb 2027 |
+| | | | | |
 
 ---
 
