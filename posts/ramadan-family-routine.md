@@ -1,5 +1,5 @@
 ---
-title: Ramadan Family Routine: A Realistic Daily Schedule for Moms With Kids
+title: Ramadan Family Routine: A Realistic Schedule With Kids
 description: A Ramadan family routine that works with school, work and tired children: a sample day from suhoor to taraweeh, sleep tips, easy meals and a plan for hard days.
 date: 2026-12-02
 kicker: RAMADAN WITH KIDS

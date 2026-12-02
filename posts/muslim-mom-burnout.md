@@ -1,6 +1,6 @@
 ---
 title: Muslim Mom Burnout: 9 Gentle Ways to Rest and Recover
-description: Muslim mom burnout is real. Learn the signs, what Islam says about rest and limits, and 9 gentle, practical ways to recover without guilt.
+description: Muslim mom burnout is real. Learn the signs, what Islam says about rest and limits, and 9 gentle, practical ways to recover without guilt or pushing yourself.
 date: 2026-11-23
 kicker: MUSLIM MOM LIFE
 type: cluster

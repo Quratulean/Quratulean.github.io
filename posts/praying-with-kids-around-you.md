@@ -1,6 +1,6 @@
 ---
 title: Praying With Kids Around You: Busy Mom's Calm Salah Routine
-description: Kids climbing on you, fighting or asking for water while you pray? A gentle routine by age, what the Sunnah shows about children near salah, and how to keep your calm.
+description: Kids climbing on you or fighting while you pray? A gentle salah routine by age, what the Sunnah shows about children near salah, and how to stay calm.
 date: 2026-12-01
 kicker: SALAH AT HOME
 type: cluster

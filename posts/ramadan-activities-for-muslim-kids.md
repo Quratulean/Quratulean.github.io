@@ -1,6 +1,6 @@
 ---
-title: Ramadan Activities for Muslim Kids: 30 Simple Ideas by Age (Toddlers to Teens)
-description: Ramadan activities for Muslim kids that are simple, meaningful and low-prep: 30 ideas by age, from toddler lantern crafts to teen service projects, plus a weekly rhythm so you do not burn out.
+title: Ramadan Activities for Muslim Kids: 30 Ideas by Age
+description: 30 simple Ramadan activities for Muslim kids by age: toddler crafts, primary-age projects and teen service ideas, plus a weekly rhythm so you don't burn out.
 date: 2026-12-02
 kicker: RAMADAN WITH KIDS
 type: cluster

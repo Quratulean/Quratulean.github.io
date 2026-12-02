@@ -1,6 +1,6 @@
 ---
-title: Ramadan Planner for Kids: How to Plan a Calm, Joyful Month (Free Ideas + Printable)
-description: A Ramadan planner for kids that actually gets used: what to include, a simple weekly layout, age-by-age goals, trackers for salah, Quran and good deeds, and how to start before Ramadan 2027.
+title: Ramadan Planner for Kids: Plan a Calm Month (Printable)
+description: A Ramadan planner for kids that gets used: what to include, a simple weekly layout, a Ramadan calendar for kids and goals by age for Ramadan 2027.
 date: 2026-12-02
 kicker: RAMADAN PLANNING
 type: cluster
