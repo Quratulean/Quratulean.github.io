@@ -34,7 +34,7 @@ no fake reviews · no personal outreach · honest numbers only · problem-first,
 
 | Automation | Schedule | What it does | Status |
 |---|---|---|---|
-| **Daily Facebook run** (OpenCode automation) | 11:00 IST daily | Picks next group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post → verifies live → logs to §6 | ✅ live (first run done manually 2 Dec; automation from 3 Dec) |
+| **Daily Facebook run** (OpenCode automation `aut_2369245ca001JaD4A1X0h2QFyl`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled for 8pm US Eastern** → verifies live → logs to §7 | ✅ live (first run done manually 2 Dec; US-first automation from 3 Dec) |
 | Daily Pinterest pin | ~10:17 IST | Article pin → book CTA box | ✅ running (queue drains ~7 Dec — extend) |
 | Daily IndexNow (Zapier) | 09:00 UTC | 33 URLs pinged to Bing/Yandex/DuckDuckGo | ✅ running |
 | **Instagram cross-post Zap** (Zapier) | Mon/Wed/Fri 17:00 IST | Instagram `publish_media_v2` — cross-posts the day's visual + caption (the daily run owns the Page post; no double-posting) | 🔓 needs her 1-click connect (T1) |
@@ -46,28 +46,32 @@ OpenCode automation in your logged-in browser instead — same effect, verified 
 
 ---
 
-## 3. Group rotation (the daily run's target list)
+## 3. Group rotation (the daily run's target list) — **US-first**
 
 Rules the automation follows: 1 post/day max, never the same group twice within 4 days,
 check each group's promo rules before posting, value-first copy in groups that forbid
 promotion (share the article instead), and skip any group where a previous post got
 zero reach twice in a row.
 
-| # | Group | Members | Fit | Post style |
-|---|---|---|---|---|
-| 1 | USA Muslim Parents Hub | 24.0K | parents, US, resource-sharing | P2 problem-led (posted 2 Dec ✓) |
-| 2 | Muslims | 11K+ | broad Muslim community | P1 launch / P4 low-cost |
-| 3 | Islamic group | 9K+ | general Islamic | P3 what's-inside |
-| 4 | UK USA Canada Muslims | 15K+ | English-speaking parents | P2 / P5 |
-| 5 | American Muslims | 14K+ | US audience | P1 / P6 |
-| 6 | Muslims of UK, USA, Australia and Europe | 17K+ | wide English reach | P3 / P5 |
-| 7 | Muslims Community In USA | 10K+ | US | P4 / P6 |
-| 8 | Muslim group in uk | 7K+ | UK | P2 |
-| 9 | Muslims In Canada | 9K+ | Canada | P3 |
-| 10 | USA Muslims | 8K+ | US | P1 |
+**US-audience rule (owner request 2 Dec):** post into a US group at least 5 days out of 7;
+UK/Canada groups are overflow only.
 
-*(sizes from your group list, 2 Dec — re-check if a group's rules change; remove any group
-that removes posts or restricts links.)*
+| # | Group | Members (verified in Facebook search, 2 Dec 2026) | Fit | Status |
+|---|---|---|---|---|
+| 1 | Muslims Community USA | **469.6K** (90+ posts/day) | US, very active | ✅ joined 2 Dec |
+| 2 | Muslims In USA | **253.0K** | US, active | ✅ joined 2 Dec |
+| 3 | USA muslim families | **33.4K** (10+ posts/day) | US families | ✅ joined 2 Dec |
+| 4 | USA Muslim Parents Hub | **24.0K** | US parents, resource-sharing | member ✓ (posted 2 Dec) |
+| 5 | Muslims Community In USA | **159K** | US | member ✓ |
+| 6 | Muslim Parent And Their Children | **18K** | parenting | member ✓ |
+| 7 | American Muslims | **871K** (verify it's this one — an older note said 14K) | broad US | member ✓ |
+| 8 | Muslims of UK, USA, Australia and Europe | **955K** (a second group of that name: 77K) | wide English reach | member ✓ |
+| 9 | Muslims In Canada | 9K+ (unverified) | Canada — overflow | check |
+| 10 | Muslim group in uk | 7K+ (unverified) | UK — overflow | member ✓ |
+
+*(Sizes re-verified 2 Dec — the earlier table undercounted several groups badly. Any group
+that removes a post or restricts links comes out permanently. Overflow groups only get
+posted when a US group's rules block the day's copy.)*
 
 ---
 
@@ -142,6 +146,7 @@ publishes it once the IG connect is live). One animation per week minimum.
 |---|---|---|---|---|---|---|
 | 2 Dec | 8 | — | 1 (USA Muslim Parents Hub ✓ verified in search) | tracking live | $0 | system built, Zaps staged |
 | 2 Dec | 8 | — | — (Page day) | — | — | Page text post published ✓ ("Your post has been published") + **first animated Reel published ✓** (A1 kinetic type, 0:14, verified in search) — generator: `tools/make_reel.py` |
+| 2 Dec | 8 | — | 3 groups joined (US-first): Muslims Community USA 469.6K ✓, Muslims In USA 253K ✓, USA muslim families 33.4K ✓ — verified "You can now post and comment" | — | $0 | research pass done → §10; real group sizes logged in §3 |
 | | | | | | | |
 
 ---
@@ -256,3 +261,47 @@ followers who trust us.
 
 **Weekly check (§9):** if L1 gives zero new followers two weeks running → swap group list;
 if Reels give zero reach → the hook is the problem, fix the first 1.5s before making more.
+
+### 10.4 US audience — where the Americans are, and when they're awake
+
+Owner requirement: **US-first audience.** Three levers, all live:
+
+1. **Groups (biggest lever).** The three groups joined on 2 Dec add **756K US members**
+   to the rotation (§3) — now 6 of the top 8 groups are US-specific. Group posts are where
+   US parents actually discover a new Page.
+2. **Timing.** IST → US Eastern is **−10.5h**, so:
+   | Our post time | US time | Verdict |
+   |---|---|---|
+   | 11:30 IST (daily run) | 1:00am ET / 10:00pm PT | West Coast evening ✓, East Coast asleep |
+   | 5:00–6:30pm IST (IG Zap) | 6:30–8:00am ET | **US morning scroll — best window** |
+   | 8:00pm ET target for Page posts | 5:30am IST next day | **US prime time — set via Meta's native scheduler** |
+
+   Because browser automation only runs while her PC is on (daytime IST), the daily run
+   will use Facebook's **native "Schedule" composer** so Page posts land at 8:00pm ET
+   regardless. If the scheduler flow ever fails, it posts immediately and logs the
+   fallback in §7.
+3. **Content & SEO.** Site, book and copy are already US-English with US pricing
+   (Amazon .com, $4.99 Kindle). GA4 `outbound_click` + a weekly country breakdown in §9
+   confirms whether US share is rising; if a UK/CA group outperforms US two weeks running,
+   it still doesn't displace a US group — US stays ≥5 posts/week.
+
+### 10.5 Instagram (the second engine)
+
+**Where it stands:** the Instagram account is **not connected yet** — Zapier IG auth is
+task T1. Nothing posts to IG until that click happens (or she logs instagram.com into the
+browser, which also lets the daily run post directly, no Zapier needed).
+
+**The plan once connected:**
+- **3 posts/week (Mon/Wed/Fri)** = the same animation/visual the Page gets, caption
+  rewritten for IG (line breaks, 20–25 niche hashtags: #islamicparenting #muslimmoms
+  #gentleparenting #raisingmuslimkids), **link in bio** → book link (IG captions don't
+  hyperlink).
+- **Format mix (rule 6–7):** Reels for discovery (2.25× reach of photos), 1 carousel/week
+  for saves, 1 static/story for warmth. 3–4 Reels + 2–3 carousels + 1–2 static per week.
+- **Hook discipline (rule 8):** first 1.5s = the hook text, movement at 0.5s, no logo
+  intro. Under-5K accounts get 3.79% engagement — that's our edge, use it.
+- **Timing (rule 10):** 18:30 IST = **8:00am ET** US morning window.
+- **Growth mechanics:** no follow-for-follow, no bought followers, no mass-DMs. Followers
+  come from Reels reach + the FB Page's invite loop + link-in-bio from every group post.
+- **Weekly:** read follower + reach numbers into §7; if a Reel beats 2× median reach,
+  make the next animation in that style.
