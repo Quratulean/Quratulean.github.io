@@ -63,3 +63,8 @@ Working rule from the owner: do everything online; don't pile files on her compu
 
 See `docs/research-weeks1-3.md` (SERP research) and `docs/content-gaps.md` (ranked gap list, write in that order), `docs/audience.md` (research) and `docs/content-plan-dec-feb.md` (Dec–Feb plan).
 See `docs/` for the content plan and the Amazon sales outlook, and the project doc `claude/publishing-and-launch-status.md` for the live KDP state.
+
+## Pinterest queue (updated 2026-12-02)
+- Scheduled task trig_01SkptkeMEhU4TnNWULzw7gc now runs 5x/day (IST 07:17, 10:17, 18:17, 21:17, 00:17), posting ONE pin per run from `docs/pin-queue.json` (47 pins, ~10 days; first unposted by title on its board). Rebuild the queue with `python3 tools/featured.py && python3 tools/pin_variants.py && python3 tools/pin_queue.py`, push, and add new articles to ART/PIN (featured.py), HOOK (pin_variants.py), BOARD/TAGS (pin_queue.py).
+- Pin designs: A = `pins/<slug>.jpg`, B = `-b` (dark question hook), C = `-c` (blush list), products `pins/product-{planner,book}-{a,b,c}.jpg`. Animated MP4s: `python3 tools/animate_pin.py <slug>` -> `pins/video/<slug>.mp4` (Zapier cannot upload video; owner uploads in Pinterest).
+- New Ramadan keyword cluster published 2026-12-02: ramadan-planner-for-kids, ramadan-activities-for-muslim-kids, ramadan-family-routine (the last two ~1,400 words; expand to ~1,900).
