@@ -24,7 +24,10 @@ HOOK = {
  'ramadan-planner-for-kids': 'Ramadan is coming. Do you have a plan?',
  'ramadan-activities-for-muslim-kids': 'Bored kids in Ramadan? Try these.',
  'ramadan-family-routine': 'What does a calm Ramadan day look like?',
+ 'product-planner': 'Plan Ramadan 2027 in one sitting',
+ 'product-book': 'Parent from the heart, not from guilt',
 }
+CTA = {'product-planner': ('Get the planner  &rarr;', 'Get the $7 planner  &rarr;', 'Tap to get the planner &rarr;'), 'product-book': ('Get the book  &rarr;', 'Get the book  &rarr;', 'Tap to get the book &rarr;')}
 def variant(slug, v):
     ph, sub = F.PIN.get(slug, (slug, ''))
     headline, ic, tint = F.ART.get(slug, (ph, 'hearts', 'blush'))
@@ -51,9 +54,18 @@ def variant(slug, v):
     return f'''<!doctype html><html><head><meta charset="utf-8">{F.FONTS}<style>*{{margin:0;box-sizing:border-box}}html,body{{width:1000px;height:1500px;overflow:hidden}}body{{background:{pbg};position:relative;font-family:Lato,sans-serif}}</style></head><body>{body}</body></html>'''
 def main():
     want = set(sys.argv[1:]); tmp = tempfile.mkdtemp(); jobs = []
-    for pth in sorted(glob.glob('posts/*.md')):
-        slug = os.path.basename(pth)[:-3]
+    slugs = [os.path.basename(x)[:-3] for x in sorted(glob.glob('posts/*.md'))] + ['product-planner', 'product-book']
+    for slug in slugs:
         if want and slug not in want: continue
+        if slug.startswith('product-'):
+            for v, f in (('a', None), ('b', 'b'), ('c', 'c')):
+                if v == 'a':
+                    t = F.page(slug, *F.ART[slug][:1], 'RAMADAN 2027' if 'planner' in slug else 'NEW BOOK', F.ART[slug][1], F.ART[slug][2], True).replace('Read the free guide  \u2192', CTA[slug][0]).replace('Read the free guide  →', CTA[slug][0])
+                else:
+                    t = variant(slug, v).replace('Read the free guide  &rarr;', CTA[slug][1]).replace('Tap to read the guide &rarr;', CTA[slug][2])
+                src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(t)
+                jobs.append({'src': src, 'out': os.path.abspath(f'pins/{slug}-{v}.jpg'), 'w': 1000, 'h': 1500})
+            continue
         for v in ('b', 'c'):
             src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(variant(slug, v))
             jobs.append({'src': src, 'out': os.path.abspath(f'pins/{slug}-{v}.jpg'), 'w': 1000, 'h': 1500})
