@@ -66,7 +66,8 @@ Everything above needs **zero daily effort**. The system's actual work split:
 **One offer per message.** Pin → article → one CTA. The book is the offer of this document;
 the planner is sold in its own messages (money plan). Never both buttons in one post.
 Voice: problem-first, her words (docs/audience.md), no scarcity tricks, no income claims,
-no reviews unless a real reader wrote them (Amazon forbids paid/swapped reviews).
+no reviews unless a real reader wrote them (Amazon forbids paid/swapped reviews — full rules
+in §10: free copies are fine, an *exchange* for a review is not).
 
 ---
 
@@ -169,3 +170,50 @@ Send back: which groups you posted in (Claude tracks it here).
 T4: 2 new groups + your FB Page post · T5: KDP screenshot for §6 · T6: confirm pin queue was
 extended (ask your Claude session to add 10 fresh pins to the daily task). Claude meanwhile:
 new pin variants for the top-clicked article (from GA4), and the 7 Dec checkpoint review here.
+
+---
+
+## 10. Reviews — how to ask without breaking Amazon's rules
+(Researched 3 Dec 2026 directly from Amazon's own pages: Community Guidelines
+`amazon.com/gp/help/customer/display.html?nodeId=GLHXEX85MENUE4XF` and KDP Help →
+Customer Reviews `kdp.amazon.com/en_US/help/topic/G202101910`.)
+
+**The question: "can we give the book free in exchange for a review?" — No. The *exchange*
+is what's banned; the free book itself is fine.**
+
+Amazon's own words:
+
+> "You may provide free or discounted copies of your books to readers, as long as you do not
+> require a review in exchange or attempt to influence the review. Offering anything other
+> than a free or discounted copy of the book, including gift cards, will invalidate a review,
+> and the Amazon Community team will remove it."
+> — KDP Help, Customer Reviews
+
+> "Review free books (advanced reader copies) from authors or publishers. However, they can't
+> require a review in exchange for free books or try to influence your opinion."
+> — Amazon Community Guidelines
+
+| Move | Allowed? | Why |
+|---|---|---|
+| Give the book free, no strings attached | ✅ | KDP says so explicitly |
+| Reader reviews the free copy voluntarily | ✅ | ARC reviews explicitly permitted |
+| Separate plain ask later: "if you finished it, an honest review would help" | ✅ | Amazon's own example message: "Please share your honest feedback experience…" |
+| "Leave a review and I'll send the free book" (review required for the copy) | ❌ | "can't require a review in exchange" → review removed |
+| Anything extra with it — gift card, discount code, prize draw | ❌ | "anything other than a free or discounted copy… will invalidate a review" |
+| Telling them what to say / asking only for praise | ❌ | "attempt to influence the review" → removal |
+| Family/friends/relatives reviews | ❌ | conflict of interest — removed (Community Guidelines) |
+| Paid reviews, swaps, review services | ❌ | Anti-Manipulation Policy — account risk |
+| Amazon Vine (free copies → labeled reviews) | ❌ not available | Vine needs Seller/Vendor Central + FBA + Brand Registry — KDP doesn't qualify |
+
+**Correction to earlier advice:** KDP has **no free "Request a Review" button** (that button
+belongs to Seller Central for physical sellers). Amazon's "Review Requests" is a **paid** ad
+campaign (US open beta, books under 1,000 reviews, pay per rating submitted, only targets
+past buyers) — not a launch tool for a book starting at 0 reviews.
+
+**The compliant review engine for this plan:**
+1. **Real buyers** are the main source — which is why sales come first (§4 checkpoints).
+2. **ARC copies** to email subscribers as the list grows: free copy, no conditions, then a
+   *separate* message 1–2 weeks later with no incentive attached.
+3. **One plain line** at the end of the book and in the MailerLite welcome series: "If this
+   book helped, an honest review on Amazon would help another family find it."
+4. W3's review-ask broadcast (§4) uses that same plain wording — no offer, no condition.
