@@ -148,7 +148,7 @@ for title, items in GROUPS:
 page('resources.html', 'Recommended Islamic Books & Resources for Muslim Kids',
      'Hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
 <section class="wrap art"><div class="kick">RECOMMENDED</div><h1>Islamic Books &amp; Resources for Muslim Kids</h1>
-<p class="lead">The kinds of books and tools that make faith feel warm and real at home, grouped by age. Start with one — a cozy book at bedtime does more than a shelf full of unread ones.</p>
+<p class="lead">The kinds of books and tools that make faith feel warm and real at home, grouped by age. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
 <p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
 {cards}
 <div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>And for you: Hearts Before Habits</b><p>A gentle Islamic parenting guide with scripts, du'as and a 30-day plan.</p><a class="btn" href="book.html">See the book</a></div></div></section>''', on=None)
@@ -195,8 +195,8 @@ page('404.html', 'Page not found', 'This page could not be found.', '''
 <p><a class="btn" href="articles.html">All articles</a> <a class="btn ghost" href="free-starter-kit.html">Free starter kit</a></p></section>''', noindex=True)
 
 # ---------- site-wide footer + head block
-NAV = [('index.html', 'Home'), ('articles.html', 'Blog'), ('ramadan-planner.html', 'Ramadan Planner'),
-       ('printables.html', 'Free Printables'), ('book.html', 'The Book'), ('about.html', 'About'), ('contact.html', 'Contact')]
+NAV = [('index.html', 'Home'), ('articles.html', 'Blog'), ('free-starter-kit.html', 'Free Gift'), ('ramadan-planner.html', 'Ramadan Planner'),
+       ('printables.html', 'Free Printables'), ('book.html', 'The Book'), ('resources.html', 'Recommended'), ('about.html', 'About'), ('contact.html', 'Contact')]
 POSTS = {a['slug'] + '.html' for a in json.load(open('articles.json', encoding='utf-8'))}
 
 
