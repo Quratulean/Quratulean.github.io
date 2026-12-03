@@ -113,3 +113,103 @@ the high scenario gets easier; if publishing stops, everything falls to the low 
 
 *Update this file every January with the actuals from §6 of `book-500-system.md` — the
 projections above are only worth anything next to the real numbers beside them.*
+
+---
+
+## 7. Month by month, 3 years (Dec 2026 → Dec 2029) — **scenario, not a forecast**
+
+Requested by owner 3 Dec 2026. Same honesty rules: these are planning targets built from
+the assumptions in §1 and the book pipeline in §7.1. The only real numbers are the ones
+logged in `book-500-system.md` §6. USD gross, before tax.
+
+### 7.1 The book pipeline (what "more books" does to income)
+
+| Book | Live by | Why then | Effect once steady |
+|---|---|---|---|
+| **B1 — Hearts Before Habits** (live: Kindle $4.99 / PB $14.99) | now | the $500 engine | base: $100–300/mo in season, $50–150 off-season |
+| **B2 — 2nd parenting guide** | **Dec 2027** | must be live before **Ramadan 2028 ≈ 28 Jan** — every book doubles the catalog going into the yearly spike | +$100–200 launch month, then compounds with B1 |
+| **B3** | **Nov 2028** | before **Ramadan 2029 ≈ 17 Jan** | same pattern, from a bigger base |
+| **B4** | **late 2029** | keeps the 2030 compounding alive | backlist effect: 4 books sell while you sleep |
+
+**Why the dates matter:** Ramadan lands earlier every year (8 Feb 2027 → 28 Jan 2028 →
+17 Jan 2029), so a book must be **live + reviewed in December** to catch the spike. One
+book per year is the base plan; skipping a year drops the whole curve to the low scenario.
+
+### 7.2 Assumptions behind every number below (base scenario)
+
+- The weekly engine (§1) never stops: 2 articles/week, daily pins, daily group run, list growing
+- 1 new book per year, live in Q4; reviews accumulate from real buyers only
+- Ads (AdSense-class) approved **mid-2028**; affiliate grows with traffic
+- No paid ads, no personal outreach, owner time ≈ 15 min/day
+- Seasonality: **Ramadan months spike 3–5×**, Q4 gift season is the second spike, summer dips
+
+### 7.3 The monthly tables (base planning targets)
+
+**2027 — launch year (~$1,630 total)**
+| Month | $ | What drives it |
+|---|---|---|
+| Jan | 120 | articles start ranking, list grown, broadcast #2 |
+| **Feb** | **300** | **Ramadan ≈ 8 Feb — first spike** (cumulative → **$500 by 28 Feb** ✓) |
+| Mar | 180 | post-Ramadan tail, first reviews converting |
+| Apr | 110 | steady search traffic |
+| May | 90 | off-season |
+| Jun | 80 | off-season |
+| Jul | 70 | summer dip (honest low point) |
+| Aug | 80 | pre-Ramadan content starts |
+| Sep | 100 | rankings improve, list bigger |
+| Oct | 130 | gift-season begins, **B2 publishing** |
+| Nov | 170 | B2 launch + gift season |
+| Dec | 200 | gift peak + pre-Ramadan 2028 |
+
+**2028 — compounding year (~$4,100 total)**
+| Month | $ | What drives it |
+|---|---|---|
+| **Jan** | **600** | **Ramadan ≈ 28 Jan + B2 live = biggest month so far** |
+| Feb | 500 | Ramadan runs into Feb, tail holds |
+| Mar | 350 | tail + B2 backlist |
+| Apr | 250 | ads approved (mid-2028 ramp starts) |
+| May | 220 | steady |
+| Jun | 200 | steady |
+| Jul | 180 | summer dip |
+| Aug | 200 | pre-Ramadan content |
+| Sep | 250 | traffic compounding |
+| Oct | 350 | **B3 publishing** + gift season |
+| Nov | 450 | B3 launch + gift season |
+| Dec | 550 | gift peak + pre-Ramadan 2029 |
+
+**2029 — the year it looks like a business (~$7,500 total)**
+| Month | $ | What drives it |
+|---|---|---|
+| **Jan** | **1,000** | **Ramadan ≈ 17 Jan + 3 books + ads** |
+| Feb | 900 | Ramadan tail |
+| Mar | 600 | tail |
+| Apr | 450 | ads + affiliate now meaningful |
+| May | 400 | steady |
+| Jun | 360 | steady |
+| Jul | 330 | summer dip |
+| Aug | 380 | pre-Ramadan content |
+| Sep | 470 | compounding |
+| Oct | 620 | **B4 publishing** + gift season |
+| Nov | 850 | B4 launch + gift season |
+| Dec | 1,100 | gift peak — best month of the 3 years |
+
+### 7.4 The three scenarios over 3 years (cumulative, 2027–2029)
+
+| Scenario | 2027 | 2028 | 2029 | **3-year total** |
+|---|---|---|---|---|
+| **Stall** (publishing stops, or one update deranks the site) | ~$600 | ~$800 | ~$1,000 | **~$2,000–3,000** |
+| **Base (the tables above)** | ~$1,630 | ~$4,100 | ~$7,500 | **~$13,000** |
+| **Strong** (a few articles top-3, B2–B4 take off, list passes 10k) | ~$3,000 | ~$9,000 | ~$18,000 | **~$30,000+** |
+
+**Income mix by 2029 (base):** book royalties ~65% · printables/products ~12% · display
+ads ~15% · affiliate ~8%.
+
+### 7.5 What would move these numbers (honest levers)
+
+1. **A second book slipping past December** = the single biggest drag (misses the Ramadan spike).
+2. **Reviews stuck under 5** = pages don't convert → every traffic number above shrinks.
+3. **Publishing stops** = SEO decays 6–12 months later → the stall scenario.
+4. **An early Ramadan** (17 Jan 2029) rewards having books live in **November/December**, not January.
+
+*Update every January: replace the year's table with actuals from `book-500-system.md` §6
+and re-run the next year. A month-by-month plan is only honest if last year's row was true.*
