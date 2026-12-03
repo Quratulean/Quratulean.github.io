@@ -26,7 +26,7 @@ def page(fname, title, desc, body, og_img='img/cover.jpg'):
 <nav>{links}</nav></div></header>
 <main>{body}</main>
 <footer><div class="wrap"><div class="fl"><img src="img/logo.png" alt=""><div><b>Islamic Parenting 101</b><br>Nurturing children's hearts before shaping their habits.</div></div>
-<div class="fr"><a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a></div>
+<div class="fr"><a href="https://www.facebook.com/profile.php?id=61573040110829" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a></div>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice.</p></div></footer>
 </body></html>'''
     open(fname, 'w').write(doc)

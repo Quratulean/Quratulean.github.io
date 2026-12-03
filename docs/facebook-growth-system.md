@@ -34,7 +34,7 @@ no fake reviews · no personal outreach · honest numbers only · problem-first,
 
 | Automation | Schedule | What it does | Status |
 |---|---|---|---|
-| **Daily Facebook run** (OpenCode automation `aut_2369245ca001JaD4A1X0h2QFyl`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled for 8pm US Eastern** → verifies live → logs to §7 | ✅ live (first run done manually 2 Dec; US-first automation from 3 Dec) |
+| **Daily Facebook run** (OpenCode automation `aut_23b9c58c2001oWmz6s8yCKfOeo`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled for 8pm US Eastern** → **invites post-reactors who don't follow (L4)** → verifies live → logs to §7 | ✅ live (first run done manually 2 Dec; US-first automation from 3 Dec; reactor-invite step added 3 Dec) |
 | Daily Pinterest pin | ~10:17 IST | Article pin → book CTA box | ✅ running (queue drains ~7 Dec — extend) |
 | Daily IndexNow (Zapier) | 09:00 UTC | 33 URLs pinged to Bing/Yandex/DuckDuckGo | ✅ running |
 | **Instagram cross-post Zap** (Zapier) | Mon/Wed/Fri 17:00 IST | Instagram `publish_media_v2` — cross-posts the day's visual + caption (the daily run owns the Page post; no double-posting) | 🔓 needs her 1-click connect (T1) |
@@ -160,11 +160,13 @@ Open these two links in turn and click "Allow"/"Connect" for the Facebook and In
 ```
 Send back: "connected".
 
-**T2 — invite followers (the #1 Page growth lever, 3 minutes):**
+**T2 — cross-promote the Page from Instagram (1 minute, permanent):**
 ```
-Open your Facebook Page → click "Invite friends to like your Page" (top checklist) → select all friends → Send Invites.
+Open Instagram → Profile → Edit profile → in the Website field paste: https://www.facebook.com/profile.php?id=61573040110829 → Save. (If there is no Website field, paste it as the first line of your bio instead.)
 ```
-Send back: how many invites were sent.
+Send back: "done".
+
+*(Old T2 "invite friends" removed on owner request 3 Dec — growth now comes from reactor invites + cross-channel links, not her personal friend list.)*
 
 **T3 — send the MailerLite launch broadcast (still the biggest revenue lever, 2 minutes):**
 ```
@@ -246,6 +248,21 @@ followers who trust us.
 12. Authors in 2026 sell through groups treated as *communities, not broadcast channels*:
     value-first posts where promo is banned (our T2 copy), full pitch only where allowed.
 
+**Organic Page growth without ads (researched 3 Dec 2026 — replaces the invite-friends lever)**
+13. The algorithm distributes content to **non-followers** based on watch time, comments and
+    private shares — an 8-follower Page is not a ceiling; reach lives in Reels + Groups (rule 1).
+14. **Invite post reactors**, not friends: click the reactions list on a Page post → Invite
+    the people who reacted but don't follow. They already raised a hand; conversion is far
+    higher than a cold friend blast, and it keeps the personal network out of the business.
+15. Put **external links in the first comment**, not the post body — outbound links in the
+    body are reach-ranked down. (Group posts: value text in the post, book/article link last
+    or in comments per group rules.)
+16. **Reply to every comment fast** (rule 5) — early back-and-forth is a ranking signal and
+    the single cheapest engagement play.
+17. **Cross-promote every channel you own:** site footer now links the Page (generator fix),
+    IG bio links the Page (owner T2), email list signs off with the Page link, Pinterest
+    profile links the site. Zero-cost distribution from traffic you already have.
+
 ### 10.3 The growth plan (how 8 → 100 by 28 Feb)
 
 | Lever | Mechanism | Expected contribution | When |
@@ -253,12 +270,14 @@ followers who trust us.
 | **L1 Daily group run** (§3) | Value/pitch posts in 10 groups → bio/Page link → profile visit → follow | the main source: 1–3 follows/day on good days | running now (3 Dec) |
 | **L2 Reels 3×/week** (§6) | A1–A5 animations, hook ≤1.5s, native upload (rule 2) → Reels are the only surface that reaches non-followers | +2–5 per reel that lands; a single good one can do +20 | A1 done; A2 next |
 | **L3 Community posts** (§5) | Sat question + Tue story — text posts get reach the promo posts don't; reply to every comment in 24h (rule 5) | +1–2/week | weekly |
-| **L4 Invite loop** | Owner T2 invites friends; **every** new follower gets a welcome comment, not a DM | +20–40 one-time | owner task |
+| **L4 Reactor invites + cross-channel links** | Daily run: on recent Page posts, open the reactions list and **Invite** anyone who reacted but doesn't follow (warm — they already engaged; never personal friends, owner rule 3 Dec). Site footer now links the Page (generator fix, live on every page); IG bio link = owner T2; welcome comment (not a DM) for every new follower | +1–3/week compounding; replaces the old invite-friends lever | running |
 | **L5 Cross-post to IG** (§2) | Same visual Mon/Wed/Fri via Zap → IG is the second discovery engine | +1–2/week | after T1 |
 | **L6 Own Group (Q1)** | Branded group = durable reach the algorithm favors (rule 4); members get the book offer first | compounding, Feb | when Page ≥50 |
 
 **Rules that keep it honest:** no follow-for-follow, no buying followers, no DM outreach
-(she can't message anyway), every follower comes from content that helped someone.
+(she can't message anyway), **no inviting personal friends (owner rule 3 Dec)** — reactor
+invites only go to people who already engaged with Page content; every follower comes from
+content that helped someone.
 
 **Weekly check (§9):** if L1 gives zero new followers two weeks running → swap group list;
 if Reels give zero reach → the hook is the problem, fix the first 1.5s before making more.
@@ -303,6 +322,6 @@ browser, which also lets the daily run post directly, no Zapier needed).
   intro. Under-5K accounts get 3.79% engagement — that's our edge, use it.
 - **Timing (rule 10):** 18:30 IST = **8:00am ET** US morning window.
 - **Growth mechanics:** no follow-for-follow, no bought followers, no mass-DMs. Followers
-  come from Reels reach + the FB Page's invite loop + link-in-bio from every group post.
+  come from Reels reach + the FB Page's reactor-invite loop + link-in-bio from every group post.
 - **Weekly:** read follower + reach numbers into §7; if a Reel beats 2× median reach,
   make the next animation in that style.
