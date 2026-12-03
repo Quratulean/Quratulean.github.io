@@ -58,7 +58,7 @@ UK/Canada groups are overflow only.
 
 | # | Group | Members (verified in Facebook search, 2 Dec 2026) | Fit | Status |
 |---|---|---|---|---|
-| 1 | Muslims Community USA | **469.6K** (90+ posts/day) | US, very active | ✅ joined 2 Dec |
+| 1 | Muslims Community USA | **469.6K** (90+ posts/day) | US, very active | member ✓ (posted 3 Dec) |
 | 2 | Muslims In USA | **253.0K** | US, active | ✅ joined 2 Dec |
 | 3 | USA muslim families | **33.4K** (10+ posts/day) | US families | ✅ joined 2 Dec |
 | 4 | USA Muslim Parents Hub | **24.0K** | US parents, resource-sharing | member ✓ (posted 2 Dec) |
@@ -147,6 +147,7 @@ publishes it once the IG connect is live). One animation per week minimum.
 | 2 Dec | 8 | — | 1 (USA Muslim Parents Hub ✓ verified in search) | tracking live | $0 | system built, Zaps staged |
 | 2 Dec | 8 | — | — (Page day) | — | — | Page text post published ✓ ("Your post has been published") + **first animated Reel published ✓** (A1 kinetic type, 0:14, verified in search) — generator: `tools/make_reel.py` |
 | 2 Dec | 8 | — | 3 groups joined (US-first): Muslims Community USA 469.6K ✓, Muslims In USA 253K ✓, USA muslim families 33.4K ✓ — verified "You can now post and comment" | — | $0 | research pass done → §10; real group sizes logged in §3 |
+| 3 Dec | 8 | — | 1 (Muslims Community USA 469.6K ✓ verified in search, posted as Page identity, no group rules against promo) | — | $0 | **first automated run** ✓ · group copy T1 · Page: Thu giveaway pillar **SCHEDULED** (native scheduler via Meta Business Suite) for **Fri 4 Dec 6:30am IST = Thu 3 Dec 8:00pm US Eastern**, Public, IG deselected (not an IG day), Story share default-on · note: facebook.com Page composer button un-clickable (browser hit-test failure) → Business Suite is the reliable scheduler path |
 | | | | | | | |
 
 ---
