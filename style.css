@@ -223,3 +223,11 @@ header.open .menubtn span:nth-child(1){transform:translateY(7px) rotate(45deg)}h
 .annbar a{color:#FBF5EC;font-weight:900;text-decoration:underline;text-underline-offset:3px}
 .annbar a:hover{color:#FBF5EC;opacity:.85}
 .annbar span{opacity:.93}
+
+/* 30-day salah tracker (tracker.html) */
+.tgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:22px 0}
+.tgrid button{aspect-ratio:1;border-radius:12px;border:2px solid var(--sage);background:#fff;cursor:pointer;font-size:22px;font-weight:900;color:#fff;line-height:1;transition:transform .15s}
+.tgrid button:hover{transform:scale(1.06)}
+.tgrid button.on{background:var(--sage)}
+.tgrid button.on::after{content:'\2713'}
+@media(max-width:600px){.tgrid{grid-template-columns:repeat(5,1fr)}}

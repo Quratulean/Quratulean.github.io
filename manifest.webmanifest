@@ -1,0 +1,16 @@
+{
+  "name": "Islamic Parenting 101 — Salah Tracker & Gentle Guides",
+  "short_name": "IP101",
+  "description": "Gentle Islamic parenting guides, free printables and a 30-day salah tracker for Muslim families.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF5EC",
+  "theme_color": "#4F7358",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

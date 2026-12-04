@@ -1,5 +1,6 @@
 import os, html
-os.chdir('/home/claude/site')
+if os.path.isdir('/home/claude/site'):   # legacy Claude container path; on Windows we run from the repo root
+    os.chdir('/home/claude/site')
 SITE = 'Islamic Parenting 101'
 PIN = 'https://www.pinterest.com/digitalallio428/'
 
@@ -9,6 +10,7 @@ def page(fname, title, desc, body, og_img='img/cover.jpg'):
     links = ''.join(f'<a href="{h}"{" class=on" if h == fname else ""}>{t}</a>' for h, t in nav)
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="p:domain_verify" content="7ef4da08a9bc8f1ef568d82c019d2f69"/>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
@@ -20,7 +22,7 @@ def page(fname, title, desc, body, og_img='img/cover.jpg'):
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="img/logo.png">
 <script>document.documentElement.classList.add("js")</script>
-<script src="anim.js" defer></script>
+<script src="anim.js" defer></script><script src="forms.js?v=3" defer></script>
 </head><body>
 <header class="top"><div class="wrap bar"><a class="brand" href="index.html"><img src="img/logo.png" alt="Islamic Parenting 101 logo"><span>Islamic Parenting 101</span></a>
 <nav>{links}</nav></div></header>
@@ -29,7 +31,7 @@ def page(fname, title, desc, body, og_img='img/cover.jpg'):
 <div class="fr"><a href="https://www.facebook.com/profile.php?id=61573040110829" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a></div>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice.</p></div></footer>
 </body></html>'''
-    open(fname, 'w').write(doc)
+    open(fname, 'w', encoding='utf-8').write(doc)
 
 PET = ''.join(f'<i style="left:{l}%;animation-delay:-{d}s;animation-duration:{t}s;--s:{sc}"></i>' for l,d,t,sc in [(6,0,14,1),(18,5,17,.7),(31,9,15,.9),(47,2,19,.6),(63,7,16,1.1),(78,11,18,.8),(90,4,15,.7)])
 FLOR = '<div class="flor" aria-hidden="true"></div><div class="petals" aria-hidden="true">'+PET+'</div>'
@@ -81,15 +83,15 @@ page('index.html', 'Islamic Parenting 101 — Gentle, Heart-First Muslim Parenti
 <section class="band"><div class="wrap c"><h2>Free Salah Tracker for kids</h2><p>Print it, stick it on the fridge, and watch the habit grow — one colored box at a time.</p><a class="btn" href="printables.html">Get the free printables</a></div></section>''')
 
 # ---------- book
-page('book.html', 'Hearts Before Habits — Islamic Parenting Guide to Raise Righteous Children',
+page('book.html', 'Hearts Before Habits — Islamic Parenting for Muslim Moms',
  'Hearts Before Habits by Tabasum Majeed: an Islamic parenting guide built on the 4 C\'s — Connection, Character, Consciousness and Correction.',
  f'''<section class="wrap book">{FLOR}<img class="cover big" src="img/cover.jpg" alt="Hearts Before Habits book cover">
 <div><div class="kick">THE BOOK</div><h1>Hearts Before Habits</h1><p class="lead">Islamic Parenting Guide to Raise Righteous Children — by Tabasum Majeed</p>
 <p>You love your child deeply. But some days, parenting feels overwhelming. You remind them to pray and they ignore you. You promise yourself you'll stay calm — and then you raise your voice again.</p>
 <p>You want to raise a child who loves Allah — not out of fear, but from the heart. <b>Hearts Before Habits</b> shows you how, using the 4 C's framework rooted in the Quran and the Prophetic example.</p>
-<h3>Inside you'll find</h3><ul class="chk"><li>How the Prophet ﷺ connected with, corrected and honored children</li><li>Teaching Salah and Quran with love, not fear</li><li>Discipline without damage — and calming your own anger</li>
+<h2>Inside you'll find</h2><ul class="chk"><li>How the Prophet ﷺ connected with, corrected and honored children</li><li>Teaching Salah and Quran with love, not fear</li><li>Discipline without damage — and calming your own anger</li>
 <li>Screens, peer pressure and raising confident Muslims today</li><li>Du'as for your children, ready-to-use scripts and a 30-day plan</li><li>6 bonus tools: routine planner, habit trackers, reflection workbook and du'a journal</li></ul>
-<div class="btns"><span class="btn soon">Coming soon on Amazon</span><a class="btn ghost" href="{PIN}" target="_blank" rel="noopener">Follow for launch news</a></div></div></section>''')
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20" target="_blank" rel="sponsored noopener">Buy the paperback on Amazon</a><a class="btn" href="https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20" target="_blank" rel="sponsored noopener">Buy the Kindle edition on Amazon</a><a class="btn ghost" href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a></div></div></section>''')
 
 # ---------- articles index
 page('articles.html', 'Articles — Islamic Parenting 101', 'Gentle Islamic parenting articles for Muslim moms.',
@@ -103,16 +105,18 @@ for f, t, img, d, body in ARTICLES:
 
 # ---------- printables
 page('printables.html', 'Free Islamic Parenting Printables — Islamic Parenting 101',
- 'Free printable Salah tracker and good-deeds checklist for Muslim kids.',
- '''<section class="wrap"><h1 class="c">Free Printables</h1><p class="c lead">Print at home — free for personal and family use.</p>
+ 'Free printable Salah tracker and good-deeds checklist for Muslim kids, plus an interactive 30-day salah tracker that works offline.',
+ '''<section class="wrap"><h1 class="c">Free Printables</h1><p class="c lead">Use on screen or print at home — free for personal and family use.</p>
 <div class="cards">
+<a class="card" href="tracker.html"><div class="ph">📱</div><div><h2>30-Day Salah Tracker — Interactive</h2><p>Tap a box on your phone after each day. Saves your streak on your device, works offline, no sign-up.</p><span class="dl">Open the tracker →</span></div></a>
 <a class="card" href="printables/salah-tracker.pdf" download><div class="ph">✓</div><div><h2>30-Day Salah Tracker</h2><p>Color one box for each day all five prayers are done. A gentle, visual way to build the habit.</p><span class="dl">Download PDF</span></div></a>
 <a class="card" href="printables/good-deeds-checklist.pdf" download><div class="ph">♡</div><div><h2>Daily Good Deeds Checklist</h2><p>Seven small, beautiful deeds for kids to tick off every day.</p><span class="dl">Download PDF</span></div></a>
 </div></section>''')
 
 # ---------- about
-page('about.html', 'About Tabasum Majeed — Islamic Parenting 101', 'About the author of Hearts Before Habits.',
- '''<section class="wrap art"><img class="logo-big" src="img/logo.png" alt="Islamic Parenting 101 logo"><h1>About</h1>
+page('about.html', 'About Tabasum Majeed — Islamic Parenting 101',
+ 'Meet Tabasum Majeed, author of Hearts Before Habits and the Muslim mama behind Islamic Parenting 101 — her story and gentle, Quran-rooted approach.',
+ '''<section class="wrap art"><img class="logo-big" src="img/tabasum.jpg" alt="Illustration of a mother in hijab reading to her child" width="260" height="260"><h1>About</h1>
 <p><b>Tabasum Majeed</b> is the creator of Islamic Parenting 101, a platform dedicated to sharing beneficial knowledge and practical guidance on raising children with strong iman, love for Allah, and good character.</p>
 <p>She is a student and researcher with a deep interest in Islamic parenting and personal development, aiming to contribute toward a better future society through conscious, faith-centered upbringing.</p>
 <p>Her work simplifies Islamic parenting into clear, actionable steps that help families build a peaceful and nurturing home — helping parents move from reactive parenting to an intentional, heart-centered approach: nurturing children's hearts before shaping their habits.</p>

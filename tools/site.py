@@ -154,7 +154,8 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
 <h2>Free first — no cost, no strings</h2>
 <div class="recs">
   <a class="rec" href="free-starter-kit.html"><b>Free gift: The Calm Mama Starter Kit</b><span>4 printable cards for gentler days — 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine, and a one-step planner. Prints in 2 minutes; your download link appears the second you sign up.</span><em>Get the free gift →</em></a>
-  <a class="rec" href="printables.html"><b>30-Day Salah Tracker</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Download the free PDF →</em></a>
+  <a class="rec" href="tracker.html"><b>30-Day Salah Tracker — interactive app</b><span>Tap a box on your phone after each day your family prays together. Saves your streak on your device, works offline, no sign-up — install it to your home screen like an app.</span><em>Open the tracker →</em></a>
+  <a class="rec" href="printables.html"><b>30-Day Salah Tracker (printable PDF)</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Download the free PDF →</em></a>
   <a class="rec" href="printables.html"><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day.</span><em>Download the free PDF →</em></a>
 </div>
 
@@ -203,6 +204,54 @@ page('404.html', 'Page not found', 'This page could not be found.', '''
 <p class="lead">The page you were looking for isn't here. Try one of these instead:</p>
 <p><a class="btn" href="articles.html">All articles</a> <a class="btn ghost" href="free-starter-kit.html">Free starter kit</a></p></section>''', noindex=True)
 
+# ---------- interactive 30-day salah tracker (the site's first PWA feature)
+TCELLS = ''.join(f'<button type="button" aria-label="Day {i + 1}" aria-pressed="false"></button>' for i in range(30))
+page('tracker.html', '30-Day Salah Tracker — Free Interactive Habit Chart',
+     'Tap a box after each day your family prays together. A free interactive 30-day salah tracker that saves on your device, works offline and needs no sign-up.', f'''
+<section class="wrap art" style="max-width:820px"><div class="kick">FREE TOOL · WORKS OFFLINE</div><h1>30-Day Salah Tracker</h1>
+<p class="lead">Print it or tap it — whatever you'll actually use. Tap a box after each day your family prays together. Your progress is saved <b>on your device only</b> (no account, no email), and the page keeps working offline once you've visited it.</p>
+<div class="tgrid" id="tgrid">{TCELLS}</div>
+<p id="tstat" class="lead" style="font-weight:900">Day 0 of 30 · current streak: 0</p>
+<p class="sm">Colour the day even if it was a messy day and you only prayed one prayer together — <b>consistency beats perfection</b>, and Allah sees the effort (see <a href="teaching-salah-by-age.html">Teaching Salah by Age</a> for what to expect at each age).</p>
+<div class="btns"><button class="btn ghost" id="treset" type="button">Reset tracker</button> <a class="btn" href="printables.html">Prefer paper? Get the PDF</a></div>
+
+<h2>Add it to your phone (free)</h2>
+<ul class="chk"><li><b>Android (Chrome):</b> tap the ⋮ menu → "Add to Home screen" → Install. It opens like an app, with our icon.</li>
+<li><b>iPhone (Safari):</b> tap the Share button → "Add to Home Screen".</li>
+<li><b>Computer:</b> click the install icon in the address bar (Chrome/Edge).</li></ul>
+<p class="sm">Once installed, it opens instantly and your tracker remembers your streak even without internet.</p>
+
+<h2>What families do next</h2>
+<ul class="chk"><li><b>Make the mat happy first</b> — no forcing; let them climb on you during sujood (it's Sunnah).</li>
+<li><b>One step a week</b> — add the du'as of daily life after the 30 days feel easy.</li>
+<li><b>Want the full system?</b> — <i>Hearts Before Habits</i> has the scripts for bad days and the 30-day plan: <a href="book.html">see the book</a>.</li></ul>
+</section>
+<script>
+(function(){{
+  var KEY='ip101_salah30',grid=document.getElementById('tgrid'),stat=document.getElementById('tstat');
+  var btns=grid.querySelectorAll('button'),state=[];
+  try{{state=JSON.parse(localStorage.getItem(KEY))||[];}}catch(e){{}}
+  function save(){{try{{localStorage.setItem(KEY,JSON.stringify(state));}}catch(e){{}}}}
+  function render(){{
+    var n=0,streak=0;
+    for(var i=0;i<30;i++){{
+      var on=!!state[i];
+      btns[i].classList.toggle('on',on);
+      btns[i].setAttribute('aria-pressed',on?'true':'false');
+      if(on){{n++;if(i===streak)streak++;}}
+    }}
+    stat.textContent='Day '+n+' of 30 · current streak: '+streak+(n===30?' — mashaAllah, you completed all 30 days!':'');
+  }}
+  grid.addEventListener('click',function(e){{
+    var b=e.target.closest('button');if(!b)return;
+    var i=Array.prototype.indexOf.call(btns,b);
+    state[i]=!state[i];save();render();
+  }});
+  document.getElementById('treset').addEventListener('click',function(){{state=[];save();render();}});
+  render();
+}})();
+</script>''')
+
 # ---------- site-wide footer + head block
 NAV = [('index.html', 'Home'), ('articles.html', 'Blog'), ('free-starter-kit.html', 'Free Gift'), ('ramadan-planner.html', 'Ramadan Planner'),
        ('printables.html', 'Free Printables'), ('book.html', 'The Book'), ('resources.html', 'Recommended'), ('about.html', 'About'), ('contact.html', 'Contact')]
@@ -217,7 +266,11 @@ ANNBAR = ('<!--ANNBAR--><div class="annbar"><span>Hearts Before Habits is here �
           'the gentle Islamic parenting guide for Muslim moms</span>'
           '<a href="book.html">Kindle $4.99 · Paperback $14.99 →</a></div><!--/ANNBAR-->\n')
 ICONS = ('<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">'
-         '<link rel="apple-touch-icon" href="/img/icon-180.png">')
+         '<link rel="apple-touch-icon" href="/img/icon-180.png">'
+         '<link rel="manifest" href="/manifest.webmanifest">'
+         '<meta name="theme-color" content="#4F7358">')
+# PWA: register the service worker on every page (idempotent)
+SWREG = ('<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js");}</script>')
 
 
 def nav_for(f):
@@ -231,6 +284,8 @@ for f in sorted(glob.glob('*.html')):
     s = re.sub(r'(<button class="menubtn".*?</button>)?<nav>.*?</nav>', lambda m: MENU + nav_for(f), s, count=1, flags=re.S)
     s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '\n</head>', 1)
+    s = re.sub(r'<script>if\("serviceWorker".*?</script>\n?', '', s)
+    s = s.replace('</body>', SWREG + '\n</body>', 1)
     s = s.replace('<img src="img/logo.png" alt="Islamic Parenting 101 logo">', '<img src="img/logo-v2.jpg" alt="Islamic Parenting 101 logo" width="46" height="46">')
     s = re.sub(r'<!--SITEHEAD-->.*?<!--/SITEHEAD-->\n?', '', s, flags=re.S)
     s = s.replace('</head>', site_head() + '\n</head>', 1)
