@@ -148,6 +148,7 @@ publishes it once the IG connect is live). One animation per week minimum.
 | 2 Dec | 8 | — | — (Page day) | — | — | Page text post published ✓ ("Your post has been published") + **first animated Reel published ✓** (A1 kinetic type, 0:14, verified in search) — generator: `tools/make_reel.py` |
 | 2 Dec | 8 | — | 3 groups joined (US-first): Muslims Community USA 469.6K ✓, Muslims In USA 253K ✓, USA muslim families 33.4K ✓ — verified "You can now post and comment" | — | $0 | research pass done → §10; real group sizes logged in §3 |
 | 3 Dec | 8 | — | 1 (Muslims Community USA 469.6K ✓ verified in search, posted as Page identity, no group rules against promo) | — | $0 | **first automated run** ✓ · group copy T1 · Page: Thu giveaway pillar **SCHEDULED** (native scheduler via Meta Business Suite) for **Fri 4 Dec 6:30am IST = Thu 3 Dec 8:00pm US Eastern**, Public, IG deselected (not an IG day), Story share default-on · note: facebook.com Page composer button un-clickable (browser hit-test failure) → Business Suite is the reliable scheduler path |
+| 4 Dec | 8 | — | **0 — BLOCKED** (planned: Muslims In USA 253K, row 2, copy T2) | — | $0 | **no posting path available in this session**: browser tool removed from the harness + Zapier Facebook Pages still 0 connections (owner T1 pending) → group post, verify, Fri reel/animation Page post and reactor invites all skipped, nothing fake-logged · next run 5 Dec 11:30 IST will retry row 2 + T2 (row 1 locked out until 7 Dec by the 4-day rule) |
 | | | | | | | |
 
 ---
