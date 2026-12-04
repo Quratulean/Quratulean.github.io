@@ -1,21 +1,23 @@
 # Audience persona — who we're writing, posting and selling to (4 Dec 2026)
 
-**Why this doc exists:** every article, group post, Pin and email should sound like it was written for ONE person described here. When in doubt, write to "Nadia".
+**Audience, stated plainly (owner correction 4 Dec): ALL Muslim mothers — everywhere.** The site, the book and every post speak to Muslim mothers in any country (English content reaches US, UK, Canada, Europe, Gulf, Africa, South Asia and beyond). The "US-first" rule in `facebook-growth-system.md` §3 is only a *distribution* rule (which Facebook groups we post in first, because US groups are the largest and Amazon US sales count toward the $500 goal) — it is NOT the boundary of who we serve.
+
+**Why this doc exists:** every article, group post, Pin and email should sound like it was written for ONE person described here. When in doubt, write to "Nadia" — who could be in Houston, London, Toronto, Lahore or Dubai.
 
 ---
 
 ## 1. Who she is (primary audience — ~80% of effort)
 
-**Nadia, 27–38, lives in Texas / California / New York / Michigan / Virginia** (US-first rule — ≥5 of every 7 group posts in US groups).
+**Nadia, 27–38, a Muslim mother anywhere in the world** — living in the US, UK, Canada, Europe, the Gulf, South Asia or Africa.
 
 | Trait | Detail |
 |---|---|
 | Family | Married (sometimes both parents work), **1–3 kids under 12**, often also caring for elders |
-| Background | 1st/2nd-gen immigrant (Pakistani, Bangladeshi, Arab, African, convert) — fluent English, "back home" parenting styles don't fit her kids' American school life |
+| Background | 1st/2nd-gen immigrant or living in the West away from family (Pakistani, Bangladeshi, Arab, African, convert) — fluent English, "back home" parenting styles don't fit their kids' school and peer environment |
 | Faith level | Believes, prays, wants her kids to love Islam — but **feels behind**: doesn't know Arabic well, didn't learn deen systematically as a child |
 | Devices | **Phone-first** (Instagram, Facebook groups, TikTok, Pinterest), Google for every parenting panic at 11pm |
 | Money | Price-sensitive but pays for what saves her sanity: $5–15 impulse range; $50+ needs proof |
-| Market size | **~5.5 million Muslims in the US (Pew, 2026)** — young median age, children-heavy households |
+| Reach | **All Muslim mothers globally — ~1.9 billion Muslims worldwide (Pew)**, young median age, children-heavy households; US alone ~5.5M (Pew 2026) is just one slice |
 
 **Secondary (15%):** grandmothers/aunts buying for young parents · converts with no Muslim family support · UK/Canada moms (overflow groups only).
 **Not the audience:** scholars, du'at, men buying for themselves (the book is written to moms).

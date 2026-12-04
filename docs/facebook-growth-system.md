@@ -52,6 +52,9 @@ Rules the automation follows: 1 post/day max, never the same group twice within 
 check each group's promo rules before posting, value-first copy in groups that forbid
 promotion (share the article instead), and skip any group where a previous post got
 zero reach twice in a row.
+**Note (owner 4 Dec): US-first = which groups we POST in first (biggest groups + Amazon US
+counts toward $500). The audience itself is ALL Muslim mothers everywhere — see
+`docs/audience-persona.md`. Copy must speak to any Muslim mother, not only Americans.**
 
 **Engagement-first rule (owner request 4 Dec — no promotion right away):**
 - **New group = warm-up first.** Day 1: read pinned rules, react to 2–3 recent posts, leave
