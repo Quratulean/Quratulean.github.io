@@ -82,3 +82,40 @@ Clusters:
 
 ## 7. Article checklist (quality gate)
 Main keyword in title, first 100 words, one H2, description · 1,900–2,500 words · scripts + a table + tip box · accurate sources · pillar link + 2 siblings + book once · "Your one step this week" · phone + desktop render check · tracker updated.
+
+## 8. Religious sources — where every Quran ayah & hadith comes from (owner rule 4 Dec)
+
+**Verified live 4 Dec 2026 — these three sites work and are the only citation sources:**
+
+| Source | Use for | URL format (verified) | Gives |
+|---|---|---|---|
+| **quran.com** | Every Quran quote | `quran.com/31/18` → loads `quran.com/luqman/18` | Arabic + English translation + Ibn Kathir tafsir |
+| **sunnah.com** | Every hadith | `sunnah.com/bukhari:6131` | Full hadith text, narrator, book/chapter, hadith number |
+| **islamqa.info** | Rulings/questions (cite as "scholars say", never as our own ruling) | `islamqa.info/en/answers/<number>` | Scholar Q&A with references |
+
+**Rules:**
+1. Never write a hadith or ayah from memory — open the source, read the full text, quote
+   it faithfully (no paraphrase inside quotation marks).
+2. Cite in text as: "the Prophet ﷺ said … (Sahih al-Bukhari 6131)" / "… (Quran 31:18)" —
+   collection + number, exactly as the source site numbers it.
+3. Weak/disputed narrations: check the grade on sunnah.com (Bukhari/Muslim = strong;
+   single-collection hadiths: note the collection honestly, e.g. "in Sunan Abi Dawud").
+   If the grade is doubtful — leave it out entirely.
+4. Add the source link in the article (e.g. link the citation to sunnah.com/quran.com) —
+   readers can verify = trust + it's what our articles already promise.
+5. Fi qh/rulings: state as "scholars differ" + "ask a qualified scholar" — never settled.
+
+## 9. Originality — 100% human, zero plagiarism (owner rule 4 Dec)
+
+**How we prove it (free, no CAPTCHA, ran live 4 Dec):**
+- Every article is written fresh in Tabasum's voice (§2) — never copied, never spun.
+- **Quoted-sentence search:** take 3 distinctive sentences from the finished article, search
+  each in quotes on Bing. Result 4 Dec: **1 hit each = only the search echo itself**, 0 other
+  web copies for `teaching-salah-by-age`, `how-to-stop-yelling-at-your-kids`,
+  `toddler-tantrums-islamic-parenting`. → original.
+- Paid checkers (smallseotools, duplichecker) exist but sit behind bot-protection/CAPTCHA —
+  if she ever wants a formal report, it's a 2-minute owner paste; the quoted-search is our
+  standing weekly check (add to §9 Sunday review: 1 random article, 3 sentences).
+- **Never:** spin/rephrase someone else's article, copy du'a lists from other blogs, use
+  AI-generated "hadith", or paste text without rewriting in our voice. Borrowed *ideas* are
+  fine (topics are common); borrowed *sentences* are not.

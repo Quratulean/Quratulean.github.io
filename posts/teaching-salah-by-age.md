@@ -13,11 +13,11 @@ Take a breath. Teaching salah is one of the longest, most rewarding projects of 
 
 ## Start With the Big Idea: Love Before Rules
 
-The Quran tells us, "Enjoin prayer upon your family and be steadfast in it" (Quran 20:132). Notice the two parts: you *enjoin* — and you are *steadfast yourself*. Children learn salah mostly by watching us do it.
+The Quran tells us, "Enjoin prayer upon your family and be steadfast in it" ([Quran 20:132](https://quran.com/20/132)). Notice the two parts: you *enjoin* — and you are *steadfast yourself*. Children learn salah mostly by watching us do it.
 
-Luqman, the wise father in the Quran, tells his son, "O my dear son, establish prayer" (Quran 31:17) — and he says it tenderly, surrounded by advice about humility and kindness. Prayer is introduced as a relationship with Allah, not as a chore.
+Luqman, the wise father in the Quran, tells his son, "O my dear son, establish prayer" ([Quran 31:17](https://quran.com/31/17)) — and he says it tenderly, surrounded by advice about humility and kindness. Prayer is introduced as a relationship with Allah, not as a chore.
 
-The Prophet ﷺ is also reported to have said in a narration found in Sunan Abi Dawud: "Command your children to pray when they are seven, and discipline them for it when they are ten, and separate their beds." This narration is often quoted as the guide for children's prayer. Please remember two things when reading it. First, it describes *training over years*: seven is the beginning of a long road, not a deadline. Second, scholars differ on how to understand the "discipline" at ten, and contemporary scholars emphasise that it never allows harm, anger or humiliation; if you have questions, ask a qualified scholar. What matters most is the direction: begin early, build gradually, and keep the child's heart attached.
+The Prophet ﷺ is also reported to have said in a narration found in [Sunan Abi Dawud 495](https://sunnah.com/abudawud:495): "Command your children to pray when they are seven, and discipline them for it when they are ten, and separate their beds." This narration is often quoted as the guide for children's prayer. Please remember two things when reading it. First, it describes *training over years*: seven is the beginning of a long road, not a deadline. Second, scholars differ on how to understand the "discipline" at ten, and contemporary scholars emphasise that it never allows harm, anger or humiliation; if you have questions, ask a qualified scholar. What matters most is the direction: begin early, build gradually, and keep the child's heart attached.
 
 > The coolness of my eyes was placed in prayer. — Musnad Ahmad and Sunan an-Nasa'i
 
@@ -28,7 +28,7 @@ We want our children to feel that coolness — not dread. So the plan below is b
 At this age, your child does not need to pray. They need to *see* prayer and feel it is safe and lovely.
 
 **What to do:**
-- Pray where they can see you. Let them crawl, sit on your lap or climb on your back. The Prophet ﷺ carried his granddaughter Umamah while praying (Sahih al-Bukhari and Sahih Muslim), and he allowed his grandson to climb on his back during sujood (Musnad Ahmad, Sunan an-Nasa'i). A child on the mat is not a failure of khushu'; it is Sunnah.
+- Pray where they can see you. Let them crawl, sit on your lap or climb on your back. The Prophet ﷺ carried his granddaughter Umamah while praying ([Sahih al-Bukhari 5996](https://sunnah.com/bukhari:5996) and Sahih Muslim), and he allowed his grandson to climb on his back during sujood (Musnad Ahmad, Sunan an-Nasa'i). A child on the mat is not a failure of khushu'; it is Sunnah.
 - Say "Allahu Akbar" out loud in a happy voice when you start.
 - Give them a small mat of their own.
 - Let them hear the adhan and say "Alhamdulillah" often.
@@ -109,7 +109,7 @@ Here is a routine that works for many families, and it takes under ten minutes o
 1. **Fajr:** Parent prays; young kids sleep or sit in; older kids wake with their own alarm. (More tips in the Fajr guide.)
 2. **Dhuhr / Asr:** For school-age kids, a quick prayer after returning home. Keep a prayer mat in a visible, comfortable corner.
 3. **Maghrib:** *The family prayer.* Everyone at home prays together, then shares one thing they are grateful for.
-4. **Isha:** Pray before bedtime stories. End with "Bismillah" and the Ayat al-Kursi, which the Prophet ﷺ taught as protection at night (Sahih al-Bukhari).
+4. **Isha:** Pray before bedtime stories. End with "Bismillah" and the Ayat al-Kursi, which the Prophet ﷺ taught as protection at night ([Sahih al-Bukhari 2311](https://sunnah.com/bukhari:2311)).
 
 Add the **du'as of daily life** once these become easy — see [Daily Duas for Kids](daily-duas-for-kids.html).
 
@@ -120,11 +120,11 @@ Add the **du'as of daily life** once these become easy — see [Daily Duas for K
 - **Skipping the meaning.** Children who understand the words pray with more heart.
 - **Expecting perfection.** Kids fidget, giggle and forget. That's okay. Keep the vibe warm.
 - **Not praying yourself.** Our children are always watching. Our own consistency teaches more than any speech.
-- **Forgetting du'a.** Ask Allah to make your children "establishers of prayer" (Quran 14:40).
+- **Forgetting du'a.** Ask Allah to make your children "establishers of prayer" ([Quran 14:40](https://quran.com/14/40)).
 
 ## When It Feels Like It's Not Working
 
-Some children struggle with focus, anxiety, learning difficulties or sensory challenges, and prayer can feel harder for them. If your child's difficulty seems to go beyond ordinary resistance, speak with their teacher, doctor or a qualified specialist, and adjust expectations with compassion. Allah does not burden a soul beyond its capacity (Quran 2:286), and a child's worship should always be matched to what they can manage.
+Some children struggle with focus, anxiety, learning difficulties or sensory challenges, and prayer can feel harder for them. If your child's difficulty seems to go beyond ordinary resistance, speak with their teacher, doctor or a qualified specialist, and adjust expectations with compassion. Allah does not burden a soul beyond its capacity ([Quran 2:286](https://quran.com/2/286)), and a child's worship should always be matched to what they can manage.
 
 And on days when you feel you are failing: you are not. You are planting. The seed may take years to grow, but you keep watering with love and du'a.
 

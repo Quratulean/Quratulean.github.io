@@ -34,7 +34,7 @@ no fake reviews · no personal outreach · honest numbers only · problem-first,
 
 | Automation | Schedule | What it does | Status |
 |---|---|---|---|
-| **Daily Facebook run** (OpenCode automation `aut_23b9c58c2001oWmz6s8yCKfOeo`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled for 8pm US Eastern** → **invites post-reactors who don't follow (L4)** → verifies live → logs to §7 | ✅ live (first run done manually 2 Dec; US-first automation from 3 Dec; reactor-invite step added 3 Dec) |
+| **Daily Facebook run** (OpenCode automation `aut_2413c74fc001yPkkrjSJmAqK4H`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → **warm-up check** (new group = §4b engagement comment only, no links, first 2 days) → posts in established groups (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled 8pm US Eastern** via Business Suite → **invites post-reactors who don't follow (L4)** → **1 §4b comment in a second US group (no promotion)** → verifies live → logs to §7 | ✅ live (first run 2 Dec; US-first 3 Dec; reactor invites 3 Dec; engagement-first 4 Dec) |
 | Daily Pinterest pin | ~10:17 IST | Article pin → book CTA box | ✅ running (queue drains ~7 Dec — extend) |
 | Daily IndexNow (Zapier) | 09:00 UTC | 33 URLs pinged to Bing/Yandex/DuckDuckGo | ✅ running |
 | **Instagram cross-post Zap** (Zapier) | Mon/Wed/Fri 17:00 IST | Instagram `publish_media_v2` — cross-posts the day's visual + caption (the daily run owns the Page post; no double-posting) | 🔓 needs her 1-click connect (T1) |
@@ -52,6 +52,18 @@ Rules the automation follows: 1 post/day max, never the same group twice within 
 check each group's promo rules before posting, value-first copy in groups that forbid
 promotion (share the article instead), and skip any group where a previous post got
 zero reach twice in a row.
+
+**Engagement-first rule (owner request 4 Dec — no promotion right away):**
+- **New group = warm-up first.** Day 1: read pinned rules, react to 2–3 recent posts, leave
+  **1 helpful comment** from the §4b bank (zero links, zero mention of the site/book).
+  Day 2: 1 more comment. Day 3+: first value post (T2, article link only if rules allow).
+  A book pitch (T1/T3) goes only where rules explicitly allow promo **and** only after the
+  group has seen 2 value posts from us.
+- **Daily run also engages a second group** (different from today's posting group): 1
+  helpful comment there → presence builds across multiple groups without spamming any one.
+- **Traffic path:** comment/post value → someone asks "where's that from?" or clicks the
+  profile → article link (T2) → islamicparenting101.com → GA4 `book_clicks`. Groups feed
+  the articles; articles feed the book. Never a bare book link as the first touch.
 
 **US-audience rule (owner request 2 Dec):** post into a US group at least 5 days out of 7;
 UK/Canada groups are overflow only.
@@ -94,6 +106,28 @@ list of age-by-age salah tips free here: https://islamicparenting101.com/teachin
 "Being strict makes kids obey." Actually — fear makes kids hide, not obey. The hadith
 teaches gentleness in correction; my book's 4 C's turn that into scripts you can say on a
 bad day. Hearts Before Habits: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
+
+### 4b. Engagement bank — comments for warm-up days (NO links, NO promotion)
+
+Owner rule 4 Dec: engage first, promote never-until-trusted. These reply to common group
+posts as a helpful member. 1 per group per day max, never under our own posts.
+
+- **Tantrum post:** "The script that saved me: get down to their level and name it —
+  'You're SO angry. I'd be angry too.' Nine times out of ten the volume drops before the
+  feeling does. It gets easier, honestly."
+- **Yelling-guilt post:** "You're asking this, which means you care — that already puts
+  you ahead. What helped me: repair beats perfection. 'Mama shouted and that wasn't kind,
+  I'm sorry' teaches them more than never shouting would."
+- **Salah-refusal post:** "We stopped the battle by making the mat a happy place first —
+  no forcing, just us praying beside them with their own little mat. A year later mine
+  asks ME when it's time."
+- **Fajr-struggle post:** "Same house, same struggle. Smaller du'a + earlier bedtime did
+  more than any alarm. Be gentle on yourself — a family that tries is already blessed."
+- **Sibling-fighting post:** "What worked here: separate one-on-one time first, then
+  fairness talks later. They fight less when their cup is full."
+- **General/new-member post:** "Salaam everyone — mum of [X], here to learn. My biggest
+  lesson so far: connection before correction, every time. Looking forward to learning
+  from you all."
 
 ---
 
