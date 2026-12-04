@@ -145,11 +145,20 @@ for title, items in GROUPS:
         cards += (f'<a class="rec" href="{html.escape(amazon(q))}" target="_blank" rel="sponsored noopener">'
                   f'<b>{html.escape(name)}</b><span>{html.escape(why)}</span><em>See options on Amazon →</em></a>')
     cards += '</div>'
-page('resources.html', 'Recommended Islamic Books & Resources for Muslim Kids',
-     'Hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
-<section class="wrap art"><div class="kick">RECOMMENDED</div><h1>Islamic Books &amp; Resources for Muslim Kids</h1>
-<p class="lead">The kinds of books and tools that make faith feel warm and real at home, grouped by age. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
+page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Kids',
+     'Free Calm Mama Starter Kit and printables, plus hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
+<section class="wrap art"><div class="kick">RESOURCES</div><h1>Free Gifts &amp; Recommended Resources</h1>
+<p class="lead">Start with the free stuff — it's genuinely free, forever. Then, if you want more, the hand-picked picks below are grouped by age. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
 <p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
+
+<h2>Free first — no cost, no strings</h2>
+<div class="recs">
+  <a class="rec" href="free-starter-kit.html"><b>Free gift: The Calm Mama Starter Kit</b><span>4 printable cards for gentler days — 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine, and a one-step planner. Prints in 2 minutes; your download link appears the second you sign up.</span><em>Get the free gift →</em></a>
+  <a class="rec" href="printables.html"><b>30-Day Salah Tracker</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Download the free PDF →</em></a>
+  <a class="rec" href="printables.html"><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day.</span><em>Download the free PDF →</em></a>
+</div>
+
+<h2>Recommended by age</h2>
 {cards}
 <div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>And for you: Hearts Before Habits</b><p>A gentle Islamic parenting guide with scripts, du'as and a 30-day plan.</p><a class="btn" href="book.html">See the book</a></div></div></section>''', on=None)
 
