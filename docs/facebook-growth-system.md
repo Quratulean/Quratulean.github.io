@@ -34,7 +34,7 @@ no fake reviews · no personal outreach · honest numbers only · problem-first,
 
 | Automation | Schedule | What it does | Status |
 |---|---|---|---|
-| **Daily Facebook run** (OpenCode automation `aut_23b9c58c2001oWmz6s8yCKfOeo`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → posts in group (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled for 8pm US Eastern** → **invites post-reactors who don't follow (L4)** → verifies live → logs to §7 | ✅ live (first run done manually 2 Dec; US-first automation from 3 Dec; reactor-invite step added 3 Dec) |
+| **Daily Facebook run** (OpenCode automation `aut_2413c74fc001yPkkrjSJmAqK4H`) | 11:30 IST daily | Picks next **US-first** group + copy from §4 rotation → **warm-up check** (new group = §4b engagement comment only, no links, first 2 days) → posts in established groups (checks promo rules; falls back to article link if links forbidden) → posts today's Page post **scheduled 8pm US Eastern** via Business Suite → **invites post-reactors who don't follow (L4)** → **1 §4b comment in a second US group (no promotion)** → verifies live → logs to §7 | ✅ live (first run 2 Dec; US-first 3 Dec; reactor invites 3 Dec; engagement-first 4 Dec) |
 | Daily Pinterest pin | ~10:17 IST | Article pin → book CTA box | ✅ running (queue drains ~7 Dec — extend) |
 | Daily IndexNow (Zapier) | 09:00 UTC | 33 URLs pinged to Bing/Yandex/DuckDuckGo | ✅ running |
 | **Instagram cross-post Zap** (Zapier) | Mon/Wed/Fri 17:00 IST | Instagram `publish_media_v2` — cross-posts the day's visual + caption (the daily run owns the Page post; no double-posting) | 🔓 needs her 1-click connect (T1) |
@@ -52,6 +52,21 @@ Rules the automation follows: 1 post/day max, never the same group twice within 
 check each group's promo rules before posting, value-first copy in groups that forbid
 promotion (share the article instead), and skip any group where a previous post got
 zero reach twice in a row.
+**Note (owner 4 Dec): US-first = which groups we POST in first (biggest groups + Amazon US
+counts toward $500). The audience itself is ALL Muslim mothers everywhere — see
+`docs/audience-persona.md`. Copy must speak to any Muslim mother, not only Americans.**
+
+**Engagement-first rule (owner request 4 Dec — no promotion right away):**
+- **New group = warm-up first.** Day 1: read pinned rules, react to 2–3 recent posts, leave
+  **1 helpful comment** from the §4b bank (zero links, zero mention of the site/book).
+  Day 2: 1 more comment. Day 3+: first value post (T2, article link only if rules allow).
+  A book pitch (T1/T3) goes only where rules explicitly allow promo **and** only after the
+  group has seen 2 value posts from us.
+- **Daily run also engages a second group** (different from today's posting group): 1
+  helpful comment there → presence builds across multiple groups without spamming any one.
+- **Traffic path:** comment/post value → someone asks "where's that from?" or clicks the
+  profile → article link (T2) → islamicparenting101.com → GA4 `book_clicks`. Groups feed
+  the articles; articles feed the book. Never a bare book link as the first touch.
 
 **US-audience rule (owner request 2 Dec):** post into a US group at least 5 days out of 7;
 UK/Canada groups are overflow only.
@@ -59,8 +74,8 @@ UK/Canada groups are overflow only.
 | # | Group | Members (verified in Facebook search, 2 Dec 2026) | Fit | Status |
 |---|---|---|---|---|
 | 1 | Muslims Community USA | **469.6K** (90+ posts/day) | US, very active | member ✓ (posted 3 Dec) |
-| 2 | Muslims In USA | **253.0K** | US, active | ✅ joined 2 Dec |
-| 3 | USA muslim families | **33.4K** (10+ posts/day) | US families | ✅ joined 2 Dec |
+| 2 | Muslims In USA | **253.0K** | US, active | member ✓ (posted 4 Dec — Rule 3 no-promo, T2 value copy) |
+| 3 | USA muslim families | **33.4K** (10+ posts/day) | US families | ✅ joined 2 Dec · warm-up Day 1 comment 5 Dec → next allowed = comment Day 2 on 6 Dec, first POST 7 Dec |
 | 4 | USA Muslim Parents Hub | **24.0K** | US parents, resource-sharing | member ✓ (posted 2 Dec) |
 | 5 | Muslims Community In USA | **159K** | US | member ✓ |
 | 6 | Muslim Parent And Their Children | **18K** | parenting | member ✓ |
@@ -95,6 +110,28 @@ list of age-by-age salah tips free here: https://islamicparenting101.com/teachin
 teaches gentleness in correction; my book's 4 C's turn that into scripts you can say on a
 bad day. Hearts Before Habits: https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20
 
+### 4b. Engagement bank — comments for warm-up days (NO links, NO promotion)
+
+Owner rule 4 Dec: engage first, promote never-until-trusted. These reply to common group
+posts as a helpful member. 1 per group per day max, never under our own posts.
+
+- **Tantrum post:** "The script that saved me: get down to their level and name it —
+  'You're SO angry. I'd be angry too.' Nine times out of ten the volume drops before the
+  feeling does. It gets easier, honestly."
+- **Yelling-guilt post:** "You're asking this, which means you care — that already puts
+  you ahead. What helped me: repair beats perfection. 'Mama shouted and that wasn't kind,
+  I'm sorry' teaches them more than never shouting would."
+- **Salah-refusal post:** "We stopped the battle by making the mat a happy place first —
+  no forcing, just us praying beside them with their own little mat. A year later mine
+  asks ME when it's time."
+- **Fajr-struggle post:** "Same house, same struggle. Smaller du'a + earlier bedtime did
+  more than any alarm. Be gentle on yourself — a family that tries is already blessed."
+- **Sibling-fighting post:** "What worked here: separate one-on-one time first, then
+  fairness talks later. They fight less when their cup is full."
+- **General/new-member post:** "Salaam everyone — mum of [X], here to learn. My biggest
+  lesson so far: connection before correction, every time. Looking forward to learning
+  from you all."
+
 ---
 
 ## 5. Page & Instagram calendar (Page posts run daily via §2's automation; IG via the Zap after T1)
@@ -114,6 +151,11 @@ chosen from 2026 engagement data, not guesswork.
   is what I wish someone had told me that morning. 🤍"
 - **Thu (giveaway):** "Free: the 30-day calm-mama plan as a printable — grab it at
   islamicparenting101.com/free-starter-kit (no book needed, it's genuinely free)."
+- **Fri (reel/animation note — added 4 Dec, first use scheduled Sat 5 Dec 6:30am IST):**
+  "You don't have to feel like it to do it — and I won't ask you to do it alone. Connection
+  before correction, every time. 🤍\n\nThat's the thought behind this week's 12-second
+  animation: \"you're not failing — you're running on empty.\" Watch it on our page, then
+  send it to a mama who needs to hear it today.\n\n— Tabasum"
 - **Sat (question):** "What's the hardest moment of your parenting day — Fajr wake-ups,
   tantrums, or sibling fights? 👇 I'll reply to each with a script."
 
@@ -148,7 +190,10 @@ publishes it once the IG connect is live). One animation per week minimum.
 | 2 Dec | 8 | — | — (Page day) | — | — | Page text post published ✓ ("Your post has been published") + **first animated Reel published ✓** (A1 kinetic type, 0:14, verified in search) — generator: `tools/make_reel.py` |
 | 2 Dec | 8 | — | 3 groups joined (US-first): Muslims Community USA 469.6K ✓, Muslims In USA 253K ✓, USA muslim families 33.4K ✓ — verified "You can now post and comment" | — | $0 | research pass done → §10; real group sizes logged in §3 |
 | 3 Dec | 8 | — | 1 (Muslims Community USA 469.6K ✓ verified in search, posted as Page identity, no group rules against promo) | — | $0 | **first automated run** ✓ · group copy T1 · Page: Thu giveaway pillar **SCHEDULED** (native scheduler via Meta Business Suite) for **Fri 4 Dec 6:30am IST = Thu 3 Dec 8:00pm US Eastern**, Public, IG deselected (not an IG day), Story share default-on · note: facebook.com Page composer button un-clickable (browser hit-test failure) → Business Suite is the reliable scheduler path |
-| | | | | | | |
+| 4 Dec | 8 | — | **0 — BLOCKED** (planned: Muslims In USA 253K, row 2, copy T2) | — | $0 | **no posting path available in this session**: browser tool removed from the harness + Zapier Facebook Pages still 0 connections (owner T1 pending) → group post, verify, Fri reel/animation Page post and reactor invites all skipped, nothing fake-logged · next run 5 Dec 11:30 IST will retry row 2 + T2 (row 1 locked out until 7 Dec by the 4-day rule) |
+| 4 Dec (retry, 12:30–14:00 IST) | 8 | — | 1 posted (Muslims In USA 252.9K, row 2 ✓, copy T2 271/271 chars byte-exact, posted as Page identity; group rules checked first → Rule 3 "no promotions" so value-first free-article copy only, no book link) | — | $0 | **run completed**: ① Thu giveaway pillar **CONFIRMED PUBLISHED** (search-verified: "Free: the 30-day calm-mama plan…" + free-starter-kit link preview live) ② group T2 **POSTED** — in-feed confirmed at submission; post-hoc verification blocked: `facebook.com/groups/*` returned "content isn't available" for ~2h (session rate limit — unrelated groups loaded fine) + post search index lag, so live-check re-attempted 5 Dec ③ Fri reel/animation pillar **SCHEDULED** via Business Suite: **Sat 5 Dec 6:30am IST = Fri 4 Dec 8:00pm US Eastern**, FB + IG both, calendar-verified with full copy ④ reactor invites: **0** — no reaction notifications exist (honest zero, nothing to invite) |
+| 5 Dec | 8 | — | **0 — BLOCKED** (planned: USA muslim families 33.4K, row 3 = warm-up Day 1 → one §4b comment only, no group post yet; copy T3 held) | — | $0 | **no posting path in this session**: browser namespace removed from the harness again (system-update 5 Dec) + Zapier Facebook Pages still 0 connections (owner T1 pending) → skipped: ① warm-up comment in USA muslim families ② Sat question pillar scheduling (Sun 6 Dec 6:30 IST = Sat 5 Dec 8pm US Eastern) ③ reactor invites ④ second-group engagement comment ⑤ deferred live re-check of the 4 Dec T2 post — nothing fake-logged · next run 6 Dec 11:30 IST retries all of it (row 1 stays locked until 7 Dec) |
+| 5 Dec (retry, 12:30–13:00 IST, browser restored) | 8 | — | 1 warm-up **comment** (USA muslim families 34.0K, row 3 = Day 1 → comment-only per engagement-first rule; §4b salah comment on a member's "How to make kids love Salah?" post, no links, no mention of site/book; **verified in-feed**: "Islamic Parenting 101 · Saturday, December 5, 2026 at 12:30 PM") | — | $0 | **run completed**: ① Sat question pillar **SCHEDULED** via Business Suite: **Sun 6 Dec 6:30am IST = Sat 5 Dec 8:00pm US Eastern**, FB date+time set to 6 Dec 06:30 (IG date/time fields set too; text-only post → IG skipped by composer, no media), calendar-verified with byte-exact copy ② reactor invites: **0** — every reaction on the 4 recent Page posts is the Page's own Like (honest zero) ③ second-group engagement comment **POSTED** in USA Muslim Parents Hub 24.5K (§4b tantrum comment on a member's "Tired of the tantrums?" post, no links; verified in-feed "12:50 PM") ④ deferred re-check of 4 Dec T2: group located (`groups/736478747104609` "Muslims in USA") but in-group search returns nothing even for "Fajr" (search limited) + global post-search still index-lag → remains "confirmed at submission, re-verify later" ⑤ copy T3 held (no group post on warm-up days) |
 
 ---
 
