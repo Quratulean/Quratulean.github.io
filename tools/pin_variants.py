@@ -32,6 +32,16 @@ CTA = {'product-planner': ('Get the planner  &rarr;', 'Get the $7 planner  &rarr
 # rows. Hooks follow Google/Pinterest research (Ramadan 2027 window, by-age charts, numbered
 # lists, question gaps). Every list item is taken from the vetted pin/SEO descriptions — no new claims.
 HOOK_D = {
+ 'daily-duas-for-kids': '12 Duas Every Child Can Learn',
+ 'gentle-parenting-in-islam': 'Gentle, Firm and Faith-Led',
+ 'how-much-sleep-does-my-child-need': 'Is Your Child Sleeping Enough?',
+ 'how-to-discipline-a-child-in-islam': 'Discipline With Mercy, Not Anger',
+ 'islamic-parenting-guide': 'Your Islamic Parenting Roadmap',
+ 'praying-with-kids-around-you': 'Salah With Kids Climbing On You',
+ 'ramadan-with-kids': 'A Joyful Ramadan With Kids',
+ 'teach-kids-about-allah': 'Teach Kids Allah Through Love',
+ 'teach-kids-to-fast-ramadan': 'Teach Kids to Fast, Gently',
+ 'teach-quran-to-kids-at-home': 'Quran at Home in 10 Minutes',
  'ramadan-planner-for-kids': '30 Days, One Calm Plan',
  'ramadan-activities-for-muslim-kids': '30 Low-Prep Ramadan Ideas',
  'ramadan-family-routine': 'Suhoor to Taraweeh: A Real Day',
@@ -45,6 +55,16 @@ HOOK_D = {
  'product-book': 'Heart First, Habit Second',
 }
 ITEMS_D = {
+ 'daily-duas-for-kids': ('12 DUAS KIDS CAN LEARN', ['Waking up & going to sleep', 'Before and after eating', 'Entering and leaving home', 'Easy ways to make them stick']),
+ 'gentle-parenting-in-islam': ('GENTLE & FIRM', ['What the Prophet\'s mercy teaches', 'Gentle is not permissive', 'Words that connect, not shame', 'Real scripts for hard moments']),
+ 'how-much-sleep-does-my-child-need': ('SLEEP BY AGE', ['Hours needed, toddler to teen', 'Signs they are overtired', 'A calm bedtime with du\'as', 'Fajr without the fight']),
+ 'how-to-discipline-a-child-in-islam': ('DISCIPLINE WITH MERCY', ['Connect before you correct', 'Natural, fair consequences', 'What to avoid', 'Repair after hard moments']),
+ 'islamic-parenting-guide': ('THE COMPLETE GUIDE', ['The 4 C\'s framework', 'Faith at every age', 'Calm in hard moments', 'Your first 30 days']),
+ 'praying-with-kids-around-you': ('SALAH WITH LITTLE ONES', ['Pray with kids climbing on you', 'Make it part of their day', 'Short, calm, consistent', 'No guilt, just steps']),
+ 'ramadan-with-kids': ('RAMADAN WITH KIDS', ['Prepare hearts before day one', 'Kid-sized goals', 'Family iftar ideas', 'Keep it joyful']),
+ 'teach-kids-about-allah': ('LOVE FIRST', ['Start with love and mercy', 'Simple words by age', 'Notice Allah in everyday things', 'Answer hard questions gently']),
+ 'teach-kids-to-fast-ramadan': ('FASTING BY AGE', ['Start small, build gently', 'What is fard and when', 'Suhoor and iftar tips', 'Praise effort, not perfection']),
+ 'teach-quran-to-kids-at-home': ('QURAN AT HOME', ['A 10-minute daily routine', 'Make it a loved habit', 'Age-by-age ideas', 'Build love before memorising']),
  'ramadan-planner-for-kids': ('RAMADAN 2027 · FOR KIDS', ['What to include (and skip)', 'A simple weekly layout', 'Age-by-age goals that stick', 'Salah, Quran & good-deeds trackers', 'Start before Ramadan 2027']),
  'ramadan-activities-for-muslim-kids': ('BY AGE · TODDLER TO TEEN', ['30 simple, low-prep ideas', 'Toddler crafts to teen projects', 'Meaningful, not just busy', 'A rhythm so you don\'t burn out']),
  'ramadan-family-routine': ('RAMADAN FAMILY ROUTINE', ['A sample day, suhoor to taraweeh', 'Sleep tips that actually work', 'Easy meals, less stress', 'A plan for hard days']),
