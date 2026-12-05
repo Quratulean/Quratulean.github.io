@@ -28,6 +28,35 @@ HOOK = {
  'product-book': 'Parent from the heart, not from guilt',
 }
 CTA = {'product-planner': ('Get the planner  &rarr;', 'Get the $7 planner  &rarr;', 'Tap to get the planner &rarr;'), 'product-book': ('Get the book  &rarr;', 'Get the book  &rarr;', 'Tap to get the book &rarr;')}
+# Research-driven "d" variant (5 Dec 2026): checklist/numbered style — kicker band + checkmark
+# rows. Hooks follow Google/Pinterest research (Ramadan 2027 window, by-age charts, numbered
+# lists, question gaps). Every list item is taken from the vetted pin/SEO descriptions — no new claims.
+HOOK_D = {
+ 'ramadan-planner-for-kids': '30 Days, One Calm Plan',
+ 'ramadan-activities-for-muslim-kids': '30 Low-Prep Ramadan Ideas',
+ 'ramadan-family-routine': 'Suhoor to Taraweeh: A Real Day',
+ 'how-to-stop-yelling-at-your-kids': 'Calm Down Before You Correct',
+ 'toddler-tantrums-islamic-parenting': 'The Calm-Down Plan for Meltdowns',
+ 'teaching-salah-by-age': 'Salah by Age: Toddler to Teen',
+ 'muslim-mom-burnout': '9 Gentle Ways to Recover',
+ 'get-kids-up-for-fajr': 'The Night-Before Trick for Fajr',
+ 'phrases-every-child-needs-to-hear': '10 Phrases to Say Tonight',
+ 'product-planner': '19 Pages to a Calmer Ramadan',
+ 'product-book': 'Heart First, Habit Second',
+}
+ITEMS_D = {
+ 'ramadan-planner-for-kids': ('RAMADAN 2027 · FOR KIDS', ['What to include (and skip)', 'A simple weekly layout', 'Age-by-age goals that stick', 'Salah, Quran & good-deeds trackers', 'Start before Ramadan 2027']),
+ 'ramadan-activities-for-muslim-kids': ('BY AGE · TODDLER TO TEEN', ['30 simple, low-prep ideas', 'Toddler crafts to teen projects', 'Meaningful, not just busy', 'A rhythm so you don\'t burn out']),
+ 'ramadan-family-routine': ('RAMADAN FAMILY ROUTINE', ['A sample day, suhoor to taraweeh', 'Sleep tips that actually work', 'Easy meals, less stress', 'A plan for hard days']),
+ 'how-to-stop-yelling-at-your-kids': ('7 SUNNAH STEPS', ['7 steps to calm down in the moment', 'Exact words to say instead', 'What to do after you yell', 'Gentle, faith-rooted, no guilt']),
+ 'toddler-tantrums-islamic-parenting': ('AGES 1–4 · BIG FEELINGS', ['Why the meltdown happens', 'What to say instead of \'stop\'', 'Du\'as for calm', 'A step-by-step plan for Muslim moms']),
+ 'teaching-salah-by-age': ('WHAT TO EXPECT BY AGE', ['Toddlers watch you pray', 'Gentle routines by age', 'Age 7: salah becomes fard', 'Real scripts for hard days']),
+ 'muslim-mom-burnout': ('REST WITHOUT GUILT', ['Know the signs of burnout', 'What Islam says about rest', '9 gentle ways to recover', 'Permission to be imperfect']),
+ 'get-kids-up-for-fajr': ('EASIER MORNINGS', ['The night-before steps', 'The exact words that wake them', 'Age-by-age tips', 'Stop the morning battle']),
+ 'phrases-every-child-needs-to-hear': ('SAY ONE TONIGHT', ['10 phrases children need to hear', 'Words of affirmation, Islamic heart', 'Watch your child light up tonight', 'Printable cards in the free kit']),
+ 'product-planner': ('JUST $7 · RAMADAN 2027', ['19 printable pages', 'Good-deeds calendar', 'Fasting & salah trackers', 'Quran tracker + duas + word search', 'Print today, use all month']),
+ 'product-book': ('NEW BOOK · KINDLE $4.99', ['Heart first, habit second', 'Real scripts for hard moments', 'Quran & hadith with sources', 'Kindle $4.99 · Paperback $14.99']),
+}
 def variant(slug, v):
     ph, sub = F.PIN.get(slug, (slug, ''))
     headline, ic, tint = F.ART.get(slug, (ph, 'hearts', 'blush'))
@@ -43,6 +72,23 @@ def variant(slug, v):
 <div style="position:absolute;left:50%;transform:translateX(-50%);bottom:150px;background:{acc};color:{C['brown']};font-weight:900;font-size:40px;padding:26px 64px;border-radius:70px;white-space:nowrap">Read the free guide  &rarr;</div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:100px;display:flex;align-items:center;justify-content:center;color:{C['cream']};font-weight:900;font-size:30px;letter-spacing:.04em">islamicparenting101.com</div>'''
         pbg = bg
+    elif v == 'd':
+        kick, rows = ITEMS_D[slug]
+        pbg = C['cream'] if slug == 'product-book' else (C[tint] if tint in C else C['blush'])
+        ck = '<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><rect x="70" y="70" width="260" height="260" rx="46" fill="#fff"/><path d="M140 210 l50 52 l78 -110" stroke="{t}" stroke-width="34" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'.format(t=C['terra'])
+        brown = C['brown']
+        lis = ''.join(f'<li style="display:flex;gap:22px;align-items:center;background:#fff;border-radius:20px;padding:20px 26px;margin:20px 0;box-shadow:0 3px 0 rgba(0,0,0,.06)"><span style="flex:0 0 54px;width:54px;height:54px;display:block">{ck}</span><span style="font-size:36px;font-weight:700;line-height:1.25;color:{brown}">{html.escape(r)}</span></li>' for r in rows)
+        cta = CTA.get(slug, ('Tap to read the guide  &rarr;',))[0] if slug in CTA else 'Tap to read the guide  &rarr;'
+        blush, terra, brown2, sage = C['blush'], C['terra'], C['brown'], C['sage']
+        hook = HOOK_D[slug]
+        htop, ltop = (190, 330) if len(hook) < 26 else (190, 360)
+        body = f'''<div style="position:absolute;left:70px;right:70px;top:64px;display:flex;gap:20px;align-items:center">
+<div style="flex:0 0 84px;width:84px;height:84px;border-radius:24px;background:{blush};display:flex;align-items:center;justify-content:center"><div style="width:56px;height:56px">{F.svg(ic)}</div></div>
+<div style="font-weight:900;letter-spacing:.18em;font-size:25px;color:{terra};text-transform:uppercase">{html.escape(kick)}</div></div>
+<div style="position:absolute;left:70px;right:70px;top:{htop}px;font-family:'Playfair Display',serif;font-weight:800;font-size:{70 if len(hook) < 26 else 58}px;line-height:1.06;color:{brown2};text-wrap:balance">{html.escape(hook)}</div>
+<div style="position:absolute;left:70px;right:70px;top:{ltop}px"><ul style="list-style:none;margin:0;padding:0">{lis}</ul></div>
+<div style="position:absolute;left:70px;right:70px;bottom:110px;background:{terra};color:#fff;font-weight:900;font-size:36px;padding:26px;border-radius:70px;text-align:center">{cta}</div>
+<div style="position:absolute;left:0;right:0;bottom:44px;text-align:center;font-size:24px;color:{sage};font-weight:700">islamicparenting101.com</div>'''
     else:
         pbg = C[tint] if tint in C else C['blush']
         body = f'''<div style="position:absolute;left:70px;top:80px;font-weight:900;letter-spacing:.2em;color:{C['terra']};font-size:28px">SAVE FOR LATER</div>
@@ -58,7 +104,7 @@ def main():
     for slug in slugs:
         if want and slug not in want: continue
         if slug.startswith('product-'):
-            for v, f in (('a', None), ('b', 'b'), ('c', 'c')):
+            for v, f in (('a', None), ('b', 'b'), ('c', 'c'), ('d', 'd')):
                 if v == 'a':
                     t = F.page(slug, *F.ART[slug][:1], 'RAMADAN 2027' if 'planner' in slug else 'NEW BOOK', F.ART[slug][1], F.ART[slug][2], True).replace('Read the free guide  \u2192', CTA[slug][0]).replace('Read the free guide  →', CTA[slug][0])
                 else:
@@ -66,7 +112,7 @@ def main():
                 src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(t)
                 jobs.append({'src': src, 'out': os.path.abspath(f'pins/{slug}-{v}.jpg'), 'w': 1000, 'h': 1500})
             continue
-        for v in ('b', 'c'):
+        for v in ('b', 'c', 'd'):
             src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(variant(slug, v))
             jobs.append({'src': src, 'out': os.path.abspath(f'pins/{slug}-{v}.jpg'), 'w': 1000, 'h': 1500})
     json.dump(jobs, open(os.path.join(tmp, 'jobs.json'), 'w'))

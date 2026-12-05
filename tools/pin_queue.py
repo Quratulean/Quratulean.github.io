@@ -20,7 +20,8 @@ def meta(slug):
 def article_pin(slug, v):
     m = meta(slug); ph, sub = F.PIN[slug]; b = BOARD[slug]
     img = f'{SITE}/pins/{slug}' + ('' if v == 'a' else '-' + v) + '.jpg'
-    title = {'a': m['title'], 'b': V.HOOK[slug] + ' | ' + ph, 'c': ph + ': ' + sub}[v][:100]
+    base = V.HOOK_D[slug] + ' | ' + ph if v == 'd' else {'a': m['title'], 'b': V.HOOK[slug] + ' | ' + ph, 'c': ph + ': ' + sub}[v]
+    title = base[:100]
     return {'board_id': B[b], 'board': b, 'title': title, 'image': img, 'link': f'{SITE}/{slug}.html',
             'description': f"{m['description']} {TAGS[b]}"}
 PRODUCT = {
@@ -29,26 +30,31 @@ PRODUCT = {
 }
 def product_pin(kind, v):
     slug, link, b, desc = PRODUCT[kind]; ph, sub = F.PIN[slug]
-    t = {'a': ph + ': ' + sub, 'b': V.HOOK[slug] + ' | ' + ph, 'c': ph + ' (save for later)'}[v][:100]
+    t = {'a': ph + ': ' + sub, 'b': V.HOOK[slug] + ' | ' + ph, 'c': ph + ' (save for later)', 'd': V.HOOK_D[slug] + ' | ' + ph}[v][:100]
     return {'board_id': B[b], 'board': b, 'title': t, 'image': f'{SITE}/pins/{slug}-{v}.jpg', 'link': link, 'description': desc}
-new_r = ['ramadan-planner-for-kids', 'ramadan-activities-for-muslim-kids', 'ramadan-family-routine']
-old_r = ['ramadan-with-kids', 'teach-kids-to-fast-ramadan']
-rest = [s for s in BOARD if s not in new_r + old_r]
-art = [article_pin(s, 'a') for s in new_r]
-for v in 'bc':
-    art += [article_pin(s, v) for s in new_r + old_r] if v == 'b' else [article_pin(s, v) for s in new_r + old_r]
-art += [article_pin(s, 'b') for s in rest] + [article_pin(s, 'c') for s in rest]
-prod = []
-for v in 'abc':
-    prod += [product_pin('planner', v), product_pin('book', v)]
-q = []
-ai = pi = 0
-while ai < len(art) or pi < len(prod):
-    for _ in range(4):
-        if ai < len(art): q.append(art[ai]); ai += 1
-    if pi < len(prod): q.append(prod[pi]); pi += 1
-    elif ai < len(art): q.append(art[ai]); ai += 1
-for i, e in enumerate(q, 1): e['n'] = i; e['day'] = (i - 1) // 5 + 1
-json.dump({'per_day': 5, 'generated': '2026-12-02', 'pins': q}, open('docs/pin-queue.json', 'w'), indent=1)
-print(len(q), 'pins,', (len(q) + 4) // 5, 'days'); 
-assert len({e['title'] for e in q}) == len(q), 'duplicate titles'
+def build():
+    new_r = ['ramadan-planner-for-kids', 'ramadan-activities-for-muslim-kids', 'ramadan-family-routine']
+    old_r = ['ramadan-with-kids', 'teach-kids-to-fast-ramadan']
+    rest = [s for s in BOARD if s not in new_r + old_r]
+    art = [article_pin(s, 'a') for s in new_r]
+    for v in 'bc':
+        art += [article_pin(s, v) for s in new_r + old_r] if v == 'b' else [article_pin(s, v) for s in new_r + old_r]
+    art += [article_pin(s, 'b') for s in rest] + [article_pin(s, 'c') for s in rest]
+    art += [article_pin(s, 'd') for s in sorted(V.HOOK_D) if not s.startswith('product-')]
+    prod = []
+    for v in 'abc':
+        prod += [product_pin('planner', v), product_pin('book', v)]
+    prod += [product_pin('planner', 'd'), product_pin('book', 'd')]
+    q = []
+    ai = pi = 0
+    while ai < len(art) or pi < len(prod):
+        for _ in range(4):
+            if ai < len(art): q.append(art[ai]); ai += 1
+        if pi < len(prod): q.append(prod[pi]); pi += 1
+        elif ai < len(art): q.append(art[ai]); ai += 1
+    for i, e in enumerate(q, 1): e['n'] = i; e['day'] = (i - 1) // 5 + 1
+    json.dump({'per_day': 5, 'generated': '2026-12-02', 'pins': q}, open('docs/pin-queue.json', 'w'), indent=1)
+    print(len(q), 'pins,', (len(q) + 4) // 5, 'days')
+    assert len({e['title'] for e in q}) == len(q), 'duplicate titles'
+if __name__ == '__main__':
+    build()
