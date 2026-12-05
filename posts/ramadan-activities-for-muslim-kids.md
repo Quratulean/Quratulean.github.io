@@ -93,6 +93,30 @@ You do not need a new activity every day. Try this simple pattern:
 
 The **rest day** matters. Tired mothers parent harder, and Ramadan is not a performance. For ideas on protecting your energy, see [Muslim mom burnout: 9 gentle ways to rest](muslim-mom-burnout.html).
 
+## Activities for the Hardest Hour (3 to 5 pm)
+
+Every Ramadan home has one: the stretch before iftar when children are hungry, mothers are tired and tempers are short. Instead of planning a craft for this window, plan something that asks almost nothing of you.
+
+- **A "quiet basket."** Fill a box with a few picture books, colouring pages, stickers and a puzzle, and bring it out only in this hour. The novelty does the work.
+- **Audio stories.** Play a short Quran recitation or a Prophet story while children lie down or colour.
+- **Water play or a bath** for little ones, which also helps them rest.
+- **A "helper job."** Even a toddler can carry napkins to the table or wash dates in a bowl. Feeling useful pulls a child out of whining.
+- **Rest for you.** If you can, lie down too. An activity does not have to be something you lead.
+
+## Make Kindness Visible
+
+Children understand generosity best when they can see it. A simple kindness tracker, such as a jar where a bead goes in for every good deed, turns an abstract idea into something to hold. At the end of the month, count the beads together and talk about which acts felt best.
+
+You can also choose one giving project for the whole family. Fill a box with food for a neighbour, donate outgrown clothes, or let each child pick a charity gift with their own pocket money. Let the children decide as much as possible. A child who chooses to give learns more than a child who is told to.
+
+## Keep a Family Ramadan Journal
+
+On the last day of each week, give everyone a page and ask three questions: What made me happy this week? What was hard? What do I want to try next week? Younger children can draw their answers. Keep these pages together and read them again next Ramadan. Many families find that these small notes become treasured memories, and they show children how much they grew.
+
+## Screen-Time Rules That Fit Ramadan
+
+Fasting children are tired, and screens are tempting. Rather than banning them, set a rule that keeps the month calm: a short, fixed slot after school, a "no screens at iftar" family rule, and a screen-free hour before bed. Say the rule once, in the first week, and then keep it the same every day. Consistency helps children far more than strictness does.
+
 ## Adapt for Real Life
 
 - **Working mother?** Choose weekend activities and keep weekday ones to five minutes.

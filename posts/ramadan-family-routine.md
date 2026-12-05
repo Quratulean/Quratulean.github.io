@@ -96,6 +96,50 @@ On a hard day, decide in advance what you will drop. For example:
 
 Writing this in your planner gives you permission to rest. For printable pages, see our [Ramadan Family Planner & Kids Activity Pack](ramadan-planner.html), and our guide to [Ramadan planners for kids](ramadan-planner-for-kids.html).
 
+## The First Three Days Are a Reset, Not a Test
+
+Here is what nobody tells you: the first few days of Ramadan are rough for almost every family. Bodies are adjusting, nobody is sleeping on time, and the children are grumpy by 4 pm. Mothers often decide in that first week that they are "bad at Ramadan."
+
+You are not. Treat days one to three as a trial run. Keep the plan very small, eat simply, accept early bedtimes and notice what actually goes wrong. Then change one thing. Maybe the toddler needs the afternoon nap earlier, or the older child eats better if suhoor is shorter. A routine you tweak after three days will serve you better than a perfect one you wrote in January and never touched.
+
+## Weekdays and Weekends Are Different Months
+
+A school-and-work Monday and a free Saturday will never look the same, so do not force one schedule onto both.
+
+- **On weekdays,** think of the day in three blocks: before school, after school, and the evening. Make each block simple and keep all the extras for the evening block, when everyone has eaten.
+- **On weekends,** you can allow a late morning and a longer rest. Use that time for the one bigger thing: a family Quran circle, a craft, or cooking a double batch of iftar food for the freezer.
+
+A useful habit is to choose your weekend "big thing" on Thursday, not on Saturday morning. Deciding in advance means you do not spend the energy deciding at all.
+
+## When One Child Is Fasting and Another Is Not
+
+This causes more tension than people admit. An eight-year-old who is fasting wants applause, while the five-year-old sees food and wants a snack. A few ways to keep peace:
+
+- Praise the effort, not the number of hours. A child who fasted until lunch has done something real.
+- Give the younger child their own small "Ramadan job," such as setting the iftar mats or counting the dates. Everyone should feel part of the table.
+- Keep meals for non-fasting children calm and quick, and out of the fasting child's way where possible, rather than making a big show of eating.
+- Never shame a child who could not finish. Scholars differ on when fasting becomes required, and children differ in what they can manage, so ask a qualified scholar about your own situation.
+
+For more on introducing fasting gently, read our guide to [teaching kids to fast](teach-kids-to-fast-ramadan.html).
+
+## The Last Ten Nights: Plan Ahead
+
+The second half of Ramadan often brings a second wave of tiredness, just when the most beloved nights arrive. A report in Bukhari and Muslim describes how the Prophet ﷺ would stay awake in the last ten nights and wake his family. Many families ask what that looks like with small children.
+
+A realistic version might be one calm late night with the older children, a short du'a time with the little ones before bed, and an early night for everyone on the other evenings. You are allowed to scale this to your season of life. The aim is to make the last ten nights feel special, not to wear everyone out before Eid.
+
+It also helps to prepare for Eid early: clothes ready, a simple gift plan, and a few easy meals frozen. Then the last nights belong to worship and family, not to errands.
+
+## What to Do When the Routine Falls Apart
+
+It will, at least once. A child gets sick, guests arrive, or you simply sleep through suhoor. When that happens:
+
+1. Skip the guilt and keep the one anchor habit, even if it is only two minutes.
+2. Go back to the plan at the next meal, not "tomorrow" or "next week."
+3. Tell the children honestly: "Today was messy, and that's okay. Let's start again at iftar."
+
+Children learn more from watching you recover calmly than from watching you manage a flawless day.
+
 ## Routines by Age
 
 | Age | What helps most |
