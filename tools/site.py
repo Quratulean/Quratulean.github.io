@@ -172,7 +172,7 @@ page('refund-policy.html', 'Refund Policy', 'Refund policy for printables and di
 <h2>Your legal rights</h2><p>This policy does not take away any rights you have under the consumer law of your country.</p></section>''')
 
 SHOP = CFG.get('shop_url', '')
-buy = (f'<a class="btn" href="{html.escape(SHOP)}" target="_blank" rel="noopener">Get the pack — $7</a>' if SHOP else
+buy = (f'<a class="btn" href="{html.escape(SHOP)}" target="_blank" rel="noopener" onclick="window.gtag&&gtag(\'event\',\'begin_checkout\',{{currency:\'USD\',value:7,items:[{{item_name:\'Ramadan Planner\'}}]}})">Get the pack — $7 &rarr;</a>' if SHOP else
        '<a class="btn" href="free-starter-kit.html">Launching soon — join the list to hear first</a>')
 INSIDE = [('Family intentions & pre-Ramadan checklist', 'Start calm, two weeks before the first suhoor.'),
           ('Family routine & suhoor/iftar planner', 'A simple rhythm for your days, with little-helper jobs for kids.'),
@@ -187,10 +187,13 @@ page('ramadan-planner.html', 'Ramadan Family Planner & Kids Activity Pack (Print
 <section class="wrap art" style="max-width:1000px"><div class="kick">RAMADAN 2027 · PRINTABLE PACK</div>
 <h1>Our Family Ramadan Planner &amp; Kids Activity Pack</h1>
 <p class="lead">19 gentle, printable pages to plan a calm Ramadan — and help your children <b>love</b> the blessed month, not just get through it.</p>
-<figure class="feature"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner cover and inside pages" width="1200" height="800"></figure>
 <p class="btns">{buy}</p>
+<p class="meta" style="text-align:center;margin:-6px 0 18px"><b>Instant PDF download</b> · A4 &amp; US Letter · print as often as you like · 100% for Muslim families</p>
+<figure class="feature"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner cover and inside pages" width="1200" height="800"></figure>
+<h2>Ramadan with kids is easier with a plan</h2>
+<p>Ramadan 2027 is expected to begin around 8 February. Mamas tell us the hardest part is not the fasting. It is the tired afternoons, the sibling squabbles, and the feeling that you are not doing enough. This pack gives every day a small, doable job, so the month feels calmer and your children feel part of it.</p>
+<img src="img/shop/ramadan-planner-pages.jpg" alt="Pages from the Ramadan planner: cover, good deeds calendar, fasting stars and word search" width="1000" height="1500" style="width:100%;max-width:560px;height:auto;margin:12px auto 24px;border-radius:16px">
 <h2>What's inside</h2><ul class="chk">{''.join(f'<li><b>{html.escape(a)}</b> — {html.escape(b)}</li>' for a, b in INSIDE)}</ul>
-<img src="img/shop/ramadan-planner-pages.jpg" alt="Pages from the Ramadan planner: cover, good deeds calendar, fasting stars and word search" width="1000" height="1500" loading="lazy" style="width:100%;max-width:560px;height:auto;margin:24px auto;border-radius:16px">
 <h2>Good to know</h2><ul><li>Instant PDF download in <b>A4 and US Letter</b>. Print at home as many times as you need for your family.</li>
 <li>Made for ages 3–12 and their mamas. Ramadan and Eid dates are left blank for your local moon sighting.</li>
 <li>Quran and hadith are quoted with their sources. For fiqh questions (like when a child must fast), please ask a qualified scholar.</li>
