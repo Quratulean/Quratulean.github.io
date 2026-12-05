@@ -172,7 +172,7 @@ page('refund-policy.html', 'Refund Policy', 'Refund policy for printables and di
 <h2>Your legal rights</h2><p>This policy does not take away any rights you have under the consumer law of your country.</p></section>''')
 
 SHOP = CFG.get('shop_url', '')
-buy = (f'<a class="btn" href="{html.escape(SHOP)}" target="_blank" rel="noopener" onclick="window.gtag&&gtag(\'event\',\'begin_checkout\',{{currency:\'USD\',value:7,items:[{{item_name:\'Ramadan Planner\'}}]}})">Get the pack — $7 &rarr;</a>' if SHOP else
+buy = (f'<a class="btn buy" href="{html.escape(SHOP)}" target="_blank" rel="noopener" onclick="window.gtag&&gtag(\'event\',\'begin_checkout\',{{currency:\'USD\',value:7,items:[{{item_name:\'Ramadan Planner\'}}]}})">Get the pack — $7 &rarr;</a>' if SHOP else
        '<a class="btn" href="free-starter-kit.html">Launching soon — join the list to hear first</a>')
 INSIDE = [('Family intentions & pre-Ramadan checklist', 'Start calm, two weeks before the first suhoor.'),
           ('Family routine & suhoor/iftar planner', 'A simple rhythm for your days, with little-helper jobs for kids.'),

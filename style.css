@@ -24,6 +24,7 @@ nav a.on,nav a:hover{background:var(--blush)}
 .btn{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;font-weight:900;padding:14px 28px;border-radius:40px}
 .btn.ghost{background:transparent;color:var(--terra);border:2px solid var(--terra)}
 .btn.soon{background:var(--sage)}
+.btn.buy{background:var(--mustard);color:var(--brown);box-shadow:0 5px 0 var(--terra);font-size:1.08em}.btn.buy:hover{box-shadow:0 8px 0 var(--terra)}
 .flor{position:absolute;inset:0;pointer-events:none;background:
  radial-gradient(circle at 96% 8%,#f3d9cf 0 70px,transparent 71px),
  radial-gradient(circle at 3% 92%,#e9efe4 0 90px,transparent 91px),

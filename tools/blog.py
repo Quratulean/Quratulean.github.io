@@ -119,7 +119,7 @@ page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
 <div class="wrap hg"><div><div class="kick">FOR MUSLIM MOMS</div>
 <h1>Raise children who love Allah — from the heart.</h1>
 <p class="lead">Gentle, practical Islamic parenting from the Quran and Sunnah. Less yelling, more connection, and good habits that grow from a loving heart.</p>
-<div class="btns"><a class="btn" href="#start">Start here</a><a class="btn ghost" href="free-starter-kit.html">Free starter kit</a></div>
+<div class="btns"><a class="btn" href="free-starter-kit.html">Get the free starter kit</a><a class="btn ghost" href="#start">Start here</a></div>
 <p style="margin:14px 0 0"><a href="ramadan-planner.html" style="display:inline-block;background:#F3D9CF;color:#3B2A22;border-radius:30px;padding:9px 18px;font-weight:700;text-decoration:none">New: Ramadan 2027 Planner, 19 printable pages, $7 &rarr;</a></p>
 <p class="trust"><span>✓ Quran &amp; hadith with sources</span><span>✓ Real scripts for hard moments</span><span>✓ Free printables</span></p></div>
 <div class="collage" aria-hidden="true">{collage}</div></div></section>
