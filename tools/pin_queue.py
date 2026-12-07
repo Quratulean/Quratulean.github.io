@@ -32,6 +32,54 @@ def product_pin(kind, v):
     slug, link, b, desc = PRODUCT[kind]; ph, sub = F.PIN[slug]
     t = {'a': ph + ': ' + sub, 'b': V.HOOK[slug] + ' | ' + ph, 'c': ph + ' (save for later)', 'd': V.HOOK_D[slug] + ' | ' + ph}[v][:100]
     return {'board_id': B[b], 'board': b, 'title': t, 'image': f'{SITE}/pins/{slug}-{v}.jpg', 'link': link, 'description': desc}
+SEO_FROM = 40  # pins n<=40 may already be live; changing their title would make the daily task re-post them (it dedups by title)
+CTA = ' Save this pin and read the full guide at islamicparenting101.com.'
+
+
+FIX = {  # titles the auto-trim cut mid-phrase
+    'Pray With Kids Around You: A calm routine for busy Muslim': 'Pray With Kids Around You: A Calm Salah Routine',
+    'Fajr Without a Fight: Simple steps for kids who hate': 'Fajr Without a Fight: Wake Kids Up Gently',
+    'Sleep Needs by Age: Hours your child needs, and a calm': 'Sleep Needs by Age: Hours Your Child Needs',
+    'Gentle Discipline That Works | Discipline With Mercy, Not': 'Gentle Discipline With Mercy | Muslim Parenting',
+    '9 Gentle Ways to Recover | Tired Muslim Mom? Rest Without': '9 Gentle Ways to Recover | Muslim Mom Burnout',
+    'Ramadan Gift Ideas by Age | Gifts That Build Faith, Not': 'Ramadan Gift Ideas by Age | Faith-Building Gifts',
+    'Calm Through Tantrums: What to say and do, from the Sunnah': 'Calm Through Tantrums: What to Say, From the Sunnah',
+    'Gentle Discipline That Works': 'Discipline a Child in Islam: Firm, Fair, Kind',
+}
+
+
+def _trim(t):
+    t = t[:60].rsplit(' ', 1)[0] if len(t) > 60 else t
+    while t.split(' ')[-1].lower() in ('a', 'the', 'in', 'of', 'and', 'to', 'with', 'for', 'by', 'your', 'from', 'that', 'is'):
+        t = t.rsplit(' ', 1)[0]
+    return t.rstrip(' |:,-')
+
+
+def seo(e, seen):
+    """Keyword-first title <=60, description 200-350 chars with CTA, max 3 hashtags (docs/pin-seo.md)."""
+    t = e['title']
+    if ' | ' in t:
+        a, b = t.split(' | ', 1)
+        if len(a) > len(b) or '?' in a or a.endswith('.'):
+            t = f'{b} | {a}'   # keyword phrase first, hook second
+    cands = [t] if len(t) <= 60 else []
+    if len(t) > 60:
+        pre = t.split(':')[0].split(' | ')[0]
+        if 28 <= len(pre) <= 60: cands.append(pre)
+    cands += [_trim(t), _trim(e['title'])]
+    e['title'] = next((c for c in cands if c not in seen), cands[-1])
+    f = FIX.get(e['title'])
+    if f and f not in seen: e['title'] = f
+    seen.add(e['title'])
+    d, _, tags = e['description'].partition(' #')
+    tags = ('#' + tags).split() if tags else []
+    d = d.rstrip()
+    if 'islamicparenting101.com' not in d:
+        d += ('' if d.endswith(('.', '!', '?')) else '.') + CTA
+    e['description'] = (d + ' ' + ' '.join(tags[:3])).strip()
+    return e
+
+
 def build():
     new_r = ['ramadan-planner-for-kids', 'ramadan-activities-for-muslim-kids', 'ramadan-family-routine', 'ramadan-gift-ideas-for-kids']
     old_r = ['ramadan-with-kids', 'teach-kids-to-fast-ramadan']
@@ -52,9 +100,13 @@ def build():
             if ai < len(art): q.append(art[ai]); ai += 1
         if pi < len(prod): q.append(prod[pi]); pi += 1
         elif ai < len(art): q.append(art[ai]); ai += 1
-    for i, e in enumerate(q, 1): e['n'] = i; e['day'] = (i - 1) // 5 + 1
+    seen = set()
+    for i, e in enumerate(q, 1):
+        e['n'] = i; e['day'] = (i - 1) // 5 + 1
+        if i > SEO_FROM: seo(e, seen)
+        else: seen.add(e['title'])
     json.dump({'per_day': 5, 'generated': '2026-12-02', 'pins': q}, open('docs/pin-queue.json', 'w'), indent=1)
     print(len(q), 'pins,', (len(q) + 4) // 5, 'days')
-    assert len({e['title'] for e in q}) == len(q), 'duplicate titles'
+    import collections; d = [t for t, c in collections.Counter(e['title'] for e in q).items() if c > 1]; assert not d, d
 if __name__ == '__main__':
     build()
