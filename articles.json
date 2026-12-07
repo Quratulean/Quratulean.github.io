@@ -36,6 +36,33 @@
     "pillar": "teaching-salah-by-age"
   },
   {
+    "slug": "ramadan-countdown-for-kids",
+    "title": "Ramadan Countdown for Kids: A 30-Day Calendar of Small Joys",
+    "description": "A simple Ramadan countdown for kids: what to do 60, 30 and 7 days before Ramadan, plus 30 small daily ideas and a gentle plan that builds excitement.",
+    "date": "2026-12-07",
+    "image": "img/articles/ramadan-countdown-for-kids.jpg",
+    "type": "cluster",
+    "pillar": "ramadan-with-kids"
+  },
+  {
+    "slug": "ramadan-meal-plan-with-kids",
+    "title": "Ramadan Meal Plan for Families: Easy Suhoor and Iftar Ideas",
+    "description": "A realistic Ramadan meal plan for families with kids: easy suhoor and iftar ideas, a weekly rhythm, batch cooking tips and what to do when you are too tired to cook.",
+    "date": "2026-12-07",
+    "image": "img/articles/ramadan-meal-plan-with-kids.jpg",
+    "type": "cluster",
+    "pillar": "ramadan-with-kids"
+  },
+  {
+    "slug": "taraweeh-with-toddlers",
+    "title": "Taraweeh With Toddlers: A Calm Plan for Muslim Moms",
+    "description": "Taraweeh with toddlers feels impossible. Here is a calm, realistic plan: home or masjid options, a quiet bag, scripts for little ones and guilt-free choices.",
+    "date": "2026-12-07",
+    "image": "img/articles/taraweeh-with-toddlers.jpg",
+    "type": "cluster",
+    "pillar": "ramadan-with-kids"
+  },
+  {
     "slug": "ramadan-activities-for-muslim-kids",
     "title": "Ramadan Activities for Muslim Kids: 30 Ideas by Age",
     "description": "30 simple Ramadan activities for Muslim kids by age: toddler crafts, primary-age projects and teen service ideas, plus a weekly rhythm so you don't burn out.",
