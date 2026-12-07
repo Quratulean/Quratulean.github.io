@@ -80,7 +80,55 @@ ITEMS_D = {
  'product-planner': ('JUST $7 · RAMADAN 2027', ['19 printable pages', 'Good-deeds calendar', 'Fasting & salah trackers', 'Quran tracker + duas + word search', 'Print today, use all month']),
  'product-book': ('NEW BOOK · KINDLE $4.99', ['Heart first, habit second', 'Real scripts for hard moments', 'Quran & hadith with sources', 'Kindle $4.99 · Paperback $14.99']),
 }
+def variant_e(slug):
+    """Variant 'e' (5 Dec 2026): owner-approved Canva style (cream + watercolor floral corners
+    extracted from her own design) + research structure (kicker, numbered rows, CTA pill).
+    Content comes from the vetted HOOK_D/ITEMS_D — no new claims. See docs/pin-playbook.md."""
+    kick, rows = ITEMS_D[slug]
+    hook = HOOK_D[slug]
+    cta = CTA[slug][0] if slug in CTA else 'Read the free guide  &rarr;'
+    cream, terra, brown, sage, mustard, blush = ('#F8F0E3', C['terra'], C['brown'],
+                                                 C['sage'], C['mustard'], C['blush'])
+    # numbered rows: badge color cycles terracotta/mustard/sage like her age-row design
+    badge_colors = [terra, mustard, sage, terra, mustard]
+    lis = ''
+    for i, r in enumerate(rows):
+        bc = badge_colors[i % len(badge_colors)]
+        lis += (f'<li style="display:flex;gap:22px;align-items:center;background:#FFFDF8;'
+                f'border:2px solid rgba(168,85,63,.14);border-radius:22px;padding:24px 28px;margin:24px 0">'
+                f'<span style="flex:0 0 60px;width:60px;height:60px;border-radius:50%;background:{bc};'
+                f'color:#fff;font-weight:900;font-size:32px;display:flex;align-items:center;'
+                f'justify-content:center">{i + 1}</span>'
+                f'<span style="font-size:35px;font-weight:700;line-height:1.25;color:{brown}">'
+                f'{html.escape(r)}</span></li>')
+    hsize = 74 if len(hook) < 24 else (64 if len(hook) < 34 else 54)
+    # floral corners (owner's own artwork) as body BACKGROUND layers — <img> overlays were
+    # getting composited over the content in full-page captures (rows/CTA vanished); a
+    # background can never occlude content. Absolute paths: HTML renders from a temp dir.
+    _img = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'img', 'pins')
+    def _f(name):
+        return (os.path.join(_img, name)).replace('\\', '/')
+    florals = (f'url(file:///{_f("floral-tl.png")}) left top / 190px auto no-repeat,'
+               f'url(file:///{_f("floral-tr.png")}) right top / 190px auto no-repeat,'
+               f'url(file:///{_f("floral-bl.png")}) left bottom / 190px auto no-repeat,'
+               f'url(file:///{_f("floral-br.png")}) right bottom / 190px auto no-repeat,')
+    ornament = ('<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin:26px 0 8px">'
+                '<span style="width:90px;height:3px;background:{m}"></span>'
+                '<span style="color:{m};font-size:30px">&#10086;</span>'
+                '<span style="width:90px;height:3px;background:{m}"></span></div>').format(m=mustard)
+    body = f'''<div style="position:absolute;left:190px;right:190px;top:150px;text-align:center">
+<div style="font-weight:900;letter-spacing:.2em;font-size:24px;color:{terra};text-transform:uppercase">{html.escape(kick)}</div>
+<div style="font-family:'Playfair Display',serif;font-weight:800;font-size:{hsize}px;line-height:1.1;color:{brown};text-wrap:balance;margin-top:30px">{html.escape(hook)}</div>
+{ornament}
+<ul style="list-style:none;margin:24px 0 0;padding:0;text-align:left">{lis}</ul>
+<div style="background:{terra};color:#fff;font-weight:900;font-size:36px;padding:30px;border-radius:70px;text-align:center;margin-top:46px;box-shadow:0 6px 0 rgba(0,0,0,.10)">{cta}</div>
+<div style="font-weight:900;letter-spacing:.24em;font-size:22px;color:{sage};text-transform:uppercase;margin-top:36px">islamicparenting101.com</div>
+</div>'''
+    return f'''<!doctype html><html><head><meta charset="utf-8">{F.FONTS}<style>*{{margin:0;box-sizing:border-box}}html,body{{width:1000px;height:1500px;overflow:hidden}}body{{background:{florals} {cream};position:relative;font-family:Lato,sans-serif}}</style></head><body>{body}</body></html>'''
+
 def variant(slug, v):
+    if v == 'e':
+        return variant_e(slug)
     ph, sub = F.PIN.get(slug, (slug, ''))
     headline, ic, tint = F.ART.get(slug, (ph, 'hearts', 'blush'))
     hook = HOOK.get(slug, ph)
@@ -127,7 +175,7 @@ def main():
     for slug in slugs:
         if want and slug not in want: continue
         if slug.startswith('product-'):
-            for v, f in (('a', None), ('b', 'b'), ('c', 'c'), ('d', 'd')):
+            for v, f in (('a', None), ('b', 'b'), ('c', 'c'), ('d', 'd'), ('e', 'e')):
                 if v == 'a':
                     t = F.page(slug, *F.ART[slug][:1], 'RAMADAN 2027' if 'planner' in slug else 'NEW BOOK', F.ART[slug][1], F.ART[slug][2], True).replace('Read the free guide  \u2192', CTA[slug][0]).replace('Read the free guide  →', CTA[slug][0])
                 else:
@@ -135,7 +183,9 @@ def main():
                 src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(t)
                 jobs.append({'src': src, 'out': os.path.abspath(f'pins/{slug}-{v}.jpg'), 'w': 1000, 'h': 1500})
             continue
-        for v in ('b', 'c', 'd'):
+        for v in ('b', 'c', 'd', 'e'):
+            if v in ('d', 'e') and slug not in ITEMS_D:
+                continue
             src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(variant(slug, v))
             jobs.append({'src': src, 'out': os.path.abspath(f'pins/{slug}-{v}.jpg'), 'w': 1000, 'h': 1500})
     json.dump(jobs, open(os.path.join(tmp, 'jobs.json'), 'w'))
