@@ -59,3 +59,27 @@ all earlier code-drawn styles — this doc is the bridge: her style + research s
   CTA pill, brand footer). Render with `python tools/pin_variants.py <slug>` → `pins/<slug>-e.jpg`.
 - Titles/descriptions/alt text for publishing follow the formulas above (keyword 40–60 chars, number or
   question, description 200–350 chars with CTA in line 1, alt text = natural sentence + keyword).
+
+## Owner's 4 Canva masters published to Pinterest (7 Dec 2026)
+
+Hosted in `pins/canva-*.jpg` (1000x1500, 2:3) so Pinterest can fetch a stable URL. All four
+published via `create_pin` with keyword titles 40-60 chars and 200-350 char descriptions:
+
+| Pin ID | Image | Board | Title | Link |
+|--------|-------|-------|-------|------|
+| 943504190726787479 | canva-ramadan-planner-for-kids.jpg | Ramadan with Kids | Ramadan Planner for Kids: Plan a Calm, Joyful Month | /ramadan-planner-for-kids.html |
+| 943504190726787499 | canva-ramadan-planner-pack.jpg | Free Islamic Parenting Printables | Ramadan Planner Printable: 19 Pages, Just  | /ramadan-planner.html |
+| 943504190726787497 | canva-teaching-salah-by-age.jpg | Teaching Kids Salah & Quran | Teaching Salah by Age: A Gentle, No-Yelling Roadmap | /teaching-salah-by-age.html |
+| 943504190726787498 | canva-ramadan-with-kids.jpg | Ramadan with Kids | Ramadan with Kids: 7 Gentle Traditions to Try | /ramadan-with-kids.html |
+
+**Alt text NOT set on these four** (gap below) - add in the Pinterest UI if the owner wants the
++118% outbound-click lift.
+
+### Zapier Pinterest gap (fix at source)
+
+- `pinterest_create_pin` has **no `alt_text` parameter**, so every pin published through Zapier
+  ships with `alt_text: null`. Research puts alt text at **+118% outbound clicks** - biggest gap.
+- `PATCH /v5/pins/{id}` (raw request) *would* set it, but that call **stales the Zapier connection**
+  every time, which then blocks the daily pin-queue Zap until the owner reconnects. Do not retry it.
+- Owner ask: add `alt_text` to the Zapier Pinterest create_pin action, or reconnect at
+  `https://mcp.zapier.com/api/v1/connect-auth/PinterestCLIAPI?accountId=29350088`.
