@@ -7,6 +7,15 @@ description: Research a niche and design scroll-stopping Pinterest pins in every
 
 Make pins that people save and click: researched topics, bold readable designs, keyword-rich copy, and optional animated versions — rendered as real PNG/MP4 files ready to upload.
 
+## Owner rules learned (Dec 2026) — read before designing
+- **Never put the owner (or her photo) on a pin.** Use free stock photos with no recognisable owner. Her photo is only for the site/profile.
+- **Photos beat flat colour.** Lifestyle/in-context photos (Quran on a rug, lantern, tea + flowers, kids reading, dates) make pins look professional. Flat blocks of colour with text alone looked amateur to her.
+- **Free photos:** Pexels (free for commercial use, no credit needed). The sandbox can reach `images.pexels.com` (allowed in the environment); search pages 403, so find photo IDs with WebSearch (`allowed_domains: pexels.com`) and download `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=1500` into `img/stock/pexels-<id>.jpg`. Contact-sheet them and look before using. Canva `generate-image` only returns a thumbnail here; don't use it for pin photos.
+- **Never one format.** Rotate layouts per batch: `tools/pin_photo.py` (photo + card, full-bleed quote, arch frame, stock variants), `tools/pin_creative.py` (dark lantern curiosity, instead-of/try-this versus table, scrapbook polaroid + checklist, 3-photo collage with big number), `tools/pin_colorful.py` (flat floral list/infographic). Add a new layout function when a batch repeats one.
+- Always: 1000x1500, keyword headline (<=8 words), site link at the bottom centre (not bottom-right), readable at feed size. Check every render by eye before sending.
+- **Unposted queue only:** `docs/pin-queue.json` titles of already-posted pins must not change (the daily task dedups by title). SEO rules in `docs/pin-seo.md`.
+- Posted pins cannot have their image changed on Pinterest; improve by posting a fresh design for the same URL. Editing text/alt text needs a healthy Pinterest Zapier connection (PATCH /v5/pins/<id>); on 7 Dec it returned an auth error.
+
 ## Workflow
 
 1. **Understand the brief** (from the conversation; ask only what is truly missing):

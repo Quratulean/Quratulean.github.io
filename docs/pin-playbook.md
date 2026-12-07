@@ -83,3 +83,7 @@ published via `create_pin` with keyword titles 40-60 chars and 200-350 char desc
   every time, which then blocks the daily pin-queue Zap until the owner reconnects. Do not retry it.
 - Owner ask: add `alt_text` to the Zapier Pinterest create_pin action, or reconnect at
   `https://mcp.zapier.com/api/v1/connect-auth/PinterestCLIAPI?accountId=29350088`.
+
+## Update 7 Dec 2026 (owner feedback)
+Owner approved photo-led pins with real stock photos (no people from her side, never her own photo). Flat flat-colour list pins are out as the default.
+Layout families to rotate: photo+card, full-bleed dark quote, arch frame, instead-of/try-this table, scrapbook checklist, 3-photo collage + giant number, flat floral infographic. See `tools/pin_photo.py`, `tools/pin_creative.py`, `.claude/skills/pinterest-viral-pins/SKILL.md`.
