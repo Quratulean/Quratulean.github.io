@@ -116,7 +116,7 @@ page('printables.html', 'Free Islamic Parenting Printables — Islamic Parenting
 # ---------- about
 page('about.html', 'About Tabasum Majeed — Islamic Parenting 101',
  'Meet Tabasum Majeed, author of Hearts Before Habits and the Muslim mama behind Islamic Parenting 101 — her story and gentle, Quran-rooted approach.',
- '''<section class="wrap art"><img class="logo-big" src="img/tabasum.jpg" alt="Illustration of a mother in hijab reading to her child" width="260" height="260"><h1>About</h1>
+ '''<section class="wrap art"><img class="logo-big" src="img/tabasum.jpg" alt="A Muslim mother in hijab holding wildflowers at sunrise" width="260" height="260"><h1>About</h1>
 <p><b>Tabasum Majeed</b> is the creator of Islamic Parenting 101, a platform dedicated to sharing beneficial knowledge and practical guidance on raising children with strong iman, love for Allah, and good character.</p>
 <p>She is a student and researcher with a deep interest in Islamic parenting and personal development, aiming to contribute toward a better future society through conscious, faith-centered upbringing.</p>
 <p>Her work simplifies Islamic parenting into clear, actionable steps that help families build a peaceful and nurturing home — helping parents move from reactive parenting to an intentional, heart-centered approach: nurturing children's hearts before shaping their habits.</p>
