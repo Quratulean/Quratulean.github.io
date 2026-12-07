@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import featured as F
 C = F.C
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+POS = '55% 22%'
 P = 'file:///' + os.path.join(ROOT, 'img', 'profile.jpg').replace('\\', '/')
 FL = lambda n: 'file:///' + os.path.join(ROOT, 'img', 'pins', n)
 BR, TE, MU, SA, BL, CR = C['brown'], C['terra'], C['mustard'], C['sage'], C['blush'], C['cream']
@@ -20,7 +21,7 @@ def li(items, cols, GAP=13, FS=37):
 
 def photo_top(kick, head, items, cta):
     """photo on top, cream card slides up over it"""
-    return BASE % (f'''<div style="position:absolute;left:0;top:0;width:1000px;height:900px;background:url({P}) 55% 22%/cover"></div>
+    return BASE % (f'''<div style="position:absolute;left:0;top:0;width:1000px;height:900px;background:url({P}) {POS}/cover"></div>
 <div style="position:absolute;left:0;top:0;width:1000px;height:900px;background:linear-gradient(180deg,rgba(0,0,0,.05) 50%,rgba(0,0,0,.18))"></div>
 <div style="position:absolute;left:50px;top:50px;background:{TE};color:#fff;font-weight:900;letter-spacing:.2em;font-size:22px;padding:12px 28px;border-radius:40px">{html.escape(kick)}</div>
 <div style="position:absolute;left:40px;right:40px;top:690px;bottom:0;background:{CR};border-radius:56px 56px 0 0;padding:48px 56px 0;box-shadow:0 -14px 40px rgba(0,0,0,.18)">
@@ -52,13 +53,25 @@ def arch(kick, head, items, cta):
 <div class="cta" style="font-size:40px;padding:30px;margin-top:28px;background:{SA}">{html.escape(cta)}</div>
 <div class="url" style="font-size:22px;color:{TE};margin-top:26px">islamicparenting101.com</div></div>''')
 
-PINS = {
+STOCK = lambda n: 'file:///' + os.path.join(ROOT, 'img', 'stock', n)
+def with_photo(url, fn, *a, pos='55% 22%'):
+    global P, POS
+    old, P, POS = P, url, pos
+    try: return fn(*a)
+    finally: P = old
+
+PINS_OLD_UNUSED = lambda: {
  'photo-calm-after-yelling': photo_top('GENTLE ISLAMIC PARENTING', 'You Yelled. Now What?', ['Pause and breathe first', 'Say sorry to your child', 'Repair with a hug and a duʿa'], 'Read the gentle repair steps →'),
  'photo-burnout': photo_full('MUSLIM MOM BURNOUT', 'Tired Muslim Mom?<br>You Are Not Failing.', 'Rest without guilt. 9 gentle ways to recover', 'Read the guide →'),
  'photo-salah-by-age': arch('TEACH SALAH BY AGE', 'A Gentle Salah Plan', ['Ages 1-3: they watch you pray', 'Ages 4-6: short joyful practice', 'Ages 7+: a calm daily routine'], 'Read the free guide →'),
 }
+PINS = {
+ 'stock-quran-at-home': with_photo(STOCK('pexels-33488815.jpg'), photo_top, 'TEACH QURAN AT HOME', 'Teach Quran at Home', ['Start with 10 calm minutes', 'Make it a daily habit, not a fight', 'Praise effort, not perfection'], 'Read the gentle routine \u2192', pos='50% 92%'),
+ 'stock-ramadan-iftar': with_photo(STOCK('pexels-20488301.jpg'), photo_top, 'RAMADAN WITH KIDS', 'Ramadan Routine That Works', ['Plan suhoor and iftar ahead', 'Keep the days gentle and short', 'Make it joyful for the kids'], 'Get the free Ramadan guide \u2192'),
+}
 if __name__ == '__main__':
     d = tempfile.mkdtemp(); os.makedirs(os.path.join(ROOT, 'pins', 'photo'), exist_ok=True); jobs = []
+    PINS.update(PINS_OLD) if False else None
     for n, h in PINS.items():
         src = os.path.join(d, n + '.html'); open(src, 'w', encoding='utf-8').write(h)
         jobs.append({'src': src, 'out': os.path.join(ROOT, 'pins', 'photo', n + '.jpg'), 'w': 1000, 'h': 1500})
