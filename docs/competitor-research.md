@@ -166,3 +166,21 @@ flooded right now, and none of them have traction either.
 (/book.html to justify it), and the 3 gap topics were written the same day:
 `body-safety-for-muslim-kids`, `first-phone-social-media-for-teens`, `when-your-teen-stops-praying`
 (all ≥1,800 words, every hadith/ayah verified live on sunnah.com / quran.com before publishing).
+
+---
+
+## 7. What are they earning? (8 Dec 2026, estimates only)
+
+No competitor publishes revenue, and Similarweb/Semrush credits are exhausted, so these are
+rough, labelled estimates, not facts.
+
+- **Book leader (Positive Parenting in the Muslim Home):** Amazon BSR ~#595k Books (snapshot
+  of 5 Dec; another retailer showed ~#465k). Rule of thumb at that rank: roughly 5–15 copies a
+  month on Amazon.com, i.e. **about $30–$100 a month in royalties**, plus other retailers and
+  the audiobook. It has 147 reviews; it is not a big earner, it is just the biggest in a small niche.
+- **Ayeina:** blog since 2015, team (editor, social media manager, VA), ads on the blog,
+  gratitude journals and a course bundle sold through third-party stores. Likely income is
+  ads + digital products, probably a few hundred to low thousands of dollars a month. No numbers found.
+- **Rahmly:** shop + Android app + email; pricing not found. Unknown.
+- **Takeaway:** the niche pays small amounts per product. The money is in **many cheap digital
+  products + email list + ads**, not one book. Our $7 planner and list plan fit that model.
