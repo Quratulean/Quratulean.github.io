@@ -80,6 +80,97 @@ After a wrong, help the child fix it: say sorry, make something right, do a kind
 
 A kind "no" holds. "I know you want one more video. The answer is no. It's hard, and I'm here with you." Don't argue or negotiate endlessly. Repeat calmly.
 
+## Three Real Scenes, Played Out
+
+Frameworks are easier to trust when you can see them in action. Here are three common situations, handled in the gentle-and-firm way.
+
+### Scene 1: The 6-year-old who hits his sister
+
+He has pushed his little sister because she knocked down his tower.
+
+*Stop the harm:* You step between them. "I won't let you hit. Let's make sure she's okay."
+
+*Connect and name:* "You're very upset. Your tower was broken, and you worked hard on it."
+
+*State the rule:* "It's okay to be angry. It is not okay to hurt her."
+
+*Consequence and repair:* "Please check she's alright and say sorry. Then you can help me decide where to build your tower so it's safe."
+
+Notice what is missing: no shouting, no labels, no long lecture. Notice what is present: his feelings were heard, the rule was clear, and the repair was concrete.
+
+### Scene 2: The 9-year-old who lies about homework
+
+You discover he told you homework was finished when it was not.
+
+*Stay calm and curious:* "I found out the homework isn't done. I'm not angry, but I'm worried about honesty."
+
+*Explain why it matters:* "When you tell me the truth, even when it's hard, I can help you. The Prophet ﷺ taught that honesty leads to goodness (Sahih al-Bukhari and Sahih Muslim)."
+
+*Ask what's underneath:* "Was it too hard? Were you scared to tell me?"
+
+*Consequence and next step:* "We'll do it together now. And tomorrow, let's talk about how to ask for help sooner."
+
+Children usually lie from fear. If lying is a pattern, look at whether the home feels safe for the truth.
+
+### Scene 3: The 12-year-old who talks back
+
+She rolls her eyes and says, "You never listen to me!"
+
+*Pause:* Take a breath. Resist the urge to match her tone.
+
+*Acknowledge:* "It sounds like you feel I don't listen. I want to hear you."
+
+*Hold the line on respect:* "I'll listen to you when we both use respectful voices. Let's take ten minutes and talk again."
+
+*Return and repair:* After the break, listen fully, then explain your side. You may find she was right about something. If so, say so.
+
+With tweens and teens, discipline works through relationship. A teen who feels respected is far more likely to accept limits.
+
+## Making Rules That Children Will Actually Follow
+
+Rules fail when they are vague, too many, or imposed without explanation. Try this simple method with school-age children and up:
+
+1. **Call a family meeting** at a calm time, with a snack.
+2. **Ask them** what makes home feel good and what makes it hard.
+3. **Write three to five rules together** in positive language.
+4. **Agree on what happens** when a rule is broken: a fair, connected consequence.
+5. **Post it** where everyone can see it, including the parents' own commitments ("Mom and Dad will listen without shouting").
+6. **Review after two weeks** and change what is not working.
+
+When children help make the rules, they own them. When parents agree to follow the rules too, children feel the fairness.
+
+## Intention, Not Just Behavior
+
+The Prophet ﷺ said, "Actions are according to intentions" (Sahih al-Bukhari and Sahih Muslim). This is a profound principle for discipline. When a child breaks a rule, ask:
+
+- Was it an accident or a deliberate choice?
+- Did they know the rule, or are they still learning?
+- Were they hungry, tired or overwhelmed?
+- Were they trying to do something good in a wrong way?
+
+A child who spilled juice by accident does not need a consequence, just help cleaning. A child who threw it on purpose needs a gentle conversation. This keeps discipline fair and prevents children from fearing honest mistakes.
+
+## Fairness Between Siblings
+
+A major source of discipline problems is unfairness, real or felt. The Prophet ﷺ told a man who wanted to give a gift to only one of his children, "Fear Allah and be fair to your children" (Sahih al-Bukhari and Sahih Muslim). Fairness does not always mean identical treatment, but it does mean attention to each child's needs and avoiding favoritism.
+
+Practical habits:
+
+- Avoid public comparisons.
+- Hear each child's side before deciding.
+- Give each child one-on-one time every week, even ten minutes.
+- Do not assume the older child is always the one at fault.
+
+## Discipline When You Are Not the Only Parent
+
+Two homes, grandparents or a partner who parents differently can undermine even the best approach.
+
+- **Talk about the big rules** with your spouse away from the children.
+- **Support each other publicly,** and disagree privately.
+- **Do not use the other parent as a threat** ("Wait till your father gets home"). It teaches fear of a person, not understanding of a rule.
+- **If you co-parent with someone who is harsh,** keep your own home calm and consistent. Children can learn that different homes have different rules, and that your home is safe.
+- **Ask for support** from a trusted scholar, counselor or family mediator if disagreements are deep.
+
 ## What to Say Instead
 
 | Instead of | Try |

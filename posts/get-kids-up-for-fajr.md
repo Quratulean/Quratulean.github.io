@@ -69,6 +69,78 @@ For younger children, prayer at its proper time on school mornings can be a gent
 | "I'm not asking again!" | "I'll wake you once. Then I'll be on the mat waiting." |
 | "Your cousin never misses Fajr." | "It's hard to wake early. What would make it easier for you?" |
 
+## A Two-Week Fajr Plan You Can Start This Week
+
+Big changes fail. Small, steady ones stick. Here is a gentle two-week plan for a school-age child. Adjust it freely.
+
+**Days 1 to 3: Only the night.** Do nothing different in the morning. Just move bedtime 15 minutes earlier, switch off screens, and say the sleep du'a together. You are building the foundation.
+
+**Days 4 to 7: Wake with warmth, not with Fajr.** Wake your child softly at the usual time with a hug and a short greeting. When they open their eyes, teach the du'a the Prophet ﷺ taught for waking: "Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur" ("Praise be to Allah who gave us life after causing us to die, and to Him is the return," Sahih al-Bukhari). Let them link waking with gratitude.
+
+**Days 8 to 10: Wake a little before Fajr, on one or two days.** Choose the weekend. Say, "Today we are praying Fajr together." Keep it short and make something nice afterwards: a hot chocolate, a story, a walk to see the sunrise.
+
+**Days 11 to 14: Two or three mornings a week.** Ask your child what would help: a louder alarm, a nasheed, a buddy. Their own idea is worth ten of yours.
+
+After two weeks, look at what worked and keep only that. Some families pray Fajr together five days a week by the end of the month. Others settle at weekends plus a few weekdays for a season. Both are progress, and both are better than a daily fight.
+
+## Why Won't My Child Wake Up? A Troubleshooting Table
+
+If the routine is not working, the cause is usually one of these, and each has a different fix.
+
+| What you see | Likely cause | What to try |
+|---|---|---|
+| Child is groggy and angry | Not enough sleep | Move bedtime earlier by 15 to 30 minutes; check for late screens |
+| Child falls asleep again after waking | Warm bed, no reason to get up | Open curtains, put a light on, offer a warm drink or a favorite reward after prayer |
+| Child says "I'll do it later" | Prayer feels like a chore | Pray together; make it short and warm; praise effort |
+| Child wakes easily on weekends only | Weekday sleep debt | Fix weekday bedtime before anything else |
+| Child is fine but refuses to pray | Deeper resistance | Pause the waking battle and talk about how they feel about salah; see [when your teen stops praying](when-your-teen-stops-praying.html) |
+| Child seems ill or always exhausted | A health issue | Speak to your doctor; persistent tiredness deserves care |
+
+If your child snores heavily, wakes often at night or is always exhausted despite enough hours in bed, please mention it to a pediatrician. Poor sleep can have medical causes, and prayer is not the place for guilt.
+
+## Fajr in Winter and in Summer
+
+**In winter,** Fajr is late, and it is a gift: children can sleep longer and still pray at the right time. The challenge is the cold. Warm the bathroom, put socks and a cardigan by the bed, and use warm water for wudu. A hot drink waiting after prayer works wonders.
+
+**In summer,** Fajr can be very early, sometimes in the middle of what feels like the night. This is when sleep matters most. Use blackout curtains, an earlier bedtime and a short nap in the day for younger children. Consider asking a qualified scholar or your local masjid about prayer times if you live in a place where days are very long. It is a topic where details differ, and you should follow trusted local guidance.
+
+## Teamwork: Make Fajr a Family Project
+
+Fajr is easier when it is shared.
+
+- **Parents take turns.** One parent wakes the children, the other makes warm drinks.
+- **Sibling buddies.** An older child can wake a younger one with a kind word. Make sure it stays loving and not bossy.
+- **A family chart,** with no stars for the child's performance but a simple tick for "we prayed together." Celebrate the family, not the individual.
+- **Weekend Fajr and breakfast.** A special treat after Fajr creates a pleasant memory the brain links to prayer.
+
+Our free [Salah tracker](printables.html) can sit on the fridge for this.
+
+## Making Fajr Beautiful, Not Just Early
+
+Children remember how Fajr felt long after they forget how many rak'ahs it was. The Prophet ﷺ taught, "Make things easy and do not make them difficult; give glad tidings and do not drive people away" (Sahih al-Bukhari and Sahih Muslim). That is a parenting principle as much as a teaching principle.
+
+A few ways to make the morning feel lovely:
+
+- A small lamp instead of the harsh ceiling light
+- A prayer mat that is already unrolled and warm
+- A short surah they are proud of knowing, such as Al-Ikhlas or Al-Kawthar
+- A quiet moment after prayer to say a du'a for something they love: their friends, a pet, a hope
+- A glance out of the window at the changing sky
+
+Allah mentions the Quran's recitation at dawn as "witnessed" (Quran 17:78). You do not need to explain this to a small child, but you can say, "This is a quiet, special time of the day, and angels are close."
+
+## Teens and Fajr: A Different Conversation
+
+By the teen years, a parent's wake-up knock is often unwelcome. Teens' body clocks also shift later, which makes early waking harder than it was at ten. Try these:
+
+- **Ask before you act.** "Do you want me to wake you for Fajr, or do you want to handle it?"
+- **Let them own an alarm.** A phone alarm they set is more powerful than a parent's voice.
+- **Protect their sleep.** No late phone use; a firm charging spot outside the bedroom.
+- **Respect their pace.** If they miss one, ask kindly, not angrily. Shame pushes teens away.
+- **Pray with them sometimes** and say nothing about it. Presence teaches more than words.
+
+If your teen has stopped praying altogether, nagging about Fajr will not help; start with the relationship. Our guide on [what to do when your teen stops praying](when-your-teen-stops-praying.html) goes into this in depth.
+
 ## What If They Miss It?
 
 Don't panic. Teach the child the practical and spiritual rule in a loving way: if they wake up after sunrise, they can pray as soon as they remember or wake (scholars discuss details of making up a missed prayer; ask a scholar for specifics). Then problem-solve together: "What happened? What can we change tonight?" Shame breeds hiding; calm problem-solving builds responsibility.

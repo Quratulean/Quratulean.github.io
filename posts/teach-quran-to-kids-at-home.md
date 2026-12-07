@@ -96,6 +96,77 @@ Here is a routine that works for most families:
 - **Quran and colour:** draw or paint what a verse makes them feel.
 - **Story time:** tell Quranic stories (Yusuf, Ibrahim, Maryam) with a calm voice and a soft toy.
 
+## Set Up a Quran Corner That Invites Them In
+
+Children go where things look inviting. A small corner makes the Quran feel like part of daily life, not a special event.
+
+- **A low shelf or basket** they can reach by themselves, with a child-friendly Mushaf, a Quran with translation, a bookmark and a few picture books.
+- **A cushion or rug** that is only for Quran time.
+- **Good light** and a quiet spot away from the television.
+- **A small notebook** where they can write or draw one thing they learned.
+- **A wall hook or frame** with the surah of the week, written in clear letters.
+
+If you have several children, let each one choose the color of their own cushion. Ownership builds attachment.
+
+## A Four-Week Starter Plan
+
+If you are starting from zero, try this gradual plan. It works for ages 4 to 10, with simple adjustments.
+
+**Week 1: Listening only.** Choose Al-Ikhlas. Play it three times a day (after Fajr, in the car, at bedtime). The Prophet ﷺ said that reciting it is equal to a third of the Quran (Sahih al-Bukhari), which is a lovely fact to share. Do not ask your child to repeat it. Just let it settle into the ear.
+
+**Week 2: Repeat line by line.** Say one line, they say it back. Praise every attempt. Add Al-Falaq at the end of the week if they are ready.
+
+**Week 3: Understand it.** Tell your child, in one or two simple sentences, what the surah means. "Al-Ikhlas tells us that Allah is One. Nobody is like Him." Ask, "What do you like about that?"
+
+**Week 4: Pray with it.** Let your child recite the surah in salah, with you beside them, even if they only get a few verses. This ties the Quran to prayer, which is where it lives for life.
+
+After week four, repeat with a new surah. Slow is fine. A child who knows four surahs with love is better off than one who has rushed through ten with tears.
+
+## Choosing a Teacher, a Program or an App
+
+Many families combine home practice with outside help. Here is what to look for.
+
+- **A qualified teacher** with a good reputation, who is gentle with children. Ask other parents. Ask to sit in on a trial lesson.
+- **A teacher or program that uses praise,** not shame, and who is happy for you to be involved.
+- **Short, regular sessions** for young children, not long marathon lessons.
+- **Safeguarding:** for online classes, keep your child in a shared family space, not alone in a bedroom, and know who is teaching them.
+- **Apps and videos** can help with listening, letters and repetition, but they cannot correct tajweed the way a teacher can. Use them as helpers, not replacements.
+
+Whatever you choose, remember that your attention matters more than the tool. A fifteen-minute daily session with you beside them often does more than an hour with a stranger.
+
+## What To Do When Your Child Refuses
+
+Every parent meets the day when "No, I don't want to" arrives. Before you push, ask what is underneath.
+
+| What you hear | What it might mean | A gentle response |
+|---|---|---|
+| "I'm bored." | The session is too long or too repetitive | Shorten it; add a game or story |
+| "I can't do it." | They feel they will fail | Make the task smaller; praise effort |
+| "I hate Quran class." | A problem with the teacher or class | Listen without defending; consider a different teacher |
+| "Why do I have to?" | They want meaning | Share why it matters to you; tell a story |
+| Silent refusal | Tired, hungry, upset or overwhelmed | Pause; try again at a calmer time |
+
+A script that often helps:
+
+<div class="script">"It sounds like Quran time feels hard right now. I'm not angry. Can you tell me what's the hardest part? Let's find a way to make it easier."</div>
+
+Then listen, truly, before you answer. If the refusal continues for weeks and feels like more than a mood, talk to the teacher and consider a short break to rebuild warmth. A pause that protects the relationship is better than a push that damages it.
+
+## Let Them See You With the Quran
+
+Children copy what they see. Aisha (may Allah be pleased with her) described the Prophet's character as the Quran (Sahih Muslim, reported by Sa'd ibn Hisham from Aisha). That is the deepest way to teach it: not only recite it, but live it.
+
+- Let your child see you reading the Quran, even five minutes.
+- Share a verse that touched you: "This ayah helped me be patient today."
+- Apologize and try again when you lose your temper. That teaches humility, which the Quran praises.
+- Make du'a for your child in front of them.
+
+If your own Quran reading has slipped, you are not alone, and you can start again right now. Reading a page beside your child is a gift to both of you. Allah encourages us to recite the Quran slowly and with care (Quran 73:4), and He loves steady, small acts more than rare, large ones, as the Prophet ﷺ said (Sahih al-Bukhari and Sahih Muslim).
+
+## Quran Time in Ramadan
+
+Ramadan is a natural moment to build the habit. Choose a tiny goal: a page a day, or a short surah each week. Our guides on [Ramadan with kids](ramadan-with-kids.html) and the [realistic Ramadan family routine](ramadan-family-routine.html) show where to fit it in, and the [Ramadan Family Planner](ramadan-planner.html) has a Quran tracker page you can print.
+
 ## Common Mistakes
 
 - **Comparing children.** Each child moves at their own pace.

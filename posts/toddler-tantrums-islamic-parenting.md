@@ -66,6 +66,75 @@ Public tantrums feel worse because we imagine everyone is judging us. Most other
 - **Leave if you need to.** It's okay to abandon the trolley and go.
 - **Remember the du'a:** "Hasbunallahu wa ni'mal wakeel" (Allah is sufficient for us and the best disposer of affairs, Quran 3:173). Say it silently to steady yourself.
 
+## Five Tantrum Moments and What to Do
+
+General advice is useful, but tantrums happen in specific places. Here are the five most common, with a plan for each.
+
+**1. Leaving the park or a friend's house.** Transitions are hard. Give two warnings ("five more minutes," then "two more slides"). Let your toddler choose the last activity, and offer something to look forward to: "In the car we'll listen to your favorite nasheed." If the meltdown comes anyway, pick them up calmly, say "It's hard to leave," and go.
+
+**2. The car seat.** Safety is non-negotiable, so be kind and firm. "The car seat keeps you safe. You can climb in yourself, or I'll help you." Offer a small job ("Hold your teddy while I buckle") and keep a special toy only for car time.
+
+**3. Bedtime.** Overtired toddlers fight sleep. Move bedtime earlier, keep the routine the same every night (bath, pajamas, story, du'a, lights out), and use calm, low light. Sleep needs are explored in our guide on [how much sleep your child needs](how-much-sleep-does-my-child-need.html).
+
+**4. Sharing and grabbing.** Toddlers are not ready to share in the way adults mean, and that is developmentally normal. Instead of forcing, say, "It's Sara's turn now. It will be your turn soon," and offer something else to do while they wait. Praise the tiny moments when they do give: "You gave her the truck. That was kind."
+
+**5. Hitting or biting in anger.** Hold the boundary immediately and calmly: "I won't let you hit. Hitting hurts." Move your toddler away, and attend first to the child who was hurt. Later, when calm: "When you're angry, you can stomp your feet, squeeze a pillow or say 'I'm mad!'" It takes many repetitions. It is not a sign of a bad child.
+
+## A Calm-Down Corner for Little Ones
+
+A calm-down corner is not a time-out. It is a cosy place the child can **choose** to go to when feelings are big. For toddlers, you will usually go with them.
+
+What to put in it:
+
+- A soft cushion or small tent
+- A favorite soft toy
+- A picture book about feelings
+- A pinwheel or a bottle of glitter to watch settle
+- A simple picture of a face for each feeling
+
+Introduce the corner **when everyone is calm**, not in the middle of a storm: "This is our cosy corner. When we feel big feelings, we can come here and breathe." Then visit it together a few times during good moments, so it feels safe and pleasant. In time, your toddler may point to it and say, "I'm mad. Cosy corner."
+
+## Anger and the Sunnah: Lessons for Both of You
+
+The Prophet ﷺ taught that "the strong person is not the one who can overpower others, but the one who controls himself when angry" (Sahih al-Bukhari and Sahih Muslim). Toddlers are only beginning this skill, and you are their teacher through your example.
+
+He also gave practical steps for anger: say "A'udhu billahi minash-shaytanir-rajim," and if angry while standing, sit down, and if still angry, lie down (Sunan Abi Dawud, graded sahih by many scholars). Another report, which some scholars have said has a weaker chain, mentions making wudu to cool the anger. For a toddler, a splash of cool water on the hands can be a gentle way to calm down, as long as it is offered kindly and never as a punishment.
+
+You can practise these together: "I'm feeling cross. I'll sit down and take a breath." Your child is watching.
+
+## When Parents and Caregivers Disagree
+
+Nothing confuses a toddler more than different rules from different people. If Dad says "no screens" and Grandma says "yes," tantrums go up.
+
+- **Agree on three or four key rules** with your spouse and the caregivers: for example, no hitting, no throwing food, seat belt always.
+- **Support one another in front of the child.** Discuss disagreements privately.
+- **Share what works.** "When she screams, I sit near her and say 'I'm here.' It helps."
+- **Be kind to grandparents.** Many raised children differently, with love. Explain gently why you are choosing a calmer approach.
+
+For an overview of firm and kind boundaries in Islam, see [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
+
+## New Babies, Moves and Other Big Changes
+
+A new baby, a house move, a parent returning to work or starting nursery can make tantrums spike. The toddler has no words for "I feel left out." The tantrum is the word.
+
+Help them by:
+
+- **Preparing them,** with simple stories and photos, before the change.
+- **Protecting small rituals,** like the bedtime story, even when life is busy.
+- **Giving ten minutes of one-on-one time** daily, with no phone and no baby.
+- **Letting them help,** with small jobs such as passing a diaper or choosing the baby's blanket.
+- **Welcoming feelings:** "You miss Mama's lap. I know. Come and sit."
+
+This is often a season, and it passes.
+
+## Repairing After You Lose It
+
+You will sometimes lose your own temper. Every parent does. What matters is what comes next.
+
+<div class="script">"Mama shouted. That wasn't kind. I'm sorry. I was tired and cross, but I should have stayed calm. I love you."</div>
+
+Even a two-year-old understands tone and touch. A hug and a quiet apology show them what to do when they hurt someone. It teaches that relationships can be repaired. For more, see [how to stop yelling at your kids](how-to-stop-yelling-at-your-kids.html).
+
 ## What to Say (and Not Say)
 
 | Instead of | Try |

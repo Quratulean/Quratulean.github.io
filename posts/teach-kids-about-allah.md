@@ -76,6 +76,58 @@ Keep it gentle and focus on closeness. "Allah is not like anything we know, and 
 
 <div class="tip"><b>Try this tonight:</b> At bedtime, ask: "What is one thing you want to thank Allah for today?" Let them answer, then say "Alhamdulillah" together. Do this every night for a week.</div>
 
+## A Name a Week: Learning Allah Through His Beautiful Names
+
+One of the gentlest ways to help a child know Allah is to take **one name at a time** and live with it for a week. Each name becomes a way of noticing Allah in ordinary life. Here is a simple starter list for ages 4 to 10.
+
+| Name | Child-sized meaning | A way to notice it this week |
+|---|---|---|
+| Ar-Rahman, Ar-Rahim | The Most Merciful, the Always Kind | Every time you feel loved or cared for, say "That's Ar-Rahman." |
+| Ar-Razzaq | The One who gives us what we need | At meals, thank Him for the food, the water, the family table |
+| Al-Hafiz | The Protector | Before sleep, say "Allah is looking after us" |
+| As-Sami' | The One who hears everything | When your child is worried, "You can whisper to Allah. He hears." |
+| Al-Ghaffar | The One who forgives again and again | After a mistake, "Let's say sorry to Allah and try again" |
+| Al-Latif | The Gentle, Kind One | When something small and lovely happens, a sunrise or a kindness |
+
+Do not quiz your child on these names. Let them hear you use them. When your child lives with the name for seven days, notice what they say about it. A four-year-old once told her mother, "Allah is Ar-Razzaq, so He gave us this pizza." That is exactly the right idea: gratitude, delight and closeness.
+
+The Prophet ﷺ said that Allah is beautiful and loves beauty (Sahih Muslim). You can let that thought shape the way you teach: with beauty, gentleness and wonder, not with pressure.
+
+## Stories That Introduce Allah Gently
+
+Stories do what lectures cannot. Children remember characters long after they forget rules.
+
+- **Ibrahim (peace be upon him) and the stars:** the Quran describes a young Ibrahim looking at a star, the moon and the sun, and realising that the One he worships must be greater than all of them (Quran 6:75-79). It is a lovely story for curious children who ask big questions.
+- **Yunus in the whale:** he called on Allah from the darkness, and Allah answered (Quran 21:87-88). It teaches that no place is too dark for a du'a.
+- **Maryam and the date palm:** Allah cared for her in her loneliness (Quran 19:23-26). It shows that Allah sees us when we feel alone.
+- **Yusuf and the well:** Allah was with him in the well, in prison and in the palace (Quran 12). A good story for children who feel left out.
+
+When you tell a story, pause and ask: "How do you think he felt? What did Allah do?" Let the child answer before you do.
+
+## When Your Child Is Angry With Allah
+
+Sometimes a child loses a grandparent, a pet or a friend, and says, "I don't like Allah." This frightens many parents. Stay calm. Anger is a feeling, and it often hides sadness.
+
+Try something like:
+
+<div class="script">"You're very sad, and it's okay to say how you feel. Allah knows. He is close to hearts that are hurting, and He loves you even when you're upset. Let's tell Him together how we feel."</div>
+
+Then sit with them. Do not hurry to explain why it happened. A child who is allowed to bring their feelings to Allah learns that Allah is safe to talk to. Allah mentions that with hardship comes ease (Quran 94:5-6), and the Prophet ﷺ wept when his own son Ibrahim died, saying, "The eyes shed tears and the heart grieves, and we say only what pleases our Lord" (Sahih al-Bukhari and Sahih Muslim). Grief and faith can sit together.
+
+If the sadness continues for weeks, with changes in sleep, appetite or play, please speak with a doctor or a counselor. Support is a mercy, not a lack of faith.
+
+## Talking About Allah With Children Who Are Anxious
+
+Some children hear "Allah sees everything" and feel watched and afraid. If your child seems anxious about doing something wrong, balance the picture:
+
+- Say, "Allah sees you, and He also sees how hard you try."
+- Remind them that He forgives often and gladly.
+- Focus on His mercy more than on accountability.
+- Avoid talk of punishment at bedtime.
+- Model a calm trust: "I make mistakes, and I always go back to Allah."
+
+If a child shows signs of excessive fear, repeated checking or distress about religion, please consult a counselor who understands your faith. Religion should be a source of peace, and help exists for those for whom it has become a source of worry.
+
 ## Habits That Build Love for Allah
 
 1. **Thank Him daily.** A "gratitude moment" at dinner or bedtime.

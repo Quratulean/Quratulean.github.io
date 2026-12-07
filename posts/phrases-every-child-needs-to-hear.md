@@ -82,6 +82,69 @@ Children grow into the beliefs we hold about them. Say it about their character 
 
 <div class="tip"><b>Try this tonight:</b> Choose one phrase and say it to each child before bed. Put a hand on their shoulder or head. Notice how they respond.</div>
 
+## How the Prophet ﷺ Spoke to Children
+
+It helps to see these phrases in the life of the Prophet ﷺ, because they are not a modern parenting trend. They are a Sunnah of the tongue.
+
+**He showed mercy openly.** When al-Aqra' ibn Habis saw the Prophet ﷺ kissing his grandson al-Hasan and remarked that he had ten children and had never kissed any of them, the Prophet ﷺ replied, "He who does not show mercy will not be shown mercy" (Sahih al-Bukhari and Sahih Muslim).
+
+**He corrected without humiliating.** A young boy, Umar ibn Abi Salamah, said that his hand used to wander all over the dish while eating with the Prophet ﷺ. The Prophet ﷺ said to him, "Young man, say Bismillah, eat with your right hand, and eat from what is in front of you" (Sahih al-Bukhari and Sahih Muslim). The boy remembered it his whole life. There was no scolding, only clear, kind direction.
+
+**He did not nag or blame.** Anas ibn Malik (may Allah be pleased with him) served the Prophet ﷺ as a boy for years, and he said the Prophet ﷺ never said "uff" to him, and never said "Why did you do that?" about something he had done (Sahih al-Bukhari and Sahih Muslim).
+
+Read those three together. Love spoken out loud. Correction that teaches. Patience over small things. That is the model behind every phrase on this list.
+
+## Phrases for the Hard Moments
+
+It is easy to say loving words at bedtime. The real test is the moment your child has just spilled, shouted or broken something. Here are phrases for common hard situations.
+
+| The moment | Instead of | Try |
+|---|---|---|
+| Your child lies | "You're a liar!" | "I think that wasn't the whole truth. I'm not angry. Tell me what really happened." |
+| Siblings fight | "Stop it, both of you!" | "I see two people who are upset. Let's take a breath, then each of you tell me what you need." |
+| A bad school day | "What did you do this time?" | "That sounds like a heavy day. Do you want to talk, or just sit together?" |
+| A big tantrum | "Stop it right now!" | "You're very upset. I'll stay close until you're ready." |
+| A mistake in prayer or Quran | "You got it wrong again." | "Good try. Let's say it together, slowly." |
+| A broken rule | "You never listen!" | "That rule is there to keep you safe. What happened, and what can we do next time?" |
+
+Notice what each "Try" does. It names what is happening, keeps the child safe and leaves a door open to talk. For more on staying calm in these moments, see [how to stop yelling at your kids](how-to-stop-yelling-at-your-kids.html) and [toddler tantrums in Islamic parenting](toddler-tantrums-islamic-parenting.html).
+
+## Praise That Builds, Not Praise That Pressures
+
+Not all praise helps. "You're so clever!" can make a child afraid of failing. "You're the best!" can make them feel they must always be the best. Aim to praise **what they did**, not **what they are**.
+
+- Instead of "You're so smart," try "You worked hard on that puzzle and didn't give up."
+- Instead of "Good girl," try "You shared your toy even though it was hard. That was kind."
+- Instead of "You're perfect," try "I love who you are, and I love watching you grow."
+
+A little extra tip: tie praise to values, then to Allah. "That was an honest thing to do. Allah loves honesty." Your child learns that good character is its own reward, not just a way to win your approval.
+
+## Phrases Dads Can Say Too
+
+Fathers sometimes feel that tender words are not their role, but children treasure them from their fathers just as much. The Prophet ﷺ was the best example of a loving father and grandfather, carrying children, kissing them and playing with them.
+
+A few short sentences from a father can stay in a child's heart for life:
+
+- "I'm proud to be your father."
+- "I love spending time with you."
+- "You can come to me when you're scared."
+- "I trust you, and I'm here if you slip."
+
+If you are a mother reading this, share the list with your husband without pressure. Sometimes a father needs only a small permission to say what he already feels.
+
+## When You Say the Words and the Child Looks Unmoved
+
+Sometimes you say "I love you" to a teenager and get an eye-roll. Or a child who is hurting does not seem to hear you at all. Do not give up. Children, and especially teens, often need to see the words repeated through actions: showing up, listening and staying calm when it is hard.
+
+A few things help:
+
+1. **Say it quietly and without expecting a reply.** Not every child will answer.
+2. **Match your words to your actions.** If your voice says love but your face is tense, children feel the tension first.
+3. **Be consistent over time.** One loving week will not undo years of harshness, but steady months will.
+4. **Repair when you slip.** "I'm sorry I said that. I love you, and I'll do better."
+
+If a child seems deeply withdrawn, anxious or sad for a long time, please speak to your doctor or a qualified counselor. Seeking help is a sign of love, not failure.
+
 ## Phrases by Age
 
 | Age | Phrases that help most |

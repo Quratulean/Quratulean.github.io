@@ -80,6 +80,80 @@ A doctor can check for physical causes of fatigue (like low iron, thyroid issues
 
 <div class="tip"><b>Try this tonight:</b> Write down three things you're going to stop doing, or do "good enough," for the next month. Share one with someone who can help.</div>
 
+## The Mental Load: Why You Are So Tired Even When You "Did Nothing"
+
+Some of a mother's exhaustion is invisible. It is not the cooking or the laundry. It is the **mental load**: remembering the dentist appointment, the school trip money, the Eid clothes, the meat in the freezer, the toddler's cough, the teen's mood, the in-laws' visit, and what is for dinner.
+
+Because no one sees it, you may feel guilty for being tired. You are not lazy. You are carrying a project manager's job without a title.
+
+Here is how to lighten it:
+
+- **Write it down.** A shared family list on the fridge or in a notes app gets it out of your head.
+- **Hand over whole tasks, not parts.** "You take Thursday's dinner, start to finish" works better than "can you help with dinner?"
+- **Let it be done differently.** If the task is done a little less perfectly, accept it. Otherwise you will end up doing everything yourself.
+- **Teach the children.** Even toddlers can put toys in a basket. School-age children can set the table and sort laundry.
+
+The Prophet ﷺ himself was known to be "in the service of his family" at home, as Aisha (may Allah be pleased with her) said, and when the time for prayer came, he went out to pray (Sahih al-Bukhari). Sharing the work of the home is a Sunnah, not a favor.
+
+## How to Talk to Your Husband (or Family) About It
+
+Many mothers carry on in silence because they do not know how to start. Choose a calm moment, not the middle of an argument or at the end of a hard day, and keep it simple.
+
+<div class="script">"I love our home and our children, and I'm really tired. I'd like us to look at how we share the work. Can we sit down for twenty minutes this weekend and make a plan together?"</div>
+
+Then be specific about what would help: nights, school runs, weekend mornings, a weekly hour alone. Avoid "you never help." Say, "When I get a break on Saturday mornings, I come back a better mother."
+
+If you are a single mother, or your husband works long hours or abroad, your support may need to come from elsewhere: extended family, friends, a halaqah, the masjid community, a babysitting swap. Asking is not weakness. Cooperation in goodness is commanded (Quran 5:2).
+
+## Burnout, Postpartum Struggles and Depression: When to Get Help
+
+Burnout, anxiety and depression can overlap, and they are not a lack of faith. Please speak with a doctor if:
+
+- Sadness, emptiness or numbness lasts more than two weeks
+- You have trouble sleeping even when the baby sleeps, or sleep far too much
+- You have lost interest in things you used to enjoy
+- You have intense worry, panic or racing thoughts
+- You are having thoughts of harming yourself or your baby, or feel that your family would be better off without you
+
+If you are in danger, please contact your local emergency number or crisis line right now, and tell someone near you. Postpartum conditions are common and treatable, and seeking treatment is a form of taking the means.
+
+The Prophet ﷺ himself used to seek refuge from heavy feelings. One of his well-known du'as is: "Allahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa dala'id-dayni wa ghalabatir-rijal" ("O Allah, I seek refuge in You from worry and grief, from weakness and laziness, from miserliness and cowardice, and from being overcome by debt and by people," Sahih al-Bukhari). Saying it is worship, and so is seeing a doctor.
+
+## The Comparison Trap
+
+It is hard to be a mother in the age of the perfect feed. You see another mom's neat home, her homeschool crafts, her calm toddlers and her daily Quran circles, and you feel that you are failing.
+
+Remember:
+
+- Social media shows the best twenty minutes of someone's week.
+- You do not know her help, her health, her budget or her struggles.
+- Allah does not compare you to her. He asks you about **your** trust, **your** children and **your** intention.
+
+If a particular account leaves you feeling worse, mute it. Fill your feed with voices that encourage you. Your peace matters more than being informed about everyone else's Tuesday.
+
+## Burnout in Ramadan and Other Busy Seasons
+
+Ramadan, Eid, school holidays and illness seasons bring extra pressure. Plan for them:
+
+- **Lower the standard** before the season begins, not in the middle of it.
+- **Pick one priority.** In Ramadan, perhaps it is the five prayers, a little Quran and your family's peace.
+- **Cook ahead** and simplify meals. See our [Ramadan meal plan for families](ramadan-meal-plan-with-kids.html).
+- **Share the load** and rest in turns. Our [realistic Ramadan family routine](ramadan-family-routine.html) and [Taraweeh with toddlers guide](taraweeh-with-toddlers.html) are written for exactly this.
+
+The Prophet ﷺ told Abdullah ibn Amr, who was praying and fasting excessively, "Your body has a right over you, your eyes have a right over you, and your family has a right over you" (Sahih al-Bukhari and Sahih Muslim). Balance is part of worship.
+
+## A Weekly Reset (30 Minutes on Sunday)
+
+A small weekly pause prevents big collapses.
+
+1. **Look back (5 minutes).** What drained me this week? What helped?
+2. **Look ahead (10 minutes).** Appointments, meals, outings. Write them down.
+3. **Choose three "good enough" goals** for the week, not twenty.
+4. **Schedule one rest.** A walk, a nap, a coffee with a friend.
+5. **Make du'a (5 minutes).** For help, for patience, for your children, for your husband, for yourself.
+
+Our [Ramadan Family Planner](ramadan-planner.html) includes this kind of weekly page, and it works all year.
+
 ## A Simple Daily "Refill" Routine
 
 | When | What | Time |
