@@ -184,3 +184,14 @@ rough, labelled estimates, not facts.
 - **Rahmly:** shop + Android app + email; pricing not found. Unknown.
 - **Takeaway:** the niche pays small amounts per product. The money is in **many cheap digital
   products + email list + ads**, not one book. Our $7 planner and list plan fit that model.
+
+### 7b. Read directly from their sites (8 Dec 2026)
+- **Rahmly:** 119 free guides, "no ads, no trackers", so **no ad income**. Money = iOS app Premium:
+  **$9.99/year or $29.99 once** (3-day trial); Android still in beta. No shop page found (404).
+  Revenue depends on app subscribers, which are not public.
+- **Ayeina:** 15,000 Facebook fans, 65,940 followers (Facebook page), 28,000 Instagram followers.
+  Co-founder says they started with $100 and now have "10+ books, courses, and more"; sells a
+  lifetime-access Islamic Productivity Course (price not shown on page, non-refundable, WhatsApp
+  group support). Courses/e-store pages exist; prices are behind the store.
+- Estimate stays rough: Ayeina likely earns from course sales + books + ads/affiliates on a
+  ~94K combined audience; Rahmly from app subs. Neither number is verifiable.
