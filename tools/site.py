@@ -14,10 +14,15 @@ CFG = json.load(open('tools/site.json', encoding='utf-8'))
 DOMAIN = open('CNAME').read().strip() if os.path.exists('CNAME') else 'quratulean.github.io'
 BASE = f'https://{DOMAIN}'
 PIN = 'https://www.pinterest.com/digitalallio428/'
+FB = 'https://www.facebook.com/profile.php?id=61573040110829'
+SVG_FB = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>'
+SVG_PIN = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>'
+SOC = (f'<a class="soc" href="{FB}" target="_blank" rel="noopener" aria-label="Islamic Parenting 101 on Facebook" title="Facebook">{SVG_FB}</a>'
+       f'<a class="soc" href="{PIN}" target="_blank" rel="noopener" aria-label="Islamic Parenting 101 on Pinterest" title="Pinterest">{SVG_PIN}</a>')
 UPDATED = 'November 24, 2026'
 
 FOOTER = f'''<footer><div class="wrap"><div class="fl"><img src="img/logo-v2.jpg" alt="" width="64" height="64"><div><b>Islamic Parenting 101</b><br>Nurturing children's hearts before shaping their habits.</div></div>
-<div class="fr"><a href="https://www.facebook.com/profile.php?id=61573040110829" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a> · <a href="free-starter-kit.html">Free gift</a> · <a href="ramadan-planner.html">Ramadan Planner</a> · <a href="resources.html">Recommended</a> · <a href="contact.html">Contact</a></div>
+<div class="fr"><span class="socrow">{SOC}</span> <a href="{FB}" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a> · <a href="free-starter-kit.html">Free gift</a> · <a href="ramadan-planner.html">Ramadan Planner</a> · <a href="resources.html">Recommended</a> · <a href="contact.html">Contact</a></div>
 <p class="sm legal"><a href="privacy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer &amp; Affiliate Disclosure</a> · <a href="terms.html">Terms of Use</a> · <a href="refund-policy.html">Refund Policy</a></p>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice. As an Amazon Associate I earn from qualifying purchases.</p></div></footer>'''
 
@@ -278,14 +283,15 @@ SWREG = ('<script>if("serviceWorker" in navigator){navigator.serviceWorker.regis
 
 def nav_for(f):
     cur = 'articles.html' if (f in POSTS or f.startswith('topic-')) else f
-    return '<nav>' + ''.join(f'<a href="{h}"{" class=on" if h == cur else ""}>{t}</a>' for h, t in NAV) + '</nav>'
+    return '<nav>' + ''.join(f'<a href="{h}"{" class=on" if h == cur else ""}>{t}</a>' for h, t in NAV) + SOC + '</nav>'
 
 
 for f in sorted(glob.glob('*.html')):
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<footer>.*?</footer>', lambda m: FOOTER, s, count=1, flags=re.S)
     s = re.sub(r'(<button class="menubtn".*?</button>)?<nav>.*?</nav>', lambda m: MENU + nav_for(f), s, count=1, flags=re.S)
-    s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
+    s = re.sub(r'<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>\n?', '', s)
+    s = re.sub(r'<meta name="theme-color"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '\n</head>', 1)
     s = re.sub(r'<script>if\("serviceWorker".*?</script>\n?', '', s)
     s = s.replace('</body>', SWREG + '\n</body>', 1)

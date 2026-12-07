@@ -232,3 +232,5 @@ header.open .menubtn span:nth-child(1){transform:translateY(7px) rotate(45deg)}h
 .tgrid button.on{background:var(--sage)}
 .tgrid button.on::after{content:'\2713'}
 @media(max-width:600px){.tgrid{grid-template-columns:repeat(5,1fr)}}
+
+nav a.soc,.socrow a.soc{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border-radius:50%;background:var(--terracotta,#A8553F);color:#fff;margin-left:6px}nav a.soc:hover,.socrow a.soc:hover{background:#4F7358}.socrow a.soc{margin:0 6px 0 0;vertical-align:middle}
