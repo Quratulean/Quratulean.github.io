@@ -9,6 +9,33 @@
     "pillar": "ramadan-with-kids"
   },
   {
+    "slug": "body-safety-for-muslim-kids",
+    "title": "Body Safety for Muslim Kids: A Gentle Islamic Guide (Ages 2-12)",
+    "description": "Body safety for Muslim kids in plain words: private parts, the secret rule, consent and asking permission, with age-by-age scripts and what the Quran actually says.",
+    "date": "2026-12-07",
+    "image": "img/articles/body-safety-for-muslim-kids.jpg",
+    "type": "cluster",
+    "pillar": "islamic-parenting-guide"
+  },
+  {
+    "slug": "first-phone-social-media-for-teens",
+    "title": "First Phone for Your Teen: An Islamic Guide to Screens and Social Media",
+    "description": "When should a Muslim teen get their first phone? A calm, Islam-rooted framework for age, readiness, social media, and protecting your child's heart and gaze.",
+    "date": "2026-12-07",
+    "image": "img/articles/first-phone-social-media-for-teens.jpg",
+    "type": "cluster",
+    "pillar": "islamic-parenting-guide"
+  },
+  {
+    "slug": "when-your-teen-stops-praying",
+    "title": "When Your Teen Stops Praying: A Gentle Guide for Muslim Parents",
+    "description": "What to do when a teenager stops praying salah — why it happens, what Islam says about neglected prayer, and a gentle, effective plan without shame or screaming.",
+    "date": "2026-12-07",
+    "image": "img/articles/when-your-teen-stops-praying.jpg",
+    "type": "cluster",
+    "pillar": "teaching-salah-by-age"
+  },
+  {
     "slug": "ramadan-activities-for-muslim-kids",
     "title": "Ramadan Activities for Muslim Kids: 30 Ideas by Age",
     "description": "30 simple Ramadan activities for Muslim kids by age: toddler crafts, primary-age projects and teen service ideas, plus a weekly rhythm so you don't burn out.",
