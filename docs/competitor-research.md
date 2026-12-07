@@ -161,3 +161,8 @@ flooded right now, and none of them have traction either.
 - Do we want the `/guides/` URL migration (better SEO, needs 301s) or stay flat?
 - Book price: drop it, or add pages?
 - Which 3 gap topics do we write first?
+
+**Answered (7 Dec, owner said "do it yourself"):** stay flat URLs (build hubs instead), price unchanged
+(/book.html to justify it), and the 3 gap topics were written the same day:
+`body-safety-for-muslim-kids`, `first-phone-social-media-for-teens`, `when-your-teen-stops-praying`
+(all ≥1,800 words, every hadith/ayah verified live on sunnah.com / quran.com before publishing).

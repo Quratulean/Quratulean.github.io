@@ -38,6 +38,9 @@ ART = {
     'ramadan-gift-ideas-for-kids': ('Ramadan Gift Ideas for Kids', 'hearts', 'blush'),
     'ramadan-with-kids': ('Ramadan with Kids', 'lantern', 'sand'),
     'teach-kids-to-fast-ramadan': ('First Fasts, Gently', 'dates', 'blush'),
+    'body-safety-for-muslim-kids': ('Body Safety, Gently Taught', 'hearts', 'blush'),
+    'first-phone-social-media-for-teens': ('First Phone, Ready Heart', 'bubble', 'mint'),
+    'when-your-teen-stops-praying': ('When Your Teen Stops Praying', 'mats', 'sand'),
 }
 
 def heart(x, y, s, fill):
