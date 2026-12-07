@@ -4,15 +4,15 @@ sys.path.insert(0, os.path.dirname(__file__))
 import featured as F
 C = F.C
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-S = lambda n: 'file:///' + os.path.join(ROOT, 'img', 'stock', f'pexels-{n}.jpg')
+S = lambda n: n if isinstance(n, str) else 'file:///' + os.path.join(ROOT, 'img', 'stock', f'pexels-{n}.jpg')
 FL = lambda n: 'file:///' + os.path.join(ROOT, 'img', 'pins', n)
 BR, TE, MU, SA, BL, CR = C['brown'], C['terra'], C['mustard'], C['sage'], C['blush'], C['cream']
 E = html.escape
 BASE = f'<!doctype html><html><head><meta charset="utf-8">{F.FONTS}<style>*{{margin:0;box-sizing:border-box}}html,body{{width:1000px;height:1500px;overflow:hidden}}body{{position:relative;font-family:Lato,sans-serif;background:{CR}}}h1,.pf{{font-family:"Playfair Display",serif;font-weight:800;text-wrap:balance}}.url{{font-weight:900;letter-spacing:.22em;text-transform:uppercase;text-align:center}}.btn{{font-weight:900;text-align:center;border-radius:80px;box-shadow:0 7px 0 rgba(0,0,0,.2)}}</style></head><body>%s</body></html>'
 
-def lantern(kick, head, sub, cta):
+def lantern(kick, head, sub, cta, photo=2233416):
     """1. dark moody full-bleed + gold type (curiosity / seasonal)"""
-    return BASE % f'''<div style="position:absolute;inset:0;background:url({S(2233416)}) 50% 50%/auto 100% no-repeat,#0b0705"></div>
+    return BASE % f'''<div style="position:absolute;inset:0;background:url({S(photo)}) 50% 50%/auto 100% no-repeat,#0b0705"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,4,2,.78) 0%,rgba(8,4,2,.25) 38%,rgba(8,4,2,.1) 55%,rgba(8,4,2,.85) 100%)"></div>
 <div style="position:absolute;left:70px;right:70px;top:90px;text-align:center"><div style="color:{MU};font-weight:900;letter-spacing:.26em;font-size:32px">{E(kick)}</div>
 <h1 style="font-size:136px;line-height:1.0;color:#FFF4DF;margin-top:26px;text-shadow:0 4px 28px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.6)">{head}</h1></div>
