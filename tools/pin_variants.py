@@ -24,6 +24,7 @@ HOOK = {
  'ramadan-planner-for-kids': 'Ramadan is coming. Do you have a plan?',
  'ramadan-activities-for-muslim-kids': 'Bored kids in Ramadan? Try these.',
  'ramadan-family-routine': 'What does a calm Ramadan day look like?',
+ 'ramadan-gift-ideas-for-kids': 'What to give kids in Ramadan?',
  'product-planner': 'Plan Ramadan 2027 in one sitting',
  'product-book': 'Parent from the heart, not from guilt',
 }
@@ -45,6 +46,7 @@ HOOK_D = {
  'ramadan-planner-for-kids': '30 Days, One Calm Plan',
  'ramadan-activities-for-muslim-kids': '30 Low-Prep Ramadan Ideas',
  'ramadan-family-routine': 'Suhoor to Taraweeh: A Real Day',
+ 'ramadan-gift-ideas-for-kids': 'Gifts That Build Faith, Not Clutter',
  'how-to-stop-yelling-at-your-kids': 'Calm Down Before You Correct',
  'toddler-tantrums-islamic-parenting': 'The Calm-Down Plan for Meltdowns',
  'teaching-salah-by-age': 'Salah by Age: Toddler to Teen',
@@ -55,6 +57,7 @@ HOOK_D = {
  'product-book': 'Heart First, Habit Second',
 }
 ITEMS_D = {
+ 'ramadan-gift-ideas-for-kids': ('GIFTS BY AGE · 1 TO TEEN', ['Ideas for every age', 'A simple 30-day gift plan', 'Free and low-cost gifts', 'Gifts that teach giving']),
  'daily-duas-for-kids': ('12 DUAS KIDS CAN LEARN', ['Waking up & going to sleep', 'Before and after eating', 'Entering and leaving home', 'Easy ways to make them stick']),
  'gentle-parenting-in-islam': ('GENTLE & FIRM', ['What the Prophet\'s mercy teaches', 'Gentle is not permissive', 'Words that connect, not shame', 'Real scripts for hard moments']),
  'how-much-sleep-does-my-child-need': ('SLEEP BY AGE', ['Hours needed, toddler to teen', 'Signs they are overtired', 'A calm bedtime with du\'as', 'Fajr without the fight']),

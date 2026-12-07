@@ -11,7 +11,7 @@ BOARD = {'gentle-parenting-in-islam': 'gentle', 'how-to-stop-yelling-at-your-kid
  'muslim-mom-burnout': 'mom', 'praying-with-kids-around-you': 'salah', 'teaching-salah-by-age': 'salah', 'get-kids-up-for-fajr': 'salah',
  'teach-quran-to-kids-at-home': 'salah', 'teach-kids-about-allah': 'ideas', 'islamic-parenting-guide': 'ideas',
  'how-much-sleep-does-my-child-need': 'ideas', 'ramadan-with-kids': 'ramadan', 'teach-kids-to-fast-ramadan': 'ramadan',
- 'ramadan-planner-for-kids': 'ramadan', 'ramadan-activities-for-muslim-kids': 'ramadan', 'ramadan-family-routine': 'ramadan'}
+ 'ramadan-planner-for-kids': 'ramadan', 'ramadan-activities-for-muslim-kids': 'ramadan', 'ramadan-family-routine': 'ramadan', 'ramadan-gift-ideas-for-kids': 'ramadan'}
 TAGS = {'gentle': '#islamicparenting #gentleparenting #muslimmom #muslimkids', 'dua': '#duasforkids #islamicparenting #muslimkids #teachkidsdua',
  'mom': '#muslimmom #momlife #islamicreminders #selfcareforMuslimmoms', 'salah': '#teachkidssalah #islamicparenting #muslimmom #quranforkids',
  'ideas': '#islamicparenting #muslimmom #muslimkids #tarbiyah', 'ramadan': '#ramadanwithkids #ramadan2027 #ramadanactivities #muslimmom'}
@@ -33,7 +33,7 @@ def product_pin(kind, v):
     t = {'a': ph + ': ' + sub, 'b': V.HOOK[slug] + ' | ' + ph, 'c': ph + ' (save for later)', 'd': V.HOOK_D[slug] + ' | ' + ph}[v][:100]
     return {'board_id': B[b], 'board': b, 'title': t, 'image': f'{SITE}/pins/{slug}-{v}.jpg', 'link': link, 'description': desc}
 def build():
-    new_r = ['ramadan-planner-for-kids', 'ramadan-activities-for-muslim-kids', 'ramadan-family-routine']
+    new_r = ['ramadan-planner-for-kids', 'ramadan-activities-for-muslim-kids', 'ramadan-family-routine', 'ramadan-gift-ideas-for-kids']
     old_r = ['ramadan-with-kids', 'teach-kids-to-fast-ramadan']
     rest = [s for s in BOARD if s not in new_r + old_r]
     art = [article_pin(s, 'a') for s in new_r]

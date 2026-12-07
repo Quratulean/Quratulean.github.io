@@ -35,6 +35,7 @@ ART = {
     'ramadan-planner-for-kids': ('Ramadan Planner for Kids', 'lantern', 'blush'),
     'ramadan-activities-for-muslim-kids': ('Ramadan Activities for Muslim Kids', 'bubbles', 'sand'),
     'ramadan-family-routine': ('Ramadan Family Routine', 'dates', 'mint'),
+    'ramadan-gift-ideas-for-kids': ('Ramadan Gift Ideas for Kids', 'hearts', 'blush'),
     'ramadan-with-kids': ('Ramadan with Kids', 'lantern', 'sand'),
     'teach-kids-to-fast-ramadan': ('First Fasts, Gently', 'dates', 'blush'),
 }
@@ -189,6 +190,7 @@ PIN = {
     'ramadan-planner-for-kids': ('Ramadan Planner for Kids', 'Plan a calm, joyful month before Ramadan 2027'),
     'ramadan-activities-for-muslim-kids': ('30 Ramadan Activities for Kids', 'Simple ideas by age, toddlers to teens'),
     'ramadan-family-routine': ('A Realistic Ramadan Routine', 'Suhoor to bedtime, for tired moms with kids'),
+    'ramadan-gift-ideas-for-kids': ('Ramadan Gift Ideas by Age', 'Thoughtful, low-cost and meaningful'),
     'praying-with-kids-around-you': ('Pray With Kids Around You', 'A calm routine for busy Muslim moms'),
     'how-much-sleep-does-my-child-need': ('Sleep Needs by Age', 'Hours your child needs, and a calm bedtime routine'),
     'teach-kids-to-fast-ramadan': ('Teach Kids to Fast', 'A gentle plan by age, with suhoor ideas'),
