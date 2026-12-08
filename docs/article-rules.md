@@ -5,6 +5,7 @@ One page. Every article follows ALL of it, in this order. The older rules (ยง7โ€
 Google submission.
 
 ## A. Research first (before writing a word)
+- **Pinterest trends check.** Read `docs/pinterest-research.md` and refresh it (Pinterest ideas pages, the yearly Parenting and Ramadan trend reports, search autocomplete). Pick topics that match a rising term, use that exact term in the title and first 100 words, and note the trend in the research file. Pinterest Trends itself needs a login, so volumes stay unknown.
 1. **Who ranks:** search the exact mom phrase on Google/Bing. Open the top 5. Write down what each
    covers, what they miss, how long they are. Our angle = what is missing (scripts, Sunnah, a plan).
 2. **What moms ask:** note the "People also ask" questions, Pinterest ideas/related searches and
