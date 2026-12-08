@@ -1,5 +1,5 @@
 ---
-title: First Phone for Your Teen: An Islamic Guide to Screens and Social Media
+title: First Phone for Your Teen: An Islamic Guide to Screens
 description: When should a Muslim teen get their first phone? A calm, Islam-rooted framework for age, readiness, social media, and protecting your child's heart and gaze.
 date: 2026-12-07
 kicker: RAISING MUSLIM TEENS
