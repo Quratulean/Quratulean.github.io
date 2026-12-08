@@ -1,5 +1,5 @@
 ---
-title: When Your Teen Stops Praying: A Gentle Guide for Muslim Parents
+title: When Your Teen Stops Praying: A Gentle Guide
 description: What to do when a teenager stops praying salah — why it happens, what Islam says about neglected prayer, and a gentle, effective plan without shame or screaming.
 date: 2026-12-07
 kicker: RAISING MUSLIM TEENS
