@@ -33,3 +33,34 @@ Paste this into the Claude in Chrome extension:
 Open https://trends.pinterest.com (I am already signed in to Pinterest). Set region United States, then search each term: "ramadan for kids", "ramadan planner", "ramadan vision board", "screen free activities", "islamic parenting", "gentle parenting". For each, note whether it is growing, the peak month, and the top 5 related trends. Do not enter any passwords or payment details. Send me the results as a simple list.
 ```
 Send back: that list. I then update the table above and plan articles and pins from it.
+
+## Pinterest Trends results — 8 Dec 2026 (United States, collected with Claude in Chrome)
+Index = search interest 0 to 100 over the last year (data to about 29 Nov 2026). "Unavailable" means Pinterest Trends
+says "Keyword unavailable for this region" (too little US volume to be tracked).
+
+| Term | Tracked? | Trend now | Peak (last 12 months) | Top related trends |
+|---|---|---|---|---|
+| ramadan for kids | Unavailable | — | — | — |
+| ramadan planner | Unavailable | — | — | — |
+| ramadan vision board | Unavailable | — | — | — |
+| islamic parenting | Unavailable | — | — | — |
+| screen free activities | Yes | Low but turning up: last 4 weeks avg 37 vs 35 before; latest week 47. Year ago ~51 | Late May 2026 (100), summer high | preschool activities printable, activity ideas, niche hobbies, things to do when your bored, kindergarten worksheets |
+| gentle parenting | Yes | Flat-low: last 4 weeks avg 29 (27 before); year ago ~48 | Late Jan 2026 (100) | positive parenting solutions, smart parenting, gentle love, parenting |
+
+Substitutes checked because the Ramadan/vision-board terms are not tracked:
+| Term | Finding | Related |
+|---|---|---|
+| ramadan outfits (the main tracked Ramadan term) | Near 0 most of the year; climbs from early Jan, **peaks mid-Feb 2026** (about 1 week before Ramadan), falls to 0 by early Mar | abaya aesthetic, abaya designs, abaya, dubai outfits, kimono outfit |
+| vision board | Pinterest **predicts a sharp peak late Dec 2026 to early Jan 2027** | 2027 vision board, pics for vision board, vision board goals pictures, 2027 vision board aesthetic, vision board manifestation |
+
+Other tracked Ramadan terms in the US search box: ramadan background, ramadan henna, ramadan dekorationen, ramadan kalender, ramadan deko.
+Tracked "screen free" terms: **screen free activities for kids**, screen free activities. Tracked "islamic" terms: islamic aesthetic,
+islamic wallpaper iphone, islamic pfp, islamic pattern, islamic background (no parenting terms).
+
+### What to do with it
+- Ramadan 2027 starts about 8 Feb 2027: Ramadan pins must be live **by early-mid January** (searches climb from early Jan, peak a week before Ramadan).
+- Vision boards peak in the next 3 weeks: push the `ramadan-vision-board` pins now and title one "2027 vision board" for Muslim moms.
+- Use the tracked phrase **"screen free activities for kids"** in titles (not "for Muslim kids" alone); add a printable angle (related: preschool activities printable, kindergarten worksheets).
+- "Gentle parenting" peaks in January (new-year resolutions): refresh gentle-parenting pins late Dec; pair with "positive parenting".
+- Niche Islamic terms are too small for Trends: keep using Pinterest search autocomplete and Search Console queries for them.
+
