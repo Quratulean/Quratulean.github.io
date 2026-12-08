@@ -26,9 +26,9 @@ def board(photos, kicker, title, words, cta, pos=None):
     return BASE % (tiles + card + foot)
 
 PINS = {
- 'vision-muslim-mom-2027': board([9579261, 6157226, 11514336, 36511421, 7494475, 2233416, 20488301], 'MUSLIM MOM', '2027<br>Vision<br>Board', ['Calm home', 'Reading together', 'Quran time', 'Rest', 'Cosy nights', 'Ramadan joy', 'Shared iftar'], 'Plan your calm year →'),
- 'vision-ramadan-family': board([2233399, 20488448, 5608541, 31035062, 7494475, 11514340, 29632033], 'RAMADAN 2027', 'Family<br>Vision<br>Board', ['Light', 'Iftar together', 'Stories', 'Quran', 'Family nights', 'Dua', 'Small gifts'], 'Plan your Ramadan →'),
- 'vision-gentle-parenting': board([21787638, 9794718, 6157226, 9579261, 8099506, 33488815, 36511421], 'GENTLE PARENTING', 'Heart<br>First<br>Board', ['Hold hands', 'Kind words', 'Listen', 'Slow mornings', 'Write it down', 'Dua for them', 'Rest too'], 'Read the gentle guide →'),
+ 'vision-muslim-mom-2027': board([35372789, 6481574, 11514336, 30234376, 6941078, 2233416, 2291592], 'MUSLIM MOM', '2027<br>Vision<br>Board', ['Calm home', 'Cooking together', 'Quran time', 'Rest', 'Creative play', 'Ramadan joy', 'Shared iftar'], 'Plan your calm year →'),
+ 'vision-ramadan-family': board([2233399, 20488448, 6210207, 31035062, 6941092, 11514340, 29632033], 'RAMADAN 2027', 'Family<br>Vision<br>Board', ['Light', 'Iftar together', 'Bake together', 'Quran', 'Craft nights', 'Dua', 'Small gifts'], 'Plan your Ramadan →'),
+ 'vision-gentle-parenting': board([21787638, 9794718, 8613071, 35372789, 28699941, 33488815, 30234376], 'GENTLE PARENTING', 'Heart<br>First<br>Board', ['Hold hands', 'Kind words', 'Create together', 'Slow mornings', 'Gratitude', 'Dua for them', 'Rest too'], 'Read the gentle guide →'),
  'vision-quran-home': board([33488815, 10336482, 31035062, 35187268, 8522562, 11860823, 5608541], 'QURAN AT HOME', 'Our Quran<br>Vision<br>Board', ['Begin gently', 'Daily page', 'Beads & du\'a', 'Our corner', 'Quiet time', 'Prayer space', 'Read aloud'], 'Start this week →'),
 }
 if __name__ == '__main__':
