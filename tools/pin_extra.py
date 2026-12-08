@@ -8,6 +8,11 @@ PINS = {
  'recipes-iftar-collage': C.collage([20488448, 20488301, 2233399], 'RAMADAN RECIPES', '4', 'Easy Iftar Dishes', ['Red lentil soup', 'One-tray chicken', 'Chickpea curry', 'Veggie pasta bake'], 'Get the recipes →'),
  'recipes-suhoor-top': ph(STK(20488301), P.photo_top, 'EASY SUHOOR IDEAS', 'Suhoor in 5 Minutes', ['Overnight oats, made ahead', 'Egg and veggie muffins', 'Yoghurt, dates and nut butter'], 'Get the recipes →', pos='50% 50%'),
  'vision-ramadan-ideas': V.board([2233416, 11514336, 20488448, 31035062, 6157226, 29632033, 7494475], 'RAMADAN 2027', 'Ramadan<br>Vision<br>Board', ['Light', 'Worship', 'Iftar', 'A page a day', 'Reading together', 'Give', 'Cosy nights'], 'Make yours →'),
+
+ 'decor-lantern': C.lantern('RAMADAN DECOR', 'Easy Ramadan<br>Decorations<br>Kids Can Make', 'Paper lanterns, string lights and a dua wall', 'Get the DIY ideas →', photo=2233416),
+ 'decor-collage': C.collage([2233399, 7494475, 20488448], 'RAMADAN DECOR', '4', 'Cheap Ramadan Decor Ideas', ['Paper lanterns', 'Fairy lights in a jar', 'Crescent garland', 'Good-deeds tree'], 'Get the DIY ideas →'),
+ 'screenfree-collage': C.collage([5608541, 7494475, 6157226], 'SCREEN-FREE KIDS', '40', 'Screen-Free Activities', ['By age, toddler to teen', 'A salah-anchored routine', 'What to say when they protest'], 'Get the 40 ideas →'),
+ 'screenfree-scrapbook': C.scrapbook(9579261, 'SCREEN-FREE', 'Boredom Box Ideas', ['Play dough and crayons', 'A blanket fort', 'A treasure hunt', 'Bake together'], 'Read the full list →'),
 }
 if __name__ == '__main__':
     d = tempfile.mkdtemp(); os.makedirs(os.path.join(C.ROOT, 'pins', 'extra'), exist_ok=True); jobs = []
