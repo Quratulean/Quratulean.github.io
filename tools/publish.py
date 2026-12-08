@@ -50,6 +50,8 @@ def set_meta(head, title, desc, img, url):
     if len(title) > 60:
         raise SystemExit(f'title too long ({len(title)}ch, max 60): {title}')
     t = html.escape(title); d = html.escape(desc)
+    if len(d) > 165:
+        raise SystemExit(f'description too long ({len(d)}ch, max 165): {desc}')
     full = f'{t} — Islamic Parenting 101'
     head = re.sub(r'<title>.*?</title>', f'<title>{full if len(full) <= 60 else t}</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{d}">', head)

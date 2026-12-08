@@ -12,6 +12,8 @@ def page(fname, title, desc, body, noindex=False, on=None):
     head, foot = shell()
     if len(f'{title} — Islamic Parenting 101') > 60:
         raise SystemExit(f'title too long ({len(title)}ch, max 60): {title}')
+    if len(html.escape(desc)) > 165:
+        raise SystemExit(f'description too long ({len(html.escape(desc))}ch, max 165): {desc}')
     head = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} — Islamic Parenting 101</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{html.escape(desc)}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{html.escape(title)}">', head)
