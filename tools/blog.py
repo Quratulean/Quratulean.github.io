@@ -53,6 +53,8 @@ def page(fname, title, desc, body, on='articles.html'):
     if len(title) > 60:
         raise SystemExit(f'title too long ({len(title)}ch, max 60): {title}')
     t, d = html.escape(title), html.escape(desc)
+    if len(d) > 165:
+        raise SystemExit(f'description too long ({len(d)}ch, max 165): {desc}')
     head = re.sub(r'<title>.*?</title>', f'<title>{t}</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{d}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{t}">', head)

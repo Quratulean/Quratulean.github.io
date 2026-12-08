@@ -1,6 +1,6 @@
 ---
 title: Ramadan Vision Board: Ideas for Muslim Moms and Families
-description: Make a Ramadan vision board with your kids: what it is, simple ideas for worship, family and kindness, how to build one at home or online, and how to keep it Islamic.
+description: Make a Ramadan vision board with your kids: what it is, ideas for worship, family and kindness, how to build one at home or online, and how to keep it Islamic.
 date: 2026-12-08
 kicker: RAMADAN WITH KIDS
 type: cluster
