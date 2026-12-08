@@ -22,7 +22,7 @@ SOC = (f'<a class="soc" href="{FB}" target="_blank" rel="noopener" aria-label="I
 UPDATED = 'November 24, 2026'
 
 FOOTER = f'''<footer><div class="wrap"><div class="fl"><img src="img/logo-v2.jpg" alt="" width="64" height="64"><div><b>Islamic Parenting 101</b><br>Nurturing children's hearts before shaping their habits.</div></div>
-<div class="fr"><span class="socrow">{SOC}</span> <a href="{FB}" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a> · <a href="free-starter-kit.html">Free gift</a> · <a href="ramadan-planner.html">Ramadan Planner</a> · <a href="resources.html">Recommended</a> · <a href="contact.html">Contact</a></div>
+<div class="fr"><span class="socrow">{SOC}</span> <a href="{FB}" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a> · <a href="free-starter-kit.html">Free gift</a> · <a href="ramadan-planner.html">Ramadan Planner</a> · <a href="resources.html">Recommended</a> · <a href="trending.html">Trending</a> · <a href="contact.html">Contact</a></div>
 <p class="sm legal"><a href="privacy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer &amp; Affiliate Disclosure</a> · <a href="terms.html">Terms of Use</a> · <a href="refund-policy.html">Refund Policy</a></p>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice. As an Amazon Associate I earn from qualifying purchases.</p></div></footer>'''
 
@@ -169,6 +169,28 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
 <h2>Recommended by age</h2>
 {cards}
 <div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>And for you: Hearts Before Habits</b><p>A gentle Islamic parenting guide with scripts, du'as and a 30-day plan.</p><a class="btn" href="book.html">See the book</a></div></div></section>''', on=None)
+
+page('trending.html', 'Trending on Pinterest: Muslim Mom & Ramadan Ideas',
+     'What parents are searching and pinning on Pinterest right now, from vision boards to screen-free play and Ramadan planners, with our guides for each.', """
+<section class="wrap art"><div class="kick">TRENDING</div><h1>Trending on Pinterest for Muslim Moms</h1>
+<p class="lead">What parents are searching for right now, and the guides we wrote for each idea. Updated 8 December 2026 from Pinterest's public ideas pages and its 2026 Parenting Trend Report.</p>
+<h2>Parenting trends</h2>
+<div class="recs">
+<a class="rec" href="screen-free-activities-for-muslim-kids.html"><b>Screen-free activities</b><span>Searches up 200% year on year (Pinterest Parenting Trend Report 2026).</span><em>Read our guide &rarr;</em></a>
+<a class="rec" href="muslim-mom-burnout.html"><b>Slow motherhood</b><span>Up 310%. Rest, pacing and gentler days, the heart of Heart first. Habit second.</span><em>Read our guide &rarr;</em></a>
+<a class="rec" href="how-to-discipline-a-child-in-islam.html"><b>Positive discipline</b><span>Up 295%. Our Sunnah-based way to correct without shouting or shaming.</span><em>Read our guide &rarr;</em></a>
+<a class="rec" href="ramadan-vision-board.html"><b>Vision boards</b><span>Family vision boards are rising fast (up 545% for family trips). Here is a Ramadan one.</span><em>Read our guide &rarr;</em></a>
+</div>
+<h2>Ramadan trends</h2>
+<div class="recs">
+<a class="rec" href="ramadan-planner-for-kids.html"><b>Planners and trackers</b><span>Ramadan planner, prayer tracker and countdown searches lead the Ramadan boards.</span><em>Read our guide &rarr;</em></a>
+<a class="rec" href="ramadan-countdown-for-kids.html"><b>Ramadan countdown</b><span>Date and countdown ideas for the weeks before Ramadan.</span><em>Read our guide &rarr;</em></a>
+<a class="rec" href="ramadan-decoration-ideas-for-kids.html"><b>Lanterns and string lights</b><span>Simple decor your children can make and hang.</span><em>Read our guide &rarr;</em></a>
+<a class="rec" href="easy-ramadan-recipes-for-families.html"><b>Easy Ramadan recipes</b><span>Quick suhoor and iftar ideas for busy mothers.</span><em>Read our guide &rarr;</em></a>
+</div>
+<p class="sm"><i>Pinterest does not publish exact search volumes, so the figures above are the percentages Pinterest itself reports. We refresh this page as new reports come out.</i></p>
+<div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>Follow us on Pinterest</b><p>New pins every day from these trends.</p><a class="btn" href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Follow on Pinterest</a> <a class="btn ghost" href="ramadan-planner.html">Ramadan Planner</a></div></div>
+</section>""")
 
 page('refund-policy.html', 'Refund Policy', 'Refund policy for printables and digital products bought from Islamic Parenting 101 — what to do if a purchase is not right for your family.', f'''
 <section class="wrap art"><div class="kick">LEGAL</div><h1>Refund Policy</h1><p class="sm">Last updated: {UPDATED}</p>
@@ -346,7 +368,7 @@ elif os.path.exists('ads.txt'):
 
 sm = open('sitemap.xml', encoding='utf-8').read()
 lastmod = re.search(r'<lastmod>(.*?)</lastmod>', sm).group(1)
-for p in ('ramadan-planner.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
+for p in ('ramadan-planner.html', 'trending.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
     if f'/{p}</loc>' not in sm:
         sm = sm.replace('</urlset>', f'  <url><loc>{BASE}/{p}</loc><lastmod>{lastmod}</lastmod></url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)

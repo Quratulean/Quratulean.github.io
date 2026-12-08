@@ -200,7 +200,7 @@ def main():
         print(f'built {meta["slug"]}.html — {w} words')
     json.dump(registry, open('articles.json', 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
     # index.html, articles.html and topic pages are built by tools/blog.py
-    pages = ['', 'book.html', 'articles.html', 'printables.html', 'free-starter-kit.html', 'tracker.html', 'contact.html', 'about.html'] + [a['slug'] + '.html' for a in registry]
+    pages = ['', 'book.html', 'articles.html', 'printables.html', 'free-starter-kit.html', 'tracker.html', 'trending.html', 'contact.html', 'about.html'] + [a['slug'] + '.html' for a in registry]
     today = datetime.date.today().isoformat()
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          ''.join(f'  <url><loc>{BASE}/{p}</loc><lastmod>{today}</lastmod></url>\n' for p in pages) + '</urlset>\n'
