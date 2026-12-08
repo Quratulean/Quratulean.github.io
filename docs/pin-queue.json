@@ -1,6 +1,6 @@
 {
  "per_day": 5,
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "pins": [
   {
    "board_id": "943504259375085218",
@@ -401,6 +401,46 @@
    "description": "Hearts Before Habits by Tabasum Majeed: a calm, Sunnah-based Islamic parenting guide for Muslim moms. Heart first, habit second. On Amazon Kindle and paperback. #islamicparentingbook #muslimmom #heartsbeforehabits",
    "n": 40,
    "day": 8
+  },
+  {
+   "board_id": "943504259375085223",
+   "board": "mom",
+   "title": "Muslim Mom Vision Board 2027 | Calm Home Goals",
+   "image": "https://islamicparenting101.com/pins/vision/vision-muslim-mom-2027.jpg",
+   "link": "https://islamicparenting101.com/free-starter-kit.html",
+   "description": "A 2027 vision board for Muslim moms: a calm home, Quran time, rest and a joyful Ramadan. Get the free Calm Mama Starter Kit to turn the vision into small daily habits. Save this pin and start at islamicparenting101.com. #muslimmom #visionboard #islamicparenting",
+   "n": 41,
+   "day": 9
+  },
+  {
+   "board_id": "943504259375085218",
+   "board": "ramadan",
+   "title": "Ramadan 2027 Family Vision Board | Plan a Calm Month",
+   "image": "https://islamicparenting101.com/pins/vision/vision-ramadan-family.jpg",
+   "link": "https://islamicparenting101.com/ramadan-planner-for-kids.html",
+   "description": "Ramadan 2027 vision board ideas for the whole family: light, iftar together, stories, Quran and du'a. Turn it into a simple plan with our Ramadan planner guide. Save this pin and read it at islamicparenting101.com. #ramadan2027 #ramadanwithkids #visionboard",
+   "n": 42,
+   "day": 9
+  },
+  {
+   "board_id": "943504259375085221",
+   "board": "gentle",
+   "title": "Gentle Parenting Vision Board | Heart First Habits",
+   "image": "https://islamicparenting101.com/pins/vision/vision-gentle-parenting.jpg",
+   "link": "https://islamicparenting101.com/gentle-parenting-in-islam.html",
+   "description": "A gentle parenting vision board for Muslim moms: kind words, listening, slow mornings and du'a for your children. Read the complete guide to gentle parenting in Islam at islamicparenting101.com. #gentleparenting #muslimparenting #visionboard",
+   "n": 43,
+   "day": 9
+  },
+  {
+   "board_id": "943504259375085220",
+   "board": "salah",
+   "title": "Quran at Home Vision Board | Calm Daily Routine",
+   "image": "https://islamicparenting101.com/pins/vision/vision-quran-home.jpg",
+   "link": "https://islamicparenting101.com/teach-quran-to-kids-at-home.html",
+   "description": "A Quran at home vision board: a cosy corner, a daily page, quiet time and reading aloud with your children. Read the gentle routine for teaching Quran to kids at islamicparenting101.com. #quranforkids #teachquran #muslimkids",
+   "n": 44,
+   "day": 9
   }
  ]
 }
