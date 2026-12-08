@@ -5,6 +5,7 @@ One page. Every article follows ALL of it, in this order. The older rules (ยง7โ€
 Google submission.
 
 ## A. Research first (before writing a word)
+- **Google Search Console check.** Real data beats guesses: the queries people already find us with, impressions, clicks, average position and pages not indexed. Search Console has no API I can reach, so the owner pastes the numbers (message in `docs/search-console-research.md`). Use it to (1) write articles for queries where we show at positions 8 to 30, (2) improve titles on pages with many impressions and few clicks, (3) fix pages marked "Discovered, not indexed".
 - **Pinterest trends check.** Read `docs/pinterest-research.md` and refresh it (Pinterest ideas pages, the yearly Parenting and Ramadan trend reports, search autocomplete). Pick topics that match a rising term, use that exact term in the title and first 100 words, and note the trend in the research file. Source list for me: trends.pinterest.com (Pinterest Trends), pinterest.com/ideas, the yearly Parenting and Ramadan trend reports. Checked 8 Dec: these hosts are now reachable from my sandbox, but Trends and the ideas pages load their data with JavaScript behind a login, so I cannot read the numbers myself. Fallback: the owner opens trends.pinterest.com in Chrome and pastes the top terms (ready message in `docs/pinterest-research.md`).
 1. **Who ranks:** search the exact mom phrase on Google/Bing. Open the top 5. Write down what each
    covers, what they miss, how long they are. Our angle = what is missing (scripts, Sunnah, a plan).
