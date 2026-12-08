@@ -24,3 +24,12 @@ Pinterest Trends needs a login, so this uses Pinterest's public "ideas" pages an
 | Screen-free activities | article `screen-free-activities-for-muslim-kids` |
 | Planner/tracker | planner page + `ramadan-planner-for-kids` |
 | Slow motherhood / positive discipline | existing burnout, discipline, gentle-parenting articles; use these phrases in pin titles |
+
+
+## How to refresh with Pinterest Trends (owner task, 2 minutes)
+Paste this into the Claude in Chrome extension:
+
+```
+Open https://trends.pinterest.com (I am already signed in to Pinterest). Set region United States, then search each term: "ramadan for kids", "ramadan planner", "ramadan vision board", "screen free activities", "islamic parenting", "gentle parenting". For each, note whether it is growing, the peak month, and the top 5 related trends. Do not enter any passwords or payment details. Send me the results as a simple list.
+```
+Send back: that list. I then update the table above and plan articles and pins from it.
