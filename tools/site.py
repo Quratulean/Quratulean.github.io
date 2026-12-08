@@ -29,6 +29,8 @@ FOOTER = f'''<footer><div class="wrap"><div class="fl"><img src="img/logo-v2.jpg
 
 def site_head():
     parts = []
+    # Google Discover eligibility: allow large previews on any surface that asks
+    parts.append('<meta name="robots" content="max-image-preview:large">')
     if CFG.get('google_verify'):
         parts.append(f'<meta name="google-site-verification" content="{CFG["google_verify"]}" />')
     if CFG.get('adsense_client'):
