@@ -72,3 +72,11 @@ See `docs/` for the content plan and the Amazon sales outlook, and the project d
 - Scheduled task trig_01SkptkeMEhU4TnNWULzw7gc now runs 5x/day (IST 07:17, 10:17, 18:17, 21:17, 00:17), posting ONE pin per run from `docs/pin-queue.json` (47 pins, ~10 days; first unposted by title on its board). Rebuild the queue with `python3 tools/featured.py && python3 tools/pin_variants.py && python3 tools/pin_queue.py`, push, and add new articles to ART/PIN (featured.py), HOOK (pin_variants.py), BOARD/TAGS (pin_queue.py).
 - Pin designs: A = `pins/<slug>.jpg`, B = `-b` (dark question hook), C = `-c` (blush list), products `pins/product-{planner,book}-{a,b,c}.jpg`. Animated MP4s: `python3 tools/animate_pin.py <slug>` -> `pins/video/<slug>.mp4` (Zapier cannot upload video; owner uploads in Pinterest).
 - New Ramadan keyword cluster published 2026-12-02: ramadan-planner-for-kids, ramadan-activities-for-muslim-kids, ramadan-family-routine (the last two ~1,400 words; expand to ~1,900).
+
+## Update 2026-12-08 (read first in a new session)
+- **Article rules:** `docs/article-rules.md` (research incl. Pinterest Trends and Google Search Console, rich content, source check with `tools/check_refs.py` / `tools/find_hadith.py`, human voice, plagiarism check, SEO, publish + IndexNow + Google submission). Never write Quran/hadith from memory.
+- **Research docs:** `docs/pinterest-research.md`, `docs/search-console-research.md` (both have a Claude-in-Chrome owner task; results not yet collected), `docs/competitor-research.md`.
+- **Site:** 33+ articles; new `trending.html` (built by `tools/site.py`, in sitemap and footer). Pin queue is 51 pins (`docs/pin-queue.json`); never rename posted pin titles.
+- **IndexNow:** key file `b5daa27b440ab1db977e4cacd961ed6c.txt`; POST sitemap URLs to https://www.bing.com/indexnow after publishing.
+- **Pending owner items:** run the Pinterest Trends and Search Console messages; reconnect the Pinterest Zapier connection; profile photos; send the MailerLite launch email; Google "Request indexing" (about 10 a day).
+- **Browser tasks:** a cloud session cannot use Claude in Chrome. Run those in a Claude Code session on the owner's computer (desktop app) in this repo.
