@@ -18,8 +18,8 @@ Allah describes the way of calling people to what is right: "Invite to the way o
 
 The Prophet ﷺ's own example is clear:
 
-- Aisha (RA) said he never hit anything with his hand, neither servant nor woman, except in the cause of Allah (Sahih Muslim).
-- Anas (RA), who served him as a boy, said that the Prophet ﷺ never said "Uff" to him, and never asked, "Why did you do that?" about something he'd done (Sahih al-Bukhari and Sahih Muslim).
+- Aisha (RA) said he never hit anything with his hand, neither servant nor woman, except in the cause of Allah (Sahih Muslim 6050).
+- Anas (RA), who served him as a boy, said that the Prophet ﷺ never said "Uff" to him, and never asked, "Why did you do that?" about something he'd done (Sahih al-Bukhari 6038).
 - When a young child, al-Hasan, picked up a date from the charity pile and put it in his mouth, the Prophet ﷺ said gently, "Kakh, kakh! Throw it out. Don't you know we don't eat from charity?" (Sahih al-Bukhari and Sahih Muslim). A short correction, spoken kindly.
 - When a Bedouin urinated in the mosque and the companions rushed at him, the Prophet ﷺ said, "Leave him," then had water poured on the spot and taught the man softly (Sahih al-Bukhari and Sahih Muslim).
 

@@ -22,7 +22,7 @@ Children build their inner voice from what they hear at home. If they hear "You'
 
 ### 1. "I love you."
 
-The simplest and the most important. The Prophet ﷺ encouraged expressing love: "If a man loves his brother, let him tell him that he loves him" (Sunan Abi Dawud and Sunan at-Tirmidhi, graded hasan). And when his daughter Fatimah would enter, he would stand, kiss her and seat her in his place (Sunan Abi Dawud and Sunan at-Tirmidhi, graded sahih). Say it when they leave, when they return, when they are happy, when they are in trouble.
+The simplest and the most important. The Prophet ﷺ encouraged expressing love: "If a man loves his brother, let him tell him that he loves him" (Sunan Abi Dawud 5124). Say it when they leave, when they return, when they are happy, when they are in trouble.
 
 *Try:* "I love you, always. Even when I'm upset with what you did."
 
@@ -46,7 +46,7 @@ Parents who apologise raise children who can. When you snap, repair it. This tea
 
 ### 5. "Everyone makes mistakes. Let's fix it together."
 
-The Prophet ﷺ said, "Every son of Adam makes mistakes, and the best of those who make mistakes are those who repent" (Sunan at-Tirmidhi and Sunan Ibn Majah, graded hasan). Children who feel safe to make mistakes are more likely to tell the truth.
+The Prophet ﷺ said, "Every son of Adam makes mistakes, and the best of those who make mistakes are those who repent" (Sunan at-Tirmidhi 2499, graded hasan by most scholars). Children who feel safe to make mistakes are more likely to tell the truth.
 
 *Try:* "You spilled the juice. It's okay. Let's clean it up together."
 
@@ -70,7 +70,7 @@ Feelings are not sins. Allowing them helps children to name and manage them. Beh
 
 ### 9. "Allah is always with you."
 
-This builds a child's inner security. The Prophet ﷺ taught the young Ibn Abbas, "Be mindful of Allah, and He will protect you. Be mindful of Allah and you will find Him before you" (Sunan at-Tirmidhi, graded hasan sahih). Teach children that Allah is near, listens and cares. See [How to Teach Kids About Allah](teach-kids-about-allah.html).
+This builds a child's inner security. The Prophet ﷺ taught the young Ibn Abbas, "Be mindful of Allah, and He will protect you. Be mindful of Allah and you will find Him before you" (Sunan at-Tirmidhi 2516). Teach children that Allah is near, listens and cares. See [How to Teach Kids About Allah](teach-kids-about-allah.html).
 
 *Try:* "Whenever you feel scared, you can say Bismillah and talk to Allah. He's always with you."
 
@@ -90,7 +90,7 @@ It helps to see these phrases in the life of the Prophet ﷺ, because they are n
 
 **He corrected without humiliating.** A young boy, Umar ibn Abi Salamah, said that his hand used to wander all over the dish while eating with the Prophet ﷺ. The Prophet ﷺ said to him, "Young man, say Bismillah, eat with your right hand, and eat from what is in front of you" (Sahih al-Bukhari and Sahih Muslim). The boy remembered it his whole life. There was no scolding, only clear, kind direction.
 
-**He did not nag or blame.** Anas ibn Malik (may Allah be pleased with him) served the Prophet ﷺ as a boy for years, and he said the Prophet ﷺ never said "uff" to him, and never said "Why did you do that?" about something he had done (Sahih al-Bukhari and Sahih Muslim).
+**He did not nag or blame.** Anas ibn Malik (may Allah be pleased with him) served the Prophet ﷺ as a boy for years, and he said the Prophet ﷺ never said "uff" to him, and never said "Why did you do that?" about something he had done (Sahih al-Bukhari 6038).
 
 Read those three together. Love spoken out loud. Correction that teaches. Patience over small things. That is the model behind every phrase on this list.
 

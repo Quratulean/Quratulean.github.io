@@ -14,7 +14,7 @@ Children's questions about Allah are a gift. They show a heart that is open. Thi
 
 ## Start With Love, Not Fear
 
-Many of us grew up hearing mostly about punishment. But the Prophet ﷺ described Allah's mercy again and again. He said that Allah wrote, "My mercy prevails over My wrath" (Sahih al-Bukhari and Sahih Muslim). He once saw a woman searching for her baby, who pressed him to her chest when she found him, and he said that Allah is more merciful to His servants than this woman is to her child (Sahih al-Bukhari and Sahih Muslim).
+Many of us grew up hearing mostly about punishment. But the Prophet ﷺ described Allah's mercy again and again. He said that Allah wrote, "My mercy prevails over My wrath" (Sahih al-Bukhari 7404). He once saw a woman searching for her baby, who pressed him to her chest when she found him, and he said that Allah is more merciful to His servants than this woman is to her child (Sahih al-Bukhari and Sahih Muslim).
 
 Begin with that picture: *Allah is the One who made you, loves you, hears you and is always near.* Quran 2:186 says, "When My servants ask you about Me, I am near. I respond to the call of the caller when he calls on Me."
 
@@ -91,7 +91,7 @@ One of the gentlest ways to help a child know Allah is to take **one name at a t
 
 Do not quiz your child on these names. Let them hear you use them. When your child lives with the name for seven days, notice what they say about it. A four-year-old once told her mother, "Allah is Ar-Razzaq, so He gave us this pizza." That is exactly the right idea: gratitude, delight and closeness.
 
-The Prophet ﷺ said that Allah is beautiful and loves beauty (Sahih Muslim). You can let that thought shape the way you teach: with beauty, gentleness and wonder, not with pressure.
+The Prophet ﷺ said that Allah is beautiful and loves beauty (Sahih Muslim, the hadith that begins with pride and a man who loved nice clothes). You can let that thought shape the way you teach: with beauty, gentleness and wonder, not with pressure.
 
 ## Stories That Introduce Allah Gently
 
@@ -135,7 +135,7 @@ If a child shows signs of excessive fear, repeated checking or distress about re
 3. **Pray together.** Salah is the heart's conversation with Allah. See [Teaching Kids Salah by Age](teaching-salah-by-age.html).
 4. **Read stories of the Prophets** and the companions' love for Allah.
 5. **Notice Allah's creation.** Walks, stars, rain, plants.
-6. **Show mercy.** Children understand Allah's mercy through the mercy they receive from you. The Prophet ﷺ taught, "Those who are merciful will be shown mercy by the Most Merciful" (Sunan Abi Dawud and Sunan at-Tirmidhi, graded sahih).
+6. **Show mercy.** Children understand Allah's mercy through the mercy they receive from you. The Prophet ﷺ taught, "The Compassionate One has mercy on those who are merciful" (Sunan Abi Dawud 4941).
 7. **Be honest about your own journey.** "I make mistakes, and I always go back to Allah."
 
 ## Avoid These Pitfalls

@@ -18,7 +18,7 @@ You are not alone, and you are not failing. Screens are part of modern life, and
 
 Islam gives us principles, not a stopwatch. There is no ruling that says "one hour a day," and it would be wrong to invent one. What we do have are guiding ideas:
 
-- **Time is a trust.** The Prophet ﷺ said, "There are two blessings that many people lose: health and free time" (Sahih al-Bukhari). How our children spend their free time matters.
+- **Time is a trust.** The Prophet ﷺ said, "There are two blessings which many people lose out on: health and free time" (Sahih al-Bukhari 6412). How our children spend their free time matters.
 - **Moderation.** Allah describes the believers as a balanced community (Quran 2:143), and the Prophet ﷺ taught us not to go to extremes.
 - **The heart needs real connection.** Children learn love, patience and faith from people, not from screens. The Prophet ﷺ played with children, and he raced his wife Aisha (may Allah be pleased with her) on foot (Sunan Abi Dawud, graded sahih). Play and presence are Sunnah.
 - **Guard the heart.** Allah reminds us not to let our wealth and children distract us from His remembrance (Quran 63:9). The same applies to us as parents: our own phones count too.

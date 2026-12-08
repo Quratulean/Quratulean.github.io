@@ -20,7 +20,7 @@ A vision board is a visual reminder of your goals. You choose pictures, words an
 
 For a Muslim, the important thing is the meaning behind it. A vision board is **not** a way of forcing results through wishing. It is a way of making a sincere intention (niyyah), planning practical steps and then relying on Allah.
 
-The Prophet ﷺ said, "Actions are judged by intentions" (Sahih al-Bukhari and Sahih Muslim). When you pin a picture of the Quran beside a quiet corner, you are saying, "This is my intention, and these are my steps." Then, as a well-known narration teaches, you "tie your camel" and trust Allah (Sunan at-Tirmidhi): take the means, then rely on Him.
+The Prophet ﷺ said, "Actions are judged by intentions" (Sahih al-Bukhari and Sahih Muslim). When you pin a picture of the Quran beside a quiet corner, you are saying, "This is my intention, and these are my steps." Then, as a man was taught when he asked whether to tie his camel or simply trust Allah, "Tie it and rely upon Allah" (Sunan at-Tirmidhi 2517): take the means, then rely on Him.
 
 Allah also reminds us that outcomes are in His hands: "You do not will except that Allah wills" (Quran 76:30). So hold your hopes with open hands. Plan well, make du'a, and accept whatever Allah decrees, even if the month looks different from your board.
 

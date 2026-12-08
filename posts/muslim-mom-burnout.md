@@ -34,7 +34,7 @@ Many Muslim mothers carry an invisible belief: *"If I rest, I'm being selfish."*
 
 - **"Allah does not burden a soul beyond its capacity"** (Quran 2:286).
 - **"With hardship comes ease"** (Quran 94:5–6).
-- Salman (RA) once told Abu ad-Darda (RA), "Your Lord has a right over you, your soul has a right over you, and your family has a right over you, so give each its due." The Prophet ﷺ confirmed, "Salman has spoken the truth" (Sahih al-Bukhari). Your body and soul have rights too.
+- Salman (RA) once told Abu ad-Darda (RA), "Your Lord has a right over you, your soul has a right over you, and your family has a right over you, so give each its due." The Prophet ﷺ confirmed, "Salman has spoken the truth" (Sahih al-Bukhari 1968). Your body and soul have rights too.
 - The Prophet ﷺ advised, "Take on only as much of deeds as you are able to do" (Sahih al-Bukhari and Sahih Muslim), and taught that the most beloved deeds to Allah are the consistent ones, even if small (Sahih al-Bukhari and Sahih Muslim).
 - And the status of mothers is great. When a man asked who deserved his best companionship, the Prophet ﷺ answered "Your mother" three times before mentioning the father (Sahih al-Bukhari and Sahih Muslim).
 
@@ -76,7 +76,7 @@ Not every invitation, event or school job needs a yes. Choose what truly matters
 
 ### 9. Get professional support when you need it
 
-A doctor can check for physical causes of fatigue (like low iron, thyroid issues, postnatal depletion). A counselor, ideally one who understands your faith, can help with anxiety, low mood, trauma or anger. Taking the means is part of tawakkul: "tie your camel, then trust in Allah" (Sunan at-Tirmidhi).
+A doctor can check for physical causes of fatigue (like low iron, thyroid issues, postnatal depletion). A counselor, ideally one who understands your faith, can help with anxiety, low mood, trauma or anger. Taking the means is part of tawakkul: "Tie it and rely upon Allah" (Sunan at-Tirmidhi 2517, a man asked whether to tie his camel or just trust).
 
 <div class="tip"><b>Try this tonight:</b> Write down three things you're going to stop doing, or do "good enough," for the next month. Share one with someone who can help.</div>
 

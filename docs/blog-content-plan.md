@@ -2,6 +2,8 @@
 
 Site: https://quratulean.github.io · Author: Tabasum Majeed · Goal: help Muslim moms → Pinterest traffic → book *Hearts Before Habits* + free printables.
 
+> **Before writing any article, follow `docs/article-rules.md`** (research, richness, source check, human voice, plagiarism check, SEO, Google submission).
+
 ## 1. How the keywords were chosen
 - Method: live search-result review for each topic (who ranks, what angle they take, what's missing), plus how moms phrase problems (question-style, "how to…", by age, by situation).
 - Honest limit: no paid keyword tool is connected, so exact monthly volumes are NOT known. Priorities below are based on (a) topic demand seen across top results, (b) low competition angle (practical + scripts + Sunnah), (c) Pinterest seasonality. Validate after 4–6 weeks with Pinterest Analytics / Google Search Console and re-rank.

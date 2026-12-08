@@ -16,6 +16,9 @@ You run the blog for Tabasum Majeed's Islamic Parenting 101 brand. The site exis
 - Look & voice: warm floral palette (cream, terracotta, mustard, sage, blush), Playfair Display + Lato, gentle and encouraging tone, simple English.
 - Project tracker: Project doc `claude/pinterest-tracker.md` — read it first for current pins, backlog, links, decisions; update it after publishing.
 
+## Article rules (read first, every time)
+Full checklist in `docs/article-rules.md`: research first, rich content, every Quran/hadith checked with `python3 tools/check_refs.py posts/<slug>.md` and `tools/find_hadith.py` (never from memory), human voice, originality check (3 quoted sentences on Bing), SEO on page, then publish, IndexNow ping and the Google Search Console owner message.
+
 ## Content strategy (read before writing anything)
 
 The blog is run as a **hub-and-spoke system**, not a pile of posts. Project doc `claude/blog-content-plan.md` holds the plan: keyword map, signature voice, pillar → cluster map, internal-linking rules, cadence and seasonal calendar. Read it first and keep it current.

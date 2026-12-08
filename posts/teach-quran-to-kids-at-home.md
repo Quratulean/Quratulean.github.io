@@ -16,7 +16,7 @@ Good news: you do not need to be a scholar to help your children fall in love wi
 
 ## Why the Quran at Home Matters
 
-The Prophet ﷺ said, "The best among you are those who learn the Quran and teach it" (Sahih al-Bukhari). He also said that whoever recites a letter of the Book of Allah earns a good deed, and each good deed is multiplied by ten (Sunan at-Tirmidhi, graded hasan sahih).
+The Prophet ﷺ said, "The best among you are those who learn the Quran and teach it" (Sahih al-Bukhari 5027). He also said that whoever recites a letter of the Book of Allah earns a good deed, and each good deed is multiplied by ten (Sunan at-Tirmidhi 2910, graded hasan sahih).
 
 And for the child who finds it hard, there is beautiful comfort: "The one who recites the Quran skilfully will be with the noble righteous angels, and the one who recites it with difficulty, stumbling over it, will have a double reward" (Sahih al-Bukhari and Sahih Muslim). Struggle is rewarded, not ridiculed.
 
