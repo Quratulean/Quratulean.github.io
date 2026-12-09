@@ -76,7 +76,7 @@ See `docs/` for the content plan and the Amazon sales outlook, and the project d
 ## Update 2026-12-08 (read first in a new session)
 - **Article rules:** `docs/article-rules.md` (research incl. Pinterest Trends and Google Search Console, rich content, source check with `tools/check_refs.py` / `tools/find_hadith.py`, human voice, plagiarism check, SEO, publish + IndexNow + Google submission). Never write Quran/hadith from memory.
 - **Research docs:** `docs/pinterest-research.md`, `docs/search-console-research.md` (both have a Claude-in-Chrome owner task; first results collected 2026-12-08, 6 URLs still to request indexing), `docs/competitor-research.md`.
-- **Site:** 33+ articles; new `trending.html` (built by `tools/site.py`, in sitemap and footer). Pin queue is 51 pins (`docs/pin-queue.json`); never rename posted pin titles.
+- **Site:** 33+ articles; new `trending.html` (built by `tools/site.py`, in sitemap and footer). Pin queue is 51 pins (`docs/pin-queue.json`); never rename posted pin titles. The live queue comes from `tools/pin_batch.py` plus the vision pins: do NOT run the old `pin_queue.py` rebuild (it overwrites it); patch unposted entries in the JSON instead.
 - **IndexNow:** key file `b5daa27b440ab1db977e4cacd961ed6c.txt`; POST sitemap URLs to https://www.bing.com/indexnow after publishing.
 - **Pending owner items:** reconnect the Pinterest Zapier connection; profile photos; send the MailerLite launch email; Google "Request indexing" (about 10 a day).
 - **Browser tasks:** a cloud session cannot use Claude in Chrome. Run those in a Claude Code session on the owner's computer (desktop app) in this repo.

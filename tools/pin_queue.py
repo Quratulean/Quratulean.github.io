@@ -25,7 +25,7 @@ def article_pin(slug, v):
     return {'board_id': B[b], 'board': b, 'title': title, 'image': img, 'link': f'{SITE}/{slug}.html',
             'description': f"{m['description']} {TAGS[b]}"}
 PRODUCT = {
- 'planner': ('product-planner', f'{SITE}/ramadan-planner.html', 'printables', 'Ramadan Family Planner & Kids Activity Pack: 19 printable pages with a good-deeds calendar, fasting and salah trackers, Quran tracker, duas and a word search. Just $7. #ramadanplanner #ramadanprintables #ramadan2027 #ramadanwithkids'),
+ 'planner': ('product-planner', f'{SITE}/ramadan-planner.html', 'printables', 'Ramadan Family Planner & Kids Activity Pack: 19 printable pages with a good-deeds calendar, fasting and salah trackers, Quran tracker, duas and Islamic worksheets like a word search. Just $7. #ramadanplanner #muslimplanner #islamicworksheets #ramadan2027'),
  'book': ('product-book', f'{SITE}/book.html', 'book', 'Hearts Before Habits by Tabasum Majeed: a calm, Sunnah-based Islamic parenting guide for Muslim moms. Heart first, habit second. Available on Amazon Kindle and paperback. #islamicparentingbook #heartsbeforehabits #muslimmom #islamicparenting'),
 }
 def product_pin(kind, v):

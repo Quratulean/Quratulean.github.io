@@ -26,7 +26,7 @@ SPECS = [
  ('top-gentle-parenting', 'gentle-parenting-in-islam', ph(STK(9579261), P.photo_top, 'ISLAMIC PARENTING', 'Gentle Parenting in Islam', ['Mercy first, then boundaries', 'Connect before you correct', 'Follow the Prophet’s ﷺ example'], 'Read the complete guide →', pos='50% 60%'), 'Gentle Parenting in Islam | The Complete Guide'),
  ('arch-fasting', 'teach-kids-to-fast-ramadan', ph(STK(20488448), P.arch, 'TEACH KIDS TO FAST', 'A Gentle Fasting Plan', ['Ages 5-7: half-day practice', 'Ages 8-10: a few full days', 'Teens: full fasts, with support'], 'Read the gentle plan →', pos='50% 50%'), 'Teach Kids to Fast in Ramadan | A Gentle Plan by Age'),
  ('full-ramadan-kids', 'ramadan-with-kids', ph(STK(20488301), P.photo_full, 'RAMADAN WITH KIDS', 'Ramadan,<br>Without the Stress', 'Simple traditions, fasting tips and a month-long plan', 'Read the guide →', pos='50% 50%'), 'Ramadan with Kids | Without the Stress'),
- ('scrapbook-planner', 'PLANNER', C.scrapbook(SH, 'PRINTABLE', 'Ramadan Planner', ['19 printable pages', 'Good-deeds calendar', 'Kids activity pack'], 'Just $7: get the planner →'), 'Ramadan Planner Printable | 19 Pages for Kids and Family'),
+ ('scrapbook-planner', 'PLANNER', C.scrapbook(SH, 'PRINTABLE', 'Ramadan Planner', ['19 printable pages', 'Good-deeds calendar', 'Kids activity pack'], 'Just $7: get the planner →'), 'Ramadan Planner Printable | Muslim Planner for Kids'),
  ('scrapbook-book', 'BOOK', C.scrapbook(CV, 'NEW BOOK', 'Hearts Before Habits', ['Calm, Sunnah-based', 'For Muslim moms', 'Kindle $4.99'], 'Get the book on Amazon →'), 'Hearts Before Habits | Islamic Parenting Book for Moms'),
 ]
 def build_images():
@@ -40,7 +40,7 @@ CTA = ' Save this pin and read the full guide at islamicparenting101.com.'
 def entries():
     out = []
     for name, slug, _, title in SPECS:
-        if slug == 'PLANNER': b, link, desc = 'printables', f'{SITE}/ramadan-planner.html', 'Ramadan planner printable for kids and families: 19 pages with a good-deeds calendar, fasting and salah trackers, a Quran tracker, duas and a word search. Just $7. Save this pin and get the planner at islamicparenting101.com. #ramadanplanner #ramadan2027 #muslimmom'
+        if slug == 'PLANNER': b, link, desc = 'printables', f'{SITE}/ramadan-planner.html', 'Ramadan planner printable and Muslim planner for kids and families: 19 pages with a good-deeds calendar, fasting and salah trackers, a Quran tracker, duas and Islamic worksheets like a word search. Just $7. Save this pin and get the planner at islamicparenting101.com. #ramadanplanner #muslimplanner #islamicworksheets'
         elif slug == 'BOOK': b, link, desc = 'book', f'{SITE}/book.html', 'Hearts Before Habits by Tabasum Majeed: a calm, Sunnah-based Islamic parenting guide for Muslim moms. Heart first, habit second. On Amazon Kindle and paperback. #islamicparentingbook #muslimmom #heartsbeforehabits'
         else:
             b = Q.BOARD[slug]; link = f'{SITE}/{slug}.html'; m = Q.meta(slug)

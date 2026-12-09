@@ -14,6 +14,7 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 | 8 | **Strict vs gentle** | Mothers agonise; "firm on values, gentle on child" | `how-strict-should-muslim-parents-be` | wk 7 |
 | 9 | **Raising Muslim kids in the West / fitting in** | Identity pain is real | `raising-muslim-kids-in-the-west` | wk 8 |
 | 10 | **Teens & trust (lying, hiding)** | Mostly generic; thin sourced Islamic content | `parenting-muslim-teens` | Mar |
+| 11 | **Islamic worksheets for kids** (added 9 Dec 2026) | Pinterest related search for our niche; results are mostly worksheet shops. A free sample set (duas, salah steps, Arabic letters) as a lead magnet + article, upsell to the $7 planner. Matches the "preschool activities printable" trend | `islamic-worksheets-for-kids` | Jan |
 | Later | picky eating, separation anxiety, praise | general-parenting + Sunnah angle | - | Mar+ |
 
 ## Fix plan

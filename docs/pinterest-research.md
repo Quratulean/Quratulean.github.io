@@ -78,3 +78,5 @@ Pinterest showed these as related-search chips (`rs=srs`), so they are terms rea
 | Islamic Marriage | Off-topic | Skip (outside our parenting niche) |
 
 Next steps: add "Muslim planner" and "Islamic worksheets" to `pin_queue.py` TAGS and the next product pin titles; put "Islamic worksheets for kids" on the content-gap list.
+
+**Done 9 Dec 2026:** unposted planner pin (queue n46) retitled "Ramadan Planner Printable | Muslim Planner for Kids", with #muslimplanner #islamicworksheets in its description (`tools/pin_batch.py`, `tools/pin_queue.py`, `docs/pin-queue.json`). "Islamic worksheets for kids" added as gap #11 in `docs/content-gaps.md`.
