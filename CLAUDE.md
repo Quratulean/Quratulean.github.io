@@ -80,3 +80,4 @@ See `docs/` for the content plan and the Amazon sales outlook, and the project d
 - **IndexNow:** key file `b5daa27b440ab1db977e4cacd961ed6c.txt`; POST sitemap URLs to https://www.bing.com/indexnow after publishing.
 - **Pending owner items:** reconnect the Pinterest Zapier connection; profile photos; send the MailerLite launch email; Google "Request indexing" (about 10 a day).
 - **Browser tasks:** a cloud session cannot use Claude in Chrome. Run those in a Claude Code session on the owner's computer (desktop app) in this repo.
+- **2026-12-09:** Local scheduled task `ip101-indexing-analytics` (owner's computer, daily ~11:34 IST, Auto mode) requests indexing for up to 10 unindexed URLs in Search Console via Claude in Chrome, checks GA4 (Zapier runReport, Chrome fallback), and pushes `docs/indexing-log.md` + `docs/analytics-log.md`. Add new articles to the sitemap; the task picks them up as `pending` automatically.
