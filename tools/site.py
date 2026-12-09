@@ -318,7 +318,7 @@ MENU_SUB = {
     'articles.html': [('articles.html', 'All posts'), ('', 'Topics')] + _TOPICS + [('', 'By age & need')] + _CATS,
     'resources.html': [('free-starter-kit.html', 'Free Starter Kit'), ('printables.html', 'Free Printables'),
                        ('tracker.html', 'Salah Tracker App'), ('ramadan-planner.html', 'Ramadan Planner'),
-                       ('resources.html', 'Recommended Books & Tools'), ('trending.html', 'Trending Ideas')],
+                       ('resources.html', 'Recommended Books & Tools')],
 }
 POSTS = {a['slug'] + '.html' for a in json.load(open('articles.json', encoding='utf-8'))}
 
