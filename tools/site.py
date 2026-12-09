@@ -21,8 +21,12 @@ SOC = (f'<a class="soc" href="{FB}" target="_blank" rel="noopener" aria-label="I
        f'<a class="soc" href="{PIN}" target="_blank" rel="noopener" aria-label="Islamic Parenting 101 on Pinterest" title="Pinterest">{SVG_PIN}</a>')
 UPDATED = 'November 24, 2026'
 
-FOOTER = f'''<footer><div class="wrap"><div class="fl"><img src="img/logo-v2.jpg" alt="" width="64" height="64"><div><b>Islamic Parenting 101</b><br>Nurturing children's hearts before shaping their habits.</div></div>
-<div class="fr"><span class="socrow">{SOC}</span> <a href="{FB}" target="_blank" rel="noopener">Follow on Facebook</a> · <a href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a> · <a href="book.html">Hearts Before Habits</a> · <a href="printables.html">Free printables</a> · <a href="free-starter-kit.html">Free gift</a> · <a href="ramadan-planner.html">Ramadan Planner</a> · <a href="resources.html">Recommended</a> · <a href="trending.html">Trending</a> · <a href="contact.html">Contact</a></div>
+FOOTER = f'''<footer><div class="wrap">
+<div class="fcols"><div class="fbrand"><div class="fl"><img src="img/logo-v2.jpg" alt="" width="64" height="64"><div><b>Islamic Parenting 101</b><br>Nurturing children's hearts before shaping their habits.</div></div>
+<p class="sm">Gentle, Sunnah-rooted help for Muslim moms, by Tabasum Majeed.</p><span class="socrow">{SOC}</span></div>
+<div><b class="fh">Read</b><a href="articles.html">All posts</a><a href="topic-islamic-parenting.html">Islamic Parenting</a><a href="topic-gentle-parenting.html">Gentle Parenting</a><a href="topic-salah-and-quran.html">Salah &amp; Quran</a><a href="topic-ramadan.html">Ramadan</a><a href="trending.html">Trending</a></div>
+<div><b class="fh">Free resources</b><a href="free-starter-kit.html">Free Starter Kit</a><a href="printables.html">Free Printables</a><a href="tracker.html">Salah Tracker App</a><a href="resources.html">Recommended</a></div>
+<div><b class="fh">Shop &amp; more</b><a href="book.html">Hearts Before Habits</a><a href="ramadan-planner.html">Ramadan Planner</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><a href="{PIN}" target="_blank" rel="noopener">Pinterest</a></div></div>
 <p class="sm legal"><a href="privacy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer &amp; Affiliate Disclosure</a> · <a href="terms.html">Terms of Use</a> · <a href="refund-policy.html">Refund Policy</a></p>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice. As an Amazon Associate I earn from qualifying purchases.</p></div></footer>'''
 
@@ -163,16 +167,31 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
 <p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
 
 <h2>Free first — no cost, no strings</h2>
-<div class="recs">
-  <a class="rec" href="free-starter-kit.html"><b>Free gift: The Calm Mama Starter Kit</b><span>4 printable cards for gentler days — 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine, and a one-step planner. Prints in 2 minutes; your download link appears the second you sign up.</span><em>Get the free gift →</em></a>
-  <a class="rec" href="tracker.html"><b>30-Day Salah Tracker — interactive app</b><span>Tap a box on your phone after each day your family prays together. Saves your streak on your device, works offline, no sign-up — install it to your home screen like an app.</span><em>Open the tracker →</em></a>
-  <a class="rec" href="printables.html"><b>30-Day Salah Tracker (printable PDF)</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Download the free PDF →</em></a>
-  <a class="rec" href="printables.html"><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day.</span><em>Download the free PDF →</em></a>
+<div class="gifts">
+  <a class="gift" href="free-starter-kit.html"><img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"><div><span class="chip">Free gift</span><b>The Calm Mama Starter Kit</b><span>4 printable cards for gentler days: 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine and a one-step planner.</span><em>Get the free gift →</em></div></a>
+  <a class="gift" href="tracker.html"><img src="img/gifts/salah-tracker-app.jpg" alt="The interactive 30-day Salah Tracker on a phone" width="1200" height="800" loading="lazy"><div><span class="chip">Free app</span><b>30-Day Salah Tracker</b><span>Tap a box on your phone after each day your family prays together. Saves your streak on your device, works offline, no sign-up.</span><em>Open the tracker →</em></div></a>
+  <a class="gift" href="printables.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Salah Tracker (printable)</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Download the free PDF →</em></div></a>
+  <a class="gift" href="printables.html"><img src="img/gifts/good-deeds-checklist.jpg" alt="The printable Daily Good Deeds checklist" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day of the week.</span><em>Download the free PDF →</em></div></a>
 </div>
 
 <h2>Recommended by age</h2>
 {cards}
 <div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>And for you: Hearts Before Habits</b><p>A gentle Islamic parenting guide with scripts, du'as and a 30-day plan.</p><a class="btn" href="book.html">See the book</a></div></div></section>''', on=None)
+
+
+page('printables.html', 'Free Islamic Printables for Muslim Kids',
+     'Free printable Salah tracker and good-deeds checklist for Muslim kids, plus an interactive 30-day Salah tracker that works offline.', '''
+<section class="bloghead"><div class="wrap"><div class="kick">FREE RESOURCES</div><h1>Free Printables</h1>
+<p class="lead">Use them on screen or print at home, free for personal and family use. No sign-up needed.</p></div></section>
+<section class="wrap hsec" style="padding-top:34px"><div class="gifts three">
+<a class="gift" href="tracker.html"><img src="img/gifts/salah-tracker-app.jpg" alt="The interactive 30-day Salah Tracker on a phone" width="1200" height="800"><div><span class="chip">Free app · works offline</span><b>30-Day Salah Tracker, interactive</b><span>Tap a box on your phone after each day. Saves your streak on your device, works offline, no sign-up.</span><em>Open the tracker →</em></div></a>
+<a class="gift" href="printables/salah-tracker.pdf" download><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800"><div><span class="chip">Free PDF · A4 / Letter</span><b>30-Day Salah Tracker</b><span>Colour one box for each day all five prayers are done. A gentle, visual way to build the habit.</span><em>Download PDF ↓</em></div></a>
+<a class="gift" href="printables/good-deeds-checklist.pdf" download><img src="img/gifts/good-deeds-checklist.jpg" alt="The printable Daily Good Deeds checklist" width="1200" height="800"><div><span class="chip">Free PDF · A4 / Letter</span><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day.</span><em>Download PDF ↓</em></div></a>
+</div>
+<div class="giftband in"><div class="gb"><div><span class="chip">Free gift</span><h2>Want more? The Calm Mama Starter Kit</h2>
+<p>4 printable cards for calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a bedtime routine with du'as and a one-step planner.</p>
+<p><a class="btn" href="free-starter-kit.html">Get the free kit</a></p></div>
+<img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"></div></div></section>''', og='img/gifts/salah-tracker.jpg')
 
 page('trending.html', 'Trending on Pinterest: Muslim Mom & Ramadan Ideas',
      'What parents are searching and pinning on Pinterest right now, from vision boards to screen-free play and Ramadan planners, with our guides for each.', """
@@ -289,8 +308,18 @@ page('tracker.html', '30-Day Salah Tracker — Free Interactive Habit Chart',
 </script>''')
 
 # ---------- site-wide footer + head block
-NAV = [('index.html', 'Home'), ('articles.html', 'Blog'), ('free-starter-kit.html', 'Free Gift'), ('ramadan-planner.html', 'Ramadan Planner'),
-       ('printables.html', 'Free Printables'), ('book.html', 'The Book'), ('resources.html', 'Recommended'), ('about.html', 'About'), ('contact.html', 'Contact')]
+NAV = [('index.html', 'Home'), ('articles.html', 'Blog'), ('resources.html', 'Resources'),
+       ('book.html', 'The Book'), ('about.html', 'About'), ('contact.html', 'Contact')]
+# dropdowns under Blog and Resources ('' href = small group heading)
+_TOPICS = [('topic-islamic-parenting.html', 'Islamic Parenting'), ('topic-gentle-parenting.html', 'Gentle Parenting'),
+           ('topic-salah-and-quran.html', 'Salah & Quran'), ('topic-ramadan.html', 'Ramadan')]
+_CATS = [(c['file'], c['name']) for c in json.load(open('tools/categories.json', encoding='utf-8'))]
+MENU_SUB = {
+    'articles.html': [('articles.html', 'All posts'), ('', 'Topics')] + _TOPICS + [('', 'By age & need')] + _CATS,
+    'resources.html': [('free-starter-kit.html', 'Free Starter Kit'), ('printables.html', 'Free Printables'),
+                       ('tracker.html', 'Salah Tracker App'), ('ramadan-planner.html', 'Ramadan Planner'),
+                       ('resources.html', 'Recommended Books & Tools'), ('trending.html', 'Trending Ideas')],
+}
 POSTS = {a['slug'] + '.html' for a in json.load(open('articles.json', encoding='utf-8'))}
 
 
@@ -310,8 +339,19 @@ SWREG = ('<script>if("serviceWorker" in navigator){navigator.serviceWorker.regis
 
 
 def nav_for(f):
-    cur = 'articles.html' if (f in POSTS or f.startswith('topic-')) else f
-    return '<nav>' + ''.join(f'<a href="{h}"{" class=on" if h == cur else ""}>{t}</a>' for h, t in NAV) + SOC + '</nav>'
+    cur = 'articles.html' if (f in POSTS or f.startswith(('topic-', 'category-'))) else f
+    out = []
+    for h, t in NAV:
+        sub = MENU_SUB.get(h)
+        on = h == cur or (sub and any(sh == cur for sh, _ in sub))
+        link = f'<a href="{h}"{" class=on" if on else ""}>{t}</a>'
+        if not sub:
+            out.append(link)
+            continue
+        items = ''.join(f'<span class="subh">{html.escape(st)}</span>' if not sh else
+                        f'<a href="{sh}"{" class=cur" if sh == f else ""}>{html.escape(st)}</a>' for sh, st in sub)
+        out.append(f'<div class="dd">{link}<div class="sub">{items}</div></div>')
+    return '<nav>' + ''.join(out) + SOC + '</nav>'
 
 
 for f in sorted(glob.glob('*.html')):
@@ -372,7 +412,7 @@ elif os.path.exists('ads.txt'):
 
 sm = open('sitemap.xml', encoding='utf-8').read()
 lastmod = re.search(r'<lastmod>(.*?)</lastmod>', sm).group(1)
-for p in ('ramadan-planner.html', 'trending.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
+for p in ('ramadan-planner.html', 'trending.html', 'printables.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
     if f'/{p}</loc>' not in sm:
         sm = sm.replace('</urlset>', f'  <url><loc>{BASE}/{p}</loc><lastmod>{lastmod}</lastmod></url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)

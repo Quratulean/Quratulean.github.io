@@ -25,6 +25,11 @@ TOPICS = [  # (pillar slug, name, file, blurb)
 TNAME = {t[0]: t[1] for t in TOPICS}
 TFILE = {t[0]: t[2] for t in TOPICS}
 
+# Extra categories (by age and need). A post can sit in several. Each gets a page
+# like the topic pages, and appears in the Blog menu (tools/site.py MENU_BLOG).
+CATS = json.load(open('tools/categories.json', encoding='utf-8'))
+CAT_POSTS = {c['file']: [a for a in REG if a['slug'] in c['slugs']] for c in CATS}
+
 
 def topic_of(a):
     return a.get('pillar') or a['slug']
@@ -81,6 +86,7 @@ def card(a, big=False, lvl=3):
 
 def sidebar():
     topics = ''.join(f'<li><a href="{f}">{html.escape(n)}</a><span>{sum(1 for a in REG if topic_of(a) == s)}</span></li>' for s, n, f, _ in TOPICS)
+    topics += ''.join(f'<li><a href="{c["file"]}">{html.escape(c["name"])}</a><span>{len(CAT_POSTS[c["file"]])}</span></li>' for c in CATS)
     popular = [a for a in REG if a.get('type') == 'pillar'][:4]
     pop = ''.join(f'<li><a href="{a["slug"]}.html">{html.escape(a["title"])}</a></li>' for a in popular)
     return f'''<aside class="side">
@@ -88,7 +94,7 @@ def sidebar():
 <p>I write gentle, Sunnah-rooted help for Muslim moms — less yelling, more connection, and children whose good habits grow from a loving heart.</p><a href="about.html">More about me →</a></div>
 <div class="box gift"><span class="chip">Free gift</span><b>Calm Mama Starter Kit</b><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine and a planner.</p><a class="btn" href="free-starter-kit.html">Get it free</a></div>
 <div class="box"><span class="chip">New</span><a href="ramadan-planner.html"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner" width="1200" height="800" loading="lazy"></a><b>Ramadan Family Planner &amp; Kids Pack</b><p>19 printable pages to plan a calm, joyful Ramadan.</p><a href="ramadan-planner.html">See inside →</a></div>
-<div class="box"><b>Topics</b><ul class="topics">{topics}</ul></div>
+<div class="box"><b>Categories</b><ul class="topics">{topics}</ul></div>
 <div class="box"><b>Start here</b><ul class="pop">{pop}</ul></div>
 <div class="box book"><a href="book.html"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"></a><b>Hearts Before Habits</b><p>The complete guide: the 4 C's, scripts, du'as and a 30-day plan.</p><a href="book.html">About the book →</a></div>
 <div class="box"><a class="btn pinbtn" href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Follow on Pinterest</a></div>
@@ -107,7 +113,12 @@ HOME_SCHEMA = json.dumps({"@context": "https://schema.org", "@graph": [
      "logo": BASE + "/img/icon-512.png", "sameAs": ["https://www.pinterest.com/digitalallio428/"],
      "founder": {"@type": "Person", "name": "Tabasum Majeed"}}]}, ensure_ascii=False)
 feat, rest = REG[0], REG[1:]
-topic_tiles = ''.join(f'<a class="tile" href="{f}"><b>{html.escape(n)}</b><span>{html.escape(b)}</span></a>' for _, n, f, b in TOPICS)
+def _tile(f, n, b, im, count):
+    return (f'<a class="ctile" href="{f}"><img src="{im}" alt="" width="1200" height="800" loading="lazy">'
+            f'<div><b>{html.escape(n)}</b><span>{html.escape(b)}</span><em>{count} posts →</em></div></a>')
+_by = {a['slug']: a for a in REG}
+topic_tiles = ''.join(_tile(f, n, b, _by.get(s_, {}).get('image', 'img/cover.jpg'), sum(1 for a in REG if topic_of(a) == s_)) for s_, n, f, b in TOPICS)
+topic_tiles += ''.join(_tile(c['file'], c['name'], c['blurb'], _by.get(c['photo'], {}).get('image', 'img/cover.jpg'), len(CAT_POSTS[c['file']])) for c in CATS)
 by = {a['slug']: a for a in REG}
 guides = [by[s_] for s_, *_ in TOPICS if s_ in by]
 def guide_card(a):
@@ -135,13 +146,13 @@ page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
 <section class="giftband"><div class="wrap gb"><div><span class="chip">Free gift</span><h2>The Calm Mama Starter Kit</h2>
 <p>4 printable cards for gentler, calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine with du'as, and a simple weekly planner.</p>
 <p><a class="btn" href="free-starter-kit.html">Get the free kit</a></p></div>
-<img src="img/starter-kit.jpg" alt="Pages from the free Calm Mama Starter Kit" width="900" height="900" loading="lazy"></div></section>
+<img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"></div></section>
 
 <section class="wrap hsec"><div class="kick c">FROM THE BLOG</div><h2 class="c">Latest posts</h2>
 <!--CARDS--><div class="cards">{''.join(card(a) for a in REG[:6])}</div><!--/CARDS-->
 <p class="c"><a class="btn ghost" href="articles.html">See all {len(REG)} posts →</a></p></section>
 
-<section class="wrap hsec"><div class="kick c">BROWSE</div><h2 class="c">Find help by topic</h2><div class="tiles four">{topic_tiles}</div></section>
+<section class="wrap hsec"><div class="kick c">BROWSE</div><h2 class="c">Browse by category</h2><div class="ctiles">{topic_tiles}</div></section>
 
 <section class="wrap hsec c4"><div class="kick c">THE APPROACH</div><h2 class="c">The 4 C's of heart-first parenting</h2>
 <div class="grid4"><div class="t teal"><b>1. Connection</b><p>Build the bond first. Without it, every piece of advice feels like criticism.</p></div>
@@ -183,6 +194,17 @@ for slug, name, fname, blurb in TOPICS:
 <h2 class="sec">More on {html.escape(name.lower())}</h2><div class="cards two">{''.join(card(a) for a in posts[1:])}</div>
 <p class="c"><a href="articles.html">← All posts</a></p></div>{sidebar()}</div>''')
 
+# ---------- category pages
+for c in CATS:
+    posts = sorted(CAT_POSTS[c['file']], key=lambda a: a['date'], reverse=True)
+    lead = [a for a in posts if a['slug'] == c['photo']] or posts[:1]
+    rest_ = [a for a in posts if a is not lead[0]]
+    page(c['file'], c['title'], c['desc'], f'''
+<section class="bloghead"><div class="wrap"><div class="kick">CATEGORY</div><h1>{html.escape(c['name'])}</h1><p class="lead">{html.escape(c['blurb'])}</p></div></section>
+<div class="wrap blog"><div class="main"><h2 class="sec">Start here</h2>{card(lead[0], big=True)}
+<h2 class="sec">More for {html.escape(c['name'].lower())}</h2><div class="cards two">{''.join(card(a) for a in rest_)}</div>
+<p class="c"><a href="articles.html">← All posts</a></p></div>{sidebar()}</div>''')
+
 # ---------- RSS
 items = ''
 for a in REG[:20]:
@@ -199,8 +221,8 @@ open('feed.xml', 'w', encoding='utf-8').write(rss)
 # ---------- sitemap
 sm = open('sitemap.xml', encoding='utf-8').read()
 lastmod = re.search(r'<lastmod>(.*?)</lastmod>', sm).group(1)
-for _, _, f, _ in TOPICS:
+for f in [t[2] for t in TOPICS] + [c['file'] for c in CATS]:
     if f'/{f}</loc>' not in sm:
         sm = sm.replace('</urlset>', f'  <url><loc>{BASE}/{f}</loc><lastmod>{lastmod}</lastmod></url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)
-print(f'blog built: home, all posts, {len(TOPICS)} topic pages, feed.xml ({len(REG)} posts)')
+print(f'blog built: home, all posts, {len(TOPICS)} topic pages, {len(CATS)} category pages, feed.xml ({len(REG)} posts)')

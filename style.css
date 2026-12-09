@@ -234,3 +234,68 @@ header.open .menubtn span:nth-child(1){transform:translateY(7px) rotate(45deg)}h
 @media(max-width:600px){.tgrid{grid-template-columns:repeat(5,1fr)}}
 
 nav a.soc,.socrow a.soc{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border-radius:50%;background:var(--terracotta,#A8553F);color:#fff;margin-left:6px}nav a.soc:hover,.socrow a.soc:hover{background:#4F7358}.socrow a.soc{margin:0 6px 0 0;vertical-align:middle}
+/* ---- 2026-12-09 polish: dropdown menu, category photo tiles, gift cards, footer columns ---- */
+.top{background:#fffdf9ee;box-shadow:0 1px 0 #eadfcf,0 6px 18px #3b2a200a}
+.bar{max-width:1120px;margin:0 auto}
+nav{align-items:center}
+.dd{position:relative}
+.dd>a::after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px;opacity:.6}
+.sub{display:none;position:absolute;left:0;top:100%;min-width:250px;background:#fff;border-radius:16px;padding:10px;box-shadow:0 18px 40px #3b2a2026;border:1px solid #f0e6da;z-index:30}
+.dd:hover .sub,.dd:focus-within .sub{display:block}
+.dd::before{content:"";position:absolute;left:0;right:0;top:100%;height:10px}
+.sub a{display:block;padding:8px 12px;border-radius:10px;font-size:15px;font-weight:700;white-space:nowrap}
+.sub a:hover,.sub a.cur{background:var(--blush)}
+.subh{display:block;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#9c7b66;padding:10px 12px 4px}
+@media (max-width:820px){
+ header.top nav{max-height:calc(100vh - 70px);overflow:auto}
+ .sub{display:block;position:static;box-shadow:none;border:0;background:transparent;padding:0 0 6px 14px;min-width:0}
+ .dd>a::after{display:none}
+ header.top nav .sub a{padding:8px 14px;font-size:15px;font-weight:600}
+}
+/* category photo tiles (home) */
+.ctiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ctile{position:relative;display:block;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;aspect-ratio:3/2;box-shadow:0 10px 26px #3b2a201f}
+.ctile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ctile:hover img{transform:scale(1.05)}
+.ctile div{position:absolute;inset:auto 0 0 0;padding:60px 18px 16px;background:linear-gradient(180deg,#0000,#2b1d15d9 55%)}
+.ctile b{display:block;font-family:'Playfair Display',serif;font-size:22px}
+.ctile span{display:block;font-size:14px;opacity:.92;line-height:1.4}
+.ctile em{display:inline-block;margin-top:6px;font-style:normal;font-weight:900;font-size:13px;color:#F3D9CF}
+@media (max-width:900px){.ctiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.ctiles{grid-template-columns:1fr}}
+/* free gift picture cards */
+.gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:18px 0 30px}
+.gifts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gift{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;color:var(--brown);box-shadow:0 10px 26px #3b2a2014;transition:transform .2s,box-shadow .2s}
+.gift:hover{transform:translateY(-4px);box-shadow:0 16px 34px #3b2a2024}
+.gift img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+.gift>div{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;flex:1}
+.gift b{font-family:'Playfair Display',serif;font-size:21px;line-height:1.25}
+.gift>div>span:not(.chip){font-size:15px;color:#5a4a3e}
+.gift em{font-style:normal;font-weight:900;color:var(--terra);margin-top:auto;padding-top:6px}
+@media (max-width:900px){.gifts.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.gifts,.gifts.three{grid-template-columns:1fr}}
+.giftband.in{border-radius:24px;margin-top:40px;padding:34px 34px}
+.gb img{max-width:420px}
+/* starter kit page */
+.kitpage{max-width:1080px}
+.kitpage .kit{grid-template-columns:1fr 1fr}
+.kitpage .kit .cover{max-width:100%;width:100%;border-radius:20px;box-shadow:0 18px 40px #3b2a2026}
+@media (max-width:800px){.kitpage .kit{grid-template-columns:1fr}}
+.inside{margin-top:56px}
+.kpages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:22px 0 28px}
+.kpages figure{margin:0;text-align:center}
+.kpages img{width:100%;border-radius:10px;box-shadow:0 8px 22px #3b2a201f;background:#fff}
+.kpages figcaption{font-size:13px;font-weight:700;margin-top:8px;color:#6e6052}
+@media (max-width:800px){.kpages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* MailerLite button in brand colour */
+.signup .ml-form-embedSubmit button{background:var(--terra)!important;border-color:var(--terra)!important;border-radius:40px!important}
+/* footer columns */
+footer{padding:48px 0 30px}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;margin-bottom:22px}
+.fcols>div>a{display:block;color:#7a3a29;text-decoration:none;padding:3px 0;font-size:15px}.fcols>div>a:hover{text-decoration:underline}
+.fh{display:block;font-family:'Playfair Display',serif;font-size:17px;margin-bottom:8px;color:var(--brown)}
+.fbrand .sm{margin:12px 0}
+@media (max-width:800px){.fcols{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+.gift img{aspect-ratio:3/2!important;height:auto!important;object-position:center!important;max-height:none!important}
+@media (max-width:820px){header.top nav{flex-wrap:nowrap;align-items:stretch;gap:0}header.top nav>a,header.top .dd>a{display:block;text-align:left}header.top nav a.soc{display:inline-flex;align-self:flex-start;margin:8px 0 0 14px}}
