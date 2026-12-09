@@ -16,5 +16,8 @@ Turn the first trickle of Google/Pinterest visitors into email sign-ups and the 
 - **Seasonal planner (15 Dec):** confirm Ramadan/Eid dates, Eid-gift and back-to-school (Aug) offer dates.
 - **Indexing:** finish the 6 "pending" URLs (see indexing-log) and the 2 "discovered, not indexed" pages.
 
+## Playbook
+All agents: follow docs/pinterest-money-playbook.md (3-4 pins per post with different angles, same link max once a week, text-overlay pins, products before ads).
+
 ## Not this week
 No new products, Shopify, ads or ad networks (traffic is far too low). Don't rewrite pages changed in the last 28 days. No new topic outside Ramadan/Eid.
