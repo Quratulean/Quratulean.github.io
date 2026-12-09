@@ -64,3 +64,17 @@ islamic wallpaper iphone, islamic pfp, islamic pattern, islamic background (no p
 - "Gentle parenting" peaks in January (new-year resolutions): refresh gentle-parenting pins late Dec; pair with "positive parenting".
 - Niche Islamic terms are too small for Trends: keep using Pinterest search autocomplete and Search Console queries for them.
 
+
+## Pinterest related searches (pasted by owner, 9 Dec 2026, from in.pinterest.com search)
+Pinterest showed these as related-search chips (`rs=srs`), so they are terms real users click next. No volumes given.
+
+| Related search | Fit for us | Use it for |
+|---|---|---|
+| Muslim Planner | Strong | Ramadan Family Planner sales page + product pins: put "Muslim planner" in pin titles/descriptions and the planner page H2 |
+| Islamic Worksheets | Strong | Free printables (salah tracker, good deeds checklist) + a new "Islamic worksheets for kids" page/printable pack; matches the tracked "kindergarten worksheets / preschool activities printable" trend |
+| Islamic Diary | Good | Mom journal / gratitude diary angle: a printable "Islamic diary for moms" lead magnet or pin set |
+| Muslim Books | Good | *Hearts Before Habits* book pins ("Muslim books for moms", "Muslim parenting books" also appears in Search Console at pos 81) |
+| Quran Tafseer | Weak | Only for teach-Quran-to-kids pins; no tafseer content (would need scholar-checked sources) |
+| Islamic Marriage | Off-topic | Skip (outside our parenting niche) |
+
+Next steps: add "Muslim planner" and "Islamic worksheets" to `pin_queue.py` TAGS and the next product pin titles; put "Islamic worksheets for kids" on the content-gap list.
