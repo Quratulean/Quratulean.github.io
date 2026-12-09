@@ -121,3 +121,8 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 - **Never:** spin/rephrase someone else's article, copy du'a lists from other blogs, use
   AI-generated "hadith", or paste text without rewriting in our voice. Borrowed *ideas* are
   fine (topics are common); borrowed *sentences* are not.
+
+## Status log
+| Date | Slug | Type | Words | Status |
+|---|---|---|---|---|
+| 2026-12-09 | sibling-rivalry-islamic-parenting | cluster (gentle-parenting-in-islam) | 2,352 | live, IndexNow sent |

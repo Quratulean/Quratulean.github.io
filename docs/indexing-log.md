@@ -22,6 +22,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-family-routine.html | pending | | | |
 | /ramadan-activities-for-muslim-kids.html | pending | | | |
 | /praying-with-kids-around-you.html | pending | | | |
+| /sibling-rivalry-islamic-parenting.html | pending | | | published 2026-12-09 |
 | /privacy.html | skip | | 2026-12-08 | low value |
 | /terms.html | skip | | 2026-12-08 | low value |
 | /index.html | skip | | 2026-12-08 | canonical is / |
