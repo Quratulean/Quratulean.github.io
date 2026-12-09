@@ -6,6 +6,7 @@ kicker: GENTLE MUSLIM PARENTING
 type: cluster
 pillar: gentle-parenting-in-islam
 keywords: how to stop yelling at your kids, anger in Islam, Islamic parenting, gentle Muslim parenting, Sunnah anger management, calm parenting
+image: img/photos/how-to-stop-yelling-at-your-kids.jpg
 ---
 
 You asked nicely. Then you asked again. By the third time, the shoes are still in the hallway, the baby is crying, the pot is boiling over — and the words leave your mouth louder than you ever meant them to. The house goes quiet. Your child's face changes. And a few minutes later, the guilt arrives.

@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan family routine, ramadan daily schedule for families, ramadan routine with kids, ramadan schedule for moms, ramadan suhoor routine, ramadan taraweeh with kids
+image: img/photos/ramadan-family-routine.jpg
 ---
 
 It is 3:40 am. The alarm goes off. You stumble to the kitchen, your toddler is awake and wants to help, your older child refuses to eat anything, and you are already counting how many hours until you can sit down. By afternoon you are exhausted, and iftar is still two hours away.

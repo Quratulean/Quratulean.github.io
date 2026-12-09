@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan activities for muslim kids, ramadan activities for kids, ramadan crafts for kids, ramadan activities for toddlers, ramadan kindness calendar, ramadan ideas for preschoolers
+image: img/photos/ramadan-activities-for-muslim-kids.jpg
 ---
 
 You scroll through photos of perfect Ramadan homes: hand-painted lanterns, a countdown garland, a different craft every evening. Then you look at your own house. Your toddler is chewing a crayon, your seven-year-old is hungry and your teen is on the sofa. You wonder whether Ramadan can feel meaningful without a craft table the size of a classroom.

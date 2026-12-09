@@ -6,6 +6,7 @@ kicker: ISLAMIC PARENTING
 type: cluster
 pillar: islamic-parenting-guide
 keywords: body safety for muslim kids, teaching kids about private parts, good touch bad touch islam, keeping children safe, body safety scripts
+image: img/photos/body-safety-for-muslim-kids.jpg
 ---
 
 You do not want to read this article. Nobody does. Body safety feels heavy, and it is easy to think: *my child is safe, this can wait.* But protecting our children's bodies is not a Western add-on to parenting — it is part of the trust Allah placed on us when He said, "O believers! Protect yourselves and your families from a Fire" ([Quran 66:6](https://quran.com/66/6)). Protecting them includes teaching them how their own body works, who may and may not touch it, and what to do if something feels wrong.

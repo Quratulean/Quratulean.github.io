@@ -5,6 +5,7 @@ date: 2026-11-23
 kicker: ISLAMIC PARENTING
 type: pillar
 keywords: islamic parenting, how to raise muslim children, tarbiyah, muslim parenting tips, parenting in islam
+image: img/photos/islamic-parenting-guide.jpg
 ---
 
 You tucked the kids into bed an hour ago, and now you are lying awake with the same quiet question that visits many Muslim mothers: *Am I raising them well? Will they love Allah? Will they stay close to us and to their deen when they grow up?*

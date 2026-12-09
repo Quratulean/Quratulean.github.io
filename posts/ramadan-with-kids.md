@@ -5,6 +5,7 @@ date: 2026-11-23
 kicker: RAMADAN WITH KIDS
 type: pillar
 keywords: ramadan with kids, ramadan activities for kids, ramadan for toddlers, ramadan traditions, ramadan family routine
+image: img/photos/ramadan-with-kids.jpg
 ---
 
 It is the last week of Shaban. The shopping list is long, the house is a bit of a mess, and you are quietly worried. Last year Ramadan flew by in a blur of cooking, tired tempers and "I'll do better next time." This year you want something different: a Ramadan your children will remember with a smile, not just a month of cranky afternoons and a kitchen full of dishes.

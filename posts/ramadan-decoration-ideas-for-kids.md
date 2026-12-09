@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan decoration ideas, ramadan decorations for kids, diy ramadan decor, ramadan lanterns craft, ramadan home decor ideas, simple ramadan decorations
+image: img/photos/ramadan-decoration-ideas-for-kids.jpg
 ---
 
 You walk into the shop and see shelves of glittering Ramadan decorations. They are beautiful, and also expensive, and you wonder whether you need all of it. Meanwhile your children keep asking, "When are we putting up the lights?" The truth is that the loveliest **Ramadan decoration ideas** are simple, cheap and made together.

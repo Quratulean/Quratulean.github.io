@@ -6,6 +6,7 @@ kicker: ISLAMIC PARENTING
 type: cluster
 pillar: islamic-parenting-guide
 keywords: how to teach kids about allah, explain allah to a child, love of allah, teaching tawhid to children, islamic parenting
+image: img/photos/teach-kids-about-allah.jpg
 ---
 
 Your five-year-old looks up from her colouring and asks, "Where is Allah? Can I see Him? Why can't I see Him?" You freeze. You know a lot about your faith, but suddenly the right words feel far away. You want her to love Allah, not fear Him, and you don't want to say anything that will confuse her or turn her away.

@@ -6,6 +6,7 @@ kicker: SALAH AT HOME
 type: cluster
 pillar: teaching-salah-by-age
 keywords: praying with kids around you, toddler interrupts salah, child climbing on me during prayer, can I carry my baby while praying, kids fighting while I pray, salah with a baby
+image: img/photos/praying-with-kids-around-you.jpg
 ---
 
 You say the takbir. Your toddler sits on your feet. Your six-year-old announces she needs water *right now*, and your baby starts to cry from the other room. Somewhere around the second rak'ah you notice you have not heard a single word you recited, and a small, tired voice in your head says, "I am doing this badly."

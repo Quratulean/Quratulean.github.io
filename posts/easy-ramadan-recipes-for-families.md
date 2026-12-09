@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: easy ramadan recipes, easy suhoor recipes, easy iftar recipes for kids, ramadan recipes for families, healthy ramadan recipes, make ahead ramadan meals
+image: img/photos/easy-ramadan-recipes-for-families.jpg
 ---
 
 It is 4:30 pm and you are staring at a fridge that is not going to cook itself. The children are hungry in the quiet, grumpy way that only fasting households know, and you want something simple, filling and not too heavy. That is exactly why you need a short list of **easy Ramadan recipes** you can make half-asleep.

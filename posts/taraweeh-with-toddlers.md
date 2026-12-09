@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: taraweeh with toddlers, ramadan with toddlers, taraweeh with kids, praying taraweeh with a baby, ramadan toddler routine, mom ramadan guilt
+image: img/photos/taraweeh-with-toddlers.jpg
 ---
 
 It is the first night of Ramadan. You have been looking forward to taraweeh for weeks. You get your toddler into shoes, find the one missing sock, and reach the masjid just as the imam begins. Two rak'ahs in, your little one decides the prayer mat is a slide. By the fourth rak'ah you are whispering "shh" so hard you can barely hear a single ayah. You go home tired, a little tearful, and quietly wondering if **taraweeh with toddlers** is simply not for you.

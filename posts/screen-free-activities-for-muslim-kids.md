@@ -6,6 +6,7 @@ kicker: ISLAMIC PARENTING
 type: cluster
 pillar: islamic-parenting-guide
 keywords: screen free activities for kids, screen free activities muslim kids, screen time muslim kids, reduce screen time islamic parenting, screen free ramadan, quiet time activities for kids
+image: img/photos/screen-free-activities-for-muslim-kids.jpg
 ---
 
 It is 4 pm, you are tired, and the tablet is right there. You hand it over and enjoy twenty minutes of peace, and then the peace turns into a meltdown when it is time to switch it off. Later you feel the familiar guilt: *Am I doing this wrong?*

@@ -6,6 +6,7 @@ kicker: PARENTING SCIENCE
 type: cluster
 pillar: gentle-parenting-in-islam
 keywords: how much sleep does my child need, sleep by age, child bedtime routine, kids sleep hours, toddler sleep, bedtime duas for kids
+image: img/photos/how-much-sleep-does-my-child-need.jpg
 ---
 
 It is 9:40 pm. Your six-year-old is "not tired," your four-year-old has found a second wind, and you still have dishes, a lunchbox and a very short fuse. The next morning, the same child melts down over the wrong colour cup, and you wonder if it is a behaviour problem, a feelings problem, or something simpler.

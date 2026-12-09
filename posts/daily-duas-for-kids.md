@@ -6,6 +6,7 @@ kicker: ISLAMIC PARENTING
 type: cluster
 pillar: islamic-parenting-guide
 keywords: daily duas for kids, dua before eating kids, sleeping dua children, duas for children to learn, islamic duas for kids
+image: img/photos/daily-duas-for-kids.jpg
 ---
 
 At breakfast, your four-year-old reaches for her toast and you gently say, "What do we say first?" She grins and says, "Bismillah!" It is a tiny moment, but it is exactly how a Muslim child's heart gets trained: not by one big lesson, but by hundreds of small, loving reminders through the day.

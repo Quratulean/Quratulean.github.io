@@ -6,6 +6,7 @@ kicker: TEACHING KIDS SALAH & QURAN
 type: cluster
 pillar: teaching-salah-by-age
 keywords: teach quran to kids at home, quran for children, learn quran kids, quran memorisation for kids, quran routine
+image: img/photos/teach-quran-to-kids-at-home.jpg
 ---
 
 You want your children to love the Quran. But life is busy, you are not a trained teacher, and your child's attention lasts about as long as a hiccup. You wonder whether you should enrol them in classes, find an app, or try to teach them yourself, and you worry about doing it wrong.

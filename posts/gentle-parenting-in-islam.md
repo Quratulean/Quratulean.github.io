@@ -5,6 +5,7 @@ date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: pillar
 keywords: gentle parenting in islam, islamic discipline, positive parenting islam, prophet muhammad with children, muslim mom guide
+image: img/photos/gentle-parenting-in-islam.jpg
 ---
 
 It is 6:45 p.m. Dinner is half-cooked, your toddler is lying flat on the kitchen floor, and your seven-year-old has just told you, with great confidence, that you are "the worst mum in the world." You feel the heat rise in your chest. A voice in your head says, *Be firm or they will walk all over you.* Another voice says, *Be gentle — but how, exactly, when I'm this tired?*

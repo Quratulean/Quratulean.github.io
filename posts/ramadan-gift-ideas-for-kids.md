@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan gift ideas for kids, ramadan gifts for children, ramadan gift ideas for toddlers, ramadan countdown gifts, eid and ramadan presents, islamic gifts for kids
+image: img/photos/ramadan-gift-ideas-for-kids.jpg
 ---
 
 It is the last week of Sha'ban. Your phone is full of Ramadan boxes, glittery calendars and "30 gifts for 30 days" bundles. Your child saw one on a screen and now asks for it every morning. You want Ramadan to feel special for them. You also do not want it to turn into a second Christmas, or a month in which they only fast for the prize.

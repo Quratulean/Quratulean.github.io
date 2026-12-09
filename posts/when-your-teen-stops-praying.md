@@ -6,6 +6,7 @@ kicker: RAISING MUSLIM TEENS
 type: cluster
 pillar: teaching-salah-by-age
 keywords: teenager stopped praying, teen refuses to pray, child doesn't pray salah, getting teenager to pray, teen leaving salah
+image: img/photos/when-your-teen-stops-praying.jpg
 ---
 
 Nothing hits a Muslim parent harder than the sound of silence where your teen's prayer used to be. You wake for Fajr, you come home for Asr — and their door stays shut. The first instinct is a lecture. The second is a threat. The third, usually at 1am, is a quiet du'a and a fear you don't say out loud.

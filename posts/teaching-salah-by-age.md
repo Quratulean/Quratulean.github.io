@@ -5,6 +5,7 @@ date: 2026-11-23
 kicker: TEACHING KIDS SALAH
 type: pillar
 keywords: how to teach kids salah, teach child to pray, salah for kids by age, teaching prayer to children, islamic parenting
+image: img/photos/teaching-salah-by-age.jpg
 ---
 
 Your five-year-old has rolled out their little prayer mat, stood on it for exactly eleven seconds, and then asked if they can have a snack. Your ten-year-old "forgot" Asr again. Your teenager prays quickly, quietly, and without any visible joy. And you are wondering: *Am I doing this right? How do I teach salah so it lasts?*

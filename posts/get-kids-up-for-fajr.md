@@ -6,6 +6,7 @@ kicker: TEACHING KIDS SALAH
 type: cluster
 pillar: teaching-salah-by-age
 keywords: get kids up for fajr, child fajr prayer, fajr routine for kids, wake kids for fajr, teaching salah
+image: img/photos/get-kids-up-for-fajr.jpg
 ---
 
 The alarm goes off. It is still dark. You stumble to your child's bed, whisper "Fajr," and receive a groan, a pulled-up blanket and, if you are lucky, a muffled "five more minutes." You feel torn between letting them sleep and making sure they pray. Neither choice feels good.

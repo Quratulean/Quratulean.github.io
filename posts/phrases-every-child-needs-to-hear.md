@@ -6,6 +6,7 @@ kicker: ISLAMIC PARENTING
 type: cluster
 pillar: islamic-parenting-guide
 keywords: phrases every child needs to hear, words of affirmation for kids, islamic parenting, what to say to your child, kind words for children
+image: img/photos/phrases-every-child-needs-to-hear.jpg
 ---
 
 You tuck your daughter in at night and, almost without thinking, say what you say every night: "Brush your teeth. Did you pray? Switch off the light." It is all true and all necessary. But a quiet thought crosses your mind: *When was the last time I told her what I really feel?*

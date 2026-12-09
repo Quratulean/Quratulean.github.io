@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan meal plan, easy suhoor ideas for kids, iftar ideas for families, ramadan meal prep, ramadan batch cooking, healthy ramadan meals for kids
+image: img/photos/ramadan-meal-plan-with-kids.jpg
 ---
 
 It is 4 pm. You have been awake since before dawn. The kitchen is a mess, the children are hungry in the way only fasting households understand, and you are staring into the fridge wondering what, exactly, you promised yourself you would cook. Sound familiar? A **Ramadan meal plan** will not make you a chef. It will make the evening feel lighter, so that your energy goes to prayer, family and rest, not to deciding what to eat.

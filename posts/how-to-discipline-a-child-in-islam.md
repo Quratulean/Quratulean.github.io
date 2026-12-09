@@ -6,6 +6,7 @@ kicker: GENTLE MUSLIM PARENTING
 type: cluster
 pillar: gentle-parenting-in-islam
 keywords: how to discipline a child in islam, islamic discipline, discipline without hitting, consequences for kids islam, time out islam
+image: img/photos/how-to-discipline-a-child-in-islam.jpg
 ---
 
 Your eight-year-old has just slammed the door, shouted that he "hates" his sister, and refused to say sorry. You feel your own anger rising. Part of you wants to match his volume. Another part remembers that you want to raise a good Muslim child, not a frightened one. So what does **discipline in Islam** actually look like?

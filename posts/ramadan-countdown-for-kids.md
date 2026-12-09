@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan countdown for kids, ramadan countdown calendar, how to prepare kids for ramadan, ramadan advent calendar muslim, ramadan preparation for kids, getting ready for ramadan
+image: img/photos/ramadan-countdown-for-kids.jpg
 ---
 
 Your seven-year-old asks, "Is it Ramadan yet?" for the fourth time this week. Your toddler has no idea what Ramadan is, but loves anything with lights. Your teenager shrugs, but you notice they watch closely when you pull out the lantern. Children learn to love Ramadan the same way we do: by feeling it arrive, one small joy at a time.

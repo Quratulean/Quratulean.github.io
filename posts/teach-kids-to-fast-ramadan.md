@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: how to teach kids to fast, first fast for kids, kids fasting ramadan, practice fast, ramadan for children, suhoor for kids
+image: img/photos/teach-kids-to-fast-ramadan.jpg
 ---
 
 Your seven-year-old announces, with enormous pride, that she wants to fast "the whole day, like you." You smile, then worry. Is she too young? Should you let her try? What if she gets tired, dizzy, or upset and feels she failed?

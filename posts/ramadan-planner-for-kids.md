@@ -6,6 +6,7 @@ kicker: RAMADAN PLANNING
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan planner for kids, ramadan calendar for kids, ramadan planner printable, ramadan tracker for kids, ramadan good deeds chart, ramadan 2027 planner, ramadan checklist for kids
+image: img/photos/ramadan-planner-for-kids.jpg
 ---
 
 It is the night before Ramadan. You have a lovely idea in your head: a calm family month with Quran after Fajr, a kindness jar, a craft each weekend and children who wake up smiling for suhoor. By day four the chart is under the couch, the kids are tired, and you feel you have already fallen behind.

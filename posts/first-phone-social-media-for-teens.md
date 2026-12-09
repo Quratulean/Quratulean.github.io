@@ -6,6 +6,7 @@ kicker: RAISING MUSLIM TEENS
 type: cluster
 pillar: islamic-parenting-guide
 keywords: first phone for teenager, social media age limit, muslim teen phone rules, screen time teenagers islam, protecting kids from social media
+image: img/photos/first-phone-social-media-for-teens.jpg
 ---
 
 The question is not really "what age?" Every family answers that differently, and any parent who tells you there is one magic number is selling something. The real question is: **is my child's heart ready for what a phone brings into the house?**

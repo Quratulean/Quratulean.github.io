@@ -6,6 +6,7 @@ kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
 keywords: ramadan vision board, ramadan vision board ideas, ramadan goals for muslim moms, ramadan intentions, ramadan vision board for kids, muslim vision board
+image: img/photos/ramadan-vision-board.jpg
 ---
 
 Every year you promise yourself that this Ramadan will be different. You will read more Quran, shout less and make the month special for the children. And then the first week arrives, and you are tired, the kitchen is full and the beautiful plan is somewhere in your head, getting blurry.

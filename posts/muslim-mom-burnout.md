@@ -6,6 +6,7 @@ kicker: MUSLIM MOM LIFE
 type: cluster
 pillar: islamic-parenting-guide
 keywords: muslim mom burnout, self care muslim mothers, mom guilt islam, tired muslim mom, islamic self care
+image: img/photos/muslim-mom-burnout.jpg
 ---
 
 You make breakfast, pack lunches, answer the school emails, clean the kitchen, pray in between, and put the kids to bed. Then you do the dishes again. At night, you lie in the dark thinking about everything you didn't do: the Quran you didn't read, the patience you lost, the du'a you rushed. You are exhausted, and underneath the tiredness is a quiet guilt: *Shouldn't I be able to handle this? Shouldn't a good Muslim mother be more grateful, more patient, more everything?*

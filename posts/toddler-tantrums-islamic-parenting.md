@@ -6,6 +6,7 @@ kicker: GENTLE MUSLIM PARENTING
 type: cluster
 pillar: gentle-parenting-in-islam
 keywords: toddler tantrums islam, toddler tantrums muslim, big emotions toddler, islamic parenting toddlers, tantrum in public
+image: img/photos/toddler-tantrums-islamic-parenting.jpg
 ---
 
 You are at the supermarket. You said no to the biscuits. Your two-year-old has thrown herself on the floor, face red, screaming as if the world has ended. People are looking. Your heart is pounding. Part of you wants to give in, part wants to scoop her up and run, and part wants to disappear.
