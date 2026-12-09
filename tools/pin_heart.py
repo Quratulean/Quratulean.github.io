@@ -1,5 +1,5 @@
 """Heart-message pins (owner's example style, 9 Dec 2026): cinematic photo + headline with a red word + heart divider + script 'love' line.
-Photos: img/heart/<name>.jpg (AI-generated via vidIQ, cropped 1000x1500). Output: pins/heart/<name>.jpg
+Photos: img/heart/<name>.jpg (AI-generated: first 7 via vidIQ, later ones free via Google Flow, cropped 1000x1500). Output: pins/heart/<name>.jpg
 usage: python tools/pin_heart.py [--queue] [name ...]   (renders with local Google Chrome; --queue appends missing pins to docs/pin-queue.json)"""
 import sys, os, json, html, subprocess, tempfile
 from PIL import Image
@@ -87,6 +87,19 @@ PINS = [
   "slug": "muslim-mom-burnout",
   "board": "mom",
   "title": "Tired Muslim Mom? You're Not Failing | Rest Without Guilt"
+ },
+ {
+  "name": "fajr",
+  "red": "Wake them",
+  "big": "gently",
+  "sub": "for Fajr.",
+  "msg": "Start their day with love, not shouting.",
+  "fr": 104,
+  "top": 110,
+  "mask": 50,
+  "slug": "get-kids-up-for-fajr",
+  "board": "salah",
+  "title": "Get Kids Up for Fajr Without a Fight | Wake Them Gently"
  }
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
@@ -96,11 +109,12 @@ def page(p, photo):
     E = html.escape
     top = p.get('layout') == 'top'
     FADE = 'linear-gradient(180deg,rgba(250,244,234,.95) 0%,rgba(250,244,234,.86) 36%,rgba(250,244,234,0) 56%)' if top else 'linear-gradient(90deg,rgba(250,244,234,.93) 0%,rgba(250,244,234,.80) 32%,rgba(250,244,234,0) 54%)'
+    MASK = f"-webkit-mask-image:linear-gradient(180deg,#000 {p['mask']}%,transparent {p['mask']+20}%)" if p.get('mask') else ''
     msg = E(p['msg']).replace('love', f'<span class="sc">love</span>')
     return f'''<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>
 *{{margin:0;box-sizing:border-box}}html,body{{width:1000px;height:1500px;overflow:hidden}}
 body{{position:relative;background:#eee url(file:///{photo}) center {p.get('pos','50%')}/cover}}
-.fade{{position:absolute;inset:0;background:{FADE}}}
+.fade{{position:absolute;inset:0;background:{FADE};{MASK}}}
 .t{{position:absolute;left:62px;top:{p.get('top',70 if top else 300)}px;width:{p.get('w',880 if top else 470)}px}}
 .r{{font:900 {p.get('fr',128)}px/0.95 "Playfair Display",serif;color:{RED}}}
 .k{{font:700 {p.get('fk',118)}px/1.0 Oswald,sans-serif;color:{INK};letter-spacing:-.5px;margin-top:6px}}
