@@ -26,7 +26,7 @@ FOOTER = f'''<footer><div class="wrap">
 <p class="sm">Gentle, Sunnah-rooted help for Muslim moms, by Tabasum Majeed.</p><span class="socrow">{SOC}</span></div>
 <div><b class="fh">Read</b><a href="articles.html">All posts</a><a href="topic-islamic-parenting.html">Islamic Parenting</a><a href="topic-gentle-parenting.html">Gentle Parenting</a><a href="topic-salah-and-quran.html">Salah &amp; Quran</a><a href="topic-ramadan.html">Ramadan</a></div>
 <div><b class="fh">Free resources</b><a href="free-starter-kit.html">Free Starter Kit</a><a href="printables.html">Free Printables</a><a href="tracker.html">Salah Tracker App</a><a href="resources.html">Recommended</a></div>
-<div><b class="fh">Shop &amp; more</b><a href="book.html">Hearts Before Habits</a><a href="ramadan-planner.html">Ramadan Planner</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><a href="{PIN}" target="_blank" rel="noopener">Pinterest</a></div></div>
+<div><b class="fh">Shop &amp; more</b><a href="book.html">Hearts Before Habits</a><a href="ramadan-planner.html">Ramadan Planner</a><a href="goals-habit-kit.html">2027 Goals Kit</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><a href="{PIN}" target="_blank" rel="noopener">Pinterest</a></div></div>
 <p class="sm legal"><a href="privacy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer &amp; Affiliate Disclosure</a> · <a href="terms.html">Terms of Use</a> · <a href="refund-policy.html">Refund Policy</a></p>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice. As an Amazon Associate I earn from qualifying purchases.</p></div></footer>'''
 
@@ -254,6 +254,38 @@ page('ramadan-planner.html', 'Ramadan Family Planner & Kids Activity Pack (Print
 <p class="btns">{buy}</p>
 <p>Planning ahead? Read <a href="ramadan-with-kids.html">Ramadan with Kids: The Complete Guide</a> and <a href="teach-kids-to-fast-ramadan.html">How to Teach Kids to Fast</a>.</p></section>''', og='img/shop/ramadan-planner.jpg')
 
+KIT = CFG.get('goals_kit_url', '')
+kbuy = (f'<a class="btn buy" href="{html.escape(KIT)}" target="_blank" rel="noopener" onclick="window.gtag&&gtag(\'event\',\'begin_checkout\',{{currency:\'USD\',value:9,items:[{{item_name:\'2027 Goals Kit\'}}]}})">Get the kit — $9 &rarr;</a>' if KIT else
+        '<a class="btn" href="free-starter-kit.html">Launching this week — join the list to hear first</a>')
+KIN = [('Looking back at 2026 &amp; my intentions for 2027', 'Start with gratitude and a clear niyyah, not a long list.'),
+       ('One goal for each of 6 areas', 'Deen, family, health, home, learning and money — leave a blank if it isn’t its year.'),
+       ('Goal planner', 'Turn a big goal into four quarterly steps and one tiny step for this week.'),
+       ('Vision page', 'Draw, write or glue in what a good 2027 looks like.'),
+       ('Monthly habit tracker &amp; salah tracker', 'Small daily habits, tracked gently — print 12 of each.'),
+       ('Read the whole Quran in 2027', 'A 604-square page tracker: under 2 pages a day finishes it in the year.'),
+       ('Weekly planner &amp; kids’ good-habits chart', 'Your week on one page, plus a star chart for each child.'),
+       ('Monthly check-in, du’a list, mama refill menu', 'Ten quiet minutes a month to adjust without guilt.'),
+       ('Ramadan 2027 head start', 'A January to-do list so Ramadan doesn’t sneak up on you.')]
+page('goals-habit-kit.html', '2027 Goals & Habit Kit for Muslim Moms (Printable)',
+     'An 18-page printable 2027 goal planner and habit tracker for Muslim moms: salah and Quran trackers, monthly check-ins, a weekly planner and a kids habit chart.', f'''
+<section class="wrap art" style="max-width:1000px"><div class="kick">2027 · PRINTABLE KIT</div>
+<h1>The 2027 Goals &amp; Habit Kit for Muslim Moms</h1>
+<p class="lead">18 gentle, printable pages to set a few real goals, build small daily habits — salah, Quran, rest, family — and check in each month <b>without guilt</b>.</p>
+<p class="btns">{kbuy}</p>
+<p class="meta" style="text-align:center;margin:-6px 0 18px"><b>Instant PDF download</b> · US Letter &amp; A4 · print the monthly pages as often as you like</p>
+<figure class="feature"><img src="img/shop/goals-kit.jpg" alt="2027 Goals and Habit Kit cover with the habit tracker and Quran tracker pages" width="1200" height="800"></figure>
+<h2>New year goals that survive February</h2>
+<p>Most new-year plans fail by February — not because we don't care, but because they are too big for a mom's real life. This kit keeps it small: a few goals, tiny first steps, and habits you can keep on a tired day. As the Prophet ﷺ said, the most beloved deeds to Allah are those done consistently, even if small (Bukhari 6464, Muslim 783).</p>
+<img src="img/shop/goals-kit-pages.jpg" alt="Pages from the kit: cover, six-area goals, habit tracker, salah tracker, Quran in a year tracker and weekly planner" width="1000" height="1500" style="width:100%;max-width:560px;height:auto;margin:12px auto 24px;border-radius:16px">
+<h2>What's inside</h2><ul class="chk">{''.join(f'<li><b>{a}</b> — {b}</li>' for a, b in KIN)}</ul>
+<h2>Good to know</h2><ul><li>Instant PDF download in <b>US Letter and A4</b>. Print the monthly and weekly pages as many times as you need.</li>
+<li>Undated monthly pages, so you can start any month.</li>
+<li>Hadith and Quran are quoted with their sources. For fiqh questions, please ask a qualified scholar.</li>
+<li>Personal and family use. Please don't share the file.</li>
+<li>Something wrong with your files? See our <a href="refund-policy.html">Refund Policy</a>; we'll fix it or refund you.</li></ul>
+<p class="btns">{kbuy}</p>
+<p>Ramadan 2027 starts around 8 February: see the <a href="ramadan-planner.html">Ramadan Family Planner</a> too.</p></section>''', og='img/shop/goals-kit.jpg')
+
 page('404.html', 'Page not found', 'This page could not be found.', '''
 <section class="wrap art c"><div class="kick">404</div><h1>This page wandered off</h1>
 <p class="lead">The page you were looking for isn't here. Try one of these instead:</p>
@@ -318,6 +350,7 @@ MENU_SUB = {
     'articles.html': [('articles.html', 'All posts'), ('', 'Topics')] + _TOPICS + [('', 'By age & need')] + _CATS,
     'resources.html': [('free-starter-kit.html', 'Free Starter Kit'), ('printables.html', 'Free Printables'),
                        ('tracker.html', 'Salah Tracker App'), ('ramadan-planner.html', 'Ramadan Planner'),
+                       ('goals-habit-kit.html', '2027 Goals & Habit Kit'),
                        ('resources.html', 'Recommended Books & Tools')],
 }
 POSTS = {a['slug'] + '.html' for a in json.load(open('articles.json', encoding='utf-8'))}
@@ -412,7 +445,7 @@ elif os.path.exists('ads.txt'):
 
 sm = open('sitemap.xml', encoding='utf-8').read()
 lastmod = re.search(r'<lastmod>(.*?)</lastmod>', sm).group(1)
-for p in ('ramadan-planner.html', 'trending.html', 'printables.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
+for p in ('ramadan-planner.html', 'goals-habit-kit.html', 'trending.html', 'printables.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
     if f'/{p}</loc>' not in sm:
         sm = sm.replace('</urlset>', f'  <url><loc>{BASE}/{p}</loc><lastmod>{lastmod}</lastmod></url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)
