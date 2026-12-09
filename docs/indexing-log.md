@@ -31,3 +31,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | Date | Requested | Newly indexed | Note |
 |---|---|---|---|
 | 2026-12-08 | 10 | - | first batch, by hand via Claude in Chrome |
+| /prepare-for-ramadan-with-kids.html | pending | | | published 2026-12-09 |

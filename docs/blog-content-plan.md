@@ -126,3 +126,4 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 | Date | Slug | Type | Words | Status |
 |---|---|---|---|---|
 | 2026-12-09 | sibling-rivalry-islamic-parenting | cluster (gentle-parenting-in-islam) | 2,352 | live, IndexNow sent |
+| 2026-12-09 | prepare-for-ramadan-with-kids | published, cluster: ramadan-with-kids |
