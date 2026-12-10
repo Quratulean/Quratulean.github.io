@@ -15,3 +15,11 @@ Subject: Pitch: gentle Islamic parenting article for your readers
 - Reply with real help in Muslim-mom Facebook groups; share an article only when it answers the question (read group rules).
 - Ask 3 people you know with blogs/websites to link "Hearts Before Habits" at book.html.
 - Never buy links. Expect results in 2–3 months; links from 5–10 relevant sites matter more than 100 junk ones.
+
+## Execution log (10 Dec 2026 — all targets re-verified live)
+- ✅ **Quran In Depth pitch SUBMITTED** via its on-page form (no login/CAPTCHA). On-screen confirmation: "Pitch Received! … will reply within 5–7 business days" to the owner's email. Topic: "Praying With Kids Around You: a calm routine for busy Muslim moms", sample = praying-with-kids-around-you.html. Do-follow link promised by their page.
+- ✅ **Muslimah Bloggers guest pitch EMAILED** to admin@muslimahbloggers.com via Zapier Gmail (their Write-For-Us route; site has no working contact form). Same pitch, adapted to their guidelines (750+ words, parenting category, image + bio). Gmail thread `1a25f8e52028bdfb`.
+- ⛔ **Muslimah Bloggers directory**: submit-listing redirects to account registration + activation email → owner step (details prepared in chat).
+- ⛔ **Feedspot**: "Submit Your Blog" form filled (name/URL), but submit redirects to magic-link login → owner step (details prepared in chat).
+- ❌ **SoulfulMuslim**: domain `soulfulmuslim.blog` no longer resolves (ERR_NAME_NOT_RESOLVED) → dropped.
+- ❌ **The Thinking Muslim**: /guest-submissions/ is a "Coming Soon" placeholder, no contact → dropped, re-check in Jan 2027.
