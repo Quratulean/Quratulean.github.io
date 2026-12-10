@@ -118,6 +118,14 @@ Breathe first. This isn't ingratitude forever. It's a child who built a picture 
 
 If comparing turns into war, our guide to [sibling rivalry in Islam](sibling-rivalry-islamic-parenting.html) has more words for that exact moment.
 
+<div class="tip"><b>If it saves you a trip, for Eid morning (affiliate links):</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=eid+money+envelopes+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Eidi money envelopes</a></li>
+<li><a href="https://www.amazon.com/s?k=eid+mubarak+decorations&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Eid decorations for the bedroom door</a></li>
+<li><a href="https://www.amazon.com/s?k=kids+prayer+mat+muslim&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A child-size prayer mat for the Eid prayer</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## When Eid Feels Small or Lonely
 
 Maybe your family is far away. Maybe you're the only Muslim in your home, or money is tight, or someone you love isn't here this year.

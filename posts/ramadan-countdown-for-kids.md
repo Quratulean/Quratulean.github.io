@@ -91,6 +91,14 @@ You do not need a fancy calendar. A line of 30 envelopes on a string works. So d
 
 <div class="tip"><b>Try this tonight:</b> Write "Ramadan is coming" on the fridge with today's date and the date you expect it to begin. Add one small drawing from each child. That is your first day.</div>
 
+<div class="tip"><b>If you would rather not make the calendar from scratch (affiliate links):</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=ramadan+countdown+calendar+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A reusable Ramadan countdown calendar</a></li>
+<li><a href="https://www.amazon.com/s?k=numbered+advent+pouches+1-30&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Small numbered pouches or envelopes</a></li>
+<li><a href="https://www.amazon.com/s?k=moon+and+star+stickers+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Moon and star stickers</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## Keep It About the Heart, Not the Prize
 
 A warning from experience: when countdowns become reward systems, children can start doing good things for the sticker, not for Allah. A sweet treat each day is lovely, but if the whole calendar is about candy, Ramadan can become a candy month.

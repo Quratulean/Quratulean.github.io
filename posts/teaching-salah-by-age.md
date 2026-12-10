@@ -103,6 +103,14 @@ Teenagers need dignity and trust more than reminders. Your job shifts from manag
 
 **Avoid:** Ultimatums, withdrawing love, or taking away the things that connect you.
 
+<div class="tip"><b>Small things that can make salah feel like theirs (affiliate links):</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=kids+prayer+mat+muslim&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A child-size prayer mat</a></li>
+<li><a href="https://www.amazon.com/s?k=girls+prayer+dress+hijab+set&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A prayer outfit for girls</a></li>
+<li><a href="https://www.amazon.com/s?k=learning+salah+book+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A picture book about learning to pray</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## A Simple Family Salah Routine
 
 Here is a routine that works for many families, and it takes under ten minutes of "extra" effort:

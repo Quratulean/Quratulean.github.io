@@ -99,6 +99,14 @@ You do not need to do all forty. Pick five and start there.
 
 <div class="tip"><b>Try this tonight:</b> Put a "boredom box" on a shelf with five things from this list: paper, crayons, play dough, a game and a book. Tomorrow, when your child says "I'm bored," point to the box.</div>
 
+<div class="tip"><b>Things worth keeping on a low shelf (affiliate links):</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=islamic+puzzles+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Islamic puzzles</a></li>
+<li><a href="https://www.amazon.com/s?k=mosque+building+blocks+set&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Mosque building block sets</a></li>
+<li><a href="https://www.amazon.com/s?k=stories+of+the+prophets+for+kids+book&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Stories of the Prophets books</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## A Salah-Anchored Routine: Screen-Free by Design
 
 Rather than fighting screens all day, anchor screen-free time to something that already happens: the five prayers. When a prayer time comes in, the screen goes off and a ritual begins.

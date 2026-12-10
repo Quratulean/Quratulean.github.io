@@ -71,6 +71,14 @@ Print or write short du'as, such as the one for breaking the fast or for forgive
 
 For du'as to include, see our guide to [daily du'as for kids](daily-duas-for-kids.html).
 
+<div class="tip"><b>A few ready-made pieces to mix with the homemade ones (affiliate links):</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=ramadan+lanterns+battery+operated&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Battery-powered lanterns, safer than candles</a></li>
+<li><a href="https://www.amazon.com/s?k=crescent+moon+star+string+lights&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Crescent and star string lights</a></li>
+<li><a href="https://www.amazon.com/s?k=ramadan+craft+kit+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A Ramadan craft kit for kids</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## Decoration Ideas by Age
 
 | Age | What they can do | Keep in mind |

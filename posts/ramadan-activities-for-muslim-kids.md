@@ -78,6 +78,14 @@ Teens need autonomy and meaning. Avoid nagging; invite and trust.
 29. **Ramadan countdown to Eid.** Cross off days together and talk about what you hope to improve.
 30. **Eid-eve craft.** Make cards or decorations the night before Eid so the excitement builds.
 
+<div class="tip"><b>Handy supplies for these activities (affiliate links):</b>
+<ul>
+<li><a href="https://www.amazon.com/s?k=kids+craft+supplies+kit&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A basic craft supply box</a></li>
+<li><a href="https://www.amazon.com/s?k=good+deeds+reward+chart+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A good-deeds sticker chart</a></li>
+<li><a href="https://www.amazon.com/s?k=ramadan+activity+book+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Ramadan activity and colouring books</a></li>
+</ul>
+<small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## A Weekly Rhythm (So You Do Not Burn Out)
 
 You do not need a new activity every day. Try this simple pattern:
