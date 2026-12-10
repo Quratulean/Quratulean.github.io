@@ -70,7 +70,7 @@ def check(p):
     items = ''.join(f'<li><i></i>{E(x)}</li>' for x in p['items'])
     return f'''<style>{BASE}body{{background:{C['blush']}}}.pg{{position:absolute;left:60px;right:60px;top:60px;bottom:110px;background:{C['cream']};border-radius:20px;box-shadow:0 18px 40px rgba(0,0,0,.18);padding:56px 64px}}
 .k{{font:900 24px Lato;letter-spacing:.22em;color:{C['terra']}}}.h{{font:900 84px/1 "Playfair Display",serif;color:{C['ink']};margin:14px 0 30px}}
-ul{{list-style:none;padding:0;columns:1}}li{{font:700 40px/1 Lato;color:{C['ink']};display:flex;align-items:center;gap:24px;margin:0 0 33px}}
+ul{{list-style:none;padding:0;columns:1}}li{{font:700 {p.get('fs',40)}px/1.15 Lato;color:{C['ink']};display:flex;align-items:center;gap:24px;margin:0 0 {p.get('gap',33)}px}}
 li i{{flex:none;width:44px;height:44px;border:4px solid {C['sage']};border-radius:8px}}.f{{position:absolute;right:40px;top:40px}}
 .tag{{position:absolute;left:64px;bottom:40px;font:700 46px Caveat,cursive;color:{C['sage']}}}</style>
 <div class="pg"><div class="f">{flower(C['terra'],90)}</div><div class="k">{p['kick']}</div><div class="h">{p['head']}</div><ul>{items}</ul><div class="tag">{p['sub']}</div></div>{URL}'''
@@ -145,6 +145,43 @@ PINS = [
       head='Your teen <span>stopped</span> praying?', sub='Read this before you say a word.',
       title='When Your Teen Stops Praying | What to Say (and Not Say)',
       desc='When your teen stops praying, what you say next matters. Gentle, practical steps for Muslim parents to reconnect, keep the door open and help your teen come back to salah.'),
+
+ # batch 2 (2026-12-10): articles that had no pins
+ dict(name='ramadan-prep-check', style='check', slug='prepare-for-ramadan-with-kids', board='ramadan', kick='6-WEEK PLAN · RAMADAN 2027',
+      head='Prepare for Ramadan With Kids', sub='A little each week, starting now', fs=50, gap=92,
+      items=['Talk before you plan', 'Move sleep earlier, slowly', 'A 5-minute Quran habit', 'Plan the food once', 'Excitement kids can see'],
+      title='How to Prepare for Ramadan With Kids | 6-Week Plan Checklist',
+      desc='How to prepare for Ramadan with kids in 6 gentle weeks: talk first, move sleep earlier, start a 5-minute Quran habit, plan the food once and build excitement kids can see. Start now for Ramadan 2027.'),
+ dict(name='siblings-huge', style='huge', slug='sibling-rivalry-islamic-parenting', board='gentle',
+      head='Your kids fight <span>all</span> day?', sub='Try this calm 5-step reset tonight.',
+      title='Sibling Rivalry in Islam | What to Do When Kids Fight',
+      desc='Sibling rivalry in Islam: what the story of Yusuf teaches parents, the Prophet’s ﷺ instruction about fairness, a five-step reset for the moment and a two-week plan for calmer siblings.'),
+ dict(name='eid-collage', style='collage', slug='how-to-make-eid-special-for-kids', board='ramadan', kick='EID WITH KIDS',
+      photos=['how-to-make-eid-special-for-kids', 'ramadan-gift-ideas-for-kids', 'ramadan-decoration-ideas-for-kids', 'ramadan-family-routine'],
+      head='Make Eid Special for Kids', sub='a calm mom’s plan',
+      title='How to Make Eid Special for Kids | Sunnah Traditions & Calm Plan',
+      desc='How to make Eid special for kids: five Sunnah traditions, a calm Eid morning routine, ideas by age, a night-before setup and gifts and Eidi without tears, even when Eid feels small.'),
+ dict(name='praying-band', style='band', slug='praying-with-kids-around-you', board='salah', kick='FOR BUSY MOMS',
+      head='Praying With Kids Around You', sub='A calm salah routine, step by step',
+      title='Praying With Kids Around You | Calm Salah Routine for Busy Moms',
+      desc='Praying with kids around you feels hard, and that is normal. See what the Sunnah shows, a calm step-by-step salah routine, ideas by age and what to do when children talk or fight during your prayer.'),
+ dict(name='mealplan-poster', style='poster', slug='ramadan-meal-plan-with-kids', board='ramadan', kick='RAMADAN 2027',
+      head='Ramadan Meal Plan for Families', sub='Easy suhoor &amp; iftar ideas<br>+ a sample week',
+      title='Ramadan Meal Plan for Families | Easy Suhoor and Iftar Ideas',
+      desc='An easy Ramadan meal plan for families: four simple rules, slow-energy suhoor, a gentle iftar, a sample week that won’t wear you out, batch cooking tips and ways to get the kids involved.'),
+ dict(name='bodysafety-editorial', style='editorial', slug='body-safety-for-muslim-kids', board='gentle', kick='A GENTLE ISLAMIC GUIDE',
+      head='Body Safety for <b>Muslim Kids</b>', sub='Simple rules to teach by age, with scripts you can use',
+      title='Body Safety for Muslim Kids | A Gentle Islamic Guide by Age',
+      desc='Body safety for Muslim kids, taught gently: what Islam already gives us, simple rules by age, the one sentence every child needs to hear, scripts you can use and what to do if a child tells you something.'),
+ dict(name='firstphone-scrap', style='scrap', slug='first-phone-social-media-for-teens', board='gentle',
+      head='Your Teen’s <span>First Phone</span>', cap='readiness, not just age',
+      items=['Write an agreement together', 'Protect the gaze, gently', 'Make it a means of good'],
+      title='First Phone for Your Teen | An Islamic Guide to Screens',
+      desc='Giving your teen a first phone? An Islamic guide to screens: readiness, not just age, a family agreement you write together, protecting the gaze without a siege and what to do when rules are broken.'),
+ dict(name='guide-two', style='two', slug='islamic-parenting-guide', board='gentle',
+      photos=['islamic-parenting-guide', 'gentle-parenting-in-islam'], num='5', head='Foundations of Islamic Parenting', sub='THE COMPLETE GUIDE FOR MUSLIM MOMS',
+      title='Islamic Parenting Guide | 5 Foundations for Muslim Moms',
+      desc='Islamic parenting, the complete guide for Muslim moms: five foundations, what to do at every age, daily habits that make the biggest difference and what to say when things go wrong.'),
 ]
 
 def render(p, out, tmp):
