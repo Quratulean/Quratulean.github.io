@@ -70,3 +70,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 |---|---|---|---|
 | 2026-12-08 | 10 | - | first batch, by hand via Claude in Chrome |
 | 2026-12-10 | 10 | 9 | Also found 28 pending or newly listed pages already on Google (see table). 1 old request (screen-free activities) still not indexed. 7 pages left pending, not inspected yet. Quota not hit. Moved a misplaced table row. |
+| /how-to-make-eid-special-for-kids.html | pending | | | published 2026-12-10 |

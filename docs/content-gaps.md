@@ -9,7 +9,7 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 | 3 | **Child refuses Quran** | Academy blogs sell classes; no home diagnostic | `child-refuses-quran-class` | wk 3 |
 | 4 | **Screen time for Muslim kids** | Results are app-maker marketing; thin Islamic reasoning. Honest angle: no ruling on minutes; salah-anchored routine; WHO/AAP-type limits as guides | `screen-time-muslim-kids` | wk 5 |
 | 5 | ~~**Sibling rivalry in Islam**~~ WRITTEN 9 Dec 2026 | Few practical scripts; Yusuf story + fairness between children (Bukhari/Muslim, gift hadith) | `sibling-rivalry-islamic-parenting` | wk 6 |
-| 6 | **Eid with kids** | Only craft lists; no parenting piece (traditions, gifts, overwhelm). Peak Mar 2027 | `eid-with-kids` | Feb |
+| 6 | ~~**Eid with kids**~~ WRITTEN 10 Dec 2026 (`how-to-make-eid-special-for-kids`) | Only craft lists; no parenting piece (traditions, gifts, overwhelm). Peak Mar 2027 | `eid-with-kids` | Feb |
 | 7 | **Taraweeh/Ramadan with toddlers (moms)** | Almost no coverage found | `taraweeh-with-toddlers` | wk 5 |
 | 8 | **Strict vs gentle** | Mothers agonise; "firm on values, gentle on child" | `how-strict-should-muslim-parents-be` | wk 7 |
 | 9 | **Raising Muslim kids in the West / fitting in** | Identity pain is real | `raising-muslim-kids-in-the-west` | wk 8 |
