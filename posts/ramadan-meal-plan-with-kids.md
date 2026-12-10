@@ -88,6 +88,8 @@ Repeat this pattern each week with small changes. By week two, you will not need
 
 <div class="tip"><b>Try this tonight:</b> Write seven iftar meals on a piece of paper and stick it on the fridge. Ask each child to choose one. That is your plan for week one.</div>
 
+**Free printable:** download the [Ramadan Grocery List](printables/ramadan-grocery-list.pdf) (2 pages, free). Page 1 is a stock-up list of the pantry basics in this guide. Page 2 is a weekly list with space for each night's iftar. Print one copy of it each week.
+
 ## Batch Cooking: Your Best Friend
 
 If you do one thing from this article, do this: **spend two or three hours before Ramadan cooking and freezing.**
@@ -148,6 +150,7 @@ Many families feel the pressure of Ramadan prices. The good news is that the mos
 - Whole chickens or cheaper cuts cooked slowly
 - Soup made from vegetable scraps and leftovers
 - A shared potluck iftar, where each family brings one dish
+- A written list: shop once a week with the [free grocery list](printables/ramadan-grocery-list.pdf) and buy only what is on it
 
 If you can, pay it forward. Even one extra portion for a neighbor, a new mother or a student living alone is a beautiful act, and remember that giving a fasting person food to break their fast carries a great reward. Children love being part of this: let them carry the plate to the door.
 
