@@ -5,7 +5,7 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 | # | Gap (article) | Why it's open | Slug | When |
 |---|---|---|---|---|
 | 1 | **Ramadan activities by age** | Crowded by free printables, but few combine age plan + Sunnah + fasting reality. Tie-in: sells the $7 planner directly. Season is NOW | `ramadan-activities-for-kids-by-age` | wk 4 |
-| 2 | **Muslim mom guilt / ibadah guilt** | Only essays; no minimum-day plan | `muslim-mom-guilt-ibadah` | wk 2 |
+| 2 | ~~**Muslim mom guilt / ibadah guilt**~~ WRITTEN 11 Dec 2026 (`no-time-for-ibadah-as-a-mom`) | Only essays; no minimum-day plan | `muslim-mom-guilt-ibadah` | wk 2 |
 | 3 | **Child refuses Quran** | Academy blogs sell classes; no home diagnostic | `child-refuses-quran-class` | wk 3 |
 | 4 | **Screen time for Muslim kids** | Results are app-maker marketing; thin Islamic reasoning. Honest angle: no ruling on minutes; salah-anchored routine; WHO/AAP-type limits as guides | `screen-time-muslim-kids` | wk 5 |
 | 5 | ~~**Sibling rivalry in Islam**~~ WRITTEN 9 Dec 2026 | Few practical scripts; Yusuf story + fairness between children (Bukhari/Muslim, gift hadith) | `sibling-rivalry-islamic-parenting` | wk 6 |

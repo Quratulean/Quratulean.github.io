@@ -59,6 +59,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /category-mom-wellbeing.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /category-activities.html | pending |  | 2026-12-11 | not on Google yet; daily quota full on 2026-12-11 |
 | /category-faith-and-character.html | pending |  | 2026-12-11 | not on Google yet; daily quota full on 2026-12-11 |
+| /no-time-for-ibadah-as-a-mom.html | pending |  | 2026-12-11 | published 2026-12-11 |
 | /ramadan-planner.html | indexed | | 2026-12-10 | |
 | /refund-policy.html | indexed |  | 2026-12-11 |  |
 | /resources.html | indexed | | 2026-12-10 | |
