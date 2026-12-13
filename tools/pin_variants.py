@@ -25,7 +25,7 @@ HOOK = {
  'ramadan-activities-for-muslim-kids': 'Bored kids in Ramadan? Try these.',
  'ramadan-family-routine': 'What does a calm Ramadan day look like?',
  'ramadan-gift-ideas-for-kids': 'What to give kids in Ramadan?',
- 'product-planner': 'Plan Ramadan 2027 in one sitting',
+ 'product-planner': 'Plan Ramadan in one sitting',
  'product-book': 'Parent from the heart, not from guilt',
 }
 CTA = {'product-planner': ('Get the planner  &rarr;', 'Get the $7 planner  &rarr;', 'Tap to get the planner &rarr;'), 'product-book': ('Get the book  &rarr;', 'Get the book  &rarr;', 'Tap to get the book &rarr;')}
@@ -68,7 +68,7 @@ ITEMS_D = {
  'teach-kids-about-allah': ('LOVE FIRST', ['Start with love and mercy', 'Simple words by age', 'Notice Allah in everyday things', 'Answer hard questions gently']),
  'teach-kids-to-fast-ramadan': ('FASTING BY AGE', ['Start small, build gently', 'What is fard and when', 'Suhoor and iftar tips', 'Praise effort, not perfection']),
  'teach-quran-to-kids-at-home': ('QURAN AT HOME', ['A 10-minute daily routine', 'Make it a loved habit', 'Age-by-age ideas', 'Build love before memorising']),
- 'ramadan-planner-for-kids': ('RAMADAN 2027 · FOR KIDS', ['What to include (and skip)', 'A simple weekly layout', 'Age-by-age goals that stick', 'Salah, Quran & good-deeds trackers', 'Start before Ramadan 2027']),
+ 'ramadan-planner-for-kids': ('RAMADAN · FOR KIDS', ['What to include (and skip)', 'A simple weekly layout', 'Age-by-age goals that stick', 'Salah, Quran & good-deeds trackers', 'Start before Ramadan begins']),
  'ramadan-activities-for-muslim-kids': ('BY AGE · TODDLER TO TEEN', ['30 simple, low-prep ideas', 'Toddler crafts to teen projects', 'Meaningful, not just busy', 'A rhythm so you don\'t burn out']),
  'ramadan-family-routine': ('RAMADAN FAMILY ROUTINE', ['A sample day, suhoor to taraweeh', 'Sleep tips that actually work', 'Easy meals, less stress', 'A plan for hard days']),
  'how-to-stop-yelling-at-your-kids': ('7 SUNNAH STEPS', ['7 steps to calm down in the moment', 'Exact words to say instead', 'What to do after you yell', 'Gentle, faith-rooted, no guilt']),
@@ -77,7 +77,7 @@ ITEMS_D = {
  'muslim-mom-burnout': ('REST WITHOUT GUILT', ['Know the signs of burnout', 'What Islam says about rest', '9 gentle ways to recover', 'Permission to be imperfect']),
  'get-kids-up-for-fajr': ('EASIER MORNINGS', ['The night-before steps', 'The exact words that wake them', 'Age-by-age tips', 'Stop the morning battle']),
  'phrases-every-child-needs-to-hear': ('SAY ONE TONIGHT', ['10 phrases children need to hear', 'Words of affirmation, Islamic heart', 'Watch your child light up tonight', 'Printable cards in the free kit']),
- 'product-planner': ('JUST $7 · RAMADAN 2027', ['19 printable pages', 'Good-deeds calendar', 'Fasting & salah trackers', 'Quran tracker + duas + word search', 'Print today, use all month']),
+ 'product-planner': ('JUST $7 · RAMADAN PLANNER', ['19 printable pages', 'Good-deeds calendar', 'Fasting & salah trackers', 'Quran tracker + duas + word search', 'Print today, use all month']),
  'product-book': ('NEW BOOK · KINDLE $4.99', ['Heart first, habit second', 'Real scripts for hard moments', 'Quran & hadith with sources', 'Kindle $4.99 · Paperback $14.99']),
 }
 def variant_e(slug):
@@ -177,7 +177,7 @@ def main():
         if slug.startswith('product-'):
             for v, f in (('a', None), ('b', 'b'), ('c', 'c'), ('d', 'd'), ('e', 'e')):
                 if v == 'a':
-                    t = F.page(slug, *F.ART[slug][:1], 'RAMADAN 2027' if 'planner' in slug else 'NEW BOOK', F.ART[slug][1], F.ART[slug][2], True).replace('Read the free guide  \u2192', CTA[slug][0]).replace('Read the free guide  →', CTA[slug][0])
+                    t = F.page(slug, *F.ART[slug][:1], 'RAMADAN PLANNER' if 'planner' in slug else 'NEW BOOK', F.ART[slug][1], F.ART[slug][2], True).replace('Read the free guide  \u2192', CTA[slug][0]).replace('Read the free guide  →', CTA[slug][0])
                 else:
                     t = variant(slug, v).replace('Read the free guide  &rarr;', CTA[slug][1]).replace('Tap to read the guide &rarr;', CTA[slug][2])
                 src = os.path.join(tmp, f'{slug}-{v}.html'); open(src, 'w', encoding='utf-8').write(t)

@@ -6,7 +6,7 @@ import featured as F
 slug = sys.argv[1]; sec = sys.argv[2] if len(sys.argv) > 2 else '7'
 ph, sub = F.PIN[slug]; head, ic, tint = F.ART[slug]
 cta = {'product-planner': 'Get the planner  →'}.get(slug, 'Read the free guide  →')
-kick = 'RAMADAN 2027' if 'ramadan' in slug else 'ISLAMIC PARENTING'
+kick = 'RAMADAN WITH KIDS' if 'ramadan' in slug else 'ISLAMIC PARENTING'
 html = F.page(slug, head, kick, ic, tint, True).replace('Read the free guide  →', cta)
 css = '''<style>
 @keyframes pop{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}

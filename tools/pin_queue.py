@@ -14,7 +14,7 @@ BOARD = {'gentle-parenting-in-islam': 'gentle', 'how-to-stop-yelling-at-your-kid
  'ramadan-planner-for-kids': 'ramadan', 'ramadan-activities-for-muslim-kids': 'ramadan', 'ramadan-family-routine': 'ramadan', 'ramadan-gift-ideas-for-kids': 'ramadan'}
 TAGS = {'gentle': '#islamicparenting #gentleparenting #muslimmom #muslimkids', 'dua': '#duasforkids #islamicparenting #muslimkids #teachkidsdua',
  'mom': '#muslimmom #momlife #islamicreminders #selfcareforMuslimmoms', 'salah': '#teachkidssalah #islamicparenting #muslimmom #quranforkids',
- 'ideas': '#islamicparenting #muslimmom #muslimkids #tarbiyah', 'ramadan': '#ramadanwithkids #ramadan2027 #ramadanactivities #muslimmom'}
+ 'ideas': '#islamicparenting #muslimmom #muslimkids #tarbiyah', 'ramadan': '#ramadanwithkids #ramadan #ramadanactivities #muslimmom'}
 def meta(slug):
     return {k.strip(): v.strip() for k, v in F.meta_of(f'posts/{slug}.md').items()}
 def article_pin(slug, v):
@@ -25,7 +25,7 @@ def article_pin(slug, v):
     return {'board_id': B[b], 'board': b, 'title': title, 'image': img, 'link': f'{SITE}/{slug}.html',
             'description': f"{m['description']} {TAGS[b]}"}
 PRODUCT = {
- 'planner': ('product-planner', f'{SITE}/ramadan-planner.html', 'printables', 'Ramadan Family Planner & Kids Activity Pack: 19 printable pages with a good-deeds calendar, fasting and salah trackers, Quran tracker, duas and Islamic worksheets like a word search. Just $7. #ramadanplanner #muslimplanner #islamicworksheets #ramadan2027'),
+ 'planner': ('product-planner', f'{SITE}/ramadan-planner.html', 'printables', 'Ramadan Family Planner & Kids Activity Pack: 19 printable pages with a good-deeds calendar, fasting and salah trackers, Quran tracker, duas and Islamic worksheets like a word search. Just $7. #ramadanplanner #muslimplanner #islamicworksheets #ramadan'),
  'book': ('product-book', f'{SITE}/book.html', 'book', 'Hearts Before Habits by Tabasum Majeed: a calm, Sunnah-based Islamic parenting guide for Muslim moms. Heart first, habit second. Available on Amazon Kindle and paperback. #islamicparentingbook #heartsbeforehabits #muslimmom #islamicparenting'),
 }
 def product_pin(kind, v):

@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import featured as F
 C = F.C
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-S = lambda n: n if isinstance(n, str) else 'file:///' + os.path.join(ROOT, 'img', 'stock', f'pexels-{n}.jpg')
+S = lambda n: n if isinstance(n, str) else 'file:///' + os.path.join(ROOT, 'img', 'stock', f'pexels-{n}.jpg').replace(chr(92), '/')
 FL = lambda n: 'file:///' + os.path.join(ROOT, 'img', 'pins', n)
 BR, TE, MU, SA, BL, CR = C['brown'], C['terra'], C['mustard'], C['sage'], C['blush'], C['cream']
 E = html.escape
@@ -58,7 +58,7 @@ def collage(photos, kick, num, head, items, cta):
 <div class="url" style="position:absolute;left:0;right:0;bottom:24px;font-size:26px;color:{TE}">islamicparenting101.com</div>'''
 
 PINS = {
- 'creative-lantern-ramadan': lantern('RAMADAN 2027', 'Ramadan Is Coming.<br>Do You Have a Plan?', 'A calm, joyful Ramadan with kids starts now', 'Get the free Ramadan guide →'),
+ 'creative-lantern-ramadan': lantern('RAMADAN IS COMING', 'Ramadan Is Coming.<br>Do You Have a Plan?', 'A calm, joyful Ramadan with kids starts now', 'Get the free Ramadan guide →'),
  'creative-instead-of-yelling': versus(6157226, '50% 55%', 'GENTLE PARENTING', 'Instead of Yelling…', [('"Stop it right now!"', 'Get low, say it calmly'), ('Counting to three', 'Offer two choices'), ('Shouting from the kitchen', 'Walk over and connect')], 'Read the 7 Sunnah steps →'),
  'creative-scrapbook-morning': scrapbook(9579261, 'CALM MORNING', 'A Calm Fajr Morning', ['Clothes ready the night before', 'Wake gently, no shouting', 'Pray together, 2 minutes', 'Praise the effort'], 'Read the gentle fajr plan →'),
  'creative-collage-phrases': collage([5608541, 7494475, 6157226], 'EVERY MUSLIM CHILD', '4', 'Phrases to Say Tonight', ['"I love you"', '"I\'m proud of you"', '"I\'m sorry. Let\'s fix it"', '"Allah loves you"'], 'Read all 10 phrases →'),

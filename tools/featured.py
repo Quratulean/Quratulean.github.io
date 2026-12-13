@@ -199,7 +199,7 @@ PIN = {
     'ramadan-with-kids': ('Ramadan With Kids', 'The complete guide: plans, du\'as, ideas'),
     'product-planner': ('Ramadan Planner & Activity Pack', '19 printable pages, just $7'),
     'product-book': ('Hearts Before Habits', 'The calm, Sunnah-based guide for Muslim moms'),
-    'ramadan-planner-for-kids': ('Ramadan Planner for Kids', 'Plan a calm, joyful month before Ramadan 2027'),
+    'ramadan-planner-for-kids': ('Ramadan Planner for Kids', 'Plan a calm, joyful month before Ramadan'),
     'ramadan-activities-for-muslim-kids': ('30 Ramadan Activities for Kids', 'Simple ideas by age, toddlers to teens'),
     'easy-ramadan-recipes-for-families': ('Easy Ramadan Recipes', 'Suhoor, iftar and snacks that need no stress'),
     'ramadan-decoration-ideas-for-kids': ('Ramadan Decoration Ideas', 'Easy DIY lanterns, lights and more with kids'),

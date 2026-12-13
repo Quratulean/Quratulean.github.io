@@ -11,7 +11,7 @@ STK = lambda n: C.S(n)
 # name: (article slug or product, board, html, SEO title <=60, hook sentence for description)
 def ph(url, fn, *a, pos='55% 22%'): return P.with_photo(url, fn, *a, pos=pos)
 SPECS = [
- ('lantern-ramadan-plan', 'ramadan-planner-for-kids', C.lantern('RAMADAN 2027', 'Ramadan Is Coming.<br>Do You Have a Plan?', 'A calm, joyful Ramadan with kids starts now', 'Get the free Ramadan guide →'), 'Ramadan Planner for Kids | Plan a Calm Month'),
+ ('lantern-ramadan-plan', 'ramadan-planner-for-kids', C.lantern('RAMADAN IS COMING', 'Ramadan Is Coming.<br>Do You Have a Plan?', 'A calm, joyful Ramadan with kids starts now', 'Get the free Ramadan guide →'), 'Ramadan Planner for Kids | Plan a Calm Month'),
  ('versus-yelling', 'how-to-stop-yelling-at-your-kids', C.versus(6157226, '50% 55%', 'GENTLE PARENTING', 'Instead of Yelling…', [('"Stop it right now!"', 'Get low, say it calmly'), ('Counting to three', 'Offer two choices'), ('Shouting from the kitchen', 'Walk over and connect')], 'Read the 7 Sunnah steps →'), 'How to Stop Yelling at Your Kids | 7 Sunnah Steps'),
  ('collage-phrases', 'phrases-every-child-needs-to-hear', C.collage([5608541, 7494475, 6157226], 'EVERY MUSLIM CHILD', '4', 'Phrases to Say Tonight', ['"I love you"', '"I\'m proud of you"', '"I\'m sorry. Let\'s fix it"', '"Allah loves you"'], 'Read all 10 phrases →'), '10 Phrases Every Child Needs to Hear | Say Tonight'),
  ('scrapbook-fajr', 'get-kids-up-for-fajr', C.scrapbook(9579261, 'CALM MORNING', 'A Calm Fajr Morning', ['Clothes ready the night before', 'Wake gently, no shouting', 'Pray together, 2 minutes', 'Praise the effort'], 'Read the gentle fajr plan →'), 'Get Kids Up for Fajr Without a Fight | Gentle Plan'),
