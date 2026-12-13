@@ -121,7 +121,7 @@ The Prophet ﷺ taught us to seek Laylat al-Qadr in the last ten nights (Sahih a
 
 **Comparison.** Social media can make it look as though everyone else has perfect Ramadan crafts and well-behaved children. Please remember the highlight reel isn't the whole story.
 
-**Screen time.** Ramadan afternoons can easily turn into endless screens. Plan a few offline activities in advance — a puzzle, a craft, an audio story.
+**Screen time.** Ramadan afternoons can easily turn into endless screens. Plan a few offline activities in advance — a puzzle, a craft, an audio story. Our [10 easy Ramadan crafts for kids](ramadan-crafts-for-kids.html) come with free templates.
 
 ## What to Do With the Kids After Ramadan
 

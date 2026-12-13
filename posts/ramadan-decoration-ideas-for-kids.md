@@ -167,6 +167,8 @@ Before the children help, check these:
 5. Keep jars of lights where they will not tip or break.
 6. Tidy up small pieces (buttons, beads, glitter) immediately after crafting.
 
+Want more to make together? Try our [Ramadan crafts for kids](ramadan-crafts-for-kids.html), from a moon-phase plate to Eid cards.
+
 A few minutes of care means that the whole family can enjoy the month without accidents.
 
 ## Let Children Choose the Colors

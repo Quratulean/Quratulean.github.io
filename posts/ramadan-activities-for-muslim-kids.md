@@ -152,7 +152,7 @@ If you prefer to have it all in one place, our [Ramadan Family Planner & Kids Ac
 Colouring a lantern a night, a sticker chart, date tasting, play-dough crescents and helping set the iftar table. Keep each under ten minutes.
 
 ### What are easy Ramadan crafts for kids?
-Paper lanterns, moon and star garlands, a decorated charity box and a kindness jar. All use basic supplies.
+Paper lanterns, moon and star garlands, a decorated charity box and a kindness jar. All use basic supplies. For step-by-step ideas by age, see our [Ramadan and Eid crafts for kids](ramadan-crafts-for-kids.html).
 
 ### How do I involve teenagers in Ramadan?
 Offer choice and responsibility: planning an iftar, a service project or a personal goal. Avoid lectures and invite them as partners.

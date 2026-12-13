@@ -86,7 +86,7 @@ Choose one thing from your child's row. One is plenty.
 
 For a lot of us, the night before was half the magic. So give them a night before.
 
-- **A doorway surprise.** Streamers or paper moons across the bedroom door, so they walk through Eid when they wake. Our [Ramadan and Eid decoration ideas](ramadan-decoration-ideas-for-kids.html) are cheap and quick.
+- **A doorway surprise.** Streamers or paper moons across the bedroom door, so they walk through Eid when they wake. Our [Ramadan and Eid decoration ideas](ramadan-decoration-ideas-for-kids.html) and [Eid crafts for kids](ramadan-crafts-for-kids.html) are cheap and quick.
 - **Clothes laid out**, shoes underneath, both socks (check twice).
 - **The last countdown square.** If you've been using a [Ramadan countdown for kids](ramadan-countdown-for-kids.html), make crossing off the final day a little ceremony.
 - **One shared snack** and one question: "What was your favourite part of Ramadan?"
