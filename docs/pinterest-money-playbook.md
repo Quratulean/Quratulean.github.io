@@ -43,3 +43,7 @@ His numbers are his own claims from his sites; treat them as guides, not facts. 
 
 ## 8. Mistakes to avoid
 Launching with no traffic plan; quitting after 2 weeks (Pinterest rewards months); trying six platforms at once (go deep on one, add the next later); guessing the price; making the first product too big.
+
+## 9. Added 13 Dec 2026 (new videos, his claims)
+- "How To Make Money With Digital Products With ZERO Experience" (11 Dec): do not judge a product on a handful of visitors. Rule of three: zero sales from 30 viewers could still mean up to a 10% buy rate; zero from 3,000 viewers is a real "no". So we cannot call the planner a failure yet (about 10 planner page views this week). Put a small product box on the 3 most visited posts, a free printable for email sign-ups on another, and compare after a few weeks. Your most visited posts show what readers want; ask the email list what they struggle with, their answers are product ideas.
+- "Would You Pay For A PDF Made With Claude?" (12 Dec): people pay for the result and saved time, not for "AI". Lead with the problem the PDF solves, not how it was made; print it yourself and check lines, margins and text size. Etsy does not allow AI-made guides/ebooks that walk through a task; planners and printables are allowed with an AI-help note. Guides belong on Payhip. For us: the planner could go on Etsy later with the note; the book-style guides stay on Payhip.

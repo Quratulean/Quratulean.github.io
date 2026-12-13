@@ -6,3 +6,10 @@ Agents: blog writer first run in progress today; ranking booster, newsletter, se
 Decision: Ramadan planner funnel first; fix titles/CTR on page-2 pages; no new products or ads.
 Last week's prediction: none (first run). Next week expect ~100 sessions, <10 Google clicks, 0-1 sales.
 Not done: no research brief (nothing worth saving yet); ad-network thresholds not checked because traffic is ~70 sessions/week, far below any network.
+
+## 2026-12-13 (second run)
+Numbers: GA4 52 sessions (prior 69). Outside visitors: Facebook 14, Pinterest 9, Google 1. Search Console 28 days: 7 clicks, 473 impressions, position 21.3 (7 days: 3 clicks, 126 impressions, position 40.7, worse because new pages rank low). Email subscribers, sales, Pinterest stats: not known yet.
+Agents: blog writer ran Dec 9, 10, 11 (Eid article, ibadah-guilt article, affiliate links; all live). Indexing watch ran Dec 11 and 13 (the 12 Dec run failed on the weekly usage limit); 30+ pages indexed. Newsletter made one MailerLite draft (10 Dec, 2 recipients), not known if the owner sent it. Ranking booster has never run (first run Wed 16 Dec). Seasonal planner first run 15 Dec. KDP expert's 12 Dec run failed (usage limit).
+Last week's prediction: ~100 sessions, <10 Google clicks, 0-1 sales. Actual: 52 sessions (too high; last week's direct traffic was mostly the owner), 3 Google clicks, sales unknown.
+Decision: email list is the weakest step; starter-kit box on top posts. Playbook updated from two new videos (rule of three; sell the result, not "AI"). No research brief; ad networks not checked (traffic far too low).
+Next week expect: 50-60 sessions, Pinterest growing slowly, 0-1 sales.
