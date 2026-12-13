@@ -87,3 +87,6 @@ published via `create_pin` with keyword titles 40-60 chars and 200-350 char desc
 ## Update 7 Dec 2026 (owner feedback)
 Owner approved photo-led pins with real stock photos (no people from her side, never her own photo). Flat flat-colour list pins are out as the default.
 Layout families to rotate: photo+card, full-bleed dark quote, arch frame, instead-of/try-this table, scrapbook checklist, 3-photo collage + giant number, flat floral infographic. See `tools/pin_photo.py`, `tools/pin_creative.py`, `.claude/skills/pinterest-viral-pins/SKILL.md`.
+
+## Update 13 Dec 2026: real data
+See docs/pin-data-2026-12-13.md. Short version: our own 65 pins are too new to judge (1,140 impressions, 3 saves in 90 days). In the niche (802 top pins), make/do topics (Ramadan recipes, crafts, toddler activities, lunchbox) get 10-100x the saves of advice topics. The winners are real photos of the finished thing, and dense illustrated cheat sheets with 12-40 items. Sparse 5-tip cards and moody stock-mom photos lose.
