@@ -7,7 +7,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | URL path | Status | Requested on | Last checked | Note |
 |---|---|---|---|---|
 | /trending.html | indexed | 2026-12-08 | 2026-12-10 | |
-| /screen-free-activities-for-muslim-kids.html | requested | 2026-12-08 | 2026-12-11 | not on Google yet (unknown to Google) |
+| /screen-free-activities-for-muslim-kids.html | indexed | 2026-12-08 | 2026-12-13 | |
 | /ramadan-vision-board.html | indexed | 2026-12-08 | 2026-12-10 | |
 | /ramadan-decoration-ideas-for-kids.html | indexed | 2026-12-08 | 2026-12-10 | |
 | /easy-ramadan-recipes-for-families.html | indexed | 2026-12-08 | 2026-12-10 | |
@@ -16,7 +16,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-meal-plan-with-kids.html | indexed | 2026-12-08 | 2026-12-10 | |
 | /ramadan-gift-ideas-for-kids.html | indexed | 2026-12-08 | 2026-12-10 | |
 | /ramadan-countdown-for-kids.html | indexed | 2026-12-08 | 2026-12-10 | |
-| /first-phone-social-media-for-teens.html | requested | 2026-12-10 | 2026-12-11 |  |
+| /first-phone-social-media-for-teens.html | indexed | 2026-12-10 | 2026-12-13 | |
 | /body-safety-for-muslim-kids.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /ramadan-planner-for-kids.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /ramadan-family-routine.html | indexed | | 2026-12-10 | |
@@ -57,15 +57,15 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /category-toddlers.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /category-teens.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /category-mom-wellbeing.html | indexed | 2026-12-10 | 2026-12-11 |  |
-| /category-activities.html | pending |  | 2026-12-11 | not on Google yet; daily quota full on 2026-12-11 |
-| /category-faith-and-character.html | pending |  | 2026-12-11 | not on Google yet; daily quota full on 2026-12-11 |
-| /no-time-for-ibadah-as-a-mom.html | pending |  | 2026-12-11 | published 2026-12-11 |
+| /category-activities.html | requested | 2026-12-13 | 2026-12-13 | |
+| /category-faith-and-character.html | requested | 2026-12-13 | 2026-12-13 | |
+| /no-time-for-ibadah-as-a-mom.html | indexed | | 2026-12-13 | published 2026-12-11 |
 | /ramadan-planner.html | indexed | | 2026-12-10 | |
 | /refund-policy.html | indexed |  | 2026-12-11 |  |
 | /resources.html | indexed | | 2026-12-10 | |
 | /disclaimer.html | indexed |  | 2026-12-11 |  |
-| /goals-habit-kit.html | requested | 2026-12-10 | 2026-12-10 | |
-| /how-to-make-eid-special-for-kids.html | requested | 2026-12-11 | 2026-12-11 | published 2026-12-10 |
+| /goals-habit-kit.html | indexed | 2026-12-10 | 2026-12-13 | |
+| /how-to-make-eid-special-for-kids.html | indexed | 2026-12-11 | 2026-12-13 | published 2026-12-10 |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -73,3 +73,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-08 | 10 | - | first batch, by hand via Claude in Chrome |
 | 2026-12-10 | 10 | 9 | Also found 28 pending or newly listed pages already on Google (see table). 1 old request (screen-free activities) still not indexed. 7 pages left pending, not inspected yet. Quota not hit. Moved a misplaced table row. |
 | 2026-12-11 | 1 | 13 | Google said daily quota exceeded after 1 request. category-activities and category-faith-and-character stay pending for next run. Screen-free activities and first phone still not on Google. Moved a misplaced table row. |
+| 2026-12-13 | 2 | 5 | Requested category-activities and category-faith-and-character. Newly indexed: no-time-for-ibadah, screen-free activities, first phone, goals-habit-kit, Eid article. Only the 2 new requests are waiting. Quota not hit. |
