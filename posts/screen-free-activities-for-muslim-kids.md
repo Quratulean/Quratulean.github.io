@@ -128,7 +128,7 @@ Here is how one family's weekend morning might look, to show how little it takes
 - **8:00:** Fajr and breakfast together, phones in a basket.
 - **9:00:** Outdoor time: a walk to the park or a scavenger hunt in the garden.
 - **10:30:** Baking or cooking with the children's help.
-- **12:00:** Dhuhr together, then lunch.
+- **12:00:** Dhuhr together, then lunch (short on ideas? try our [easy halal lunchbox ideas](halal-lunchbox-ideas-for-kids.html)).
 - **1:00:** Quiet time: books, drawing or a puzzle for everyone, parents included.
 - **3:00:** A free choice from the boredom box, or a visit to a friend or relative.
 

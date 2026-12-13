@@ -44,6 +44,7 @@ ART = {
     'screen-free-activities-for-muslim-kids': ('Screen-Free Activities for Muslim Kids', 'bubbles', 'mint'),
     'ramadan-countdown-for-kids': ('Ramadan Countdown for Kids', 'lantern', 'sand'),
     'ramadan-crafts-for-kids': ('Ramadan Crafts for Kids', 'lantern', 'mint'),
+    'halal-lunchbox-ideas-for-kids': ('Halal Lunchbox Ideas', 'dates', 'mint'),
     'ramadan-meal-plan-with-kids': ('Ramadan Meal Plan for Families', 'dates', 'blush'),
     'teach-kids-to-fast-ramadan': ('First Fasts, Gently', 'dates', 'blush'),
     'body-safety-for-muslim-kids': ('Body Safety, Gently Taught', 'hearts', 'blush'),

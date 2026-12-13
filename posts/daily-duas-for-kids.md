@@ -35,6 +35,8 @@ If you forget at the start: *Bismillahi awwalahu wa akhirahu*, "In the name of A
 "All praise is for Allah who fed me this and provided it for me without any power or strength from me." (Sunan Abi Dawud and Sunan at-Tirmidhi, graded hasan)
 *Kid-friendly:* "Alhamdulillah for my yummy food!"
 
+At school, a little "Bismillah" note in the lunchbox keeps this habit going. See our [halal lunchbox ideas for kids](halal-lunchbox-ideas-for-kids.html).
+
 **4. Entering the bathroom**
 *Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith.*
 "O Allah, I seek refuge in You from evil and evil ones." (Sahih al-Bukhari and Sahih Muslim)

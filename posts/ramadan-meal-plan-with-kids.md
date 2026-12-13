@@ -27,7 +27,7 @@ So the goal is not a feast every night. It is **nourishing, simple, shared food*
 
 1. **Plan the week, not the month.** A month is too big. One week at a time is kind.
 2. **Repeat meals.** Children (and tired mothers) love predictable favorites.
-3. **Cook once, eat twice.** Make double portions and freeze half.
+3. **Cook once, eat twice.** Make double portions and freeze half. Leftovers also make easy [school lunchbox ideas](halal-lunchbox-ideas-for-kids.html) for children who are not fasting.
 4. **Keep one "no-cook" night.** One evening a week, everyone eats simple things from the fridge. No guilt.
 
 ## Suhoor: Slow Energy for a Long Day
