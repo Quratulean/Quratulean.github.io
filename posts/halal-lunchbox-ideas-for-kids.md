@@ -131,6 +131,8 @@ Families follow different scholarly opinions on some of these, such as certain c
 
 Children who help choose and pack their lunch are much more likely to eat it. It also teaches responsibility, a quiet kind of tarbiyah.
 
+Start small. A five-year-old can choose between two fruits and put the pot in the box. An eight-year-old can make a simple wrap with you standing nearby. By eleven or twelve, many children can pack the whole lunch on their own, with you checking it once. Each step is a small trust you hand them, and children rise to the trust they are given. When they get it wrong, a forgotten fork or a box with only crackers, treat it as practice rather than failure.
+
 ## When You Have a Picky Eater
 
 Picky eating is very common and usually a phase. A few gentle ideas:

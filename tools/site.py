@@ -180,7 +180,7 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
 
 
 page('printables.html', 'Free Islamic Printables for Muslim Kids',
-     'Free printable Salah tracker, good-deeds checklist, Ramadan grocery list, craft templates and a lunchbox planner, plus an interactive 30-day Salah tracker that works offline.', '''
+     'Free printable Salah tracker, good-deeds checklist, grocery list, craft templates and lunchbox planner, plus an interactive 30-day Salah tracker that works offline.', '''
 <section class="bloghead"><div class="wrap"><div class="kick">FREE RESOURCES</div><h1>Free Printables</h1>
 <p class="lead">Use them on screen or print at home, free for personal and family use. No sign-up needed.</p></div></section>
 <section class="wrap hsec" style="padding-top:34px"><div class="gifts three">
