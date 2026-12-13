@@ -156,7 +156,36 @@ def duo(p):
 <div class="p img" style="bottom:24px;background-image:url({ph(b)});background-position:{p.get('pb','center')}"></div>
 <div class="m"><div class="sc">{p['script']}</div><div class="h">{p['head']}</div><div class="s">{p['sub']}</div></div><div class="u2">ISLAMICPARENTING101.COM</div>'''
 
-S = dict(blob=blob, pills=pills, cheat=cheat, ages=ages, arch=arch, card=card, retro=retro, board=board, duo=duo)
+# 10. dense cheat sheet (13 Dec 2026 data: 12-40 item illustrated sheets are the most-saved advice pins in the niche)
+def sheet(p):
+    H = p.get('h', 2100); cols = p.get('cols', 2)
+    tints = [(C['terra'], C['terraL']), (C['sage'], C['sageL']), (C['mus'], C['musL']), ('#B5677A', C['blush']), (C['ink'], C['cream2'])]
+    n = 0; secs = ''
+    for i, (lab, items) in enumerate(p['sections']):
+        dk, lt = tints[i % 5]; boxes = ''
+        for it in items:
+            n += 1; boxes += f'<div class="bx" style="background:{lt}"><span class="nm" style="background:{dk}">{n}</span><span>{E(it)}</span></div>'
+        secs += f'<div class="sec"><div class="sh" style="color:{dk}"><i style="background:{dk}"></i>{E(lab)}<i style="background:{dk}"></i></div><div class="gr">{boxes}</div></div>'
+    swaps = ''
+    if p.get('swaps'):
+        rows = ''.join(f'<div class="sw"><div class="so">{E(a)}</div><div class="ar">&rarr;</div><div class="sn">{E(b)}</div></div>' for a, b in p['swaps'])
+        swaps = f'<div class="sec"><div class="sh" style="color:{C["terra"]}"><i style="background:{C["terra"]}"></i>{E(p.get("swaplab","INSTEAD OF \u2192 TRY"))}<i style="background:{C["terra"]}"></i></div>{rows}</div>'
+    return f"""<style>{BASE}html,body{{height:{H}px}}body{{background:{C['cream']}}}
+.top{{background:{C['terra']};padding:56px 50px 44px;text-align:center;position:relative}}.k{{font:900 24px Lato;letter-spacing:.26em;color:{C['musL']}}}
+.h{{font:900 {p.get('fs',92)}px/1 "Playfair Display",serif;color:#fff;margin:14px 0 10px}}.s{{font:700 italic 32px Lato;color:#fff;opacity:.95}}
+.sv{{position:absolute;right:34px;bottom:-30px;background:{C['mus']};color:{C['ink']};font:900 22px Lato;letter-spacing:.1em;padding:14px 22px;border-radius:40px;transform:rotate(-4deg)}}
+.body{{padding:34px 40px 0}}.sec{{margin-bottom:{p.get('gap',22)}px}}
+.sh{{display:flex;align-items:center;gap:16px;font:900 {p.get('shs',30)}px Lato;letter-spacing:.14em;margin-bottom:12px;white-space:nowrap}}.sh i{{flex:1;height:3px;border-radius:2px;opacity:.5}}
+.gr{{display:grid;grid-template-columns:repeat({cols},1fr);gap:10px 12px}}
+.bx{{display:flex;align-items:center;gap:12px;border-radius:16px;padding:{p.get('bp',11)}px 14px;font:700 {p.get('bs',27)}px/1.15 Lato;color:{C['ink']}}}
+.nm{{flex:none;width:{p.get('ns',40)}px;height:{p.get('ns',40)}px;border-radius:50%;color:#fff;font:900 {int(p.get('ns',40)*.5)}px/{p.get('ns',40)}px Lato;text-align:center}}
+.sw{{display:flex;align-items:center;gap:10px;margin-bottom:10px}}.so,.sn{{flex:1;border-radius:16px;padding:14px 18px;font:700 26px/1.2 Lato;color:{C['ink']};min-height:96px;display:flex;align-items:center}}
+.so{{background:{C['terraL']};font-style:italic}}.sn{{background:#fff;border:3px solid {C['sage']}}}.ar{{font:900 36px Lato;color:{C['terra']}}}
+.ft{{position:absolute;left:0;right:0;bottom:78px;text-align:center;font:700 42px "Dancing Script",cursive;color:{C['terra']}}}</style>
+<div class="top"><div class="k">{p['kick']}</div><div class="h">{p['head']}</div><div class="s">{p['sub']}</div><div class="sv">SAVE FOR LATER</div></div>
+<div class="body">{secs}{swaps}</div><div class="ft">{p.get('foot','')}</div>{URL}"""
+
+S = dict(blob=blob, pills=pills, cheat=cheat, ages=ages, arch=arch, card=card, retro=retro, board=board, duo=duo, sheet=sheet)
 PINS = [
  dict(name='yelling-blob', style='blob', slug='how-to-stop-yelling-at-your-kids', board='gentle', kick='GENTLE MUSLIM PARENTING',
       head='Calm Before You Correct', sub='How to stop yelling, the Sunnah way',
@@ -223,6 +252,50 @@ PINS = [
       photos=['no-time-for-ibadah-as-a-mom', 'praying-with-kids-around-you'], script='for busy moms', head='Small Ibadah, Big Love', fs=80, sub='WORSHIP IN THE MIDDLE OF MOTHERHOOD',
       title='No Time for Ibadah as a Mom? Small Acts of Worship That Count',
       desc='No time for ibadah as a busy mom? Small acts of worship that fit into real days with little ones: dhikr while you work, short du’as, intention in your chores and gentle ways to pray with kids around.'),
+ dict(name='screenfree-sheet', style='sheet', h=2100, cols=2, slug='screen-free-activities-for-muslim-kids', board='gentle', bs=25, bp=9, ns=36, gap=16,
+      kick='SCREEN-FREE MUSLIM HOME', head='40 Screen-Free Activities', fs=84, sub='by age, from toddlers to teens', foot='Replace, don’t just remove.',
+      sections=[('TODDLERS 1–3', ['Water play', 'Sensory bin', 'Pots and spoons band', 'Blanket fort', 'Stickers on paper', 'Washing toys', 'Dance to a nasheed', 'Nature walk']),
+                ('PRESCHOOL 3–5', ['Play dough', 'Alphabet hunt', 'Sponge painting', 'Pretend prayer corner', 'Cooking help', 'Sorting games', 'Puppet story time', 'Treasure hunt']),
+                ('AGES 6–8', ['Build something', 'Draw a comic', 'Plant seeds', 'Mini du’a book', 'Board games', 'Scavenger hunt', 'Bake together', 'Learn a new skill']),
+                ('AGES 9–12', ['Gratitude journal', 'Read a chapter book', 'Arabic calligraphy', 'Family newsletter', 'Cooking night', 'Build a model', 'Sport or swimming', 'Volunteer']),
+                ('TEENS 13+', ['Own a project', 'Learn an instrument', 'Walk with a parent', 'Quran study circle', 'Cook a family dish', 'Mentor a child', 'Digital sabbath', 'Plan a family outing'])],
+      title='40 Screen-Free Activities for Kids by Age | Muslim Family Cheat Sheet',
+      desc='40 screen-free activities for kids by age, from toddler water play to teen projects, on one cheat sheet for Muslim families. Swap screen time for real connection, crafts, cooking and service.'),
+ dict(name='ramadan30-sheet', style='sheet', h=2100, cols=2, slug='ramadan-activities-for-muslim-kids', board='ramadan', bs=27, bp=16, ns=40, gap=28,
+      kick='RAMADAN WITH KIDS', head='30 Ramadan Activities', fs=86, sub='one small thing a day, by age', foot='One meaningful thing beats five rushed ones.',
+      sections=[('AGES 2–5', ['Colour a lantern a night', 'Moon and star stickers', 'Date tasting', 'Night-sky sensory tray', 'Bismillah games', 'Set the iftar table', 'Kindness stars jar', 'Play-dough crescents']),
+                ('AGES 6–9', ['A practice fast', 'Good-deeds calendar', 'A du’a a week', 'Word search and colouring', 'Kindness jar', 'Charity box', 'Iftar for a neighbour', 'Prophet story time']),
+                ('AGES 10–12', ['A personal Ramadan goal', 'Quran tracker', 'Cook one iftar dish', 'Service project', 'Journal prompts', 'Teach a sibling']),
+                ('TEENS 13+', ['Design a family iftar', 'Volunteer or fundraise', 'Teen-led Quran circle', 'Digital detox hour', 'Plan Eid gifts']),
+                ('WHOLE FAMILY', ['Weekly family night', 'Countdown to Eid', 'Eid-eve craft'])],
+      title='30 Ramadan Activities for Kids by Age | Easy One-a-Day Ideas',
+      desc='30 easy Ramadan activities for kids by age, from lantern colouring and date tasting to Quran trackers and teen-led iftars. One small, meaningful activity a day for a calm, joyful Ramadan at home.'),
+ dict(name='yelling-sheet', style='sheet', h=2100, cols=1, slug='how-to-stop-yelling-at-your-kids', board='gentle', bs=31, bp=19, ns=46, gap=36,
+      kick='GENTLE MUSLIM PARENTING', head='Stop Yelling Cheat Sheet', fs=80, sub='7 Sunnah steps + what to say instead', foot='Fewer, shorter, gentler. Not never.',
+      sections=[('THE 7 STEPS', ['Notice your warning signs early', 'Seek refuge in Allah', 'Stay silent for a moment', 'Change your position', 'Cool down with water, or step away', 'Make a short du’a', 'Correct gently, then reconnect'])],
+      swaplab='INSTEAD OF SHOUTING \u2192 TRY',
+      swaps=[('“How many times do I have to tell you?!”', '“I’ve asked twice. Look at me. What do you need to do now?”'),
+             ('“Stop crying right now!”', '“I can see you’re really upset. I’m right here.”'),
+             ('“You never listen!”', '“I’ll wait until your eyes are on mine.”'),
+             ('“Get in the car NOW!”', '“Two minutes. Bag or water bottle?”'),
+             ('“Why are you so naughty?”', '“That choice wasn’t okay. Let’s fix it.”')],
+      title='Stop Yelling Cheat Sheet | 7 Sunnah Steps and What to Say Instead',
+      desc='A stop-yelling cheat sheet for Muslim moms: the 7 Sunnah steps to calm down before you correct, plus five things to say instead of shouting. Print it and keep it on the fridge.'),
+ dict(name='lunchbox-sheet', style='sheet', h=2100, cols=2, slug='halal-lunchbox-ideas-for-kids', board='printables', bs=24, bp=9, ns=34, gap=16,
+      kick='HALAL SCHOOL LUNCHES', head='40 Lunchbox Ideas', fs=92, sub='halal, simple and kid-approved', foot='Main + protein + fruit + veg + a small extra.',
+      sections=[('WRAPS & SANDWICHES', ['Chicken sweetcorn wrap', 'Hummus carrot wrap', 'Egg mayo triangles', 'Cheese cucumber pinwheels', 'Kofta in pitta', 'Seed butter and banana', 'Tuna sweetcorn roll', 'Halloumi pepper wrap']),
+                ('NO-SANDWICH LUNCHES', ['Pasta salad', 'Chicken drumstick and rice', 'Mini snack plate', 'Egg and toast fingers', 'Leftover pizza slice', 'Veg fried rice', 'Chickpea couscous', 'Falafel and hummus', 'Savoury egg muffins', 'Paratha potato roll', 'Chicken noodles', 'Dhal and naan']),
+                ('WARM IN A FLASK', ['Chicken veg soup', 'Mild chicken curry', 'Mac and cheese', 'Lentil soup', 'Beef bolognese', 'Khichdi', 'Leftover biryani']),
+                ('FRUIT, VEG & EXTRAS', ['Apple slices', 'Clementines', 'Grapes, cut long', 'Veg sticks and hummus', 'Sweetcorn pot', 'Two dates', 'Yoghurt pot', 'Banana oat muffin', 'Plain popcorn', 'Rice cakes', 'Homemade flapjack', 'Dried apricots', 'Fruit cake'])],
+      title='40 Halal Lunchbox Ideas for Kids | One-Page School Lunch List',
+      desc='40 halal lunchbox ideas for kids on one page: wraps, no-sandwich lunches, warm flask meals and easy fruit and veg extras. Simple school lunches Muslim kids actually eat.'),
+ dict(name='duas-sheet', style='sheet', h=1500, cols=2, slug='daily-duas-for-kids', board='dua', bs=30, bp=16, ns=44, gap=26, shs=28,
+      kick='DAILY DU’AS FOR KIDS', head='12 Du’a Moments', fs=96, sub='the daily duas to teach, one a week', foot='Say it with them. Praise effort, not accuracy.',
+      sections=[('EVERY DAY', ['Waking up', 'Before eating', 'After eating', 'Entering the bathroom', 'Leaving home', 'Getting in the car', 'Sneezing', 'When upset or worried', 'When learning', 'For your parents', 'Before sleeping', 'A du’a for the heart'])],
+      swaplab='HOW TO MAKE THEM STICK',
+      swaps=[('Attach it to a habit', 'Meals, shoes, bed: the moment is the reminder.'), ('Sing it or tell its story', 'A tune or the story behind it makes it stay.')],
+      title='12 Daily Duas for Kids | The Du’a Moments to Teach, One a Week',
+      desc='12 daily duas for kids to learn, from waking up and eating to leaving home and bedtime, with a gentle plan to teach one du’a a week. A simple cheat sheet for Muslim parents.'),
 ]
 
 def render(p, out, tmp):
@@ -230,7 +303,7 @@ def render(p, out, tmp):
     open(src, 'w', encoding='utf-8').write(f'<!doctype html><html><head><meta charset="utf-8">{FONTS}</head><body>{S[p["style"]](p)}</body></html>')
     png = os.path.join(tmp, p['name'] + '.png')
     subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--virtual-time-budget=8000',
-                    '--window-size=1000,1500', f'--screenshot={png}', 'file:///' + src.replace(os.sep, '/')], check=True, capture_output=True)
+                    f"--window-size=1000,{p.get('h',1500)}", f'--screenshot={png}', 'file:///' + src.replace(os.sep, '/')], check=True, capture_output=True)
     Image.open(png).convert('RGB').save(os.path.join(out, p['name'] + '.jpg'), quality=86)
 
 def queue():
@@ -243,7 +316,9 @@ def queue():
     for k, p in enumerate(new):
         e = {'board_id': B[p['board']], 'board': p['board'], 'title': p['title'][:100], 'image': f"{SITE}/pins/inspired/{p['name']}.jpg",
              'link': f"{SITE}/{p['slug']}.html", 'description': p['desc'] + ' Save this pin and read the full guide at islamicparenting101.com.'}
-        L.insert(min(len(L), start + 2 + k * 4), e)  # about one new pin per day, mixed with the rest
+        pos = min(len(L), start + 2 + k * 4)  # about one new pin per day, mixed with the rest
+        while pos < len(L) and any(x['link'] == e['link'] for x in L[max(start, pos - 7):pos + 7]): pos += 1
+        L.insert(pos, e)
     for i, e in enumerate(L, 1): e['n'] = i; e['day'] = (i - 1) // 5 + 1
     t = [e['title'] for e in L]; assert len(set(t)) == len(t), 'dup title'
     d = [e['description'] for e in L]; assert len(set(d)) == len(d), 'dup description'
