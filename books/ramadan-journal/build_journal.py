@@ -57,9 +57,18 @@ h1{font-size:40pt}h2{font-size:28pt}h3{font-size:18pt;font-weight:700}
 .grid30{display:grid;grid-template-columns:repeat(6,1fr);gap:.1in}
 .cell{background:#fff;border-radius:10px;box-shadow:0 3px 0 var(--border);height:1.2in;padding:.08in .1in;font-weight:900;font-size:10pt;color:var(--terra);position:relative}
 .cell b{position:absolute;right:.08in;bottom:.06in;width:.2in;height:.2in;border:1.6px solid var(--sage-soft);border-radius:50%}
+.t1 .lab,.t2 .lab,.t3 .lab{color:var(--acc)}
+.t1 .ck i,.t2 .ck i,.t3 .ck i{border-color:var(--acc)}
 .sw{font-family:Amiri,serif;font-size:1.15em;line-height:1}
 .sp .in{display:flex;flex-direction:column}
 .rest{flex:1;display:flex;flex-direction:column;justify-content:space-between;margin-top:.22in}
+.frame::before{content:"";position:absolute;inset:.38in;border:1.6px solid var(--border);border-radius:26px;pointer-events:none}
+.t1{--acc:var(--terra);--acc-soft:var(--blush)}.t2{--acc:var(--sage);--acc-soft:#DCE8DF}.t3{--acc:#B8862B;--acc-soft:#F5E6C0}
+.dayhead{display:flex;align-items:center;gap:.28in;background:var(--acc-soft);border-radius:22px;padding:.2in .3in;margin-top:.02in}
+.dnum{flex:none;width:1.05in;height:1.05in;border-radius:50%;background:var(--acc);color:#fff;font-family:var(--display);font-weight:800;font-size:38pt;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 0 rgba(59,42,32,.18)}
+.dayhead .kicker{color:var(--acc)}
+.photo-strip{height:2.6in;border-radius:20px;overflow:hidden;box-shadow:0 5px 0 var(--border);margin:.2in 0}
+.photo-strip img{width:100%;height:100%;object-fit:cover;display:block}
 .foot{position:absolute;left:0;right:0;bottom:.42in;text-align:center;font-weight:900;font-size:8.5pt;letter-spacing:3px;color:var(--sage)}
 .faces{display:flex;gap:.16in}.faces svg{width:.5in;height:.5in}
 .tag{display:inline-block;background:var(--blush);color:var(--terra);border-radius:999px;padding:.03in .16in;font-weight:900;font-size:10pt;letter-spacing:2px;text-transform:uppercase}
@@ -77,7 +86,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
 pages = []
 import re
 def spread(inner):
-    if 'class="in c"' in inner or 'class="in c ' in inner or '<h2' not in inner: return inner, ''
+    if '<!--NOSP-->' in inner or 'class="in c"' in inner or 'class="in c ' in inner or '<h2' not in inner: return inner, ''
     a = inner.index('<div class="in'); a = inner.index('>', a) + 1
     if '<!--S-->' in inner: h = inner.index('<!--S-->') + 8
     else:
@@ -88,6 +97,7 @@ def spread(inner):
     return inner[:h] + '<div class="rest">' + inner[h:z] + '</div>' + inner[z:], 'sp'
 def pg(inner, folio=True, cls=''):
     inner, extra = spread(inner); cls = (cls + ' ' + extra).strip()
+    if 'class="full"' not in inner and 'frame' not in cls: cls += ' frame'
     n = len(pages) + 1
     side = 'odd' if n % 2 else 'even'
     f = f'<div class="folio">{n}</div>' if folio else ''
@@ -168,22 +178,24 @@ pg(f'''{sprig("left:-.1in;top:-.1in;", False)}{sprig("right:-.1in;bottom:-.1in;t
 <div style="width:3.4in;border-bottom:2px solid var(--sage);height:.5in"></div>
 <div style="margin-top:.7in">{moon(70)}</div></div>''', folio=False)
 # 3 letter
-pg(f'''<div class="in"><div class="kicker">Welcome, dear friend</div><div class="rule"></div>
+pg(f'''<!--NOSP--><div class="in"><div class="kicker">Welcome, dear friend</div><div class="rule"></div>
 <h2>Ramadan is a gift.<br>Let's open it together.</h2>
-<p style="margin:.3in 0 .15in;font-size:17pt">Every day of this journal gives you one small, happy thing to do for Allah and for the people you love. There is no wrong way to fill it in. You can write, draw, tick a box or just think.</p>
-<p style="font-size:17pt;margin:0 0 .15in">Some days you will feel full of energy. Some days you will feel sleepy and grumpy, and that is okay. Allah knows your heart. What matters most is that you keep trying, with love.</p>
-<p style="font-size:17pt;margin:0 0 .3in">Ready? Bismillah. Let's begin.</p>
+<div class="photo-strip"><img src="{im('p2.jpg')}" style="object-position:center 45%"></div>
+<p style="margin:.1in 0 .12in;font-size:15.5pt">Every day of this journal gives you one small, happy thing to do for Allah and for the people you love. There is no wrong way to fill it in. You can write, draw, tick a box or just think.</p>
+<p style="font-size:15.5pt;margin:0 0 .12in">Some days you will feel full of energy. Some days you will feel sleepy and grumpy, and that is okay. Allah knows your heart. What matters most is that you keep trying, with love.</p>
+<p style="font-size:15.5pt;margin:0 0 .2in">Ready? Bismillah. Let's begin.</p>
 <div class="card sunk c"><div class="ar" style="font-size:30pt">رَبِّ زِدْنِي عِلْمًا</div>
 <div class="tr">Rabbi zidni 'ilma</div><div class="en">"My Lord, increase me in knowledge."</div><div class="src">Quran 20:114</div></div></div>''')
 # 4 parents
-pg(f'''<div class="in"><div class="kicker">For parents and carers</div><div class="rule"></div>
+pg(f'''<!--NOSP--><div class="in"><div class="kicker">For parents and carers</div><div class="rule"></div>
 <h2>How to use this journal together</h2>
-<div style="font-size:13.5pt;margin-top:.22in">
+<div style="font-size:14.5pt;margin-top:.22in;line-height:1.5">
 <p style="margin:0 0 .13in"><b class="terra">Ten minutes a day.</b> Sit with your child after iftar or before bed. Read the day's little challenge aloud and let them lead.</p>
 <p style="margin:0 0 .13in"><b class="terra">Keep it gentle.</b> A skipped day is not a failure. Warmth first, habits second: connection is what makes a child love Allah.</p>
 <p style="margin:0 0 .13in"><b class="terra">Fasting is your family's decision.</b> Fasting is not obligatory before puberty. Many families let children try part of a day or a few days. The daily pages say "fast or try", so every child can take part. Ask a trusted scholar if you are unsure.</p>
 <p style="margin:0 0 .13in"><b class="terra">Dates vary.</b> The start of Ramadan depends on moon sighting in your community. Write your own dates on page 2.</p>
 <p style="margin:0 0 .13in"><b class="terra">Sources.</b> Hadith references are given so you can check them. Ask a qualified teacher about anything you want to know more about.</p></div>
+<div class="photo-strip" style="height:2.9in"><img src="{im('p5.jpg')}" style="object-position:center 60%"></div>
 <div class="card sunk" style="margin-top:.2in"><div class="lab">Try this</div>Keep one pen, one pencil and a set of colours beside the journal so it is always easy to begin.</div></div>''')
 # 5 niyyah
 pg(f'''<div class="in"><div class="kicker">Before we begin</div><div class="rule"></div><h2>My niyyah</h2>
@@ -214,37 +226,38 @@ def opener(part, photo, pos='center'):
 <h1 style="font-size:36pt">{title}</h1><div style="font-size:14pt;margin-top:.14in;color:var(--muted)">{blurb}</div></div>''', folio=False)
 
 def part_intro(part, ar, tr, en, src, title2):
+    ph = {1: 'p4.jpg', 2: 'p7.jpg', 3: 'p3.jpg'}[part]
     k, rng, title, blurb = PART[part]
     pg(f'''{sprig("right:-.15in;top:.1in;", True)}<div class="in"><div class="kicker">{k}</div><div class="rule"></div><h2>{title2}</h2>
 <div class="card sunk" style="margin-top:.35in"><div class="ar">{ar}</div><div class="tr">{tr}</div><div class="en">{en}</div><div class="src">{src}</div></div>
-<div class="lab" style="margin-top:.4in">This part: {rng}</div>
+<div class="photo-strip"><img src="{im(ph)}" style="object-position:center 55%"></div>
+<div class="lab" style="margin-top:.1in">This part: {rng}</div>
 <div style="display:grid;gap:.12in;margin-top:.06in">{ck('Try to fast, or fast part of the day', True)}{ck('Pray with my family', True)}{ck('Read or listen to a little Quran', True)}{ck('Do the day\'s little challenge', True)}</div>
-<div class="it" style="margin-top:.3in;font-size:15pt">Tick the boxes on each day's page. Small steps, every day.</div></div>''')
+<div class="it" style="margin-top:.3in;font-size:15pt">Tick the boxes on each day's page. Small steps, every day.</div></div>''', cls=f't{part}')
 
 def day(n, part):
     t, ch, q = DAYS[n - 1]
     fact = FACTS.get(n)
     fx = f'<div class="card sunk" style="margin-top:.2in;padding:.15in .25in"><div class="lab" style="margin-bottom:.03in">Did you know?</div><span style="font-size:12.5pt">{fact}</span></div>' if fact else ''
     # alternate sprig corner
-    spr = sprig('right:-.2in;top:-.2in;', True) if n % 2 else sprig('left:-.2in;top:-.2in;')
+    spr = ''
     pg(f'''{spr}<div class="in">
-<div style="display:flex;align-items:flex-end;gap:.25in"><div class="bignum">{n}</div>
-<div style="padding-bottom:.1in"><div class="kicker">Day {n}  ·  {PART[part][2]}</div><h2 style="font-size:24pt;margin-top:.04in">{t}</h2></div></div>
-<div class="rule"></div><!--S-->
+<div class="dayhead"><div class="dnum">{n}</div>
+<div><div class="kicker">Day {n}  ·  {PART[part][2]}</div><h2 style="font-size:25pt;margin-top:.05in">{t}</h2></div></div><!--S-->
 <div class="card"><div class="lab">Today's little challenge</div><div style="font-size:14.5pt">{ch}</div></div>{fx}
 <div><div class="lab" style="margin:0 0 .06in">{q}</div>{lines(4 if fact else 5)}</div>
 <div class="two"><div>{ck('Fasted, or tried to', True)}<div style="height:.1in"></div>{ck('Prayed with my family', True)}</div>
 <div>{ck('Read some Quran', True)}<div style="height:.1in"></div>{ck('Did my challenge', True)}</div></div>
 <div><div class="lab" style="margin:0 0 .02in">Today I am thankful for</div>{lines(2)}</div>
 <div style="display:flex;justify-content:space-between;align-items:center"><div class="lab" style="margin:0">My heart feels</div>{FACES}</div>
-</div>''')
+</div>''', cls=f't{part} frame')
 
 def reflection(part, rng):
     pg(f'''<div class="in"><div class="kicker">Looking back</div><div class="rule"></div><h2>{rng}: what I noticed</h2>
 <div class="card" style="margin:.3in 0 .2in"><div class="lab">My favourite day was...</div>{lines(2)}</div>
 <div class="card" style="margin-bottom:.2in"><div class="lab">Something kind I did</div>{lines(2)}</div>
 <div class="card" style="margin-bottom:.2in"><div class="lab">Something I want to do better</div>{lines(2)}</div>
-<div class="card"><div class="lab">Draw a star for every day you tried your best</div><div style="height:.9in"></div></div></div>''')
+<div class="card"><div class="lab">Draw a star for every day you tried your best</div><div style="height:.9in"></div></div></div>''', cls=f't{part}')
 
 opener(1, 'p1.jpg')
 part_intro(1, 'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ',
