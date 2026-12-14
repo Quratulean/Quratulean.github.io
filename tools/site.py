@@ -172,6 +172,18 @@ for title, items in GROUPS:
         cards += (f'<a class="rec" href="{html.escape(amazon(q))}" target="_blank" rel="sponsored noopener">'
                   f'{badge}<b>{html.escape(name)}</b><span>{html.escape(why)}</span><em>{cta}</em></a>')
     cards += '</div>'
+# ---------- research tools for parents (free, non-affiliate links)
+RESEARCH = [
+    ('Quran.com', 'Read any ayah in Arabic with many English translations and tafsir. Check a verse before you share it with your child.', 'https://quran.com/'),
+    ('Sunnah.com', 'The main hadith collections (Bukhari, Muslim, Abu Dawud and more), searchable in English, with the grading shown.', 'https://sunnah.com/'),
+    ('Quranic Arabic Corpus', 'Word-by-word grammar and meaning for every word of the Quran. Lovely for older kids learning Arabic.', 'https://corpus.quran.com/'),
+    ('Yaqeen Institute', 'Free, well-referenced articles and videos on faith, doubts and family life. Good for answering a teen\'s big questions.', 'https://yaqeeninstitute.org/'),
+    ('CDC developmental milestones', 'What most children do by each age, from 2 months to 5 years, plus a free milestone tracker app.', 'https://www.cdc.gov/act-early/milestones/index.html'),
+    ('HealthyChildren.org', 'Parenting and health advice from the American Academy of Pediatrics: sleep, screens, behaviour and more.', 'https://www.healthychildren.org/'),
+    ('Common Sense Media', 'Age ratings and honest reviews of films, shows, games and apps before your child sees them.', 'https://www.commonsensemedia.org/'),
+    ('Institute for Muslim Mental Health', 'A directory of Muslim therapists and resources, for the seasons when you or your child need more support.', 'https://www.muslimmentalhealth.com/'),
+]
+research = ''.join(f'<a class="rec" href="{html.escape(u)}" target="_blank" rel="noopener"><b>{html.escape(n)}</b><span>{html.escape(w)}</span><em>Open {html.escape(n)} →</em></a>' for n, w, u in RESEARCH)
 page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Kids',
      'Free Calm Mama Starter Kit and printables, plus hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
 <section class="wrap art"><div class="kick">RESOURCES</div><h1>Free Gifts &amp; Recommended Resources</h1>
@@ -185,6 +197,10 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
   <a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Salah Tracker (printable)</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
   <a class="gift" href="free-good-deeds-checklist.html"><img src="img/gifts/good-deeds-checklist.jpg" alt="The printable Daily Good Deeds checklist" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day of the week.</span><em>Get it free →</em></div></a>
 </div>
+
+<h2 id="research">Research tools for parents</h2>
+<p class="sm">Free, trusted places to check a verse, a hadith or a parenting question yourself. These are not affiliate links. For rulings, please ask a qualified scholar; for health worries, talk to your doctor.</p>
+<div class="recs">{research}</div>
 
 <h2>Recommended by age</h2>
 {cards}
