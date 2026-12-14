@@ -68,6 +68,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /how-to-make-eid-special-for-kids.html | indexed | 2026-12-11 | 2026-12-13 | published 2026-12-10 |
 | /halal-lunchbox-ideas-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
 | /ramadan-crafts-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
+| /teach-kids-about-sadaqah-in-ramadan.html | pending | 2026-12-14 |  | new, IndexNow sent 2026-12-14 |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |

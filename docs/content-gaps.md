@@ -17,6 +17,8 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 | 11 | **Islamic worksheets for kids** (added 9 Dec 2026) | Pinterest related search for our niche; results are mostly worksheet shops. A free sample set (duas, salah steps, Arabic letters) as a lead magnet + article, upsell to the $7 planner. Matches the "preschool activities printable" trend | `islamic-worksheets-for-kids` | Jan |
 | Later | picky eating, separation anxiety, praise | general-parenting + Sunnah angle | - | Mar+ |
 
+- Done 14 Dec 2026: "teach kids about sadaqah" (sadaqah by age + 4-week Ramadan plan) published as teach-kids-about-sadaqah-in-ramadan.
+
 ## Fix plan
 1. Write in the order above (Ramadan first: seasonal and sells the planner).
 2. For each article: one real-source check on any hadith (skip unsourced claims; several blogs repeat uncited narrations).

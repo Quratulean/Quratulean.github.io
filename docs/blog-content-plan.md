@@ -129,3 +129,4 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 | 2026-12-09 | prepare-for-ramadan-with-kids | published, cluster: ramadan-with-kids |
 | 2026-12-10 | how-to-make-eid-special-for-kids | cluster (ramadan-with-kids) | 2,206 | live, IndexNow sent |
 | 2026-12-11 | no-time-for-ibadah-as-a-mom | cluster (islamic-parenting-guide) | 2,196 | live, IndexNow sent |
+| 2026-12-14 | teach-kids-about-sadaqah-in-ramadan | cluster (ramadan-with-kids) | 2,367 | live, IndexNow sent, 3 pins queued |
