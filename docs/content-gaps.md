@@ -24,3 +24,14 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 2. For each article: one real-source check on any hadith (skip unsourced claims; several blogs repeat uncited narrations).
 3. Interlink: each new article links up to its pillar + 2 siblings + planner/book; add a link to `praying-with-kids-around-you` from Salah, Fajr and burnout articles.
 4. After 4 weeks, drop gaps that show 0 impressions in Search Console.
+
+## Pregnancy & New Baby (new category, owner's saved pins, 14 Dec 2026)
+The owner saved many Pinterest pins about pregnancy and newborns (hospital bags, breastfeeding cart, gas relief, swaddling, baby bath, nursing covers, pregnancy stretches, baby products on Amazon). New category page: category-pregnancy-and-new-baby.html (tools/categories.json). Write these next, add each slug to that category's "slugs" and remove it from "soon":
+1. Hospital bag checklist for Muslim moms (numbered list + free printable; Amazon links for nursing cover, prayer clothes, etc.)
+2. Welcoming a newborn in Islam: the first 7 days (tahneek, adhan, aqiqah, naming: verify every hadith with tools/find_hadith.py, never from memory)
+3. Postpartum care and the 40 days of rest (nifas: point to a scholar for rulings; health: see a doctor)
+4. Breastfeeding and nursing essentials (Quran 2:233 verified; nursing cart ideas list)
+5. Newborn must-haves you actually use (numbered ideas listicle, affiliate)
+6. Easing baby gas and colic: gentle tips (medical: general tips + see your doctor)
+Pins: new board "Pregnancy & New Baby" (owner creates it). Keep medical claims general and sourced.
+

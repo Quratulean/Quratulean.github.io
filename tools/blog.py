@@ -202,7 +202,7 @@ for c in CATS:
     page(c['file'], c['title'], c['desc'], f'''
 <section class="bloghead"><div class="wrap"><div class="kick">CATEGORY</div><h1>{html.escape(c['name'])}</h1><p class="lead">{html.escape(c['blurb'])}</p></div></section>
 <div class="wrap blog"><div class="main"><h2 class="sec">Start here</h2>{card(lead[0], big=True)}
-<h2 class="sec">More for {html.escape(c['name'].lower())}</h2><div class="cards two">{''.join(card(a) for a in rest_)}</div>
+<h2 class="sec">More for {html.escape(c['name'].lower())}</h2><div class="cards two">{''.join(card(a) for a in rest_)}</div>{('<h2 class="sec">Coming soon</h2><ul class="soon">' + ''.join(f'<li>{html.escape(x)}</li>' for x in c['soon']) + '</ul><p>Want them first? <a href="free-starter-kit.html">Join the free list</a> and they come to your inbox.</p>') if c.get('soon') else ''}
 <p class="c"><a href="articles.html">← All posts</a></p></div>{sidebar()}</div>''')
 
 # ---------- RSS
