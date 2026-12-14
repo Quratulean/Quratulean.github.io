@@ -62,7 +62,7 @@ If two months in a row land under half of the target, the head agent says so pla
 ## 6. Where we are (head agent updates monthly)
 | Date | Sessions (30d, outside) | Email subs | Income (30d) | $ per 1,000 sessions | Note |
 |---|---|---|---|---|---|
-| 14 Dec 2026 | ~200 | 2 known | $0 known | $0 | Start. 36 articles, 103+ pins queued, 5 pins/day |
+| 14 Dec 2026 | ~200 | 2 (MailerLite, checked) | $0 (Payhip checked: planner 4 views, 0 orders) | $0 | Start. 36 articles, 103+ pins queued, 5 pins/day. Signup form converts 1.71% (2 signups/30d). KDP bookshelf in the signed-in account is empty, so book sales are unknown (book may be on another Amazon account). Goals Kit is not on Payhip yet |
 
 ## 7. His three mistakes, our guardrails
 1. Chasing traffic and ignoring what a visit earns: every month write down $ per 1,000 sessions.
