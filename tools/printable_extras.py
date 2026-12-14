@@ -118,7 +118,8 @@ def main():
                         '--virtual-time-budget=10000', '--no-pdf-header-footer', f'--print-to-pdf={bp}',
                         'file:///' + hp.replace('\\', '/')], check=True, capture_output=True)
         pages = list(r.pages)
-        if MARK in (pages[-1].extract_text() or '').upper():
+        last_links = [str(a.get_object().get('/A', {}).get('/URI', '')) for a in (pages[-1].get('/Annots') or [])]
+        if any('#extras-' in u for u in last_links):
             pages = pages[:-1]
         out = PdfWriter()
         for p in pages:
