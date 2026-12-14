@@ -38,7 +38,7 @@ page('free-starter-kit.html', 'Free Calm Mama Starter Kit',
 <div class="inside"><div class="kick c">LOOK INSIDE</div><h2 class="c">Every page of your free kit</h2>
 <div class="kpages">{''.join(f'<figure><img src="img/gifts/kit-page-{i}.jpg" alt="{t}" loading="lazy"><figcaption>{t}</figcaption></figure>' for i, t in ((1, 'Welcome page'), (2, '10 Phrases Every Child Needs to Hear'), (3, '7 Sunnah Steps Before You Raise Your Voice'), (4, 'A Calm Bedtime Routine'), (5, 'Your One Step This Week')))}</div>
 <p class="c"><a class="btn" href="#kit-signup">Send me the free kit</a></p></div></section>
-<script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}}}});</script>''', on='free-starter-kit.html')
+<script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}});</script>''', on='free-starter-kit.html')
 
 page('thank-you.html', 'Thank you', 'Your free Calm Mama Starter Kit is ready to download.',
  '''<section class="wrap art c"><div class="kick">THANK YOU</div><h1>Your kit is ready</h1>
@@ -46,6 +46,47 @@ page('thank-you.html', 'Thank you', 'Your free Calm Mama Starter Kit is ready to
 <p><a class="btn" href="gift/calm-mama-starter-kit.pdf" download>Download the Starter Kit (PDF)</a></p>
 <p class="sm">Tip: print on A4 or US Letter ("fit to page"). Stick card 1 on the fridge and card 3 by the bedroom door.</p>
 <p>While you are here: start with <a href="gentle-parenting-in-islam.html">Gentle Parenting in Islam: The Complete Guide</a>, or <a href="how-to-stop-yelling-at-your-kids.html">How to Stop Yelling at Your Kids</a>.</p></section>''', noindex=True)
+
+
+# Printables that ask for an email first. Same MailerLite form as the kit; forms.js sends each
+# sign-up to thank-you-<slug>.html (the [data-gift] on .signup), which has the PDF download.
+GATED = {
+ 'salah-tracker': ('Free 30-Day Salah Tracker Printable', '30-Day Salah Tracker',
+   'Get the free 30-day Salah tracker printable for kids: colour one box each day all five prayers are done. A gentle, visual way to build the prayer habit.',
+   'A gentle, visual way to build the prayer habit. Your child colours one box for each day all five prayers are done. A missed day is not a failure, just a fresh box tomorrow.',
+   ['30 days on one page, prints on A4 or US Letter', 'Kids colour a box or add a star sticker after the last prayer', 'Prefer a screen? Try the free <a href="tracker.html">interactive tracker</a> too'],
+   'The printable 30-day Salah Tracker'),
+ 'good-deeds-checklist': ('Free Good Deeds Checklist for Kids', 'Daily Good Deeds Checklist',
+   'Get the free daily good deeds checklist for Muslim kids: seven small, beautiful deeds to tick off every day of the week. Prints on A4 or US Letter.',
+   'Seven small, beautiful deeds for kids to tick off every day of the week. Stick it on the fridge and let them feel the joy of doing good for Allah.',
+   ['One week of seven daily good deeds on a page', 'Tick each one or add a sticker', 'Prints on A4 or US Letter'],
+   'The printable Daily Good Deeds checklist'),
+ 'lunchbox-planner': ('Free Lunchbox Planner Printable', 'Lunchbox Planner',
+   'Get the free lunchbox planner printable: plan a week of halal lunchboxes with the five-part lunchbox, a shopping column and 40 halal lunchbox ideas.',
+   'Plan a week of halal lunchboxes in ten minutes on Sunday, and stop staring into the fridge at 7 a.m.',
+   ['A weekly planner with the five-part lunchbox for every day', 'A shopping column, so one shop covers the week', 'A page of 40 halal lunchbox ideas'],
+   'Printable weekly lunchbox planner and a page of 40 halal lunchbox ideas'),
+}
+for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
+    lis = ''.join(f'<li>{b}</li>' for b in bullets)
+    page(f'free-{slug}.html', title, desc,
+     f'''<section class="wrap art kitpage"><div class="kit"><img class="cover" src="img/gifts/{slug}.jpg" alt="{alt}" width="1200" height="800"><div>
+<div class="kick">FREE PRINTABLE</div><h1>{name}</h1>
+<p class="lead">{lead}</p>
+<ul class="chk">{lis}<li><b>Bonus:</b> the Calm Mama Starter Kit, free as a thank-you</li></ul>
+<div class="signup" id="kit-signup" data-gift="{slug}" hidden style="margin-top:20px"><h2>Where should I send it?</h2>{SIGNUP_FORM}
+<p class="sm">Your download opens the second you sign up, no waiting for an email. You will also get gentle emails from me with new printables. Unsubscribe with one click.</p></div>
+<p class="needs-signup-off sm" id="soon">Sign-up is loading. If it does not appear, please refresh the page.</p>
+</div></div></section>
+<script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}}}});</script>''', on='printables.html')
+    page(f'thank-you-{slug}.html', 'Thank you', f'Your free {name} is ready to download.',
+     f'''<section class="wrap art c"><div class="kick">THANK YOU</div><h1>Your {name} is ready</h1>
+<p class="lead">Jazakillahu khayran for joining. Download it below, print it, and put it where your family will see it.</p>
+<p><a class="btn" href="printables/{slug}.pdf" download>Download the {name} (PDF)</a></p>
+<p>And as a thank-you, here is the <b>Calm Mama Starter Kit</b>: 4 printable cards for calmer days.</p>
+<p><a class="btn ghost" href="gift/calm-mama-starter-kit.pdf" download>Download the Starter Kit (PDF)</a></p>
+<p class="sm">Tip: print on A4 or US Letter ("fit to page").</p>
+<p>More free printables are on the <a href="printables.html">printables page</a>, and the full guide is in <a href="book.html">Hearts Before Habits</a>.</p></section>''', noindex=True)
 
 page('contact.html', 'Contact', 'Send a message to Tabasum Majeed at Islamic Parenting 101 — questions, feedback or ideas for articles.',
  '''<section class="wrap art"><div class="kick">CONTACT</div><h1>Say salam</h1>
@@ -56,4 +97,4 @@ page('contact.html', 'Contact', 'Send a message to Tabasum Majeed at Islamic Par
 <button class="btn" type="submit">Send message</button><p class="fnote" role="status"></p></form>
 <p class="tiny">Your details are used only to reply to you. For religious rulings, please ask a qualified scholar.</p></div>
 <div class="contact-fallback" hidden><p>The message form opens very soon. For now, please message me on <a href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Pinterest</a>.</p></div></section>''', on='contact.html')
-print('built free-starter-kit.html, thank-you.html, contact.html')
+print('built free-starter-kit.html, thank-you.html, contact.html, ' + ', '.join(f'free-{k}.html' for k in GATED))

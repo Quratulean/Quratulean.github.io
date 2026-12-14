@@ -185,7 +185,7 @@ That is it. Five minutes at night saves twenty minutes of panic in the morning, 
 
 The biggest lunchbox secret is not a recipe. It is deciding once. Sit down on the weekend, write five lunches on a planner, and buy what you need in one shop. Then each night you simply look at the plan and pack.
 
-To make it easy, we made a free **Lunchbox Planner**: a weekly page with the five-part lunchbox for every day and a shopping column, plus a page of 40 lunch ideas to stick on the fridge. [Download the Lunchbox Planner](printables/lunchbox-planner.pdf) (free PDF), or browse all our [free printables](printables.html).
+To make it easy, we made a free **Lunchbox Planner**: a weekly page with the five-part lunchbox for every day and a shopping column, plus a page of 40 lunch ideas to stick on the fridge. [Download the Lunchbox Planner](free-lunchbox-planner.html) (free PDF), or browse all our [free printables](printables.html).
 
 If you want more ideas to fill the afternoons after school, our list of [screen-free activities for Muslim kids](screen-free-activities-for-muslim-kids.html) has 40 more, sorted by age. And for small duas to teach at the table, see [daily duas for kids](daily-duas-for-kids.html).
 

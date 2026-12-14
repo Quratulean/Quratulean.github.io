@@ -22,7 +22,7 @@ def page(fname, title, desc, body, og_img='img/cover.jpg'):
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="img/logo.png">
 <script>document.documentElement.classList.add("js")</script>
-<script src="anim.js" defer></script><script src="forms.js?v=3" defer></script>
+<script src="anim.js" defer></script><script src="forms.js?v=4" defer></script>
 </head><body>
 <header class="top"><div class="wrap bar"><a class="brand" href="index.html"><img src="img/logo.png" alt="Islamic Parenting 101 logo"><span>Islamic Parenting 101</span></a>
 <nav>{links}</nav></div></header>
