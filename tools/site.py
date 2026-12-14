@@ -150,20 +150,23 @@ GROUPS = [
     ('Ramadan & Eid with kids', [
         ('Night of the Moon', 'Hena Khan\'s picture book about Ramadan, Chaand Raat and Eid through a 7-year-old\'s eyes.', 'dp:1452168962'),
         ('Momin Explorers Ramadan Activity Book', '70+ pages of crafts, puzzles and an ibadah tracker for ages 6–10.', 'dp:199906710X'),
-        ('Ramadan countdown calendar', 'A daily countdown that builds excitement for Ramadan.', 'ramadan countdown calendar kids'),
-        ('Ramadan lanterns & decor', 'Lights and lanterns to make the home feel like Ramadan.', 'ramadan lantern decoration'),
+        ('KYMY felt Ramadan countdown calendar', 'Kids move a star each day. It is soft felt with 30 reusable stars, so it comes out again every year.', 'dp:B09PRPXMMZ'),
+        ('OLEEK Ramadan lantern lights (2 × 8 in)', 'Battery LED lanterns, safe for a child\'s room, that make the home glow all month. Batteries not included.', 'dp:B0DKP1W3Q7'),
     ]),
     ('For you, mama', [
         ('Positive Parenting in the Muslim Home', 'Noha Alshugairi and Munira Lekovic Ezzeldine\'s classic: 49 gentle tools rooted in Islamic values. The perfect next read after Hearts Before Habits.', 'dp:0974295051'),
         ("Du'a journal", 'A journal to write your du\'as for your children.', 'islamic dua journal'),
     ]),
 ]
+NO_BADGE = {'dp:B09PRPXMMZ', 'dp:B0DKP1W3Q7'}
 cards = ''
 for title, items in GROUPS:
     cards += f'<h2>{html.escape(title)}</h2><div class="recs">'
     for name, why, q in items:
         if q.startswith('dp:'):
-            badge, cta = '<i class="bs">Best seller</i>', 'See it on Amazon →'
+            # badge only the books checked as best sellers; newer product picks get no badge
+            badge = '' if q in NO_BADGE else '<i class="bs">Best seller</i>'
+            cta = 'See it on Amazon →'
         else:
             badge, cta = '', 'See the best sellers on Amazon →'
         cards += (f'<a class="rec" href="{html.escape(amazon(q))}" target="_blank" rel="sponsored noopener">'
@@ -172,7 +175,7 @@ for title, items in GROUPS:
 page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Kids',
      'Free Calm Mama Starter Kit and printables, plus hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
 <section class="wrap art"><div class="kick">RESOURCES</div><h1>Free Gifts &amp; Recommended Resources</h1>
-<p class="lead">Start with the free stuff — it's genuinely free, forever. Then, if you want more, the picks below are grouped by age — specific best-selling books, plus Amazon's current best sellers for things like prayer mats and decor. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
+<p class="lead">Start with the free stuff — it's genuinely free, forever. Then, if you want more, the picks below are grouped by age — specific best-selling books, a few hand-picked Ramadan favourites, and Amazon's current best sellers for things like prayer mats. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
 <p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
 
 <h2>Free first — no cost, no strings</h2>
@@ -197,8 +200,9 @@ EXTRAS_HTML = ('<h2 id="extras" style="margin-top:44px">Supplies that make these
 for _slug, (_name, _items) in EXTRAS.items():
     EXTRAS_HTML += f'<h3 id="extras-{_slug}">For the {html.escape(_name)}</h3><div class="recs">'
     for _n, _w, _q in _items:
+        _cta = 'See it on Amazon →' if _q.startswith('dp:') else 'See the best sellers on Amazon →'
         EXTRAS_HTML += (f'<a class="rec" href="{html.escape(amazon(_q))}" target="_blank" rel="sponsored noopener">'
-                        f'<b>{html.escape(_n)}</b><span>{html.escape(_w)}</span><em>See the best sellers on Amazon →</em></a>')
+                        f'<b>{html.escape(_n)}</b><span>{html.escape(_w)}</span><em>{_cta}</em></a>')
     EXTRAS_HTML += '</div>'
 EXTRAS_HTML += ('<div class="box book" style="margin-top:30px;text-align:center"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" width="150">'
                 '<h2>Hearts Before Habits</h2><p>The gentle Islamic parenting guide for Muslim moms. Heart first. Habit second.</p>'

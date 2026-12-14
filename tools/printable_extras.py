@@ -22,28 +22,28 @@ MARK = 'BEFORE YOU GO'
 # slug -> (printable name, [(supply, why, amazon search)])  -- shared with site.py
 EXTRAS = {
     'salah-tracker': ('30-Day Salah Tracker', [
-        ('Gold star stickers', 'Kids add a star for each prayer instead of colouring.', 'gold star stickers for kids'),
+        ('Decorably gold star stickers (2,040)', 'Kids add a star for each prayer, with enough stars for months.', 'dp:B0BQMSS26W'),
         ('A kids prayer mat', 'Their own mat makes salah feel special.', 'kids prayer mat'),
-        ('Sheet protectors + dry-erase pens', 'Slide the tracker in and reuse it every month.', 'sheet protectors dry erase markers'),
+        ('Dry-erase pockets + markers (10-pack)', 'Slide the tracker in and reuse it every month.', 'dp:B01HN47UC6'),
     ]),
     'good-deeds-checklist': ('Daily Good Deeds Checklist', [
-        ('Reward stickers', 'A small sticker for each good deed ticked off.', 'reward stickers for kids'),
+        ('Decorably gold star stickers (2,040)', 'A little star for each good deed ticked off.', 'dp:B0BQMSS26W'),
         ('Magnetic fridge clips', 'Keep the checklist where everyone sees it.', 'magnetic clips for fridge'),
-        ('Islamic stories for kids', 'Bedtime stories about kindness and good deeds.', 'islamic stories for kids book'),
+        ('I Can Do Good Deeds (book)', 'A picture book of 30 good deeds by Sameera Sajjad, a perfect match for the checklist.', 'dp:B0CSZ1TP62'),
     ]),
     'lunchbox-planner': ('Lunchbox Planner', [
-        ('A bento lunch box', 'Little sections make healthy lunches easy.', 'bento lunch box for kids'),
-        ('Reusable ice packs', 'Keeps yoghurt and fruit cool till lunch.', 'reusable ice packs for lunch box'),
+        ('Bentgo Kids bento lunch box', 'Leak-proof with 5 little sections, sized for ages 3 to 7.', 'dp:B00PKNO7LK'),
+        ('Bentgo slim ice packs (4-pack)', 'Thin enough to slip in beside the box and keep yoghurt cool till lunch.', 'dp:B00OH5IVSM'),
         ('Silicone muffin cups', 'Neat dividers for snacks and fruit.', 'silicone muffin cups lunch box'),
     ]),
     'ramadan-grocery-list': ('Ramadan Grocery List', [
-        ('Medjool dates', 'For opening the fast, the Sunnah way.', 'medjool dates'),
+        ('Terrasoul organic Medjool dates (2 lb)', 'For opening the fast, the Sunnah way.', 'dp:B01MREWFHO'),
         ('Freezer labels', 'Label batch-cooked meals before Ramadan.', 'freezer labels'),
-        ('Glass meal-prep boxes', 'Cook once, eat twice through the month.', 'glass meal prep containers'),
+        ('Prep Naturals glass meal-prep boxes (5-pack)', 'Batch-cook before Ramadan: cook once, eat twice.', 'dp:B07JK1LGHQ'),
     ]),
     'ramadan-craft-templates': ('Ramadan Craft Templates', [
-        ('Coloured card stock', 'Print the templates on card so they last.', 'colored cardstock paper'),
-        ('Kids safety scissors', 'Little hands can cut out the stars and moons.', 'kids safety scissors'),
+        ('Astrobrights bright cardstock (250 sheets)', 'Print the templates on sturdy, colourful card so they last.', 'dp:B01MRF0AX4'),
+        ('Fiskars blunt-tip kids scissors (3-pack)', 'Safe for ages 4 to 7, so little hands can cut the stars and moons.', 'dp:B00TJSS9ZW'),
         ('Glue sticks', 'Less mess than liquid glue for small crafters.', 'glue sticks for kids'),
     ]),
 }
