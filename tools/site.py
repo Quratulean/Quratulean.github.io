@@ -276,7 +276,7 @@ page('ramadan-planner.html', 'Ramadan Family Planner & Kids Activity Pack (Print
 
 KIT = CFG.get('goals_kit_url', '')
 kbuy = (f'<a class="btn buy" href="{html.escape(KIT)}" target="_blank" rel="noopener" onclick="window.gtag&&gtag(\'event\',\'begin_checkout\',{{currency:\'USD\',value:9,items:[{{item_name:\'2027 Goals Kit\'}}]}})">Get the kit — $9 &rarr;</a>' if KIT else
-        '<a class="btn" href="free-starter-kit.html">Launching this week — join the list to hear first</a>')
+        '<a class="btn" href="free-starter-kit.html">Coming soon — join the free list to hear first</a>')
 KIN = [('Looking back at 2026 &amp; my intentions for 2027', 'Start with gratitude and a clear niyyah, not a long list.'),
        ('One goal for each of 6 areas', 'Deen, family, health, home, learning and money — leave a blank if it isn’t its year.'),
        ('Goal planner', 'Turn a big goal into four quarterly steps and one tiny step for this week.'),
@@ -321,6 +321,7 @@ page('tracker.html', '30-Day Salah Tracker — Free Interactive Habit Chart',
 <p id="tstat" class="lead" style="font-weight:900">Day 0 of 30 · current streak: 0</p>
 <p class="sm">Colour the day even if it was a messy day and you only prayed one prayer together — <b>consistency beats perfection</b>, and Allah sees the effort (see <a href="teaching-salah-by-age.html">Teaching Salah by Age</a> for what to expect at each age).</p>
 <div class="btns"><button class="btn ghost" id="treset" type="button">Reset tracker</button> <a class="btn" href="printables.html">Prefer paper? Get the PDF</a></div>
+<div class="signup" hidden style="margin-top:22px"><h3>Get the free Calm Mama Starter Kit</h3><p>4 printable cards for calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine with du'as and a weekly planner. Plus gentle tips by email.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
 
 <h2>Add it to your phone (free)</h2>
 <ul class="chk"><li><b>Android (Chrome):</b> tap the ⋮ menu → "Add to Home screen" → Install. It opens like an app, with our icon.</li>

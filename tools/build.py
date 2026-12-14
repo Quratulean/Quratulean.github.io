@@ -87,11 +87,31 @@ page('book.html', 'Hearts Before Habits — Islamic Parenting for Muslim Moms',
  'Hearts Before Habits by Tabasum Majeed: an Islamic parenting guide built on the 4 C\'s — Connection, Character, Consciousness and Correction.',
  f'''<section class="wrap book">{FLOR}<img class="cover big" src="img/cover.jpg" alt="Hearts Before Habits book cover">
 <div><div class="kick">THE BOOK</div><h1>Hearts Before Habits</h1><p class="lead">Islamic Parenting Guide to Raise Righteous Children — by Tabasum Majeed</p>
+<p class="price"><b>Kindle $4.99</b> · <b>Paperback $14.99</b> <span class="sm">(76 pages, full colour, 8.5 × 11 in)</span></p>
 <p>You love your child deeply. But some days, parenting feels overwhelming. You remind them to pray and they ignore you. You promise yourself you'll stay calm — and then you raise your voice again.</p>
 <p>You want to raise a child who loves Allah — not out of fear, but from the heart. <b>Hearts Before Habits</b> shows you how, using the 4 C's framework rooted in the Quran and the Prophetic example.</p>
 <h2>Inside you'll find</h2><ul class="chk"><li>How the Prophet ﷺ connected with, corrected and honored children</li><li>Teaching Salah and Quran with love, not fear</li><li>Discipline without damage — and calming your own anger</li>
 <li>Screens, peer pressure and raising confident Muslims today</li><li>Du'as for your children, ready-to-use scripts and a 30-day plan</li><li>6 bonus tools: routine planner, habit trackers, reflection workbook and du'a journal</li></ul>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20" target="_blank" rel="sponsored noopener">Buy the paperback on Amazon</a><a class="btn" href="https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20" target="_blank" rel="sponsored noopener">Buy the Kindle edition on Amazon</a><a class="btn ghost" href="{PIN}" target="_blank" rel="noopener">Follow on Pinterest</a></div></div></section>''')
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20" target="_blank" rel="sponsored noopener" onclick="window.gtag&amp;&amp;gtag('event','book_click',{{format:'kindle'}})">Get the Kindle edition — $4.99</a><a class="btn" href="https://www.amazon.com/dp/B0HT85P9R2?tag=islamicparent-20" target="_blank" rel="sponsored noopener" onclick="window.gtag&amp;&amp;gtag('event','book_click',{{format:'paperback'}})">Get the paperback — $14.99</a></div>
+<p class="sm">No Kindle? The free Kindle app works on any phone, tablet or computer.</p></div></section>
+<section class="wrap art bookmore" style="max-width:820px">
+<h2>The 4 C's, in one gentle framework</h2>
+<p>The book is built around four words: <b>Connection</b>, <b>Character</b>, <b>Consciousness</b> and <b>Correction</b>. Heart first, habit second: you build the relationship before you ask for the behaviour, the way the Prophet ﷺ did with children.</p>
+<h2>This book is for you if…</h2>
+<ul class="chk"><li>You want your children to pray and read Quran because they love Allah, not because they fear you.</li>
+<li>You keep promising yourself you'll stay calm, and then you raise your voice again.</li>
+<li>You want real words to say in hard moments, not just theory.</li>
+<li>You want a small plan you can actually keep on a tired day.</li></ul>
+<h2>Try the approach first, free</h2>
+<p>Not sure yet? These free guides use the same heart-first approach as the book:</p>
+<ul><li><a href="how-to-stop-yelling-at-your-kids.html">How to Stop Yelling at Your Kids</a></li>
+<li><a href="phrases-every-child-needs-to-hear.html">Phrases Every Child Needs to Hear</a></li>
+<li><a href="teaching-salah-by-age.html">How to Teach Kids Salah by Age</a></li></ul>
+<div class="authorbox"><img src="img/tabasum.jpg" alt="Tabasum Majeed" width="80" height="80" loading="lazy"><div><b>About the author</b>
+<p>I'm Tabasum Majeed, a Muslim mom writing gentle, Sunnah-rooted help for other moms at Islamic Parenting 101. Quran and hadith in the book are quoted with their sources; for fiqh questions, please ask a qualified scholar. <a href="about.html">More about me</a></p></div></div>
+<div class="signup" hidden><h3>Not ready to buy? Start with the free Calm Mama Starter Kit</h3><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine with du'as and a weekly planner.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
+<p class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20" target="_blank" rel="sponsored noopener" onclick="window.gtag&amp;&amp;gtag('event','book_click',{{format:'kindle'}})">Get Hearts Before Habits on Kindle — $4.99</a></p>
+<p class="sm">As an Amazon Associate I earn from qualifying purchases.</p></section>''')
 
 # ---------- articles index
 page('articles.html', 'Articles — Islamic Parenting 101', 'Gentle Islamic parenting articles for Muslim moms.',

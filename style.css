@@ -302,3 +302,5 @@ footer{padding:48px 0 30px}
 ul.soon{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.5rem}
 ul.soon li{background:var(--blush,#F3D9CF);border-radius:12px;padding:.7rem 1rem;font-weight:700}
 ul.soon li::before{content:"\2661  ";color:var(--terracotta,#A8553F)}
+
+.book .price{font-size:1.15rem;margin:-4px 0 14px}.bookmore{padding-top:10px}

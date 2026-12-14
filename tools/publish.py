@@ -22,6 +22,18 @@ SITE_URL = open('CNAME').read().strip() if os.path.exists('CNAME') else 'quratul
 BASE = f'https://{SITE_URL}'
 AUTHOR = 'Tabasum Majeed'
 SIGNUP_FORM = '''<div class="ml-embedded" data-form="JjOyLM"></div>'''
+# Posts whose topic matches a chapter of Hearts Before Habits get a short book box in the
+# middle of the article (before the 3rd h2), not only the one at the end.
+BOOK_MID = {'gentle-parenting-in-islam', 'how-to-stop-yelling-at-your-kids', 'how-to-discipline-a-child-in-islam',
+            'toddler-tantrums-islamic-parenting', 'sibling-rivalry-islamic-parenting', 'teaching-salah-by-age',
+            'get-kids-up-for-fajr', 'praying-with-kids-around-you', 'teach-kids-about-allah',
+            'teach-quran-to-kids-at-home', 'phrases-every-child-needs-to-hear', 'islamic-parenting-guide',
+            'when-your-teen-stops-praying', 'first-phone-social-media-for-teens', 'daily-duas-for-kids',
+            'muslim-mom-burnout'}
+BOOK_MID_BOX = ('<aside class="cta bookmid"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"><div>'
+                '<b>Want the full scripts and a 30-day plan?</b><p><i>Hearts Before Habits</i> gathers the Prophetic way of connecting, '
+                'correcting and teaching children into one gentle guide, with ready-to-use scripts for hard moments and du\'as for your children.</p>'
+                '<a class="btn" href="book.html">See the book · Kindle $4.99</a></div></aside>')
 
 def read_post(path):
     raw = open(path, encoding='utf-8').read()
@@ -87,6 +99,10 @@ def build_post(meta, body_md, registry):
         return f'<h2 id="{i}">{m.group(1)}</h2>'
     body = re.sub(r'<h2>(.*?)</h2>', add_id, body)
     words = len(re.sub('<.*?>', ' ', body).split())
+    if meta['slug'] in BOOK_MID:
+        h2s = [m.start() for m in re.finditer(r'<h2 id=', body)]
+        if len(h2s) >= 4:
+            body = body[:h2s[2]] + BOOK_MID_BOX + '\n' + body[h2s[2]:]
     mins = max(1, round(words / 220))
     img = meta.get('image') or 'img/cover.jpg'
     url = f'{BASE}/{meta["slug"]}.html'

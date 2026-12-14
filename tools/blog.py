@@ -11,6 +11,7 @@ and adds the topic pages to sitemap.xml.
 """
 import datetime, html, json, os, re
 from email.utils import format_datetime
+SIGNUP_FORM = '''<div class="ml-embedded" data-form="JjOyLM"></div>'''
 
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DOMAIN = open('CNAME').read().strip() if os.path.exists('CNAME') else 'quratulean.github.io'
@@ -145,7 +146,8 @@ page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
 
 <section class="giftband"><div class="wrap gb"><div><span class="chip">Free gift</span><h2>The Calm Mama Starter Kit</h2>
 <p>4 printable cards for gentler, calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine with du'as, and a simple weekly planner.</p>
-<p><a class="btn" href="free-starter-kit.html">Get the free kit</a></p></div>
+<div class="signup" hidden>{SIGNUP_FORM}</div>
+<p><a class="btn ghost" href="free-starter-kit.html">See what's inside the kit</a></p></div>
 <img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"></div></section>
 
 <section class="wrap hsec"><div class="kick c">FROM THE BLOG</div><h2 class="c">Latest posts</h2>
