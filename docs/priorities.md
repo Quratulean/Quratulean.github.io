@@ -18,7 +18,7 @@ Get the first real email sign-ups and the first $7 planner sale before Ramadan (
 - **KDP expert:** last Saturday run failed (weekly usage limit). Re-run when limit resets; owner has not yet applied the 9 Dec listing changes.
 
 ## Playbook
-Follow docs/pinterest-money-playbook.md. New (13 Dec): traffic first, then judge products (rule of three); one product box on the 3 most visited posts.
+**Year goal (owner, 14 Dec): $1,000/month by Dec 2027. Read docs/1000-a-month-plan.md.** Follow docs/pinterest-money-playbook.md. New (13 Dec): traffic first, then judge products (rule of three); one product box on the 3 most visited posts.
 
 ## Not this week
 No new products, Shopify, ads or ad networks. No rewrites of pages changed in the last 28 days. No new topic outside Ramadan/Eid.
