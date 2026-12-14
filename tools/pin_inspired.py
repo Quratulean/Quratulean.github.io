@@ -351,6 +351,16 @@ PINS = [
       items=['Pray when the house is calmer', 'Give them their own mat', 'Make a little salah basket', 'Set up the room first', 'Keep your prayer simple'],
       title='Praying With Kids Around You | A Calm Salah Routine for Busy Moms',
       desc='Kids climbing on you during salah? A calm routine for busy Muslim moms: pray when the house is calmer, give them their own mat, make a salah basket, set up the room first and keep your prayer simple.'),
+ dict(name='sadaqah-sheet', style='sheet', h=2250, cols=1, slug='teach-kids-about-sadaqah-in-ramadan', board='ramadan', bs=30, bp=16, ns=44, gap=26, shs=28,
+      kick='SADAQAH FOR KIDS', head='Teach Kids Sadaqah', fs=96, sub='what to do at every age, plus a 4-week plan', foot='Invite, don’t demand.',
+      sections=[('AGES 2–5', ['Drop one coin in the jar', 'Share a snack or a date', 'Smile at someone']),
+                ('AGES 6–12', ['Pick a cause together', 'Give from own pocket money', 'Help pack a food bag']),
+                ('TEENS', ['Run a small drive', 'Volunteer at an iftar', 'Give in secret']),
+                ('THE 4-WEEK PLAN', ['Week 1: notice who needs help', 'Week 2: give kindness', 'Week 3: give something real', 'Week 4: give quietly'])],
+      swaplab='WHEN THEY SAY “IT’S MY MONEY”',
+      swaps=[('“But it’s MY money!”', 'It is yours, you decide. Would you share one coin?'), ('Refuses to give', 'Offer a choice: which cause, which day.')],
+      title='Teach Kids About Sadaqah | Ideas by Age + a 4-Week Ramadan Plan',
+      desc='Teach kids about sadaqah with ideas for every age, from toddlers dropping a coin in the jar to teens giving in secret, plus a simple four-week Ramadan giving plan and what to say when they refuse.'),
 ]
 
 def render(p, out, tmp):

@@ -88,6 +88,8 @@ Cut thirty paper hearts. Each evening, your child writes or draws one kind thing
 
 *Talk while you make:* "Ramadan is not only about stopping food. It is also about adding good things. What good thing did your hands do today?"
 
+<div class="tip"><b>Where to find craft supplies (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=kids+craft+supplies+kit+paper+glue+scissors&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A basic kids craft box (paper, glue, safety scissors)</a></li><li><a href="https://www.amazon.com/s?k=glow+in+the+dark+stars+stickers+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Glow-in-the-dark stars and moon stickers</a></li><li><a href="https://www.amazon.com/s?k=kids+washable+paint+set&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Washable kids paint sets</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## 3 Eid Crafts for Kids
 
 ### 8. Fold-and-Colour Eid Cards (ages 3 and up)
