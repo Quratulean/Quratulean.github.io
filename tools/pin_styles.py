@@ -205,6 +205,15 @@ PINS = [
       photos=['islamic-parenting-guide', 'gentle-parenting-in-islam'], num='5', head='Foundations of Islamic Parenting', sub='THE COMPLETE GUIDE FOR MUSLIM MOMS',
       title='Islamic Parenting Guide | 5 Foundations for Muslim Moms',
       desc='Islamic parenting, the complete guide for Muslim moms: five foundations, what to do at every age, daily habits that make the biggest difference and what to say when things go wrong.'),
+ dict(name='sadaqah-check', style='check', slug='teach-kids-about-sadaqah-in-ramadan', board='ramadan', kick='FREE IDEAS · NO MONEY NEEDED',
+      head='6 Ways Kids Can Give Sadaqah', sub='Every kind deed counts', fs=50, gap=82,
+      items=['A smile for someone', 'Share a snack', 'Help set the iftar table', 'Drop a coin in the jar', 'Carry a food bag', 'One secret good deed'],
+      title='6 Ways Kids Can Give Sadaqah in Ramadan (No Money Needed)',
+      desc='Teach kids about sadaqah in Ramadan with 6 simple ways to give, from a smile and a shared snack to a sadaqah jar and a secret good deed. A gentle plan by age for Muslim moms.'),
+ dict(name='sadaqah-band', style='band', slug='teach-kids-about-sadaqah-in-ramadan', board='ramadan', kick='RAMADAN WITH KIDS',
+      head='How to Teach Kids About Sadaqah', sub='What to say by age + a 4-week plan',
+      title='How to Teach Kids About Sadaqah in Ramadan | Plan by Age',
+      desc='How to teach kids about sadaqah in Ramadan: what to say at each age, a simple four-week giving plan, a sadaqah jar you can make in ten minutes and scripts for when they say it is my money.'),
 ]
 
 def render(p, out, tmp):
