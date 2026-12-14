@@ -87,9 +87,13 @@ def page(fname, title, desc, body, noindex=False, on=None, og=None):
 
 
 def amazon(query):
-    q = {'k': query}
-    if CFG.get('amazon_tag'):
-        q['tag'] = CFG['amazon_tag']
+    """A search link sorted by Amazon's Best Sellers ranking, or a product link when given an ASIN ('dp:XXXX')."""
+    tag = CFG.get('amazon_tag')
+    if query.startswith('dp:'):
+        return f'https://www.amazon.com/dp/{query[3:]}' + (f'?tag={tag}' if tag else '')
+    q = {'k': query, 's': 'exact-aware-popularity-rank'}
+    if tag:
+        q['tag'] = tag
     return 'https://www.amazon.com/s?' + urllib.parse.urlencode(q)
 
 
@@ -134,22 +138,23 @@ page('terms.html', 'Terms of Use', 'Terms of use for the Islamic Parenting 101 w
 # ---------- recommended resources (Amazon affiliate)
 GROUPS = [
     ('For little hearts (ages 2–6)', [
-        ('Islamic board books for toddlers', 'Short, colourful first books about Allah, the Prophets and good manners.', 'islamic board books for toddlers'),
-        ('My first Quran stories', 'Gentle picture-book retellings of Quran stories for bedtime.', 'quran stories for kids picture book'),
+        ('Golden Domes and Silver Lanterns', 'Board book by Hena Khan: a red prayer rug, a blue hijab — the colours of a Muslim home. One of the most-loved Muslim picture books on Amazon.', 'dp:1797212532'),
+        ('My First Quran Storybook', '42 short Quran stories, each with one simple lesson. A long-time favourite for bedtime.', 'dp:8178985543'),
         ('Kids prayer mat', 'A child-sized prayer mat so they can "pray with mama".', 'kids prayer mat islamic'),
     ]),
     ('For growing Muslims (ages 6–12)', [
-        ('Prophet stories for kids', 'Chapter books with the stories of the Prophets.', 'stories of the prophets for kids book'),
+        ('101 Quran Stories and Dua', 'A story and a du\'a on every page — one of the best-selling Islamic children\'s books on Amazon, with 1,000+ reviews.', 'dp:9351790126'),
         ('Salah learning tools', 'Wudu and salah step cards, posters and talking prayer mats.', 'salah learning cards for kids'),
         ('Islamic board games', 'Family games night with an Islamic twist.', 'islamic board game for kids'),
     ]),
     ('Ramadan & Eid with kids', [
+        ('Night of the Moon', 'Hena Khan\'s picture book about Ramadan, Chaand Raat and Eid through a 7-year-old\'s eyes.', 'dp:1452168962'),
+        ('Momin Explorers Ramadan Activity Book', '70+ pages of crafts, puzzles and an ibadah tracker for ages 6–10.', 'dp:199906710X'),
         ('Ramadan countdown calendar', 'A daily countdown that builds excitement for Ramadan.', 'ramadan countdown calendar kids'),
-        ('Ramadan activity books', 'Colouring, puzzles and good-deed trackers for the month.', 'ramadan activity book for kids'),
         ('Ramadan lanterns & decor', 'Lights and lanterns to make the home feel like Ramadan.', 'ramadan lantern decoration'),
     ]),
     ('For you, mama', [
-        ('Islamic parenting books', 'More reading on raising children with the Quran and Sunnah.', 'islamic parenting book'),
+        ('Positive Parenting in the Muslim Home', 'Noha Alshugairi and Munira Lekovic Ezzeldine\'s classic: 49 gentle tools rooted in Islamic values. The perfect next read after Hearts Before Habits.', 'dp:0974295051'),
         ("Du'a journal", 'A journal to write your du\'as for your children.', 'islamic dua journal'),
     ]),
 ]
@@ -157,13 +162,17 @@ cards = ''
 for title, items in GROUPS:
     cards += f'<h2>{html.escape(title)}</h2><div class="recs">'
     for name, why, q in items:
+        if q.startswith('dp:'):
+            badge, cta = '<i class="bs">Best seller</i>', 'See it on Amazon →'
+        else:
+            badge, cta = '', 'See the best sellers on Amazon →'
         cards += (f'<a class="rec" href="{html.escape(amazon(q))}" target="_blank" rel="sponsored noopener">'
-                  f'<b>{html.escape(name)}</b><span>{html.escape(why)}</span><em>See options on Amazon →</em></a>')
+                  f'{badge}<b>{html.escape(name)}</b><span>{html.escape(why)}</span><em>{cta}</em></a>')
     cards += '</div>'
 page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Kids',
      'Free Calm Mama Starter Kit and printables, plus hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
 <section class="wrap art"><div class="kick">RESOURCES</div><h1>Free Gifts &amp; Recommended Resources</h1>
-<p class="lead">Start with the free stuff — it's genuinely free, forever. Then, if you want more, the hand-picked picks below are grouped by age. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
+<p class="lead">Start with the free stuff — it's genuinely free, forever. Then, if you want more, the picks below are grouped by age — specific best-selling books, plus Amazon's current best sellers for things like prayer mats and decor. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
 <p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
 
 <h2>Free first — no cost, no strings</h2>
@@ -189,7 +198,7 @@ for _slug, (_name, _items) in EXTRAS.items():
     EXTRAS_HTML += f'<h3 id="extras-{_slug}">For the {html.escape(_name)}</h3><div class="recs">'
     for _n, _w, _q in _items:
         EXTRAS_HTML += (f'<a class="rec" href="{html.escape(amazon(_q))}" target="_blank" rel="sponsored noopener">'
-                        f'<b>{html.escape(_n)}</b><span>{html.escape(_w)}</span><em>See options on Amazon →</em></a>')
+                        f'<b>{html.escape(_n)}</b><span>{html.escape(_w)}</span><em>See the best sellers on Amazon →</em></a>')
     EXTRAS_HTML += '</div>'
 EXTRAS_HTML += ('<div class="box book" style="margin-top:30px;text-align:center"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" width="150">'
                 '<h2>Hearts Before Habits</h2><p>The gentle Islamic parenting guide for Muslim moms. Heart first. Habit second.</p>'
