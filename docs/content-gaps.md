@@ -27,7 +27,7 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 
 ## Pregnancy & New Baby (new category, owner's saved pins, 14 Dec 2026)
 The owner saved many Pinterest pins about pregnancy and newborns (hospital bags, breastfeeding cart, gas relief, swaddling, baby bath, nursing covers, pregnancy stretches, baby products on Amazon). New category page: category-pregnancy-and-new-baby.html (tools/categories.json). Write these next, add each slug to that category's "slugs" and remove it from "soon":
-1. Hospital bag checklist for Muslim moms (numbered list + free printable; Amazon links for nursing cover, prayer clothes, etc.)
+1. Hospital bag checklist for Muslim moms (numbered list + free printable; Amazon links for nursing cover, prayer clothes, etc.) — DONE 14 Dec 2026 (hospital-bag-checklist-for-muslim-moms.html)
 2. Welcoming a newborn in Islam: the first 7 days (tahneek, adhan, aqiqah, naming: verify every hadith with tools/find_hadith.py, never from memory)
 3. Postpartum care and the 40 days of rest (nifas: point to a scholar for rulings; health: see a doctor)
 4. Breastfeeding and nursing essentials (Quran 2:233 verified; nursing cart ideas list)
