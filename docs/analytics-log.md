@@ -8,5 +8,17 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-10 | 10 | 71 | 34 | +109% | (direct) 33 | / 28 | SPIKE (mostly direct; also m.facebook.com 14. Prev week has no data for 26-28 Nov, so growth looks bigger than it is. No sales clicks.) |
 | 2026-12-11 | 3 | 56 | 52 | +8% | (direct) 28 | / 24 | - |
 | 2026-12-13 | 8 | 51 | 73 | -30% | (direct) 21 | / 20 | DROP, SALE? (Last 7d is 30.1% below prev 7d, but numbers are small and 3 Dec had 18 sessions. Also m.facebook 14, Pinterest organic 8. One outbound click to an Amazon link; no purchases or key events; 2 file downloads.) |
+| 2026-12-14 | 3 | 48 | 70 | -31% | (direct) 21 | / 19 | DROP, SALE? (Last 7d is 31% below prev 7d; numbers are small, 3 Dec had 18 sessions. Pinterest 11 and m.facebook 10 sessions. 1 outbound click, 2 file downloads, no purchases. Yesterday was a Sunday with only 3 sessions.) |
 
 ## Weekly (Mondays)
+
+### Week to 13 Dec 2026
+- Sessions: 48 (previous week 70, down 31%).
+- Top sources: direct 21, Pinterest 11, m.facebook.com 10 (then github.io 4).
+- Top pages: / 19, /index.html 13, /free-starter-kit.html 11, /about.html 10, then /articles.html, /contact.html, /printables.html, /ramadan-vision-board.html and /teaching-salah-by-age.html at 8 each.
+- Countries: United States 21, India 18, Sweden 4, China 2.
+- Google search (28 days): 7 clicks, 482 impressions, 1.5% CTR, average position 21.2. Google sent only 1 session this week.
+- Suggestions:
+  1. Pinterest is now the best new source (11 sessions). Keep pinning, and pin more for the Ramadan articles people open most (vision board, gift ideas, teaching salah by age).
+  2. The free starter kit is the 3rd most visited page. Link to it at the end of every new article and pin so more visitors sign up.
+  3. Google shows the site for "daily duas for kids" and "ramadan calendar for kids" but nobody clicks yet. Make the title and first lines of those articles clearer.

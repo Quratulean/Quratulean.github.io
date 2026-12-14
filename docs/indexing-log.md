@@ -57,8 +57,8 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /category-toddlers.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /category-teens.html | indexed | 2026-12-10 | 2026-12-11 |  |
 | /category-mom-wellbeing.html | indexed | 2026-12-10 | 2026-12-11 |  |
-| /category-activities.html | requested | 2026-12-13 | 2026-12-13 | |
-| /category-faith-and-character.html | requested | 2026-12-13 | 2026-12-13 | |
+| /category-activities.html | indexed | 2026-12-13 | 2026-12-14 | |
+| /category-faith-and-character.html | indexed | 2026-12-13 | 2026-12-14 | |
 | /no-time-for-ibadah-as-a-mom.html | indexed | | 2026-12-13 | published 2026-12-11 |
 | /ramadan-planner.html | indexed | | 2026-12-10 | |
 | /refund-policy.html | indexed |  | 2026-12-11 |  |
@@ -66,6 +66,8 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /disclaimer.html | indexed |  | 2026-12-11 |  |
 | /goals-habit-kit.html | indexed | 2026-12-10 | 2026-12-13 | |
 | /how-to-make-eid-special-for-kids.html | indexed | 2026-12-11 | 2026-12-13 | published 2026-12-10 |
+| /halal-lunchbox-ideas-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
+| /ramadan-crafts-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -74,3 +76,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-10 | 10 | 9 | Also found 28 pending or newly listed pages already on Google (see table). 1 old request (screen-free activities) still not indexed. 7 pages left pending, not inspected yet. Quota not hit. Moved a misplaced table row. |
 | 2026-12-11 | 1 | 13 | Google said daily quota exceeded after 1 request. category-activities and category-faith-and-character stay pending for next run. Screen-free activities and first phone still not on Google. Moved a misplaced table row. |
 | 2026-12-13 | 2 | 5 | Requested category-activities and category-faith-and-character. Newly indexed: no-time-for-ibadah, screen-free activities, first phone, goals-habit-kit, Eid article. Only the 2 new requests are waiting. Quota not hit. |
+| 2026-12-14 | 2 | 2 | Requested the 2 new articles (halal lunchbox ideas, Ramadan crafts); both were unknown to Google. Newly indexed: category-activities and category-faith-and-character. Quota not hit. Monday search numbers (28 days to 12 Dec): 7 clicks, 482 impressions, CTR 1.5%, average position 21.2. |
