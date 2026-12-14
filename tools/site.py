@@ -179,6 +179,22 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
 <div class="cta"><img src="img/cover.jpg" alt="Hearts Before Habits book cover"><div><b>And for you: Hearts Before Habits</b><p>A gentle Islamic parenting guide with scripts, du'as and a 30-day plan.</p><a class="btn" href="book.html">See the book</a></div></div></section>''', on=None)
 
 
+
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from printable_extras import EXTRAS
+EXTRAS_HTML = ('<h2 id="extras" style="margin-top:44px">Supplies that make these printables easier</h2>'
+               '<p class="sm">A few things moms find handy. These are Amazon links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>')
+for _slug, (_name, _items) in EXTRAS.items():
+    EXTRAS_HTML += f'<h3 id="extras-{_slug}">For the {html.escape(_name)}</h3><div class="recs">'
+    for _n, _w, _q in _items:
+        EXTRAS_HTML += (f'<a class="rec" href="{html.escape(amazon(_q))}" target="_blank" rel="sponsored noopener">'
+                        f'<b>{html.escape(_n)}</b><span>{html.escape(_w)}</span><em>See options on Amazon →</em></a>')
+    EXTRAS_HTML += '</div>'
+EXTRAS_HTML += ('<div class="box book" style="margin-top:30px;text-align:center"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" width="150">'
+                '<h2>Hearts Before Habits</h2><p>The gentle Islamic parenting guide for Muslim moms. Heart first. Habit second.</p>'
+                '<p><a class="btn" href="book.html">Kindle $4.99 · Paperback $14.99</a></p></div>')
+
 page('printables.html', 'Free Islamic Printables for Muslim Kids',
      'Free printable Salah tracker, good-deeds checklist, grocery list, craft templates and lunchbox planner, plus an interactive 30-day Salah tracker that works offline.', '''
 <section class="bloghead"><div class="wrap"><div class="kick">FREE RESOURCES</div><h1>Free Printables</h1>
@@ -191,6 +207,7 @@ page('printables.html', 'Free Islamic Printables for Muslim Kids',
 <a class="gift" href="printables/ramadan-craft-templates.pdf" download><img src="img/gifts/ramadan-craft-templates.jpg" alt="Printable Ramadan craft templates: moon-phase plate, Eid card and star cut-outs" width="1200" height="800"><div><span class="chip">Free PDF · 3 pages</span><b>Ramadan Craft Templates</b><span>A moon-phase plate, a colour-in Eid card and stars and crescents to cut out.</span><em>Download PDF ↓</em></div></a>
 <a class="gift" href="printables/ramadan-grocery-list.pdf" download><img src="img/gifts/ramadan-grocery-list.jpg" alt="The printable Ramadan grocery list and weekly grocery list" width="1200" height="800"><div><span class="chip">Free PDF · 2 pages</span><b>Ramadan Grocery List</b><span>A stock-up list for easy suhoor and iftar, plus a weekly list to print each week of Ramadan.</span><em>Download PDF ↓</em></div></a>
 </div>
+'''+EXTRAS_HTML+'''
 <div class="giftband in"><div class="gb"><div><span class="chip">Free gift</span><h2>Want more? The Calm Mama Starter Kit</h2>
 <p>4 printable cards for calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a bedtime routine with du'as and a one-step planner.</p>
 <p><a class="btn" href="free-starter-kit.html">Get the free kit</a></p></div>
