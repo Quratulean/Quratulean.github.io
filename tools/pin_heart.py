@@ -100,6 +100,32 @@ PINS = [
   "slug": "get-kids-up-for-fajr",
   "board": "salah",
   "title": "Get Kids Up for Fajr Without a Fight | Wake Them Gently"
+ },
+ {
+  "name": "taraweeh-toddler-heart",
+  "red": "Pray",
+  "big": "in peace",
+  "sub": "with a toddler on you.",
+  "msg": "Give what you can, with love, not guilt.",
+  "layout": "top",
+  "fr": 120,
+  "fk": 120,
+  "slug": "taraweeh-with-toddlers",
+  "board": "ramadan",
+  "title": "Taraweeh With Toddlers | Pray in Peace, Not Guilt"
+ },
+ {
+  "name": "sibling-hug-heart",
+  "red": "Make peace",
+  "big": "between siblings",
+  "sub": "",
+  "msg": "Reconcile them with love, not punishment.",
+  "layout": "top",
+  "fr": 110,
+  "fk": 100,
+  "slug": "sibling-rivalry-islamic-parenting",
+  "board": "gentle",
+  "title": "Sibling Rivalry in Islam | Make Peace With Love"
  }
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
