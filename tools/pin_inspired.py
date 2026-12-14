@@ -185,7 +185,32 @@ def sheet(p):
 <div class="top"><div class="k">{p['kick']}</div><div class="h">{p['head']}</div><div class="s">{p['sub']}</div><div class="sv">SAVE FOR LATER</div></div>
 <div class="body">{secs}{swaps}</div><div class="ft">{p.get('foot','')}</div>{URL}"""
 
-S = dict(blob=blob, pills=pills, cheat=cheat, ages=ages, arch=arch, card=card, retro=retro, board=board, duo=duo, sheet=sheet)
+# 11. storybook illustration pins (owner's boards: "Raising Independent Kids", "The Power of Play", "Nature-Based Parenting").
+# Illustrations are made free in Google Flow (Nano Banana 3, 1:1, watercolour storybook, no text) -> img/illus/<name>.jpg
+def il(name): return 'file:///' + os.path.join(ROOT, 'img', 'illus', name + '.jpg').replace(os.sep, '/')
+def illus(p):
+    bg = p.get('bg', C['cream']); hc = p.get('hc', C['terra']); acc = p.get('acc', C['sage'])
+    slab = p.get('font') == 'slab'
+    hfont = f'400 {p.get("fs", 100)}px/1 "Alfa Slab One",serif' if slab else f'900 {p.get("fs", 100)}px/1 "Playfair Display",serif'
+    stroke = f';-webkit-text-stroke:2px {C["ink"]}' if slab else ''
+    cols = [C['terra'], C['sage'], C['mus']]
+    sym = (lambda i: str(i + 1)) if p.get('numbered') else (lambda i: '&#10003;')
+    li = ''.join(f'<div class="li"><span class="ck" style="background:{cols[i % 3]}">{sym(i)}</span><span>{E(t)}</span></div>' for i, t in enumerate(p['items']))
+    pw = p.get('pw', 700)
+    return f'''<style>{BASE}body{{background:{bg}}}
+.k{{position:absolute;top:70px;left:0;right:0;text-align:center;font:900 25px Lato;letter-spacing:.24em;color:{acc}}}
+.h{{position:absolute;top:112px;left:50px;right:50px;text-align:center;font:{hfont};color:{hc};text-transform:uppercase{stroke}}}
+.s{{position:absolute;top:{p.get('stop', 330)}px;left:80px;right:80px;text-align:center;font:700 38px/1.25 Lato;color:{C['ink']}}}
+.pic{{position:absolute;top:{p.get('ptop', 420)}px;left:{(1000 - pw) // 2}px;width:{pw}px;height:{pw}px;border-radius:{p.get('rad', '36px')};
+background:url({il(p['name'])}) center/cover;box-shadow:0 0 0 10px #fff,0 0 0 13px {p.get('ring', C['mus'])}}}
+.ls{{position:absolute;top:{p.get('ltop', 1160)}px;left:110px;right:90px}}
+.li{{display:flex;align-items:center;gap:22px;font:700 {p.get('ls', 36)}px/1.2 Lato;color:{C['ink']};margin-bottom:{p.get('lg', 18)}px}}
+.ck{{flex:none;width:50px;height:50px;border-radius:50%;color:#fff;font:900 28px/50px Lato;text-align:center}}</style>
+{blobs(p.get('b1', C['sageL']), p.get('b2', C['musL']), p.get('b3', C['blush']), p.get('b4', C['sageL']))}
+<div class="k">{p['kick']}</div><div class="h">{p['head']}</div><div class="s">{p['sub']}</div><div class="pic"></div><div class="ls">{li}</div>{URL}'''
+
+
+S = dict(blob=blob, pills=pills, cheat=cheat, ages=ages, arch=arch, card=card, retro=retro, board=board, duo=duo, sheet=sheet, illus=illus)
 PINS = [
  dict(name='yelling-blob', style='blob', slug='how-to-stop-yelling-at-your-kids', board='gentle', kick='GENTLE MUSLIM PARENTING',
       head='Calm Before You Correct', sub='How to stop yelling, the Sunnah way',
@@ -296,6 +321,36 @@ PINS = [
       swaps=[('Attach it to a habit', 'Meals, shoes, bed: the moment is the reminder.'), ('Sing it or tell its story', 'A tune or the story behind it makes it stay.')],
       title='12 Daily Duas for Kids | The Du’a Moments to Teach, One a Week',
       desc='12 daily duas for kids to learn, from waking up and eating to leaving home and bedtime, with a gentle plan to teach one du’a a week. A simple cheat sheet for Muslim parents.'),
+ # storybook illustration pins (Google Flow pictures in img/illus/), 14 Dec 2026
+ dict(name='siblings-illus', style='illus', slug='sibling-rivalry-islamic-parenting', board='gentle', font='slab', fs=96, numbered=True,
+      kick='GENTLE MUSLIM PARENTING', head='Siblings Fighting?', sub='A 5-step calm reset that works', stop=340, ptop=450, pw=600, ltop=1100,
+      items=['Calm yourself first', 'Check that everyone is safe', 'Describe, don’t judge', 'Hear each child once', 'Ask them to solve it'],
+      title='Siblings Fighting? A 5-Step Calm Reset | Sibling Rivalry in Islam',
+      desc='When siblings fight, try this 5-step calm reset: regulate yourself first, check safety, describe without judging, hear each child once and let them solve it. Gentle Islamic parenting with scripts and a 2-week plan.'),
+ dict(name='quran-illus', style='illus', slug='teach-quran-to-kids-at-home', board='gentle', fs=96, numbered=True, bg=C['cream2'],
+      b1=C['blush'], b2=C['sageL'], b3=C['musL'], b4=C['blush'], hc=C['sage'], acc=C['terra'], ring=C['sage'],
+      kick='A GENTLE DAILY ROUTINE', head='Quran at Home', sub='10 calm minutes a day with your kids', stop=240, ptop=340, pw=660, ltop=1060,
+      items=['Same time, same cozy spot', 'Begin with Bismillah and a du’a', 'Listen first, then repeat after me', 'Review yesterday’s verses', 'End with warm praise'],
+      title='How to Teach Quran to Kids at Home | A Gentle 10-Minute Routine',
+      desc='A simple 10 to 15 minute daily Quran routine for kids at home: same time and place, Bismillah and a short du’a, listen first, repeat after me, review, then end with warm praise. Love first, for busy Muslim moms.'),
+ dict(name='garden-illus', style='illus', slug='screen-free-activities-for-muslim-kids', board='gentle', font='slab', fs=92, bg=C['musL'],
+      b1=C['sageL'], b2=C['cream'], b3=C['blush'], b4=C['cream'], acc=C['terra'], ring=C['sage'],
+      kick='SCREEN-FREE PLAY', head='Unplug &amp; Play', sub='Easy screen-free ideas for ages 6 to 8', stop=240, ptop=340, pw=660, ltop=1060,
+      items=['Plant seeds and watch them grow', 'Build with blocks or boxes', 'Bake date balls together', 'Draw a comic about their day', 'Go on a backyard scavenger hunt'],
+      title='Unplug and Play | Screen-Free Activities for Kids Ages 6 to 8',
+      desc='Easy screen-free activities for kids ages 6 to 8: plant seeds, build with boxes, bake date balls, draw a comic of their day and go on a backyard scavenger hunt. 40 ideas by age for Muslim families.'),
+ dict(name='allah-illus', style='illus', slug='teach-kids-about-allah', board='dua', fs=84, bg=C['blush'],
+      b1=C['cream'], b2=C['musL'], b3=C['sageL'], b4=C['cream'], hc=C['ink'], acc=C['terra'], ring=C['terra'],
+      kick='LOVE FIRST, ALWAYS', head='Teach Kids About Allah', sub='5 small habits that grow big love', stop=330, ptop=440, pw=600, ltop=1090,
+      items=['Thank Him together every day', 'Make du’a together', 'Notice His creation: stars, rain, plants', 'Read stories of the Prophets', 'Show them mercy at home'],
+      title='How to Teach Kids About Allah | 5 Habits That Build Love, Not Fear',
+      desc='Teach kids about Allah with love, not fear: thank Him together daily, make du’a together, notice His creation, read stories of the Prophets and show them mercy at home. Gentle words by age for Muslim moms.'),
+ dict(name='praying-illus', style='illus', slug='praying-with-kids-around-you', board='salah', fs=84, numbered=True,
+      b1=C['musL'], b2=C['blush'], b3=C['sageL'], b4=C['musL'], hc=C['terra'], ring=C['terra'],
+      kick='FOR BUSY MOMS', head='Praying With Kids Around', sub='A calm salah routine, step by step', stop=330, ptop=440, pw=600, ltop=1090,
+      items=['Pray when the house is calmer', 'Give them their own mat', 'Make a little salah basket', 'Set up the room first', 'Keep your prayer simple'],
+      title='Praying With Kids Around You | A Calm Salah Routine for Busy Moms',
+      desc='Kids climbing on you during salah? A calm routine for busy Muslim moms: pray when the house is calmer, give them their own mat, make a salah basket, set up the room first and keep your prayer simple.'),
 ]
 
 def render(p, out, tmp):
