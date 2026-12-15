@@ -9,6 +9,7 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-11 | 3 | 56 | 52 | +8% | (direct) 28 | / 24 | - |
 | 2026-12-13 | 8 | 51 | 73 | -30% | (direct) 21 | / 20 | DROP, SALE? (Last 7d is 30.1% below prev 7d, but numbers are small and 3 Dec had 18 sessions. Also m.facebook 14, Pinterest organic 8. One outbound click to an Amazon link; no purchases or key events; 2 file downloads.) |
 | 2026-12-14 | 3 | 48 | 70 | -31% | (direct) 21 | / 19 | DROP, SALE? (Last 7d is 31% below prev 7d; numbers are small, 3 Dec had 18 sessions. Pinterest 11 and m.facebook 10 sessions. 1 outbound click, 2 file downloads, no purchases. Yesterday was a Sunday with only 3 sessions.) |
+| 2026-12-15 | 8 | 49 | 68 | -28% | (direct) 23 | / 19 | SALE? (Last 7d is 28% below prev 7d, under the 30% line; numbers are small. Pinterest 11 (+1 pinterest.com), m.facebook 10, google 3. 1 outbound click, 2 file downloads, no purchases. /tracker.html had 16 views.) |
 
 ## Weekly (Mondays)
 

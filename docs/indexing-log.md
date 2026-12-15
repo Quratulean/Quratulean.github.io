@@ -68,7 +68,12 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /how-to-make-eid-special-for-kids.html | indexed | 2026-12-11 | 2026-12-13 | published 2026-12-10 |
 | /halal-lunchbox-ideas-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
 | /ramadan-crafts-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
-| /teach-kids-about-sadaqah-in-ramadan.html | pending | 2026-12-14 |  | new, IndexNow sent 2026-12-14 |
+| /teach-kids-about-sadaqah-in-ramadan.html | requested | 2026-12-15 | 2026-12-15 | was unknown to Google; IndexNow sent 2026-12-14 |
+| /hospital-bag-checklist-for-muslim-moms.html | requested | 2026-12-15 | 2026-12-15 | new in sitemap; unknown to Google |
+| /free-salah-tracker.html | pending | | 2026-12-15 | new in sitemap; unknown to Google; request gave 'Oops, something went wrong' twice |
+| /free-good-deeds-checklist.html | pending | | | new in sitemap |
+| /free-lunchbox-planner.html | pending | | | new in sitemap |
+| /category-pregnancy-and-new-baby.html | pending | | | new in sitemap |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -78,3 +83,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-11 | 1 | 13 | Google said daily quota exceeded after 1 request. category-activities and category-faith-and-character stay pending for next run. Screen-free activities and first phone still not on Google. Moved a misplaced table row. |
 | 2026-12-13 | 2 | 5 | Requested category-activities and category-faith-and-character. Newly indexed: no-time-for-ibadah, screen-free activities, first phone, goals-habit-kit, Eid article. Only the 2 new requests are waiting. Quota not hit. |
 | 2026-12-14 | 2 | 2 | Requested the 2 new articles (halal lunchbox ideas, Ramadan crafts); both were unknown to Google. Newly indexed: category-activities and category-faith-and-character. Quota not hit. Monday search numbers (28 days to 12 Dec): 7 clicks, 482 impressions, CTR 1.5%, average position 21.2. |
+| 2026-12-15 | 2 | 0 | Requested sadaqah article and hospital bag checklist (both unknown to Google). Chrome lost its connection for about 15 minutes in the middle. Then the request for free-salah-tracker failed twice with 'Oops, something went wrong' (maybe a short Google problem or a limit), so I stopped. 4 pages stay pending (free-salah-tracker, free-good-deeds-checklist, free-lunchbox-planner, category-pregnancy-and-new-baby). Did not check halal lunchbox or Ramadan crafts today. |
