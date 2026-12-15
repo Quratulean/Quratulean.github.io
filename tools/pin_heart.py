@@ -126,6 +126,27 @@ PINS = [
   "slug": "sibling-rivalry-islamic-parenting",
   "board": "gentle",
   "title": "Sibling Rivalry in Islam | Make Peace With Love"
+ },
+ {
+  "name": "noibadah-heart",
+  "red": "Rest",
+  "big": "in Allah's mercy",
+  "sub": "even on your busiest days.",
+  "msg": "Worship with love, not guilt.",
+  "slug": "no-time-for-ibadah-as-a-mom",
+  "board": "mom",
+  "title": "No Time for Ibadah as a Mom? Worship With Love, Not Guilt"
+ },
+ {
+  "name": "prep-heart",
+  "layout": "top",
+  "red": "Welcome",
+  "big": "Ramadan",
+  "sub": "together, one small step at a time.",
+  "msg": "Prepare hearts with love, not pressure.",
+  "slug": "prepare-for-ramadan-with-kids",
+  "board": "ramadan",
+  "title": "How to Prepare for Ramadan With Kids | Gentle Home Plan"
  }
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
