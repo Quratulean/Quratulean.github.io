@@ -212,6 +212,12 @@ background:url({il(p['name'])}) center/cover;box-shadow:0 0 0 10px #fff,0 0 0 13
 
 S = dict(blob=blob, pills=pills, cheat=cheat, ages=ages, arch=arch, card=card, retro=retro, board=board, duo=duo, sheet=sheet, illus=illus)
 PINS = [
+ dict(name='gooddeeds-pills', style='pills', slug='ramadan-good-deeds-for-kids', board='ramadan',
+      head='When They Say No', sub='5 gentle replies for Ramadan good deeds',
+      items=['“Before iftar or after?”', '“Pick the slip you like.”', '“I saw that. Now one nobody sees.”', '“Do the smallest one today.”', '“We’ll double up tomorrow.”'],
+      foot='Choice, not pressure.',
+      title='Ramadan Good Deeds for Kids: 5 Things to Say When They Resist',
+      desc='Ramadan good deeds for kids work best without pressure. Five gentle things to say when your child refuses, argues or only wants a reward, from offering a choice of time to the secret deed idea.'),
  dict(name='yelling-blob', style='blob', slug='how-to-stop-yelling-at-your-kids', board='gentle', kick='GENTLE MUSLIM PARENTING',
       head='Calm Before You Correct', sub='How to stop yelling, the Sunnah way',
       steps=[('pause', 'Pause and seek refuge in Allah'), ('down', 'Change your position, sit down'), ('heart', 'Correct gently, then reconnect')],

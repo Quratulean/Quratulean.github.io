@@ -110,6 +110,15 @@ def huge(p):
 
 S = dict(band=band, two=two, collage=collage, poster=poster, check=check, editorial=editorial, scrap=scrap, huge=huge)
 PINS = [
+ dict(name='gooddeeds-check', style='check', slug='ramadan-good-deeds-for-kids', board='ramadan', kick='FREE IDEAS · RAMADAN',
+      head='30 Ramadan Good Deeds for Kids', sub='One small deed a day. Tick them off!',
+      items=['Set the iftar table', 'Say salaam first', 'Take dates next door', 'Call a grandparent', 'Donate a toy', 'Help make iftar', 'Draw a card for a neighbour', 'Do one secret good deed', 'Forgive someone', 'Pray for the whole family'],
+      title='30 Ramadan Good Deeds for Kids | A Day-by-Day Kindness List',
+      desc='30 Ramadan good deeds for kids, one for every day: setting the iftar table, taking dates to a neighbour, donating a toy and one secret kindness. Easy ideas for ages 3 to 13 plus a good deeds jar to make tonight.'),
+ dict(name='gooddeeds-band', style='band', slug='ramadan-good-deeds-for-kids', board='ramadan', kick='RAMADAN GOOD DEEDS',
+      head='Ramadan Good Deeds for Kids', sub='30 easy ideas + a jar to make tonight',
+      title='Ramadan Good Deeds for Kids: 30 Easy Kindness Ideas by Week',
+      desc='Looking for Ramadan good deeds for kids? Here are 30 small kindness ideas grouped by week, from caring at home to giving quietly, with a ten-minute good deeds jar and gentle scripts for when kids resist.'),
  dict(name='sleep-band', style='band', slug='how-much-sleep-does-my-child-need', board='mom', kick='SLEEP CHART BY AGE',
       head='How Much Sleep Does My Child Need?', sub='Hours by age + a calm bedtime routine',
       title='How Much Sleep Does My Child Need? Sleep Chart by Age',

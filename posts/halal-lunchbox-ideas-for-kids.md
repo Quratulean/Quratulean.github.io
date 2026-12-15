@@ -95,6 +95,8 @@ When every lunch follows the same shape, you stop starting from zero. You just p
 
 For more ideas that also work for dinners, see our [Ramadan meal plan with kids](ramadan-meal-plan-with-kids.html), which has easy family recipes that pack well the next day.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=bento+lunch+box+for+kids+leakproof&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Leakproof bento lunchboxes</a></li><li><a href="https://www.amazon.com/s?k=insulated+food+jar+for+kids+hot+lunch&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Insulated food jars for hot lunches</a></li><li><a href="https://www.amazon.com/s?k=reusable+silicone+snack+bags&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Reusable snack bags</a></li><li><a href="https://www.amazon.com/s?k=lunch+box+ice+pack+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Slim ice packs</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## A Sample Week
 
 | Day | Main | Protein | Fruit | Veg | Extra |
