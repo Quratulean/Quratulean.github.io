@@ -180,6 +180,8 @@ If you hear yourself using the phrases in the left column, be gentle with yourse
 - **Include everyone.** Siblings, cousins and teens all need these words.
 - **Make du'a with the words:** "Ya Allah, make my child righteous, and make me a means of goodness to them."
 
+These words matter most right after a child has been corrected. For the correction itself, see [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
+
 ## When It Feels Awkward
 
 If you did not grow up hearing these words, saying them can feel strange. Start small, with a written note, a text or a whispered phrase at bedtime. It gets easier with practice, and your children will treasure it.

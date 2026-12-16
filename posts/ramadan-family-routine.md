@@ -30,7 +30,7 @@ Here is a realistic outline for a family with school-age children. Move the time
 ### Before Fajr: Suhoor
 - Wake 30–45 minutes before Fajr. Let older children choose whether to join; for younger ones, a short, light suhoor may be enough.
 - Eat slow-release foods: oats, eggs, yoghurt, fruit, water. The Prophet ﷺ said, "Take suhoor, for in suhoor there is blessing" (reported in Bukhari and Muslim).
-- Pray Fajr together if you can, then let children sleep again if there is school or work later.
+- Pray Fajr together if you can, then let children sleep again if there is school or work later. If waking is the hard part, here is [how to get kids up for Fajr](get-kids-up-for-fajr.html).
 
 ### Morning: Gentle Start
 - A calm routine: dress, school bag, breakfast for non-fasting children.
@@ -45,7 +45,7 @@ Here is a realistic outline for a family with school-age children. Move the time
 This is when everyone is tired and hungry. Plan something soft:
 - Quiet activities such as colouring, stories or a bath.
 - A short Quran recitation by older children.
-- Avoid big discipline moments; our guide on [how to stop yelling](how-to-stop-yelling-at-your-kids.html) can help you stay calm.
+- Avoid big discipline moments; our guide on [how to stop yelling](how-to-stop-yelling-at-your-kids.html) can help you stay calm, and if a correction can't wait, see [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
 
 ### Maghrib: Iftar
 - Break the fast with dates and water if you can, then pray Maghrib.

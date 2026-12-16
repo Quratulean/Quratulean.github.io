@@ -1,6 +1,6 @@
 ---
-title: How to Discipline a Child in Islam: Gentle, Firm and Fair
-description: How to discipline a child in Islam without hitting or shaming — the Prophet's example, clear boundaries, fair consequences and scripts by age for Muslim moms.
+title: How to Discipline a Child in Islam Without Hitting: 7 Ways
+description: How to discipline a child in Islam: 7 gentle, firm ways from the Prophet's example, with fair consequences, scripts to say and what works at each age.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster
@@ -201,6 +201,20 @@ Two homes, grandparents or a partner who parents differently can undermine even 
 ## When It's More Than Usual Misbehaviour
 
 If your child shows extreme aggression, constant defiance, signs of anxiety, difficulty focusing, or behaviour that worries you at school, talk to a paediatrician, a school counsellor or a child psychologist. Many behaviours that look like "naughtiness" are actually unmet needs or developmental challenges, and early support helps. Seeking help is a form of taking the means.
+
+## FAQ
+
+### Is it allowed to hit a child in Islam?
+Scholars differ on the details, so ask a qualified scholar about your situation. Never harm, injure or humiliate a child, and never hit in anger. The Prophet's ﷺ way with children was gentleness, and you can discipline well without hitting: clear rules, calm consequences, and repair after a mistake.
+
+### How did the Prophet ﷺ discipline children?
+He corrected briefly and kept the child's dignity. When little al-Hasan put a date from the charity in his mouth, he told him to throw it out and explained why. Anas (RA), who served him as a boy, said he was never even told "Uff" (Sahih al-Bukhari 6038).
+
+### How do I discipline a stubborn child in Islam?
+Choose fewer battles and be steady on the ones that matter. Offer two choices you can accept, state the rule once, then follow through with one connected consequence without arguing. When they cooperate, notice it out loud. Make du'a for them, and check whether hunger, tiredness or worry is underneath.
+
+### At what age should I start disciplining my child?
+You can start teaching as soon as your child can follow a short instruction, but the method changes with age. Toddlers need redirection and routine. Children of 4 to 7 need simple rules and short consequences. From 8, let them help decide what is fair. With teens, agree boundaries together.
 
 ## Your One Step This Week
 

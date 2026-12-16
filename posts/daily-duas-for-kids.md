@@ -27,6 +27,7 @@ The Prophet ﷺ said, "Du'a is worship" (Sunan at-Tirmidhi, graded hasan sahih).
 *Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.*
 "All praise is for Allah who gave us life after causing us to die, and to Him is the resurrection." (Sahih al-Bukhari)
 *Kid-friendly:* "Thank You Allah for a new day!"
+This is a lovely first du'a to say when you are learning [how to get kids up for Fajr](get-kids-up-for-fajr.html).
 
 **2. Before eating**
 *Bismillah.* "In the name of Allah." (Sahih al-Bukhari and Sahih Muslim)

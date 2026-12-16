@@ -1,6 +1,6 @@
 ---
-title: How to Get Kids Up for Fajr Without a Fight
-description: How to get kids up for Fajr gently — sleep tips, a calm wake-up routine, the Sunnah's example and scripts by age, so mornings stop being a battle.
+title: How to Get Kids Up for Fajr: 7 Gentle Steps + Scripts
+description: How to get kids up for Fajr without a fight: a 7-step wake-up routine, bedtime fixes, what to say, what to try at each age and an easy two-week plan.
 date: 2026-11-23
 kicker: TEACHING KIDS SALAH
 type: cluster
@@ -157,6 +157,20 @@ Don't panic. Teach the child the practical and spiritual rule in a loving way: i
 ## If Fajr Is Hard for You Too
 
 Many mothers are exhausted, especially with babies. Allah knows your situation. Pray when you can, make up what you miss, and ask a scholar if you have questions about your circumstances. Do not let guilt steal your peace. A tired mom who is trying is still pleasing to Allah.
+
+## FAQ
+
+### At what age should I wake my child up for Fajr?
+Many families start gently around seven, the age at which children are taught to pray, with weekends first. Build towards regular mornings between about 8 and 13. Prayer becomes obligatory at puberty. If you are unsure where your child stands, ask a qualified scholar you trust.
+
+### Should I force my child to wake up for Fajr?
+With a young child, invite rather than force. Wake them warmly, pray where they can see you, and keep the morning calm. As they near puberty, be steadier: agree the plan the night before and follow it every time, still without shouting, threats or shaming.
+
+### How do I wake up a heavy sleeper for Fajr?
+Fix the bedtime first. Then wake in stages: put a soft light on, say their name, come back after five minutes and help them sit up. An alarm placed across the room helps older children. If they are exhausted despite enough sleep, or snore heavily, speak to their doctor.
+
+### What time should my child go to bed to wake up for Fajr?
+Count backwards from the wake-up time. Children aged 6 to 12 generally need 9 to 12 hours of sleep, so a child getting up at 6:00 should be asleep by 9:00 at the latest. Teens need about 8 to 10 hours. Recheck bedtime as Fajr moves through the year.
 
 ## Your One Step This Week
 
