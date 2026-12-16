@@ -15,6 +15,8 @@ It can. The best **Ramadan activities for Muslim kids** are short, repeatable an
 
 *Ramadan 2027 is expected to begin around 8 February 2027, depending on the moon sighting.*
 
+<div class="tip"><b>Want it done for you?</b> The Family Ramadan Planner has a 30-day good-deeds calendar, kids' trackers and activities on 19 printable pages, $7. <a href="ramadan-planner.html"><b>See the Ramadan Planner &rarr;</b></a></div>
+
 ## How to Choose Activities That Actually Work
 
 Before the ideas, a few rules that make any activity easier:
