@@ -147,6 +147,36 @@ PINS = [
   "slug": "prepare-for-ramadan-with-kids",
   "board": "ramadan",
   "title": "How to Prepare for Ramadan With Kids | Gentle Home Plan"
+ },
+ {
+  "name": "countdown-heart",
+  "layout": "top",
+  "red": "Count",
+  "big": "down",
+  "sub": "to Ramadan, one little star at a time.",
+  "msg": "Build the waiting with love, not rushing.",
+  "fr": 120,
+  "fk": 120,
+  "top": 60,
+  "mask": 30,
+  "slug": "ramadan-countdown-for-kids",
+  "board": "ramadan",
+  "title": "Ramadan Countdown for Kids | Count Down With Love"
+ },
+ {
+  "name": "guide-heart",
+  "layout": "top",
+  "red": "Raise",
+  "big": "them",
+  "sub": "to love Allah, one ordinary day at a time.",
+  "msg": "Parent with love, not fear.",
+  "fr": 120,
+  "fk": 120,
+  "top": 70,
+  "mask": 32,
+  "slug": "islamic-parenting-guide",
+  "board": "gentle",
+  "title": "Islamic Parenting Guide | Raise Them With Love, Not Fear"
  }
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
