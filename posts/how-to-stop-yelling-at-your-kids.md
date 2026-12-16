@@ -15,6 +15,8 @@ If that moment feels familiar, you are not a bad mother. You are a tired one, ca
 
 This article walks you through seven steps you can start using today, why each one works, and what to actually say in the heat of the moment.
 
+<div class="tip"><b>Free for you, mama:</b> Print the Sunnah calm-down steps and put them where you usually lose it, so they are in front of you before your voice goes up. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
+
 ## Why We Yell (And Why It Doesn't Work)
 
 Most yelling isn't really about the shoes or the spilled juice. It comes from what is already happening inside us: too little sleep, too many tasks, feeling unheard, or old memories of how we were spoken to as children. The child's behaviour is the spark; the fuel was already there.

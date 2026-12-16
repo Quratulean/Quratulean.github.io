@@ -12,6 +12,8 @@ Your five-year-old has rolled out their little prayer mat, stood on it for exact
 
 Take a breath. Teaching salah is one of the longest, most rewarding projects of parenthood — and it is not meant to be done in a week. This guide shows you **how to teach kids salah** step by step, from toddlers to teens, using the Sunnah's own approach: start early, keep it loving, build slowly, and stay patient. You will find what to do at each age, what to say, what to avoid, and a simple home routine.
 
+<div class="tip"><b>Free for you, mama:</b> A 30-day Salah Tracker to print and stick on the fridge. Your child colours one box a day, so you can stop reminding and start cheering. <a href="free-salah-tracker.html"><b>Get the free Salah Tracker &rarr;</b></a></div>
+
 ## Start With the Big Idea: Love Before Rules
 
 The Quran tells us, "Enjoin prayer upon your family and be steadfast in it" ([Quran 20:132](https://quran.com/20/132)). Notice the two parts: you *enjoin* — and you are *steadfast yourself*. Children learn salah mostly by watching us do it.
@@ -70,6 +72,8 @@ This is the age the narration refers to as the beginning of formal training. You
 **What to say:** "Allah loves it when we try, even if it's hard. I'm proud of you."
 
 **Avoid:** Public embarrassment, threats, or turning prayer into a reward-or-punishment system. Rewards can help as a *bridge*, but the goal is for the child to pray because they love Allah.
+
+<div class="tip"><b>Ramadan is the easiest month to build this habit.</b> Our Family Ramadan Planner has a salah tracker for kids, a good-deeds calendar and du'as to learn together. 19 printable pages, $7. <a href="ramadan-planner.html"><b>See the Ramadan Planner &rarr;</b></a></div>
 
 ## Stage 4: Ages 10–12 — Responsibility and Understanding
 
