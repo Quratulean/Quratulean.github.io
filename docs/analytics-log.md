@@ -10,6 +10,7 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-13 | 8 | 51 | 73 | -30% | (direct) 21 | / 20 | DROP, SALE? (Last 7d is 30.1% below prev 7d, but numbers are small and 3 Dec had 18 sessions. Also m.facebook 14, Pinterest organic 8. One outbound click to an Amazon link; no purchases or key events; 2 file downloads.) |
 | 2026-12-14 | 3 | 48 | 70 | -31% | (direct) 21 | / 19 | DROP, SALE? (Last 7d is 31% below prev 7d; numbers are small, 3 Dec had 18 sessions. Pinterest 11 and m.facebook 10 sessions. 1 outbound click, 2 file downloads, no purchases. Yesterday was a Sunday with only 3 sessions.) |
 | 2026-12-15 | 8 | 49 | 68 | -28% | (direct) 23 | / 19 | SALE? (Last 7d is 28% below prev 7d, under the 30% line; numbers are small. Pinterest 11 (+1 pinterest.com), m.facebook 10, google 3. 1 outbound click, 2 file downloads, no purchases. /tracker.html had 16 views.) |
+| 2026-12-16 | 0 | 42 | 67 | -37% | (direct) 18 | / 14 | TAG?, DROP, SALE? (GA counts days in California time, so 15 Dec was not over yet at run time and had no data in GA so far. The tag is on the homepage, so this is probably a delay; check again tomorrow. The missing day makes the drop look bigger. m.facebook 10, Pinterest 9 (+1 pinterest.com), google 3. /tracker.html 13 views. 1 click to Amazon, 2 file downloads, no key events or purchases.) |
 
 ## Weekly (Mondays)
 

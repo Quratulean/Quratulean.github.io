@@ -66,14 +66,14 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /disclaimer.html | indexed |  | 2026-12-11 |  |
 | /goals-habit-kit.html | indexed | 2026-12-10 | 2026-12-13 | |
 | /how-to-make-eid-special-for-kids.html | indexed | 2026-12-11 | 2026-12-13 | published 2026-12-10 |
-| /halal-lunchbox-ideas-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
-| /ramadan-crafts-for-kids.html | requested | 2026-12-14 | 2026-12-14 | new in sitemap |
-| /teach-kids-about-sadaqah-in-ramadan.html | requested | 2026-12-15 | 2026-12-15 | was unknown to Google; IndexNow sent 2026-12-14 |
-| /hospital-bag-checklist-for-muslim-moms.html | requested | 2026-12-15 | 2026-12-15 | new in sitemap; unknown to Google |
-| /free-salah-tracker.html | pending | | 2026-12-15 | new in sitemap; unknown to Google; request gave 'Oops, something went wrong' twice |
-| /free-good-deeds-checklist.html | pending | | | new in sitemap |
-| /free-lunchbox-planner.html | pending | | | new in sitemap |
-| /category-pregnancy-and-new-baby.html | pending | | | new in sitemap |
+| /halal-lunchbox-ideas-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
+| /ramadan-crafts-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
+| /teach-kids-about-sadaqah-in-ramadan.html | indexed | 2026-12-15 | 2026-12-16 | |
+| /hospital-bag-checklist-for-muslim-moms.html | indexed | 2026-12-15 | 2026-12-16 | |
+| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-16 | was unknown to Google |
+| /free-good-deeds-checklist.html | requested | 2026-12-16 | 2026-12-16 | was unknown to Google |
+| /free-lunchbox-planner.html | requested | 2026-12-16 | 2026-12-16 | was unknown to Google |
+| /category-pregnancy-and-new-baby.html | requested | 2026-12-16 | 2026-12-16 | was unknown to Google |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -84,3 +84,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-13 | 2 | 5 | Requested category-activities and category-faith-and-character. Newly indexed: no-time-for-ibadah, screen-free activities, first phone, goals-habit-kit, Eid article. Only the 2 new requests are waiting. Quota not hit. |
 | 2026-12-14 | 2 | 2 | Requested the 2 new articles (halal lunchbox ideas, Ramadan crafts); both were unknown to Google. Newly indexed: category-activities and category-faith-and-character. Quota not hit. Monday search numbers (28 days to 12 Dec): 7 clicks, 482 impressions, CTR 1.5%, average position 21.2. |
 | 2026-12-15 | 2 | 0 | Requested sadaqah article and hospital bag checklist (both unknown to Google). Chrome lost its connection for about 15 minutes in the middle. Then the request for free-salah-tracker failed twice with 'Oops, something went wrong' (maybe a short Google problem or a limit), so I stopped. 4 pages stay pending (free-salah-tracker, free-good-deeds-checklist, free-lunchbox-planner, category-pregnancy-and-new-baby). Did not check halal lunchbox or Ramadan crafts today. |
+| 2026-12-16 | 4 | 4 | Requested all 4 pending pages (3 free printable pages and the pregnancy category); all worked first time. Newly indexed: halal lunchbox ideas, Ramadan crafts, sadaqah article, hospital bag checklist. Quota not hit. |
