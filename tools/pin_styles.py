@@ -223,6 +223,10 @@ PINS = [
       head='How to Teach Kids About Sadaqah', sub='What to say by age + a 4-week plan',
       title='How to Teach Kids About Sadaqah in Ramadan | Plan by Age',
       desc='How to teach kids about sadaqah in Ramadan: what to say at each age, a simple four-week giving plan, a sadaqah jar you can make in ten minutes and scripts for when they say it is my money.'),
+ dict(name='last10-huge', style='huge', slug='last-10-nights-of-ramadan-with-kids', board='ramadan',
+      head='\u201cWhat if I\u2019m asleep and I <span>miss</span> it?\u201d', sub='What to say to your child about Laylatul Qadr.',
+      title='How to Explain Laylatul Qadr to a Child Who Is Tired?',
+      desc='How to explain Laylatul Qadr to a child, including the little one who is scared of sleeping through it. Simple words for ages 2 to 13+, a gentle script and one short du\u2019a to make together before bed.'),
 ]
 
 def render(p, out, tmp):
