@@ -1,0 +1,54 @@
+# Owner's content rules (pins and articles)
+
+Set by the owner on 16 Dec 2026. **These override older pin-format advice in any other doc, playbook or task prompt.** Every agent and session reads this before making a pin or planning content.
+
+## The one idea
+A pin's job is to get a CLICK to islamicparenting101.com. A pin that gives the whole answer away gets saved and nobody visits. Show the promise, keep the answer on the site. Think YouTube thumbnail.
+
+## Pin layouts
+| Layout | What it looks like | Tool | Photos |
+|---|---|---|---|
+| Side by side | Two photos left and right, big text in the middle | `tools/pin_thumb.py` | `img/thumb/<name>.jpg`, 1000x1500, one Flow image split left/right |
+| Top and bottom | Photo on top, photo at the bottom, big text in the middle | `tools/pin_stack.py` | `img/stack/<name>-top.jpg` 1000x580 and `-bot.jpg` 1000x560, cut from one Flow image stacked top/bottom |
+| One big photo | One emotional photo, headline on top, button at the bottom | `tools/pin_hook.py` | `img/hook/<name>.jpg`, 1000x1500 |
+
+Add a dict to `PINS` in the tool, run `python tools/<tool> <name>`, then LOOK at the image: no cut-off text, no face hidden behind the text or the button, readable on a phone.
+
+## Headlines (rotate these)
+- Listicle: "6 mistakes that make kids hate salah"
+- You MUST: "10 sentences your child MUST hear"
+- Signs: "Signs you're a burnt-out Muslim mom"
+- Do you know: "Do you know the Sunnah way to stop yelling?"
+- Curious question: "Which prayer do you teach first? (It isn't Fajr.)"
+- Say this instead: "Stop saying 'Go and pray!' Say this instead"
+
+## Every pin must have
+1. A number, a question or a worry the mom already has.
+2. An open loop in the second line: "Are you doing No. 2?", "How many does yours know?"
+3. A terracotta button that says what she gets when she clicks: "See all 6 →".
+4. islamicparenting101.com at the bottom.
+5. A promise that is TRUE: count the steps/signs/ideas in the live article first. Never a number or claim the page does not deliver.
+6. Expressive faces (worried then happy, crying then laughing), warm light, modest dress, mothers in hijab, photos made free in Google Flow.
+7. Brand colours, no year, unique description that does not give the answer away.
+
+## Every day: 5 pins
+- 3 pins for the day's article, one in each layout (queued only after the owner says "publish").
+- 2 pins for older live pages: one to a live article, one to a freebie or the $7 Ramadan planner.
+- Mix layouts and headline types. Never the same layout or the same link twice in a row.
+- If no article was published, still make enough pins that the queue never runs dry.
+
+## Every week: 7 articles
+- One a day, from `docs/week-plan.md`. The Sunday head agent writes the next week.
+- At least 4 of the 7 have a click-worthy headline shape: a numbered list, signs, mistakes, "do you know" or a question moms type.
+- Plan the article and its pin headline together: if the pin will say "8 signs", the article has 8 signs.
+- One free-gift or product box right after the intro or the most helpful section.
+- All of `docs/article-rules.md` still applies. Never present a popular saying as hadith; if it is not authentic, say so.
+
+## Queueing
+Insert entries in `docs/pin-queue.json` (keep `board_id`, renumber `n`, `day = (n-1)//5+1`, `json.dump(..., ensure_ascii=False, indent=1)`). Never rename or move a posted pin. Never run `tools/pin_queue.py`. Check the image URL returns 200 after pushing.
+
+## What we learned (16 Dec 2026)
+- Starting point: 1,477 impressions and 2 outbound clicks in 30 days. Views were coming; clicks were not, because pins gave the answer away.
+- Competitors with 28 followers get 25k-66k monthly views with numbered lists and pins that name a mom's worry. Followers don't matter much.
+- Owner's picks: two photos side by side or top and bottom with text in the middle, listicles, "you must", signs, "do you know", curious questions.
+- First test: compare outbound clicks by layout on 30 Dec 2026 and make more of the winner. Record the result here.

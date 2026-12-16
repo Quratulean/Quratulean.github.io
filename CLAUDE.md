@@ -104,3 +104,6 @@ See `docs/` for the content plan and the Amazon sales outlook, and the project d
 
 - **Storybook illustration pins (2026-12-14, owner asked):** layout `illus` in tools/pin_inspired.py (soft blobs, slab or serif headline, framed square illustration, 5 numbered/check items). Pictures made free in Google Flow (Nano Banana 3, 1:1, x1; prompt: soft storybook watercolour/gouache, cream background, brand palette, Muslim mom in hijab, "no text"), downloaded at 1K via the card's ⋮ > Download > 1K, sparkle mark cropped, saved 800x800 in img/illus/<name>.jpg. Several downloads worked in one tab; if one does not arrive, open a fresh tab. First 5: siblings, quran, garden (screen-free), allah, praying.
 - **Pregnancy & New Baby category (2026-12-14, from the owner's saved Pinterest pins):** first entry in tools/categories.json. Starts with 3 fitting posts; optional "soon" list in categories.json shows planned guides on the page (blog.py). Planned articles are in docs/content-gaps.md.
+
+
+- **CONTENT RULES (owner, 2026-12-16):** before making any pin or planning any article read `docs/content-rules.md` (click-first pins: side by side, top and bottom or one big photo with text in the middle; listicles, "you must", signs, "do you know", curious questions; 5 pins a day, 7 articles a week from `docs/week-plan.md`). It overrides older pin-format advice.
