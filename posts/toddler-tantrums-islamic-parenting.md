@@ -1,6 +1,6 @@
 ---
-title: Toddler Tantrums: A Gentle Islamic Approach for Muslim Moms
-description: Toddler tantrums in Islam — why they happen, what the Sunnah teaches about patience and mercy, and a calm step-by-step plan with scripts for ages 1–4.
+title: Toddler Tantrums: What to Say and Do (Muslim Mom's Guide)
+description: Screaming on the floor, or worse, in the shop? What to do before, during and after a tantrum, the words to say, and how to repair if you lost it too.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster

@@ -1,6 +1,6 @@
 ---
-title: How to Get Kids Up for Fajr: 7 Gentle Steps + Scripts
-description: How to get kids up for Fajr without a fight: a 7-step wake-up routine, bedtime fixes, what to say, what to try at each age and an easy two-week plan.
+title: Child Won't Wake Up for Fajr? 7 Gentle Steps That Help
+description: Calling them five times and ending up shouting? Here's what to do the night before, what to say at Fajr, and a 2-week plan for little kids and teens.
 date: 2026-11-23
 kicker: TEACHING KIDS SALAH
 type: cluster
