@@ -1,0 +1,43 @@
+"""Thumbnail pins: two photos side by side (one AI diptych from free Google Flow), big curiosity headline in the middle, click button at the bottom.
+Photos: img/thumb/<name>.jpg (1000x1500). Output: pins/thumb/<name>.jpg
+usage: python tools/pin_thumb.py [name ...]   (renders with local Google Chrome)"""
+import sys, os, html, subprocess, tempfile
+from PIL import Image
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = 'https://islamicparenting101.com/'
+PINS = [
+ dict(name='phrases', num='10', head='sentences your child <em>MUST</em> hear', sub='How many did you say today?', btn='See all 10', link=S+'phrases-every-child-needs-to-hear.html', title='10 Sentences Your Child MUST Hear From You'),
+ dict(name='burnout', num='', head='Signs you\'re a <em>burnt-out</em> Muslim mom', sub='Don\'t ignore these.', btn='Check the signs', link=S+'muslim-mom-burnout.html', title='Signs You\'re a Burnt-Out Muslim Mom (Don\'t Ignore These)'),
+ dict(name='teen', num='5', head='reasons your teen <em>stopped praying</em>', sub='The most common one isn\'t their imaan.', btn='See the real reason', link=S+'when-your-teen-stops-praying.html', title='5 Reasons Your Teen Stopped Praying (It May Not Be Imaan)'),
+ dict(name='yelling', num='', head='Do you know the <em>Sunnah way</em> to stop yelling?', sub='7 steps, before you say a word you regret.', btn='Show me the 7 steps', link=S+'how-to-stop-yelling-at-your-kids.html', title='Do You Know the Sunnah Way to Stop Yelling at Your Kids?'),
+ dict(name='mistakes', num='6', head='mistakes that make kids <em>hate salah</em>', sub='Are you doing No. 2?', btn='See the 6 mistakes', link=S+'teaching-salah-by-age.html', title='6 Mistakes That Can Push Kids Away From Salah'),
+]
+CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
+FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
+def page(p, photo):
+    num = f'<div class="num">{p["num"]}</div>' if p['num'] else ''
+    return f'''<!doctype html><html><head><meta charset="utf-8">{FONTS}<style>
+*{{margin:0;box-sizing:border-box}}html,body{{width:1000px;height:1500px;overflow:hidden}}
+body{{position:relative;background:#FBF5EC url(file:///{photo}) center/cover;text-align:center;color:#3B2A20}}
+.mid{{position:absolute;left:34px;right:34px;top:770px;background:#FBF5EC;border:7px solid #A8553F;border-radius:34px;padding:{'80px' if p['num'] else '30px'} 30px 30px;box-shadow:0 16px 40px rgba(59,42,32,.4);transform:rotate(-1.5deg)}}
+.num{{position:absolute;left:50%;top:-118px;transform:translateX(-50%);width:204px;height:204px;border-radius:50%;background:#D9A94A;border:9px solid #FBF5EC;font:700 130px/184px Oswald,sans-serif;box-shadow:0 8px 20px rgba(59,42,32,.35)}}
+h1{{font:700 90px/1.24 Oswald,sans-serif;text-transform:uppercase}}
+em{{font-style:normal;color:#FBF5EC;background:#A8553F;padding:0 12px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+p{{font:900 39px/1.25 Lato,sans-serif;margin-top:12px;color:#4F7358}}
+.b{{position:absolute;left:0;right:0;bottom:76px}}
+.b span{{display:inline-block;background:#A8553F;color:#FBF5EC;border:5px solid #FBF5EC;border-radius:99px;padding:24px 50px;font:900 44px Lato,sans-serif;box-shadow:0 8px 24px rgba(59,42,32,.5)}}
+.url{{position:absolute;left:0;right:0;bottom:24px;font:700 23px Lato,sans-serif;letter-spacing:.18em;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.85)}}
+</style></head><body><div class="mid">{num}<h1>{p['head']}</h1><p>{html.escape(p['sub'])}</p></div>
+<div class="b"><span>{html.escape(p['btn'])} →</span></div><div class="url">ISLAMICPARENTING101.COM</div></body></html>'''
+if __name__ == '__main__':
+    out = os.path.join(ROOT, 'pins', 'thumb'); os.makedirs(out, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        for p in PINS:
+            if sys.argv[1:] and p['name'] not in sys.argv[1:]: continue
+            photo = os.path.join(ROOT, 'img', 'thumb', p['name'] + '.jpg').replace(os.sep, '/')
+            src = os.path.join(tmp, p['name'] + '.html'); open(src, 'w', encoding='utf-8').write(page(p, photo))
+            png = os.path.join(tmp, p['name'] + '.png')
+            subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--allow-file-access-from-files', '--virtual-time-budget=8000',
+                            '--window-size=1000,1500', f'--screenshot={png}', 'file:///' + src.replace(os.sep, '/')], check=True, capture_output=True)
+            with Image.open(png) as im: im.convert('RGB').save(os.path.join(out, p['name'] + '.jpg'), quality=86)
+            print('ok', p['name'])
