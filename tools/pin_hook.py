@@ -12,6 +12,7 @@ PINS = [
  dict(name='tracker', kick='FREE PRINTABLE', head='Tired of <em>reminding</em> them to pray?', sub='Put this on your fridge instead.', btn='Get the free Salah Tracker', link=S+'free-salah-tracker.html', title='Tired of Reminding Them to Pray? Free 30-Day Salah Tracker'),
  dict(name='planner', f1=31, f2=41, kick='FAMILY RAMADAN PLANNER', head='Make this the Ramadan they pray <em>with you.</em>', sub='19 printable pages for your family, $7.', btn='See inside the planner', link=S+'ramadan-planner.html', title='Help Your Kids Pray With You This Ramadan | Family Planner'),
  dict(name='lanternplan', kick='FAMILY RAMADAN PLANNER', head='Plan Ramadan <em>before</em> you are too tired to', sub='19 printable pages for your family, $7.', btn='See inside the planner', link=S+'ramadan-planner.html', title='Plan Ramadan With Your Kids Before It Starts | $7 Planner'),
+ dict(name='777late', kick='ISLAMIC PARENTING BY AGE', head='Did you miss their <em>first 7 years?</em>', sub='There is a 2-week way back.', btn='Get the 14-day plan', link=S+'7-7-7-rule-of-parenting-in-islam.html', title='Your Child Is Already 12. Did You Miss the First 7 Years?'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
