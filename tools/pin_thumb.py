@@ -12,6 +12,7 @@ PINS = [
  dict(name='yelling', num='', head='Do you know the <em>Sunnah way</em> to stop yelling?', sub='7 steps, before you say a word you regret.', btn='Show me the 7 steps', link=S+'how-to-stop-yelling-at-your-kids.html', title='Do You Know the Sunnah Way to Stop Yelling at Your Kids?'),
  dict(name='mistakes', num='6', head='mistakes that make kids <em>hate salah</em>', sub='Are you doing No. 2?', btn='See the 6 mistakes', link=S+'teaching-salah-by-age.html', title='6 Mistakes That Can Push Kids Away From Salah'),
  dict(name='phonerules', num='7', head='rules to agree <em>before</em> they get a phone', sub='No. 6 is for you, Mama.', btn='See all 7 rules', link=S+'first-phone-social-media-for-teens.html', title='7 Rules to Agree on Before Your Muslim Teen Gets a Phone'),
+ dict(name='traditions', num='20', head='Ramadan traditions they will <em>never forget</em>', sub='No. 2 is just one box.', btn='See all 20', link=S+'ramadan-traditions-for-kids.html', title='20 Ramadan Traditions Your Kids Will Never Forget'),
  dict(name='bodysafe', num='4', head='body safety rules your child <em>MUST</em> know', sub='Does yours know the secret rule?', btn='See all 4 rules', link=S+'body-safety-for-muslim-kids.html', title='4 Body Safety Rules Every Muslim Child MUST Know'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'

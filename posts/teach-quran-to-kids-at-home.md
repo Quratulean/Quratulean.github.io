@@ -109,6 +109,8 @@ Children go where things look inviting. A small corner makes the Quran feel like
 
 If you have several children, let each one choose the color of their own cushion. Ownership builds attachment.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=quran+stand+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A small Quran stand (rehal)</a></li><li><a href="https://www.amazon.com/s?k=arabic+alphabet+flash+cards+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Arabic letter cards</a></li><li><a href="https://www.amazon.com/s?k=kids+prayer+mat&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A child-sized prayer mat for the Quran corner</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## A Four-Week Starter Plan
 
 If you are starting from zero, try this gradual plan. It works for ages 4 to 10, with simple adjustments.
