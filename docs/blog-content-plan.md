@@ -131,3 +131,4 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 | 2026-12-11 | no-time-for-ibadah-as-a-mom | cluster (islamic-parenting-guide) | 2,196 | live, IndexNow sent |
 | 2026-12-14 | teach-kids-about-sadaqah-in-ramadan | cluster (ramadan-with-kids) | 2,367 | live, IndexNow sent, 3 pins queued |
 | 2026-12-20 | 7-7-7-rule-of-parenting-in-islam | cluster (islamic-parenting-guide) | 2,717 | live, IndexNow sent, 3 pins queued |
+| 2026-12-20 | ramadan-traditions-for-kids | cluster (ramadan-with-kids) | 2,367 | live, IndexNow sent, 3 pins queued |
