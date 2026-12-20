@@ -25,6 +25,7 @@ NEXT RUN (1 Mar): plan "dhul hijjah for kids" and "eid al adha for kids" (Dhul H
 | Later | picky eating, separation anxiety, praise | general-parenting + Sunnah angle | - | Mar+ |
 
 - Done 14 Dec 2026: "teach kids about sadaqah" (sadaqah by age + 4-week Ramadan plan) published as teach-kids-about-sadaqah-in-ramadan.
+- Done 20 Dec 2026: "7-7-7 rule of parenting in Islam" (is it a hadith, scripts by stage, catch-up plan) published as 7-7-7-rule-of-parenting-in-islam.
 
 ## Fix plan
 1. Write in the order above (Ramadan first: seasonal and sells the planner).

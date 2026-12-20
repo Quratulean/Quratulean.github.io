@@ -74,6 +74,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /free-good-deeds-checklist.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /free-lunchbox-planner.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /category-pregnancy-and-new-baby.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
+| /7-7-7-rule-of-parenting-in-islam.html | pending |  |  | |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
