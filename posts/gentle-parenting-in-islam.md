@@ -121,7 +121,7 @@ The well-known narration about teaching children to pray at seven (in Sunan Abi 
 
 ## When You're Running on Empty
 
-You cannot pour from an empty cup. Gentleness takes energy, and mothers often run low on sleep, support and time. The Prophet ﷺ affirmed that your body has a right over you (Sahih al-Bukhari). Rest, a proper meal, a short walk, talking with a friend — these are not selfish; they are part of how you give your children your best self. If you are struggling with heavy sadness, anxiety or anger that frightens you, please speak with a doctor or qualified counselor. Seeking help is part of taking the means, not a lack of faith. Our article on [Muslim Mom Burnout](muslim-mom-burnout.html) is written for exactly those days.
+You cannot pour from an empty cup. Gentleness takes energy, and mothers often run low on sleep, support and time. The Prophet ﷺ affirmed that your body has a right over you (Sahih al-Bukhari). Rest, a proper meal, a short walk, talking with a friend — these are not selfish; they are part of how you give your children your best self. If you are struggling with heavy sadness, anxiety or anger that frightens you, please speak with a doctor or qualified counselor. Seeking help is part of taking the means, not a lack of faith. Our article on [Muslim Mom Burnout](muslim-mom-burnout.html) is written for exactly those days. And if you're the only one trying to be gentle at home, read [gentle parenting for Muslim dads](gentle-parenting-for-muslim-dads.html) and send your husband the free one-page guide.
 
 ## Make Du'a for Your Children
 

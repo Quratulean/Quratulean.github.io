@@ -29,7 +29,7 @@ BOOK_MID = {'gentle-parenting-in-islam', 'how-to-stop-yelling-at-your-kids', 'ho
             'get-kids-up-for-fajr', 'praying-with-kids-around-you', 'teach-kids-about-allah',
             'teach-quran-to-kids-at-home', 'phrases-every-child-needs-to-hear', 'islamic-parenting-guide',
             'when-your-teen-stops-praying', 'first-phone-social-media-for-teens', 'daily-duas-for-kids',
-            'muslim-mom-burnout'}
+            'muslim-mom-burnout', 'gentle-parenting-for-muslim-dads'}
 BOOK_MID_BOX = ('<aside class="cta bookmid"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"><div>'
                 '<b>Want the full scripts and a 30-day plan?</b><p><i>Hearts Before Habits</i> gathers the Prophetic way of connecting, '
                 'correcting and teaching children into one gentle guide, with ready-to-use scripts for hard moments and du\'as for your children.</p>'

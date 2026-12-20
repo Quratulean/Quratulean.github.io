@@ -112,6 +112,8 @@ Notice what these have in common: a calm voice, eye contact, and a clear next st
 - **Expecting perfection.** You will slip. The goal is fewer, shorter and gentler — not never.
 - **Skipping the repair.** If you yelled, apologise. "I spoke too loudly earlier. That wasn't fair to you, and I'm sorry." This teaches your child that mistakes are survivable and relationships matter more than pride.
 
+**When it's their dad who shouts:** correcting him in front of the children rarely helps. Our guide to [gentle parenting for Muslim dads](gentle-parenting-for-muslim-dads.html) has a kind message to send him and a one-page list of what to say instead.
+
 ## When It Feels Harder Than This
 
 Some days the anger feels bigger than any list of steps. If you often feel out of control, frightened of what you might do, or your anger is tied to deep sadness, anxiety or past hurt, please don't carry it alone. Speak to a qualified counselor, therapist or your doctor — ideally someone who understands your faith. Seeking help is taking the means, like tying your camel. It is not a sign of weak iman.

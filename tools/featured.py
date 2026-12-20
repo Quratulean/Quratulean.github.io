@@ -51,6 +51,7 @@ ART = {
     'first-phone-social-media-for-teens': ('First Phone, Ready Heart', 'bubble', 'mint'),
     'when-your-teen-stops-praying': ('When Your Teen Stops Praying', 'mats', 'sand'),
     'hospital-bag-checklist-for-muslim-moms': ('Hospital Bag Checklist', 'hearts', 'blush'),
+    'gentle-parenting-for-muslim-dads': ('7 Habits of a Gentle Muslim Dad', 'hearts', 'mint'),
 }
 
 def heart(x, y, s, fill):

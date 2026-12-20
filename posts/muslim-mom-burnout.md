@@ -102,7 +102,7 @@ Many mothers carry on in silence because they do not know how to start. Choose a
 
 <div class="script">"I love our home and our children, and I'm really tired. I'd like us to look at how we share the work. Can we sit down for twenty minutes this weekend and make a plan together?"</div>
 
-Then be specific about what would help: nights, school runs, weekend mornings, a weekly hour alone. Avoid "you never help." Say, "When I get a break on Saturday mornings, I come back a better mother."
+Then be specific about what would help: nights, school runs, weekend mornings, a weekly hour alone. Avoid "you never help." Say, "When I get a break on Saturday mornings, I come back a better mother." If parenting style is where you two clash, these [7 Sunnah habits for Muslim dads](gentle-parenting-for-muslim-dads.html) come on one free page you can send him.
 
 If you are a single mother, or your husband works long hours or abroad, your support may need to come from elsewhere: extended family, friends, a halaqah, the masjid community, a babysitting swap. Asking is not weakness. Cooperation in goodness is commanded (Quran 5:2).
 
