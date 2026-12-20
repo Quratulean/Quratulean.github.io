@@ -305,3 +305,8 @@ ul.soon li{background:var(--blush,#F3D9CF);border-radius:12px;padding:.7rem 1rem
 ul.soon li::before{content:"\2661  ";color:var(--terracotta,#A8553F)}
 
 .book .price{font-size:1.15rem;margin:-4px 0 14px}.bookmore{padding-top:10px}
+
+.listen{background:#fff;border:2px solid var(--blush);border-radius:16px;padding:14px 18px;margin:18px 0}
+.listen b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:19px}
+.listen span{display:block;color:#7a6a5a;font-size:14px;margin-bottom:8px}
+.listen audio{width:100%;display:block}

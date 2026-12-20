@@ -115,6 +115,10 @@ def build_post(meta, body_md, registry):
     pin_img = f'pins/{meta["slug"]}.jpg' if os.path.exists(f'pins/{meta["slug"]}.jpg') else img
     pin = ('https://www.pinterest.com/pin/create/button/?' +
            urllib.parse.urlencode({'url': url, 'media': f'{BASE}/{pin_img}', 'description': meta['title']}))
+    listen = ''
+    if os.path.exists(f'audio/{meta["slug"]}.mp3'):
+        listen = (f'<div class="listen"><b>Listen to the short version</b><span>About 2 minutes · read by an AI voice</span>'
+                  f'<audio controls preload="none" aria-label="Short audio version of this article" src="audio/{meta["slug"]}.mp3"></audio></div>\n')
     me = next((a for a in registry if a['slug'] == meta['slug']), {})
     pillar_slug = meta.get('pillar') if meta.get('type') != 'pillar' else None
     by = {a['slug']: a for a in registry}
@@ -164,7 +168,7 @@ def build_post(meta, body_md, registry):
 <div class="kick">{html.escape(meta.get("kicker", "ISLAMIC PARENTING"))}</div>
 {top_box}<h1>{html.escape(meta["title"])}</h1>
 <p class="byline">By {AUTHOR} · {date.strftime("%B")} {date.day}, {date.year} · {mins} min read <a class="pinit" href="{html.escape(pin)}" target="_blank" rel="noopener">Save to Pinterest</a></p>
-{hero}{toc_html}
+{listen}{hero}{toc_html}
 {body}
 {share}
 <p class="postnote">This article shares general guidance from the Quran and Sunnah for parents. It is not a religious ruling, or medical or psychological advice. For fiqh questions please ask a qualified scholar, and for health or development concerns please speak to a professional. <a href="disclaimer.html">Disclaimer</a></p>
