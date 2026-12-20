@@ -5,3 +5,9 @@ Numbers are Search Console, last 28 days. A page is left alone for 28 days after
 |---|---|---|---|---|---|---|
 | 2026-12-16 | /how-to-discipline-a-child-in-islam.html | Title, description, 4 FAQs, 2 links in (ramadan-family-routine, phrases-every-child-needs-to-hear) | How to Discipline a Child in Islam: Gentle, Firm and Fair | How to Discipline a Child in Islam Without Hitting: 7 Ways | pos 12.3, CTR 0.7% (1 click / 151 impr.) | check on or after 2027-01-13 |
 | 2026-12-16 | /get-kids-up-for-fajr.html | Title, description, 4 FAQs, 2 links in (ramadan-family-routine, daily-duas-for-kids) | How to Get Kids Up for Fajr Without a Fight | How to Get Kids Up for Fajr: 7 Gentle Steps + Scripts | pos 9.1, CTR 0% (0 clicks / 57 impr.) | check on or after 2027-01-13 |
+
+## 2026-12-20: click research and title rewrite
+Numbers (28-30 days): Google 604 impressions, 8 clicks, CTR 1.3%, avg position 21.1. Pinterest 2,028 impressions, 303 audience, 5 saves, 2 outbound clicks.
+Reading: titles can raise clicks on pages already near page one (discipline 154 impr/pos 12.5/0.6%, fajr 57/9.1/0%, lunchbox 28/8.4/0%). Most other pages rank too low for a title to matter; Pinterest reach is still very small.
+Changed: title + description on 10 articles (URLs unchanged); 38 unposted pin titles (n 56+). Posted pins untouched.
+Check again about 2027-01-03: CTR for discipline, fajr and lunchbox; Pinterest outbound clicks. Don't retitle before then.

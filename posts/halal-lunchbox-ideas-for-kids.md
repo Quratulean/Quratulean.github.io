@@ -1,6 +1,6 @@
 ---
-title: Halal Lunchbox Ideas for Kids: 40 Easy School Lunches
-description: 40 easy halal lunchbox ideas for kids: no-sandwich lunches, picky-eater swaps, a sample week, label checks and a free printable lunchbox planner.
+title: 40 Halal Lunchbox Ideas for Kids Tired of Sandwiches
+description: Sandwich coming home uneaten? 40 halal lunchbox ideas, warm flask lunches, picky-eater swaps, a sample week and a free printable planner.
 date: 2026-12-13
 kicker: ISLAMIC PARENTING
 type: cluster

@@ -1,6 +1,6 @@
 ---
-title: Child Won't Wake Up for Fajr? 7 Gentle Steps That Help
-description: Calling them five times and ending up shouting? Here's what to do the night before, what to say at Fajr, and a 2-week plan for little kids and teens.
+title: Get Kids Up for Fajr Without Shouting: What to Say
+description: Called them five times already? The fix starts the night before. What to say at Fajr, what not to say, and a 2-week plan for little kids and teens.
 date: 2026-11-23
 kicker: TEACHING KIDS SALAH
 type: cluster

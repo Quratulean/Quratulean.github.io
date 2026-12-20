@@ -1,6 +1,6 @@
 ---
-title: 10 Phrases Every Child Needs to Hear (Muslim Mom Edition)
-description: 10 phrases every child needs to hear from their Muslim mother — words of love, safety and encouragement, with Sunnah examples and when to say them.
+title: 10 Phrases Every Child Needs to Hear. How Many Do You Say?
+description: Some take three seconds to say. 10 phrases every child needs from their Muslim mother, with Sunnah examples and when to say each one.
 date: 2026-11-23
 kicker: ISLAMIC PARENTING
 type: cluster

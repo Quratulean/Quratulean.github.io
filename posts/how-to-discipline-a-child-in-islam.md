@@ -1,6 +1,6 @@
 ---
-title: How to Discipline a Child in Islam: 7 Ways, No Hitting
-description: Your son hits his sister. Your daughter lies. Your 12-year-old talks back. Here's what to say in each moment, using 7 gentle but firm ways.
+title: How to Discipline a Child in Islam: Say This, Don't Hit
+description: He hit his sister. She lied. Your 12-year-old talked back. What to say in each moment, plus 7 firm but gentle ways that need no hitting.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster

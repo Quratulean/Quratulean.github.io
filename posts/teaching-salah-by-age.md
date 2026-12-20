@@ -1,6 +1,6 @@
 ---
-title: How to Teach Kids Salah: A Complete Guide by Age
-description: How to teach kids salah the gentle way — what to do from toddler to teen, the Sunnah behind it, real scripts and a simple routine you can start tonight.
+title: How to Teach Kids Salah Without Nagging: A Guide by Age
+description: Reminding them again and again? What to do from toddler to teen, the Sunnah behind it, real scripts and a simple routine to start tonight.
 date: 2026-11-23
 kicker: TEACHING KIDS SALAH
 type: pillar

@@ -1,6 +1,6 @@
 ---
-title: Daily Duas for Kids: 12 Easy Duas Every Muslim Child Learns
-description: Daily duas for kids — 12 short, authentic supplications for eating, sleeping, leaving home and more, with meanings and simple ways to teach them.
+title: 12 Daily Duas for Kids: Teach Them One Week at a Time
+description: All the duas at once rarely sticks. 12 short duas with meanings, a 12-week plan, and five simple tricks to help your child remember them.
 date: 2026-11-23
 kicker: ISLAMIC PARENTING
 type: cluster

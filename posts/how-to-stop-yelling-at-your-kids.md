@@ -1,6 +1,6 @@
 ---
-title: How to Stop Yelling at Your Kids: 7 Sunnah Steps
-description: How to stop yelling at your kids, the Prophetic way — 7 Sunnah steps to calm down before you correct, with real scripts for tired Muslim moms.
+title: How to Stop Yelling at Your Kids: The Sunnah Way (7 Steps)
+description: You promised not to shout, then it happened again. 7 Sunnah steps for the moment your voice starts rising, and what to say instead.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster

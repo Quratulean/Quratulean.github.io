@@ -1,6 +1,6 @@
 ---
-title: Toddler Tantrums: What to Say and Do (Muslim Mom's Guide)
-description: Screaming on the floor, or worse, in the shop? What to do before, during and after a tantrum, the words to say, and how to repair if you lost it too.
+title: Toddler Tantrum in the Shop? Say This, Not That
+description: Screaming on the floor, everyone watching. What to do before, during and after a tantrum, the words to use, and how to repair if you lost it.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster
