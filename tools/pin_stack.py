@@ -12,6 +12,7 @@ PINS = [
  dict(name='bored', num='40', head='things to do when they say <em>I\'m bored</em>', sub='Not one of them needs a screen.', btn='See all 40', link=S+'screen-free-activities-for-muslim-kids.html', title='40 Things to Do When Your Child Says "I\'m Bored" (No Screens)'),
  dict(name='fajr', num='', head='Do you know how to get them <em>up for Fajr?</em>', sub='7 gentle steps. No shouting.', btn='See the 7 steps', link=S+'get-kids-up-for-fajr.html', title='Do You Know How to Get Kids Up for Fajr Without Shouting?'),
  dict(name='777wrong', num='6', head='ways the <em>7-7-7 rule</em> goes wrong', sub='Are you doing No. 4?', btn='See all 6', link=S+'7-7-7-rule-of-parenting-in-islam.html', title='6 Ways the 7-7-7 Parenting Rule Goes Wrong for Muslim Moms'),
+ dict(name='traditions', num='', head='Do you know what to do <em>before Ramadan starts?</em>', sub='Small rituals your kids will ask for.', btn='See the traditions', link=S+'ramadan-traditions-for-kids.html', title='Do You Know These Ramadan Traditions to Start With Kids?'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
