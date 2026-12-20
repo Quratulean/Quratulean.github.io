@@ -211,7 +211,7 @@ EXTRAS_HTML += ('<div class="box book" style="margin-top:30px;text-align:center"
 page('printables.html', 'Free Islamic Printables for Muslim Kids',
      'Free printable Salah tracker, good-deeds checklist, lunchbox planner, one-page dad guide and craft templates, plus a 30-day Salah tracker app that works offline.', '''
 <section class="bloghead"><div class="wrap"><div class="kick">FREE RESOURCES</div><h1>Free Printables</h1>
-<p class="lead">Use them on screen or print at home, free for personal and family use. Some download straight away; for the others, just tell me where to send them.</p></div></section>
+<p class="lead">Use them on screen or print at home, free for personal and family use. Every printable here downloads straight away, no email needed.</p></div></section>
 <section class="wrap hsec" style="padding-top:34px"><div class="gifts three">
 <a class="gift" href="tracker.html"><img src="img/gifts/salah-tracker-app.jpg" alt="The interactive 30-day Salah Tracker on a phone" width="1200" height="800"><div><span class="chip">Free app · works offline</span><b>30-Day Salah Tracker, interactive</b><span>Tap a box on your phone after each day. Saves your streak on your device, works offline, no sign-up.</span><em>Open the tracker →</em></div></a>
 <a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800"><div><span class="chip">Free PDF · A4 / Letter</span><b>30-Day Salah Tracker</b><span>Colour one box for each day all five prayers are done. A gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
@@ -334,8 +334,8 @@ page('tracker.html', '30-Day Salah Tracker — Free Interactive Habit Chart',
 <div class="tgrid" id="tgrid">{TCELLS}</div>
 <p id="tstat" class="lead" style="font-weight:900">Day 0 of 30 · current streak: 0</p>
 <p class="sm">Colour the day even if it was a messy day and you only prayed one prayer together — <b>consistency beats perfection</b>, and Allah sees the effort (see <a href="teaching-salah-by-age.html">Teaching Salah by Age</a> for what to expect at each age).</p>
-<div class="btns"><button class="btn ghost" id="treset" type="button">Reset tracker</button> <a class="btn" href="printables.html">Prefer paper? Get the PDF</a></div>
-<div class="signup" data-gift="salah-tracker" hidden style="margin-top:22px"><h3>Get the printable tracker + weekly tips</h3><p>Prefer paper on the fridge? Get the printable 30-day Salah Tracker, plus the Calm Mama Starter Kit as a bonus and gentle parenting tips by email. Your download opens the second you sign up.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
+<div class="btns"><button class="btn ghost" id="treset" type="button">Reset tracker</button> <a class="btn" href="printables/salah-tracker.pdf" download>Prefer paper? Get the PDF</a></div>
+<div class="box" style="margin-top:22px"><h3>Prefer paper on the fridge?</h3><p><a class="btn" href="printables/salah-tracker.pdf" download>Download the printable tracker (PDF)</a></p><p class="sm">Free, no email needed. Want more calm at home? <a href="free-starter-kit.html">Get the free Calm Mama Starter Kit</a>.</p></div>
 
 <h2>Add it to your phone (free)</h2>
 <ul class="chk"><li><b>Android (Chrome):</b> tap the ⋮ menu → "Add to Home screen" → Install. It opens like an app, with our icon.</li>

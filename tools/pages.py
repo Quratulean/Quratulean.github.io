@@ -73,12 +73,12 @@ for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
      f'''<section class="wrap art kitpage"><div class="kit"><img class="cover" src="img/gifts/{slug}.jpg" alt="{alt}" width="1200" height="800"><div>
 <div class="kick">FREE PRINTABLE</div><h1>{name}</h1>
 <p class="lead">{lead}</p>
-<ul class="chk">{lis}<li><b>Bonus:</b> the Calm Mama Starter Kit, free as a thank-you</li></ul>
-<div class="signup" id="kit-signup" data-gift="{slug}" hidden style="margin-top:20px"><h2>Where should I send it?</h2>{SIGNUP_FORM}
-<p class="sm">Your download opens the second you sign up, no waiting for an email. You will also get gentle emails from me with new printables. Unsubscribe with one click.</p></div>
-<p class="needs-signup-off sm" id="soon">Sign-up is loading. If it does not appear, please refresh the page.</p>
-</div></div></section>
-<script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}}}});</script>''', on='printables.html')
+<ul class="chk">{lis}</ul>
+<p style="margin-top:20px"><a class="btn" href="printables/{slug}.pdf" download>Download the {name} (PDF)</a></p>
+<p class="sm">Free, no email needed.</p>
+<div class="box" style="margin-top:22px"><p><b>Want more calm at home?</b> Get the free Calm Mama Starter Kit: 4 printable cards for gentler days.</p>
+<p><a class="btn ghost" href="free-starter-kit.html">Get the free Starter Kit</a></p></div>
+</div></div></section>''', on='printables.html')
     page(f'thank-you-{slug}.html', 'Thank you', f'Your free {name} is ready to download.',
      f'''<section class="wrap art c"><div class="kick">THANK YOU</div><h1>Your {name} is ready</h1>
 <p class="lead">Jazakillahu khayran for joining. Download it below, print it, and put it where your family will see it.</p>

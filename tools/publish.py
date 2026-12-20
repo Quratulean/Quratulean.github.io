@@ -35,6 +35,11 @@ BOOK_MID_BOX = ('<aside class="cta bookmid"><img src="img/cover.jpg" alt="Hearts
                 'correcting and teaching children into one gentle guide, with ready-to-use scripts for hard moments and du\'as for your children.</p>'
                 '<a class="btn" href="book.html">See the book · Kindle $4.99</a></div></aside>')
 
+# Starter Kit box high in every article (before the 2nd h2): the one free thing we ask an email for.
+KIT_MID_BOX = ('<aside class="cta bookmid kitmid"><img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"><div>'
+               '<b>Free for you: the Calm Mama Starter Kit</b><p>4 printable cards for calmer days: what to say, what to do before you raise your voice, a bedtime routine and a weekly planner.</p>'
+               '<a class="btn" href="free-starter-kit.html">Get the free kit</a></div></aside>')
+
 def read_post(path):
     raw = open(path, encoding='utf-8').read()
     m = re.match(r'^---\s*\n(.*?)\n---\s*\n(.*)$', raw, re.S)
@@ -99,10 +104,12 @@ def build_post(meta, body_md, registry):
         return f'<h2 id="{i}">{m.group(1)}</h2>'
     body = re.sub(r'<h2>(.*?)</h2>', add_id, body)
     words = len(re.sub('<.*?>', ' ', body).split())
-    if meta['slug'] in BOOK_MID:
-        h2s = [m.start() for m in re.finditer(r'<h2 id=', body)]
-        if len(h2s) >= 4:
-            body = body[:h2s[2]] + BOOK_MID_BOX + '\n' + body[h2s[2]:]
+    h2s = [m.start() for m in re.finditer(r'<h2 id=', body)]
+    # book box first (lower down) so the kit box's position does not shift it
+    if meta['slug'] in BOOK_MID and len(h2s) >= 4:
+        body = body[:h2s[3]] + BOOK_MID_BOX + '\n' + body[h2s[3]:]
+    if len(h2s) >= 2:
+        body = body[:h2s[1]] + KIT_MID_BOX + '\n' + body[h2s[1]:]
     mins = max(1, round(words / 220))
     img = meta.get('image') or 'img/cover.jpg'
     url = f'{BASE}/{meta["slug"]}.html'
