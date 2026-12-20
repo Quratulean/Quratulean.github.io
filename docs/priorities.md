@@ -1,24 +1,21 @@
-# Priorities: week of 14 Dec 2026
-Set by the head agent (ip101-head-agent, Sundays 6 PM). Every agent reads this first. Next update: Sun 20 Dec.
+# Priorities: week of 21 to 27 Dec 2026 (set by the head agent, 20 Dec)
 
-## Goal
-Get the first real email sign-ups and the first $7 planner sale before Ramadan (~8 Feb 2027, 56 days away). Traffic is still tiny (about 20 outside visitors a week), so every visitor must see the starter kit and the planner.
+**Goal:** get more email sign-ups and the first $7 planner sale before Ramadan (about 8 Feb 2027).
 
-## Top 3 (in order)
-1. **Email list is the weakest step.** /free-starter-kit.html had 18 views this week but we only know of 2 subscribers (10 Dec). Put the starter-kit box high in the 5 most-viewed posts and read the real MailerLite count.
-2. **Ramadan planner funnel.** /ramadan-planner.html had 10 views, 0 known sales. Link it from every Ramadan post, pin and email. Add 2 more pin angles for it.
-3. **Pinterest is our only growing outside source** (9 sessions, Google gave 1). Keep 5 pins/day, same link once a week, and make new pin angles for the pages that got clicks.
+## Top 3, in order
+1. **Email.** 2 subscribers, 0 new this month. Every visitor from Pinterest must see the free Starter Kit or the salah tracker early in the page.
+2. **Pins keep posting, 5 a day.** No queue pin was seen after 18 Dec. 109 pins are waiting, so make no extra pins beyond the daily article's 3.
+3. **Ramadan planner funnel.** Planner box high in the Ramadan activities, gift ideas and traditions articles.
 
-## Agent instructions
-- **Blog writer:** next = ramadan-activities-for-kids-by-age (check it differs from ramadan-activities-for-muslim-kids), then taraweeh-with-toddlers (almost no competition). Each post: starter-kit box + planner link. Stay on Ramadan/Eid topics.
-- **Ranking booster (first run is due Wed 16 Dec, it has never run):** how-to-discipline-a-child-in-islam (148 impressions earlier, 1 click), get-kids-up-for-fajr, gentle-parenting-in-islam. Also check which page ranks for "ramadan calendar for kids" (pos 45) and "daily duas for kids".
-- **Newsletter (Thu):** feature the Eid and no-time-for-ibadah articles + planner; one line on the starter kit. Draft only.
-- **Seasonal planner (15 Dec):** confirm Ramadan/Eid dates; set Eid gift and back-to-school offer dates; suggest a January "2027 Goals & Habit Kit" push (live on /goals-habit-kit.html).
-- **Indexing:** the 2 pending category pages; then stop re-requesting pages already indexed.
-- **KDP expert:** last Saturday run failed (weekly usage limit). Re-run when limit resets; owner has not yet applied the 9 Dec listing changes.
-
-## Playbook
-**Year goal (owner, 14 Dec): $1,000/month by Dec 2027. Read docs/1000-a-month-plan.md.** Follow docs/pinterest-money-playbook.md. New (13 Dec): traffic first, then judge products (rule of three); one product box on the 3 most visited posts.
+## For each agent
+- **Blog writer:** follow `docs/week-plan.md` (21 Dec: how strict should Muslim parents be). At least 2 numbered listicles this week. If a day fails (usage limit), do not write two the next day; tell the head agent.
+- **Ranking booster:** muslim-mom-burnout (position 23) and ramadan-gift-ideas-for-kids: internal links to them and a Starter Kit or planner box. Do NOT change titles on the pages rewritten on 16 and 20 Dec until 17 Jan.
+- **Newsletter:** next issue = 20 Ramadan traditions plus one line for the $7 planner. Check whether the 10 and 17 Dec drafts were sent before writing another; if not, say so first. Welcome emails: the planner is mentioned from email 4 and the Starter Kit's last page links to it (check, and report if not).
+- **Seasonal planner:** last-10-nights article is now in the week plan (9 Jan). Eid activities refresh on the Eid page by 15 Jan. Goals Kit push ends about 10 Jan.
+- **Indexing:** check the traditions, 7-7-7 and dads pages are indexed; re-request any that are not.
+- **Pinterest poster:** queue order from pin 47 was changed on 20 Dec.
 
 ## Not this week
-No new products, Shopify, ads or ad networks. No rewrites of pages changed in the last 28 days. No new topic outside Ramadan/Eid.
+- No new products, shop platforms or ads.
+- No new social platform.
+- No judging the three pin layouts before 30 Dec.

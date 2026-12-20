@@ -52,3 +52,4 @@ Insert entries in `docs/pin-queue.json` (keep `board_id`, renumber `n`, `day = (
 - Competitors with 28 followers get 25k-66k monthly views with numbered lists and pins that name a mom's worry. Followers don't matter much.
 - Owner's picks: two photos side by side or top and bottom with text in the middle, listicles, "you must", signs, "do you know", curious questions.
 - First test: compare outbound clicks by layout on 30 Dec 2026 and make more of the winner. Record the result here.
+- 20 Dec: too early to compare layouts (click pins started 16 Dec). 30-day outbound clicks: 2, on Ramadan gift ideas and 30 Ramadan activities. Teaching salah leads saves (3) and impressions.
