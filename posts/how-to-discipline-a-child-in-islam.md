@@ -1,6 +1,6 @@
 ---
-title: How to Discipline a Child in Islam: Say This, Don't Hit
-description: He hit his sister. She lied. Your 12-year-old talked back. What to say in each moment, plus 7 firm but gentle ways that need no hitting.
+title: Discipline a Child in Islam: Is Hitting Allowed?
+description: Can you hit a disobedient child in Islam? Read what the Sunnah shows, then what to say instead when they hit, lie or talk back.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster
@@ -26,7 +26,7 @@ The Prophet ﷺ's own example is clear:
 
 Notice the pattern: *stop the harm, teach the lesson, keep the dignity.*
 
-## A Word About Hitting
+## Is It Allowed to Hit a Child in Islam?
 
 Parents often ask about the narration regarding children and prayer in Sunan Abi Dawud, which mentions discipline at ten. Scholars discuss how this is understood, and many contemporary scholars emphasise that it must never involve harm, anger, injury or humiliation. Modern child-development research also consistently links physical punishment with more aggression and worse outcomes, not better behaviour. Given the Prophet's ﷺ example above, we encourage parents to build discipline on the tools in this article. If you want a ruling for your specific situation, please ask a qualified scholar you trust.
 

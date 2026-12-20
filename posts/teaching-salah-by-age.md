@@ -1,6 +1,6 @@
 ---
 title: How to Teach Kids Salah Without Nagging: A Guide by Age
-description: Reminding them again and again? What to do from toddler to teen, the Sunnah behind it, real scripts and a simple routine to start tonight.
+description: Do they only pray because you told them to? How to teach kids salah from toddler to teen, so they learn to love it, with real scripts.
 date: 2026-11-23
 kicker: TEACHING KIDS SALAH
 type: pillar

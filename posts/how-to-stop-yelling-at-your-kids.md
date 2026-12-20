@@ -1,6 +1,6 @@
 ---
-title: How to Stop Yelling at Your Kids: The Sunnah Way (7 Steps)
-description: You promised not to shout, then it happened again. 7 Sunnah steps for the moment your voice starts rising, and what to say instead.
+title: Why Do I Yell at My Kids So Much? 7 Sunnah Steps to Stop
+description: You promised not to shout, then it happened again. How to stop yelling at your kids: 7 Sunnah steps and what to say instead.
 date: 2026-11-23
 kicker: GENTLE MUSLIM PARENTING
 type: cluster
@@ -17,7 +17,7 @@ This article walks you through seven steps you can start using today, why each o
 
 <div class="tip"><b>Free for you, mama:</b> Print the Sunnah calm-down steps and put them where you usually lose it, so they are in front of you before your voice goes up. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
 
-## Why We Yell (And Why It Doesn't Work)
+## Why Do I Yell at My Kids So Much?
 
 Most yelling isn't really about the shoes or the spilled juice. It comes from what is already happening inside us: too little sleep, too many tasks, feeling unheard, or old memories of how we were spoken to as children. The child's behaviour is the spark; the fuel was already there.
 

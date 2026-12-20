@@ -1,6 +1,6 @@
 ---
-title: Sibling Rivalry in Islam: What to Do When Kids Fight
-description: Sibling rivalry in Islam: why your kids fight, what Yusuf's story and the Prophet ﷺ teach about fairness, plus scripts, an age table and a 2-week plan.
+title: My Kids Keep Fighting: Sibling Rivalry in Islam
+description: Why do my kids keep fighting? What to do in the moment, how to be fair, what Yusuf's story teaches, scripts and a 2-week plan.
 date: 2026-12-09
 kicker: GENTLE MUSLIM PARENTING
 type: cluster

@@ -11,3 +11,5 @@ Numbers (28-30 days): Google 604 impressions, 8 clicks, CTR 1.3%, avg position 2
 Reading: titles can raise clicks on pages already near page one (discipline 154 impr/pos 12.5/0.6%, fajr 57/9.1/0%, lunchbox 28/8.4/0%). Most other pages rank too low for a title to matter; Pinterest reach is still very small.
 Changed: title + description on 10 articles (URLs unchanged); 38 unposted pin titles (n 56+). Posted pins untouched.
 Check again about 2027-01-03: CTR for discipline, fajr and lunchbox; Pinterest outbound clicks. Don't retitle before then.
+
+Same day, second pass: wording from docs/parent-language.md applied to five articles (discipline, yelling, teaching salah, sibling rivalry, teen praying) and 7 unposted pins. No data had come in yet from the first pass.
