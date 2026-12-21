@@ -59,6 +59,8 @@ For older children, add: "If it is an emergency, put your hand gently on my shou
 ### 6. Keep the prayer simple
 On a day with a sick baby or a stormy household, keep the recitation to what you know and let go of the idea that it has to feel deep. Doing the obligation in time, calmly, is worth far more than waiting for a perfect, quiet hour that may not come. If you have a question about shortening, combining or adjusting a prayer in a hard situation, ask a scholar.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=kids+prayer+mat&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A child-sized prayer mat</a></li><li><a href="https://www.amazon.com/s?k=toddler+cloth+quiet+book&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A soft cloth quiet book for the salah basket</a></li><li><a href="https://www.amazon.com/s?k=wooden+blocks+for+toddlers&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A few wooden blocks</a></li><li><a href="https://www.amazon.com/s?k=reusable+sticker+book+toddler&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A reusable sticker book</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## By Age: What to Try
 
 | Age | What it looks like | What to try |
