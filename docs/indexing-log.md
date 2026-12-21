@@ -70,12 +70,13 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-crafts-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
 | /teach-kids-about-sadaqah-in-ramadan.html | indexed | 2026-12-15 | 2026-12-16 | |
 | /hospital-bag-checklist-for-muslim-moms.html | indexed | 2026-12-15 | 2026-12-16 | |
-| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-20 | discovered, not crawled yet |
+| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-21 | discovered, not crawled yet |
 | /free-good-deeds-checklist.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /free-lunchbox-planner.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /category-pregnancy-and-new-baby.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
-| /7-7-7-rule-of-parenting-in-islam.html | requested | 2026-12-20 | 2026-12-20 | was unknown to Google |
-| /ramadan-traditions-for-kids.html | pending | | 2026-12-20 | published 2026-12-20 |
+| /7-7-7-rule-of-parenting-in-islam.html | indexed | 2026-12-20 | 2026-12-21 | was unknown to Google |
+| /ramadan-traditions-for-kids.html | requested | 2026-12-21 | 2026-12-21 | published 2026-12-20 |
+| /gentle-parenting-for-muslim-dads.html | requested | 2026-12-21 | 2026-12-21 | new article |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -89,3 +90,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-16 | 4 | 4 | Requested all 4 pending pages (3 free printable pages and the pregnancy category); all worked first time. Newly indexed: halal lunchbox ideas, Ramadan crafts, sadaqah article, hospital bag checklist. Quota not hit. |
 | 2026-12-17 | 0 | 3 | Nothing to request (no new pages). Newly indexed: free good deeds checklist, free lunchbox planner, pregnancy category. Only free-salah-tracker is still waiting (Google found it, not crawled yet). Chrome lost its connection twice for a moment; all checks finished. |
 | 2026-12-20 | 1 | 0 | Requested the new 7-7-7 rule article; it worked first time. Free salah tracker is still not on Google (found, not crawled yet). Quota not hit. |
+| 2026-12-21 | 2 | 1 | Requested the 2 new articles (Ramadan traditions, gentle parenting for Muslim dads); both worked first time. Newly indexed: 7-7-7 rule article. Free salah tracker is still not on Google. Quota not hit. Monday search numbers (last 28 days): 9 clicks, 627 impressions, CTR 1.4%, average position 21. |

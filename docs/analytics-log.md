@@ -13,6 +13,7 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-16 | 0 | 42 | 67 | -37% | (direct) 18 | / 14 | TAG?, DROP, SALE? (GA counts days in California time, so 15 Dec was not over yet at run time and had no data in GA so far. The tag is on the homepage, so this is probably a delay; check again tomorrow. The missing day makes the drop look bigger. m.facebook 10, Pinterest 9 (+1 pinterest.com), google 3. /tracker.html 13 views. 1 click to Amazon, 2 file downloads, no key events or purchases.) |
 | 2026-12-17 | 4 | 39 | 71 | -45% | (direct) 17 | / 14 | DROP, SALE? (Small numbers: the previous week had days of 18 and 13 sessions. 15 Dec now shows 3 sessions, so yesterday's TAG? was only a GA delay. Pinterest 10 (+1 pinterest.com), google 6, m.facebook 4. /resources.html 13 views, /tracker.html 12. 1 click to Amazon, 2 file downloads, no key events or purchases.) |
 | 2026-12-20 | 4 | 27 | 52 | -48% | (direct) 13 | / 11 | DROP (Small numbers, but down for several runs. Direct fell the most. Google 5, Pinterest 5 (+2 pinterest.com). /resources.html 9 views. One outbound click, to our own Pinterest page; no Amazon or Payhip clicks, no key events.) |
+| 2026-12-21 | 6 | 33 | 49 | -33% | (direct) 18 | / 13 | DROP, SALE? (Small numbers. Google went up to 7 sessions, Pinterest 4 (+2 pinterest.com). One click to an Amazon affiliate link (muslin swaddle blankets) and 1 starter kit download; no purchases or key events.) |
 
 ## Weekly (Mondays)
 
@@ -26,3 +27,15 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
   1. Pinterest is now the best new source (11 sessions). Keep pinning, and pin more for the Ramadan articles people open most (vision board, gift ideas, teaching salah by age).
   2. The free starter kit is the 3rd most visited page. Link to it at the end of every new article and pin so more visitors sign up.
   3. Google shows the site for "daily duas for kids" and "ramadan calendar for kids" but nobody clicks yet. Make the title and first lines of those articles clearer.
+
+### Week to 20 Dec 2026
+- Sessions: 33 (previous week 49, down 33%).
+- Top sources: direct 18, Google 7, Pinterest 4 (+2 from pinterest.com).
+- Top pages: / 13, /ramadan-planner.html 4, then /free-salah-tracker.html, /muslim-mom-burnout.html and /ramadan-activities-for-muslim-kids.html at 3 each.
+- Countries: United States 15, India 12, then Bangladesh, Pakistan and Singapore 1 each.
+- Google search (28 days): 9 clicks, 627 impressions, 1.4% CTR, average position 21.
+- Google traffic landed on: halal lunchbox ideas 2, then home, mom burnout, Ramadan decorations, vision board and sibling rivalry 1 each.
+- Suggestions:
+  1. Google is now bringing more visitors. Add links from the halal lunchbox article to the free lunchbox planner and other useful pages.
+  2. Pinterest fell from 11 to 6 sessions. Pin the Ramadan activities article more (3 visits came from Pinterest to it) and keep a steady daily pinning habit.
+  3. Ramadan is getting closer. Link the Ramadan planner, activities and new traditions articles to each other.
