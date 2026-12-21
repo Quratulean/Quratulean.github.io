@@ -16,6 +16,7 @@ PINS = [
  dict(name='traditions', num='20', head='Ramadan traditions they will <em>never forget</em>', sub='No. 2 is just one box.', btn='See all 20', link=S+'ramadan-traditions-for-kids.html', title='20 Ramadan Traditions Your Kids Will Never Forget'),
  dict(name='bodysafe', num='4', head='body safety rules your child <em>MUST</em> know', sub='Does yours know the secret rule?', btn='See all 4 rules', link=S+'body-safety-for-muslim-kids.html', title='4 Body Safety Rules Every Muslim Child MUST Know'),
  dict(name='777', num='', head='Do you know the <em style="white-space:nowrap">7-7-7 rule?</em>', sub='And is it really a hadith?', btn='Read the honest answer', link=S+'7-7-7-rule-of-parenting-in-islam.html', title='Do You Know the 7-7-7 Rule? And Is It Really a Hadith?'),
+ dict(name='saidso', num='', head='Stop saying <em>“Because I said so”</em>', sub='Say this instead.', btn='Get the exact words', link=S+'how-strict-should-muslim-parents-be.html', title='Stop Saying "Because I Said So." Say This Instead'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
