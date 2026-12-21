@@ -77,6 +77,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /7-7-7-rule-of-parenting-in-islam.html | indexed | 2026-12-20 | 2026-12-21 | was unknown to Google |
 | /ramadan-traditions-for-kids.html | requested | 2026-12-21 | 2026-12-21 | published 2026-12-20 |
 | /gentle-parenting-for-muslim-dads.html | requested | 2026-12-21 | 2026-12-21 | new article |
+| /how-strict-should-muslim-parents-be.html | pending | | 2026-12-21 | new article |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |

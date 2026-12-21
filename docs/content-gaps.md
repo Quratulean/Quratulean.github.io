@@ -18,7 +18,7 @@ NEXT RUN (1 Mar): plan "dhul hijjah for kids" and "eid al adha for kids" (Dhul H
 | 5 | ~~**Sibling rivalry in Islam**~~ WRITTEN 9 Dec 2026 | Few practical scripts; Yusuf story + fairness between children (Bukhari/Muslim, gift hadith) | `sibling-rivalry-islamic-parenting` | wk 6 |
 | 6 | ~~**Eid with kids**~~ WRITTEN 10 Dec 2026 (`how-to-make-eid-special-for-kids`) | Only craft lists; no parenting piece (traditions, gifts, overwhelm). Peak Mar 2027 | `eid-with-kids` | Feb |
 | 7 | **Taraweeh/Ramadan with toddlers (moms)** | Almost no coverage found | `taraweeh-with-toddlers` | wk 5 |
-| 8 | **Strict vs gentle** | Mothers agonise; "firm on values, gentle on child" | `how-strict-should-muslim-parents-be` | wk 7 |
+| 8 | ~~**Strict vs gentle**~~ WRITTEN 21 Dec 2026 | Mothers agonise; "firm on values, gentle on child" | `how-strict-should-muslim-parents-be` | wk 7 |
 | 9 | **Raising Muslim kids in the West / fitting in** | Identity pain is real | `raising-muslim-kids-in-the-west` | wk 8 |
 | 10 | **Teens & trust (lying, hiding)** | Mostly generic; thin sourced Islamic content | `parenting-muslim-teens` | Mar |
 | 11 | **Islamic worksheets for kids** (added 9 Dec 2026) | Pinterest related search for our niche; results are mostly worksheet shops. A free sample set (duas, salah steps, Arabic letters) as a lead magnet + article, upsell to the $7 planner. Matches the "preschool activities printable" trend | `islamic-worksheets-for-kids` | Jan |
