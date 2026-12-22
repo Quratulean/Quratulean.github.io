@@ -134,3 +134,4 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 | 2026-12-20 | ramadan-traditions-for-kids | cluster (ramadan-with-kids) | 2,367 | live, IndexNow sent, 3 pins queued |
 | 2026-12-20 | gentle-parenting-for-muslim-dads | cluster (gentle-parenting-in-islam) | 2,664 | live, IndexNow sent, free PDF printables/muslim-dad-guide.pdf, 3 pins queued |
 | 2026-12-21 | how-strict-should-muslim-parents-be | cluster (gentle-parenting-in-islam) | 2,441 | live, IndexNow sent, 3 pins queued |
+| 2026-12-22 | welcoming-a-newborn-in-islam | cluster (islamic-parenting-guide) | 2,551 | live, IndexNow sent, 3 pins queued |
