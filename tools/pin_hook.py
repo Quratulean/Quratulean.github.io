@@ -17,6 +17,7 @@ PINS = [
  dict(name='starterkit', kick='FREE PRINTABLES', head='Don\'t know where to <em>start?</em>', sub='4 cards for your fridge, free.', btn='Get the free starter kit', link=S+'free-starter-kit.html', title='Free Muslim Parenting Starter Kit: 4 Printable Cards'),
  dict(name='777late', kick='ISLAMIC PARENTING BY AGE', head='Did you miss their <em>first 7 years?</em>', sub='There is a 2-week way back.', btn='Get the 14-day plan', link=S+'7-7-7-rule-of-parenting-in-islam.html', title='Your Child Is Already 12. Did You Miss the First 7 Years?'),
  dict(name='strictline', kick='MUSLIM PARENTING', head='Too strict,<br>or <em>too soft?</em>', sub='Which rules should never bend?', btn='See the table', link=S+'how-strict-should-muslim-parents-be.html', title='Too Strict or Too Soft? How a Muslim Mom Can Tell'),
+ dict(name='newbornaqiqah', kick='NEW BABY IN THE HOUSE', head='Must you do the aqiqah on <em>day 7?</em>', sub='The honest answer may ease your mind.', btn='Get the honest answer', link=S+'welcoming-a-newborn-in-islam.html', title='Must You Do the Aqiqah on Day 7? The Honest Answer for New Muslim Moms'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
