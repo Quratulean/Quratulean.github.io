@@ -6,6 +6,8 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = 'https://islamicparenting101.com/'
 PINS = [
+ dict(name='whycant', num='', head='"Why can\'t I, <em>Mama?"</em> Do you know what to say?', sub='Not "because I said so."', btn='Get the words', link=S+'raising-muslim-kids-in-the-west.html', title='"Why Can\'t I, Mama?" Do You Know What to Say to a Muslim Child Who Feels Different?'),
+ dict(name='taraweeh6', num='6', head='steps for taraweeh with a <em>toddler</em>', sub='No. 6 is the one that frees you.', btn='See all 6', link=S+'taraweeh-with-toddlers.html', title='6 Steps for Taraweeh With a Toddler (Without the Guilt)'),
  dict(name='dadboard', num='', head='How to get your husband <em>on board</em>', sub='One short message. No nagging.', btn='Copy the message', link=S+'gentle-parenting-for-muslim-dads.html', title='How to Get Your Husband on Board With Gentle Parenting'),
  dict(name='tantrum', num='6', head='things you <em>MUST</em> do in a tantrum', sub='No. 4 is the hardest.', btn='See all 6', link=S+'toddler-tantrums-islamic-parenting.html', title='6 Things You MUST Do When Your Toddler Has a Tantrum'),
  dict(name='siblings', num='5', head='steps when your kids <em>fight again</em>', sub='Before you pick a side, read this.', btn='Show me the 5 steps', link=S+'sibling-rivalry-islamic-parenting.html', title='Kids Fighting Again? 5 Steps Before You Pick a Side'),

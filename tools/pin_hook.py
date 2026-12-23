@@ -6,6 +6,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = 'https://islamicparenting101.com/'
 PINS = [
+ dict(name='westhook', kick='MUSLIM KIDS IN THE WEST', head='Your child feels <em>different</em> at school.', sub='Here is exactly what to say.', btn='Get the 7 sentences', link=S+'raising-muslim-kids-in-the-west.html', title='Your Muslim Child Feels Different at School? Here Is What to Say'),
  dict(name='dadsujood', f1=27, f2=37, kick='FOR MUSLIM DADS', head='Toddler on your back in <em>sujood?</em>', sub='You\'re in very good company.', btn='Read what he ﷺ did', link=S+'gentle-parenting-for-muslim-dads.html', title='Toddler Climbing on Dad in Sujood? Read This First'),
  dict(name='say', kick='WHEN THEY WON\'T PRAY', head='Stop saying <em>“Go and pray!”</em>', sub='Say this instead.', btn='Get the exact words', link=S+'teaching-salah-by-age.html', title='Stop Saying "Go and Pray!" Say This to Your Child Instead'),
  dict(name='first', f1=27, f2=35, kick='TEACHING KIDS SALAH', head='Which prayer do you teach <em>first?</em>', sub='(It isn\'t Fajr.)', btn='See which one', link=S+'teaching-salah-by-age.html', title='Which Prayer Should You Teach Your Child First? (Not Fajr)'),

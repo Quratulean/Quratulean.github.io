@@ -6,6 +6,8 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = 'https://islamicparenting101.com/'
 PINS = [
+ dict(name='westwhy', num='7', head='things to say when your child <em>feels different</em>', sub='No. 3 comes straight from the Quran.', btn='See all 7', link=S+'raising-muslim-kids-in-the-west.html', title='7 Things to Say When Your Muslim Child Feels Different'),
+ dict(name='plannerside', num='', head='Plan Ramadan <em>before</em> you are too tired', sub='19 printable pages for your family. $7.', btn='See inside the planner', link=S+'ramadan-planner.html', title='Ramadan Family Planner | 19 Printable Pages for Kids and Parents'),
  dict(name='dadhabits', num='7', head='Sunnah habits of a <em>gentle</em> dad', sub='No. 3 only takes ten minutes.', btn='See all 7', link=S+'gentle-parenting-for-muslim-dads.html', title='7 Sunnah Habits of a Gentle Muslim Dad'),
  dict(name='phrases', num='10', head='sentences your child <em>MUST</em> hear', sub='How many did you say today?', btn='See all 10', link=S+'phrases-every-child-needs-to-hear.html', title='10 Sentences Your Child MUST Hear From You'),
  dict(name='burnout', num='', head='Signs you\'re a <em>burnt-out</em> Muslim mom', sub='Don\'t ignore these.', btn='Check the signs', link=S+'muslim-mom-burnout.html', title='Signs You\'re a Burnt-Out Muslim Mom (Don\'t Ignore These)'),
