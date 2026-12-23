@@ -47,7 +47,7 @@ This is the golden age for Ramadan magic. They fast a few hours, they love routi
 - **A kindness or good-deeds journal.** One small box to colour per good deed. Our [Ramadan planner and kids activity pack](ramadan-planner.html) has a good-deeds calendar made for exactly this age, so you can print it as often as you need.
 - **A junior Quran with large print or colour-coded letters.** Let them choose, so it feels like theirs.
 - **A tasbih for small hands.** Pair it with one phrase to say each evening before iftar.
-- **A Ramadan craft box.** Paper lanterns, a moon-phase craft, a dua tree. Pick one with simple instructions you can do in 20 minutes.
+- **A Ramadan craft box.** Paper lanterns, a moon-phase craft, a dua tree. Pick one with simple instructions you can do in 20 minutes. Our [Ramadan and Eid crafts for kids](ramadan-crafts-for-kids.html), including easy Eid crafts for preschool, come with free templates.
 - **A family board game for after iftar.** The gift is the time.
 - **A small notebook and pen for "my Ramadan thoughts."** Children who write or draw a line a day often surprise you.
 
