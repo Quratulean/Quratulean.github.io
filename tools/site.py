@@ -71,6 +71,7 @@ def page(fname, title, desc, body, noindex=False, on=None, og=None):
     if len(d) > 165:
         raise SystemExit(f'description too long ({len(d)}ch, max 165): {desc}')
     full = f'{t} — Islamic Parenting 101'
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', head, flags=re.S)  # drop About-page schema copied from the shell
     head = re.sub(r'<title>.*?</title>', f'<title>{full if len(full) <= 60 else t}</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{d}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{t}">', head)
@@ -83,6 +84,7 @@ def page(fname, title, desc, body, noindex=False, on=None, og=None):
         head = head.replace(f'<a href="{on}">', f'<a href="{on}" class=on>', 1)
     canon = f'<link rel="canonical" href="{BASE}/{fname}">\n' if not noindex else '<meta name="robots" content="noindex">\n'
     head = head.replace('</head>', canon + '</head>', 1)
+    foot = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', foot, flags=re.S)  # About-page Person schema
     open(fname, 'w', encoding='utf-8').write(head + '<main>' + body + '</main>' + foot)
 
 
@@ -98,7 +100,7 @@ def amazon(query):
 
 
 # ---------- legal pages
-page('privacy.html', 'Privacy Policy', 'How Islamic Parenting 101 collects, uses and protects your information.', f'''
+page('privacy.html', 'Privacy Policy', 'How Islamic Parenting 101 collects, uses and protects your information: cookies, email sign-ups, analytics, ads, affiliate links and your choices.', f'''
 <section class="wrap art"><div class="kick">LEGAL</div><h1>Privacy Policy</h1><p class="sm">Last updated: {UPDATED}</p>
 <p>Islamic Parenting 101 ({html.escape(DOMAIN)}) is run by Tabasum Majeed. This policy explains what information is collected when you visit, and how it is used. If you have questions, please use the <a href="contact.html">contact page</a>.</p>
 <h2>Information you give us</h2>
@@ -125,7 +127,7 @@ page('disclaimer.html', 'Disclaimer & Affiliate Disclosure', 'General guidance d
 <h2>Our own products</h2><p>Links to <i>Hearts Before Habits</i> and the printables we sell (such as the Ramadan Family Planner) are our own products. Purchases are handled by our shop provider; see the <a href="refund-policy.html">Refund Policy</a>.</p>
 <h2>No guaranteed results</h2><p>Every child and family is different. We share what has helped many families, but we cannot promise any particular result from following an article, printable or the book.</p></section>''')
 
-page('terms.html', 'Terms of Use', 'Terms of use for the Islamic Parenting 101 website and free printables.', f'''
+page('terms.html', 'Terms of Use', 'Terms of use for the Islamic Parenting 101 website, articles and free printables: personal use, copyright, affiliate links and our limits of liability.', f'''
 <section class="wrap art"><div class="kick">LEGAL</div><h1>Terms of Use</h1><p class="sm">Last updated: {UPDATED}</p>
 <p>By using this website you agree to these terms.</p>
 <h2>Content</h2><p>All articles, images and printables are © Tabasum Majeed / Islamic Parenting 101 unless stated otherwise. You are welcome to share links and to pin our images to Pinterest. Please do not copy full articles or resell printables.</p>

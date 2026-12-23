@@ -14,6 +14,7 @@ def page(fname, title, desc, body, noindex=False, on=None):
         raise SystemExit(f'title too long ({len(title)}ch, max 60): {title}')
     if len(html.escape(desc)) > 165:
         raise SystemExit(f'description too long ({len(html.escape(desc))}ch, max 165): {desc}')
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', head, flags=re.S)  # drop About-page schema copied from the shell
     head = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} — Islamic Parenting 101</title>', head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{html.escape(desc)}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{html.escape(title)}">', head)
@@ -23,6 +24,7 @@ def page(fname, title, desc, body, noindex=False, on=None):
     if 'p:domain_verify' not in head:
         head = head.replace('</head>', '<meta name="p:domain_verify" content="7ef4da08a9bc8f1ef568d82c019d2f69"/>\n</head>', 1)
     if noindex: head = head.replace('</head>', '<meta name="robots" content="noindex,nofollow">\n</head>', 1)
+    foot = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', foot, flags=re.S)  # About-page Person schema
     open(fname, 'w', encoding='utf-8').write(head + '<main>' + body + '</main>' + foot)
 
 page('free-starter-kit.html', 'Free Calm Mama Starter Kit',
@@ -88,9 +90,12 @@ for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
 <p class="sm">Tip: print on A4 or US Letter ("fit to page").</p>
 <p>More free printables are on the <a href="printables.html">printables page</a>, and the full guide is in <a href="book.html">Hearts Before Habits</a>.</p></section>''', noindex=True)
 
-page('contact.html', 'Contact', 'Send a message to Tabasum Majeed at Islamic Parenting 101 — questions, feedback or ideas for articles.',
+page('contact.html', 'Contact', 'Contact Tabasum Majeed at Islamic Parenting 101: ask a parenting question, share feedback, suggest an article topic or report a problem with a printable.',
  '''<section class="wrap art"><div class="kick">CONTACT</div><h1>Say salam</h1>
 <p class="lead">Questions, feedback, or a topic you would love me to write about? I read every message.</p>
+<h2>What you can write to me about</h2>
+<ul><li><b>A parenting question.</b> Tell me your child's age and the moment you are stuck on. I cannot give religious rulings, but I can point you to a gentle next step and suggest a qualified scholar for fiqh questions.</li><li><b>An article idea.</b> The best posts here began as a mother's question. Tell me what you are struggling with.</li><li><b>A problem with a printable or the free kit.</b> Say which page or file, and what device you are using, and I will fix it.</li><li><b>Feedback.</b> What helped, what did not, and what you wish was here.</li></ul>
+<p>I usually reply within a few days. While you wait, browse the <a href="articles.html">full article library</a>, grab the <a href="free-starter-kit.html">free Calm Mama Starter Kit</a>, or see the <a href="printables.html">free printables</a>.</p>
 <div class="needs-contact" hidden><form class="cform contact-form" novalidate>
 <input type="text" name="name" placeholder="Your name" required autocomplete="name"><input type="email" name="email" placeholder="Your email" required autocomplete="email">
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><textarea name="message" placeholder="Your message" required></textarea>
