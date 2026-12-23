@@ -29,6 +29,8 @@ Gentle parenting is simply doing the second *with* the first. You can say "no" f
 
 The Sunnah is full of small, human moments with children. They are worth slowing down for, because they show a *pattern* rather than a single rule.
 
+<figure class="inline"><img src="img/photos/gentle-parenting-in-islam-walking-hand-in-hand.jpg" alt="An adult holding a toddler's hand while walking along a garden path" width="1200" height="800" loading="lazy"></figure>
+
 **He kissed and cuddled them openly.** When the Prophet ﷺ kissed his grandson Hasan, a man named al-Aqra' said he had ten children and had never kissed one of them. The Prophet ﷺ looked at him and said, "He who shows no mercy will not be shown mercy" (Sahih al-Bukhari and Sahih Muslim). Affection is not spoiling; it is Sunnah.
 
 **He made room for them, even in prayer.** He carried his granddaughter Umamah while he prayed, placing her down when he prostrated and lifting her when he stood (Sahih al-Bukhari and Sahih Muslim). In another narration, found in Musnad Ahmad and Sunan an-Nasa'i, he made a long prostration when his grandson climbed on his back, and explained afterwards that he did not want to rush him.
@@ -67,6 +69,8 @@ The goal is the third column. The Prophet ﷺ was never lax about Islam — and 
 ## Six Everyday Habits of Gentle Muslim Parenting
 
 ### 1. Connect first, then correct
+
+<figure class="inline"><img src="img/photos/gentle-parenting-in-islam-warm-milk-and-dates.jpg" alt="A mother and child sharing a glass of warm milk beside a plate of dates" width="1200" height="800" loading="lazy"></figure>
 
 A child who feels seen is far more willing to listen. Before you correct, get down to their level, make eye contact and show them you are on their side. Connection is the soil in which every other lesson grows.
 

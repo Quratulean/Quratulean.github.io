@@ -119,6 +119,8 @@ Teenagers need dignity and trust more than reminders. Your job shifts from manag
 
 Here is a routine that works for many families, and it takes under ten minutes of "extra" effort:
 
+<figure class="inline"><img src="img/photos/teaching-salah-by-age-family-prayer-mats.jpg" alt="A small child's prayer mat laid beside adult prayer mats with slippers lined up, in a sunny living room" width="1200" height="800" loading="lazy"></figure>
+
 1. **Fajr:** Parent prays; young kids sleep or sit in; older kids wake with their own alarm. (More tips in the Fajr guide.)
 2. **Dhuhr / Asr:** For school-age kids, a quick prayer after returning home. Keep a prayer mat in a visible, comfortable corner.
 3. **Maghrib:** *The family prayer.* Everyone at home prays together, then shares one thing they are grateful for.

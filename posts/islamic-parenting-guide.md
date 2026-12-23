@@ -28,6 +28,8 @@ Three ideas sit at its heart:
 
 ### 1. Start with your own heart
 
+<figure class="inline"><img src="img/photos/islamic-parenting-guide-quran-stand-and-tasbih.jpg" alt="A wooden Quran stand holding an open Quran on a prayer rug, with a tasbih beside it in soft window light" width="1200" height="800" loading="lazy"></figure>
+
 You cannot give your children what you do not have. This is not about being flawless. It is about *keeping your own relationship with Allah alive*: praying, making du'a, repenting after mistakes, being honest about your struggles. Children who see a mother who turns to Allah when things are hard learn to do the same.
 
 Also look after your body and mind. A tired, overwhelmed mother parents differently from a rested, supported one. The Prophet ﷺ said that your body has a right over you (Sahih al-Bukhari). See [Muslim Mom Burnout](muslim-mom-burnout.html) when it all feels too heavy.
@@ -77,6 +79,8 @@ For the full picture, read our companion hub: [Gentle Parenting in Islam: The Co
 ## Daily Habits That Make the Biggest Difference
 
 You don't need a perfect homeschool timetable. A few small daily habits give you most of the benefit:
+
+<figure class="inline"><img src="img/photos/islamic-parenting-guide-kitchen-table-morning.jpg" alt="A sunlit family kitchen table with mugs, fruit and a child's crayon drawing" width="1200" height="800" loading="lazy"></figure>
 
 1. **Begin the day with Bismillah and a smile.** Say a short morning du'a together.
 2. **Eat one meal together** when possible, with Bismillah before and Alhamdulillah after.

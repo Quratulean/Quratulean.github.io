@@ -44,6 +44,8 @@ Set up one box before Ramadan begins, so you are never hunting for scissors at 4
 
 ### 1. Moon-Phase Paper Plate (ages 4 and up)
 
+<figure class="inline"><img src="img/photos/ramadan-crafts-for-kids-paper-moon-and-star-crafts.jpg" alt="Paper crescent moons and stars with child-safe scissors and a glue stick on a craft table" width="1200" height="800" loading="lazy"></figure>
+
 Draw a circle of eight small moons around the edge of a paper plate, from the thin new crescent to the full moon and back again. Children colour or stick on silver foil for the bright part of each moon. In the middle, write "Watching the moon with ___" and add their name.
 
 Each evening, step outside or look out of the window together and find which moon matches the sky. It is science, it is wonder, and it ties directly to how the Islamic calendar works.

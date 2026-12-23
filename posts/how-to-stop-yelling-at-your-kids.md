@@ -21,6 +21,8 @@ This article walks you through seven steps you can start using today, why each o
 
 Most yelling isn't really about the shoes or the spilled juice. It comes from what is already happening inside us: too little sleep, too many tasks, feeling unheard, or old memories of how we were spoken to as children. The child's behaviour is the spark; the fuel was already there.
 
+<figure class="inline"><img src="img/photos/how-to-stop-yelling-at-your-kids-toy-blocks-on-rug.jpg" alt="Colourful wooden toy blocks and a lone sock scattered on a living room rug" width="1200" height="800" loading="lazy"></figure>
+
 When we are triggered, the brain's alarm system takes over and the calm, thinking part of us struggles to stay in charge. In that state we say things we would never say on a quiet afternoon. And for the child, a raised voice usually works only for a moment. They comply out of fear, not understanding. Over time they learn to tune out anything said at normal volume — or they learn to shout back.
 
 Islam is honest about this. Anger itself is a natural human emotion; what matters is what we do with it. A man once asked the Prophet ﷺ for advice, and he said, "Do not become angry." The man asked again and again, and each time the answer was the same: "Do not become angry" (Sahih al-Bukhari). Out of everything he could have said, he chose this — and repeated it.
@@ -32,6 +34,8 @@ Allah also describes the people of Paradise as "those who restrain anger and who
 ## The 7 Sunnah Steps to Calm Down Before You Correct
 
 These steps work best when you practise them on easy days, so they are ready on hard ones. You won't need all seven every time; often the first two are enough.
+
+<figure class="inline"><img src="img/photos/how-to-stop-yelling-at-your-kids-tea-on-windowsill.jpg" alt="A cup of steaming tea on a sunlit windowsill beside a small potted plant" width="1200" height="800" loading="lazy"></figure>
 
 ### Step 1: Notice your warning signs early
 

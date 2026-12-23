@@ -105,6 +105,8 @@ Traditions don't need to be elaborate. The best ones are *small* and *repeated*:
 
 The Prophet ﷺ taught us to seek Laylat al-Qadr in the last ten nights (Sahih al-Bukhari). For families, these nights can be among the most beautiful of the year.
 
+<figure class="inline"><img src="img/photos/ramadan-with-kids-lantern-and-dates.jpg" alt="A glowing brass lantern beside a bowl of dates on an evening terrace table" width="1200" height="800" loading="lazy"></figure>
+
 - Set a calm tone: dim lights, favourite snacks, cushions on the floor.
 - Teach the du'a the Prophet ﷺ taught Aisha (RA) for this night: "Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni," meaning "O Allah, You are Pardoning and love pardon, so pardon me" (Sunan at-Tirmidhi, sahih).
 - Let older children stay up for part of the night if they wish, and allow little ones to sleep without guilt.
