@@ -76,7 +76,7 @@ def page(fname, title, desc, body, on='articles.html'):
 
 def card(a, big=False, lvl=3):
     tp = topic_of(a)
-    img = (f'<img src="{a["image"]}" alt="" width="1200" height="800" loading="{"eager" if big else "lazy"}">'
+    img = (f'<img src="{a["image"]}" alt="{html.escape(a["title"], quote=True)}" width="1200" height="800" loading="{"eager" if big else "lazy"}">'
            if a.get('image') else '<div class="ph">☾</div>')
     search = html.escape((a['title'] + ' ' + a['description']).lower())
     return (f'<a class="card{" featured" if big else ""}" href="{a["slug"]}.html" data-guide="{tp}" data-text="{search}">{img}<div>'
@@ -115,7 +115,7 @@ HOME_SCHEMA = json.dumps({"@context": "https://schema.org", "@graph": [
      "founder": {"@type": "Person", "name": "Tabasum Majeed"}}]}, ensure_ascii=False)
 feat, rest = REG[0], REG[1:]
 def _tile(f, n, b, im, count):
-    return (f'<a class="ctile" href="{f}"><img src="{im}" alt="" width="1200" height="800" loading="lazy">'
+    return (f'<a class="ctile" href="{f}"><img src="{im}" alt="{html.escape(n, quote=True)}" width="1200" height="800" loading="lazy">'
             f'<div><b>{html.escape(n)}</b><span>{html.escape(b)}</span><em>{count} posts →</em></div></a>')
 _by = {a['slug']: a for a in REG}
 topic_tiles = ''.join(_tile(f, n, b, _by.get(s_, {}).get('image', 'img/cover.jpg'), sum(1 for a in REG if topic_of(a) == s_)) for s_, n, f, b in TOPICS)
@@ -123,7 +123,7 @@ topic_tiles += ''.join(_tile(c['file'], c['name'], c['blurb'], _by.get(c['photo'
 by = {a['slug']: a for a in REG}
 guides = [by[s_] for s_, *_ in TOPICS if s_ in by]
 def guide_card(a):
-    return (f'<a class="gcard" href="{a["slug"]}.html"><img src="{a.get("image", "img/cover.jpg")}" alt="" width="1200" height="800" loading="lazy">'
+    return (f'<a class="gcard" href="{a["slug"]}.html"><img src="{a.get("image", "img/cover.jpg")}" alt="{html.escape(a["title"], quote=True)}" width="1200" height="800" loading="lazy">'
             f'<div><span class="chip">{html.escape(TNAME.get(a["slug"], "Guide"))} · Guide</span><b>{html.escape(a["title"])}</b>'
             f'<span class="meta">{mins(a)} min read</span></div></a>')
 hero_imgs = [a.get('image') for a in guides[:3] if a.get('image')]
