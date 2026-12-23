@@ -78,6 +78,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-traditions-for-kids.html | indexed | 2026-12-21 | 2026-12-22 | published 2026-12-20 |
 | /gentle-parenting-for-muslim-dads.html | indexed | 2026-12-21 | 2026-12-22 | new article |
 | /how-strict-should-muslim-parents-be.html | requested | 2026-12-22 | 2026-12-22 | was unknown to Google; new article |
+| /welcoming-a-newborn-in-islam.html | pending | | 2026-12-23 | new article; Chrome froze on 23 Dec so not requested yet |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -94,3 +95,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-21 | 2 | 1 | Requested the 2 new articles (Ramadan traditions, gentle parenting for Muslim dads); both worked first time. Newly indexed: 7-7-7 rule article. Free salah tracker is still not on Google. Quota not hit. Monday search numbers (last 28 days): 9 clicks, 627 impressions, CTR 1.4%, average position 21. |
 | 2026-12-22 | 1 | 2 | Requested the new how-strict-should-muslim-parents-be article (unknown to Google); worked first time. Newly indexed: Ramadan traditions and gentle parenting for Muslim dads. Free salah tracker is still 'discovered, not crawled' (6 days; re-request after 2026-12-30). Quota not hit. |
 | 2026-12-22 | pending | | welcoming-a-newborn-in-islam: new article, not yet requested (daily task will request it) |
+| 2026-12-23 | 0 | 0 | Chrome stopped answering after Search Console loaded (the Inspect bar would not take typing, then every Chrome command timed out), so no requests and no checks today. welcoming-a-newborn-in-islam is added as pending for the next run. Free salah tracker is still waiting (re-request after 2026-12-30). |
