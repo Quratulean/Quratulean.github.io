@@ -13,3 +13,8 @@ Changed: title + description on 10 articles (URLs unchanged); 38 unposted pin ti
 Check again about 2027-01-03: CTR for discipline, fajr and lunchbox; Pinterest outbound clicks. Don't retitle before then.
 
 Same day, second pass: wording from docs/parent-language.md applied to five articles (discipline, yelling, teaching salah, sibling rivalry, teen praying) and 7 unposted pins. No data had come in yet from the first pass.
+
+## 2026-12-23: ranking booster
+| Date | Page | What changed | Before | After | Position/CTR before | Result after 4 weeks |
+|---|---|---|---|---|---|---|
+| 2026-12-23 | /ramadan-with-kids.html | Title, description, 5 FAQs, "More Ramadan Guides" block linking 9 cluster articles (query data not readable: Chrome froze) | Ramadan with Kids: The Complete Guide for Muslim Moms | Ramadan with Kids: Complete Guide by Age + Daily Routine | 1 click / 31 impr, ~pos 27 (Dec 8 reading) | check on or after 2027-01-20 |

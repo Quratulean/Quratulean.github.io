@@ -1,6 +1,6 @@
 ---
-title: Ramadan with Kids: The Complete Guide for Muslim Moms
-description: Ramadan with kids made joyful — how to prepare, what to do by age, simple traditions, fasting tips and a month-long plan for a calm, meaningful Ramadan.
+title: Ramadan with Kids: Complete Guide by Age + Daily Routine
+description: Ramadan with kids made calm: how to prepare, a daily routine, what to do for toddlers to teens, simple traditions and help for hard days. Free printables.
 date: 2026-11-23
 kicker: RAMADAN WITH KIDS
 type: pillar
@@ -130,6 +130,31 @@ Ramadan is a training camp, not the finish line. In Shawwal, keep one or two hab
 ## When Ramadan Feels Overwhelming
 
 If you are tired, anxious or grieving this Ramadan, please be gentle with yourself. Allah is Merciful, and He knows your circumstances. If low mood or anxiety is affecting your daily life, talk to your doctor or a qualified counselor. Needing help is not a lack of iman.
+
+## More Ramadan Guides for Your Family
+
+- **Getting ready:** [How to Prepare for Ramadan With Kids: A 6-Week Plan](prepare-for-ramadan-with-kids.html) and the [Ramadan Planner for Kids](ramadan-planner-for-kids.html).
+- **Your daily schedule:** [Ramadan Family Routine](ramadan-family-routine.html) and the [Ramadan Meal Plan for Families](ramadan-meal-plan-with-kids.html).
+- **Things to do:** [Ramadan Activities for Muslim Kids: 30 Ideas by Age](ramadan-activities-for-muslim-kids.html) and [20 Ramadan Traditions for Kids](ramadan-traditions-for-kids.html).
+- **Prayer and fasting:** [How to Teach Kids to Fast](teach-kids-to-fast-ramadan.html) and [Taraweeh With Toddlers](taraweeh-with-toddlers.html).
+- **After the month:** [How to Make Eid Special for Kids](how-to-make-eid-special-for-kids.html).
+
+## FAQ
+
+### How do I prepare my kids for Ramadan?
+Start two to four weeks early. Talk about the month with excitement, choose one family intention, let each child own a small job, and move bedtimes slowly towards the Ramadan rhythm. Keep the plan small. A few habits that last are better than a big plan that collapses by day five.
+
+### At what age should kids start fasting in Ramadan?
+Fasting becomes obligatory at puberty. Before that, many families offer a short practice fast, such as a few hours at the weekend, only if the child is keen and healthy. Never pressure a young child. If you are unsure about your child, ask a qualified scholar and your doctor.
+
+### How do I do Ramadan with toddlers?
+Toddlers don't fast, so focus on the mood: lanterns, paper chains, a date and "Bismillah" at iftar, and a steady bedtime. Keep expectations low, keep afternoons quiet, and let them sit near you when you pray, even for a minute.
+
+### What if my child is too tired or cranky to enjoy Ramadan?
+Tiredness is normal in the first week. Move outings to the morning, protect sleep, plan a quiet afternoon and keep one or two traditions instead of many. If your child seems unwell or very low, stop the fast and speak to their doctor.
+
+### How can I keep my children excited about Ramadan every day?
+Give them something small to look forward to: a kindness calendar, a good-deeds jar, a role at iftar. Children stay interested when they have a job and see progress, so change the daily task every few days.
 
 ## Your One Step This Week
 
