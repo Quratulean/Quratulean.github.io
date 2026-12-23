@@ -118,6 +118,8 @@ Parents often tell us, "My child will not wake for Fajr." Before you fight the m
 </ul>
 <small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. See my <a href="resources.html">recommended resources</a>.</small></div>
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=kids+sleep+trainer+clock+ok+to+wake&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A kids' "OK to wake" sleep clock</a></li><li><a href="https://www.amazon.com/s?k=blackout+curtains+kids+room&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Blackout curtains for a child's room</a></li><li><a href="https://www.amazon.com/s?k=white+noise+machine+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A gentle white noise machine</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## A Sample Evening for a 5-Year-Old
 
 Adjust the times to your family's Isha and your child's needs. Here is a gentle pattern that works for many households:
