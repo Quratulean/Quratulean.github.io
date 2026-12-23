@@ -5,6 +5,7 @@ date: 2026-12-23
 kicker: ISLAMIC PARENTING GUIDE
 type: cluster
 pillar: islamic-parenting-guide
+image: img/photos/raising-muslim-kids-in-the-west.jpg
 keywords: raising muslim kids in the west, muslim child feels different, muslim child fitting in at school, why can't I mama, muslim identity for kids, raising muslim children in a non-muslim country
 ---
 

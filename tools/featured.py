@@ -51,6 +51,16 @@ ART = {
     'first-phone-social-media-for-teens': ('First Phone, Ready Heart', 'bubble', 'mint'),
     'when-your-teen-stops-praying': ('When Your Teen Stops Praying', 'mats', 'sand'),
     'hospital-bag-checklist-for-muslim-moms': ('Hospital Bag Checklist', 'hearts', 'blush'),
+    '7-7-7-rule-of-parenting-in-islam': ('The 7-7-7 Rule, Gently', 'tree', 'mint'),
+    'how-strict-should-muslim-parents-be': ('How Strict Is Too Strict?', 'scale', 'sand'),
+    'how-to-make-eid-special-for-kids': ('Making Eid Special for Kids', 'lantern', 'blush'),
+    'no-time-for-ibadah-as-a-mom': ('No Time for Ibadah? Start Small', 'teacup', 'mint'),
+    'prepare-for-ramadan-with-kids': ('Get Ready for Ramadan With Kids', 'dates', 'sand'),
+    'ramadan-traditions-for-kids': ('Ramadan Traditions for Kids', 'lantern', 'mint'),
+    'sibling-rivalry-islamic-parenting': ('Calming Sibling Rivalry', 'bubbles', 'blush'),
+    'teach-kids-about-sadaqah-in-ramadan': ('Teaching Kids Sadaqah', 'hearts', 'sand'),
+    'welcoming-a-newborn-in-islam': ('Welcoming a Newborn', 'hearts', 'blush'),
+    'raising-muslim-kids-in-the-west': ('When Your Child Feels Different', 'hearts', 'mint'),
     'gentle-parenting-for-muslim-dads': ('7 Habits of a Gentle Muslim Dad', 'hearts', 'mint'),
 }
 
