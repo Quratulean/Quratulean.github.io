@@ -472,6 +472,8 @@ for f in sorted(glob.glob('*.html')):
             s = s.replace('</head>', f'<script type="application/ld+json">{_web}</script>\n</head>', 1)
     if f == '404.html':  # served from any path, so links must be absolute
         s = re.sub(r'(href|src)="(?!https?:|#|/|mailto:)([^"]+)"', r'\1="/\2"', s)
+    # one home address: link to / so analytics does not split it with /index.html
+    s = re.sub(r'href="index\.html(#[^"]*)?"', lambda m: f'href="/{m.group(1) or ""}"', s)
     open(f, 'w', encoding='utf-8').write(s)
 
 if CFG.get('adsense_client'):
