@@ -23,6 +23,7 @@ PINS = [
  dict(name='printablesfree', num='', head='Free printables for <em>tired</em> Muslim moms', sub='Trackers, planners and checklists.', btn='Grab yours', link=S+'printables.html', title='Free Printables for Muslim Moms: Trackers, Planners and Checklists'),
  dict(name='plannermom', num='', head='Will your kids <em>remember</em> this Ramadan?', sub='19 printable pages to plan it together.', btn='See inside the planner', link=S+'ramadan-planner.html', title='Will Your Kids Remember This Ramadan? $7 Family Planner'),
  dict(name='habits7', num='7', head='small habits a tired mom can <em>actually keep</em>', sub='Which one would you do first?', btn='See all 7', link=S+'new-year-goals-for-muslim-moms.html', title='New Year Goals for Muslim Moms: 7 Small Habits to Keep'),
+ dict(name='xmasside', num='', head='“Why don\'t we have <em>Christmas,</em> Mama?”', sub='Do you know what to say?', btn='Get the words', link=S+'muslim-child-asks-about-christmas.html', title='"Why Don\'t We Have Christmas, Mama?" Do You Know What to Say?'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

@@ -105,6 +105,8 @@ Stories do what lectures cannot. Children remember characters long after they fo
 
 When you tell a story, pause and ask: "How do you think he felt? What did Allah do?" Let the child answer before you do.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=99+names+of+allah+book+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A book of Allah's names for children</a></li><li><a href="https://www.amazon.com/s?k=quran+stories+of+the+prophets+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Stories of the Prophets for bedtime</a></li><li><a href="https://www.amazon.com/s?k=islamic+board+books+about+allah+for+toddlers&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Board books about Allah for little ones</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## When Your Child Is Angry With Allah
 
 Sometimes a child loses a grandparent, a pet or a friend, and says, "I don't like Allah." This frightens many parents. Stay calm. Anger is a feeling, and it often hides sadness.

@@ -20,6 +20,7 @@ PINS = [
  dict(name='strictline', kick='MUSLIM PARENTING', head='Too strict,<br>or <em>too soft?</em>', sub='Which rules should never bend?', btn='See the table', link=S+'how-strict-should-muslim-parents-be.html', title='Too Strict or Too Soft? How a Muslim Mom Can Tell'),
  dict(name='newbornaqiqah', kick='NEW BABY IN THE HOUSE', head='Must you do the aqiqah on <em>day 7?</em>', sub='The honest answer may ease your mind.', btn='Get the honest answer', link=S+'welcoming-a-newborn-in-islam.html', title='Must You Do the Aqiqah on Day 7? The Honest Answer for New Muslim Moms'),
  dict(name='bigsigns', kick='NEW YEAR GOALS', head='Are your goals <em>too big,</em> Mama?', sub='5 signs. Is No. 5 you?', btn='Check all 5 signs', link=S+'new-year-goals-for-muslim-moms.html', title='5 Signs Your New Year Goals Are Too Big, Mama'),
+ dict(name='xmashook', kick='WHEN THEY ASK ABOUT CHRISTMAS', head='Stop saying <em>“Because we don\'t!”</em>', sub='Say this instead.', btn='Get the scripts by age', link=S+'muslim-child-asks-about-christmas.html', title='Stop Saying "Because We Don\'t." Say This When Your Child Asks'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
