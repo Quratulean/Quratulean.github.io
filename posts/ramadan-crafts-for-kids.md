@@ -29,6 +29,8 @@ If you would like the bigger picture of the month with children, our [complete g
 
 Set up one box before Ramadan begins, so you are never hunting for scissors at 4 pm:
 
+<figure class="inline"><img src="img/photos/ramadan-crafts-for-kids-cutting-coloured-paper.jpg" alt="Two children's hands cutting coloured paper with child-safe scissors" width="1200" height="800" loading="lazy"></figure>
+
 - Paper plates and paper cups
 - Coloured card and plain white paper
 - Child-safe scissors and a glue stick
@@ -137,6 +139,8 @@ A few things make preschool crafts calmer:
 | 5 to 7 | Moon-phase plate, Quran bookmark, Eid cards, salt-dough bowl | Help with cutting and writing; let them choose colours |
 | 8 to 11 | Tissue-paper star window, Eidi envelopes, a full masjid skyline | Give the idea and the materials, then step back |
 | Teens | Help younger siblings, design the family's Eid cards, try real geometric patterns | Ask them to lead a craft session for the little ones |
+
+<figure class="inline"><img src="img/photos/ramadan-crafts-for-kids-paper-lanterns.jpg" alt="Homemade colourful paper lanterns hanging by a sunny window" width="1200" height="800" loading="lazy"></figure>
 
 Older children often enjoy being the teacher. Asking a 12-year-old to run a craft for the toddlers gives them responsibility and gives you ten minutes to rest.
 

@@ -120,6 +120,8 @@ Islamic parenting is a lifelong learning journey. Read, ask, and surround yourse
 
 All your best efforts need Allah's help. Some Quranic du'as to carry with you:
 
+<figure class="inline"><img src="img/photos/islamic-parenting-guide-hands-in-dua.jpg" alt="A mother's hands raised in du'a above a prayer rug in soft window light" width="1200" height="800" loading="lazy"></figure>
+
 - "My Lord, make me an establisher of prayer, and from my descendants. Our Lord, accept my supplication" (Quran 14:40).
 - "My Lord, inspire me to be grateful for Your favour… and make my offspring righteous for me" (Quran 46:15).
 - "Our Lord, grant us from among our spouses and offspring comfort to our eyes" (Quran 25:74).

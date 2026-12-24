@@ -24,6 +24,8 @@ That atmosphere is a gift. Memories made in Ramadan tend to last a lifetime. The
 
 Start two to four weeks before Ramadan.
 
+<figure class="inline"><img src="img/photos/ramadan-with-kids-countdown-calendar.jpg" alt="A handmade Ramadan countdown calendar of fabric pockets with stars, hanging on a wall" width="1200" height="800" loading="lazy"></figure>
+
 **Talk about it with excitement.** "Guess what's coming soon? Ramadan! It's the month when we try extra hard to be kind and close to Allah." Ask each child what they are looking forward to.
 
 **Set one family intention.** Choose a single goal the whole family shares, such as "to be kinder to each other" or "to finish the Quran together as a family, a little each day." Write it on a card and put it on the fridge.
@@ -93,6 +95,8 @@ Teenagers often feel Ramadan deeply, and they hate being nagged.
 ## Step 4: Simple Ramadan Traditions That Stick
 
 Traditions don't need to be elaborate. The best ones are *small* and *repeated*:
+
+<figure class="inline"><img src="img/photos/ramadan-with-kids-family-iftar-table.jpg" alt="Family hands reaching for dates and soup at an iftar table at dusk" width="1200" height="800" loading="lazy"></figure>
 
 1. **The daily "Ramadan jar":** a jar of folded notes with a tiny task for each day ("Make du'a for someone you love," "Give a sadaqah coin").
 2. **The "dates and du'a" moment:** five quiet minutes before iftar, with everyone holding a date and making their own du'a. The Prophet ﷺ taught us that the fasting person has a du'a that is not rejected at the time of breaking the fast (Sunan Ibn Majah; some scholars grade it hasan).

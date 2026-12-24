@@ -122,6 +122,8 @@ Notice what these have in common: a calm voice, eye contact, and a clear next st
 
 Some days the anger feels bigger than any list of steps. If you often feel out of control, frightened of what you might do, or your anger is tied to deep sadness, anxiety or past hurt, please don't carry it alone. Speak to a qualified counselor, therapist or your doctor — ideally someone who understands your faith. Seeking help is taking the means, like tying your camel. It is not a sign of weak iman.
 
+<figure class="inline"><img src="img/photos/how-to-stop-yelling-at-your-kids-quiet-moment-with-a-mug.jpg" alt="A woman's hands wrapped around a warm mug at a quiet kitchen table" width="1200" height="800" loading="lazy"></figure>
+
 And if your child ever seems unsafe, or you feel unsafe around them, reach out for help right away.
 
 ## Your One Step This Week

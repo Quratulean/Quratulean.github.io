@@ -111,6 +111,8 @@ The well-known narration about teaching children to pray at seven (in Sunan Abi 
 | Older kids (8–12) | Fairness, responsibility, being heard | "Tell me what happened first. Then we'll work out what to do next." |
 | Teens (13+) | Dignity, trust, privacy, space to ask hard questions | "I'm not angry. I want to understand. Can we talk in the car?" |
 
+<figure class="inline"><img src="img/photos/gentle-parenting-in-islam-childs-family-drawing.jpg" alt="A small child's hand colouring a crayon drawing of a family and a house" width="1200" height="800" loading="lazy"></figure>
+
 ## Common Misunderstandings (and Kinder Answers)
 
 **"If I'm gentle, my child won't respect me."** Respect that comes from fear disappears the moment you leave the room. Respect that comes from trust lasts. The Prophet ﷺ was the most respected man of his people, and he was also the most gentle.

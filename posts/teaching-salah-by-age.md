@@ -18,6 +18,8 @@ Take a breath. Teaching salah is one of the longest, most rewarding projects of 
 
 The Quran tells us, "Enjoin prayer upon your family and be steadfast in it" ([Quran 20:132](https://quran.com/20/132)). Notice the two parts: you *enjoin* — and you are *steadfast yourself*. Children learn salah mostly by watching us do it.
 
+<figure class="inline"><img src="img/photos/teaching-salah-by-age-prayer-corner-at-dawn.jpg" alt="A folded prayer mat, tasbih and small wooden clock in a quiet corner at dawn" width="1200" height="800" loading="lazy"></figure>
+
 Luqman, the wise father in the Quran, tells his son, "O my dear son, establish prayer" ([Quran 31:17](https://quran.com/31/17)) — and he says it tenderly, surrounded by advice about humility and kindness. Prayer is introduced as a relationship with Allah, not as a chore.
 
 The Prophet ﷺ is also reported to have said in a narration found in [Sunan Abi Dawud 495](https://sunnah.com/abudawud:495): "Command your children to pray when they are seven, and discipline them for it when they are ten, and separate their beds." This narration is often quoted as the guide for children's prayer. Please remember two things when reading it. First, it describes *training over years*: seven is the beginning of a long road, not a deadline. Second, scholars differ on how to understand the "discipline" at ten, and contemporary scholars emphasise that it never allows harm, anger or humiliation; if you have questions, ask a qualified scholar. What matters most is the direction: begin early, build gradually, and keep the child's heart attached.
@@ -43,6 +45,8 @@ At this age, your child does not need to pray. They need to *see* prayer and fee
 ## Stage 2: Ages 4–6 — Make It Playful
 
 Now the child can copy movements, listen to short words and enjoy routines. This is the golden window for **joy**.
+
+<figure class="inline"><img src="img/photos/teaching-salah-by-age-child-folding-prayer-mat.jpg" alt="A young child folding a small colourful prayer mat in a living room" width="1200" height="800" loading="lazy"></figure>
 
 **What to do:**
 - Turn salah into a "special time." A little mat, a pretty scarf, a particular spot in the house.
