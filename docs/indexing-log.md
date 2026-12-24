@@ -70,15 +70,17 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-crafts-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
 | /teach-kids-about-sadaqah-in-ramadan.html | indexed | 2026-12-15 | 2026-12-16 | |
 | /hospital-bag-checklist-for-muslim-moms.html | indexed | 2026-12-15 | 2026-12-16 | |
-| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-22 | discovered, not crawled yet |
+| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-24 | now shows unknown to Google; re-request after 2026-12-30 |
 | /free-good-deeds-checklist.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /free-lunchbox-planner.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /category-pregnancy-and-new-baby.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /7-7-7-rule-of-parenting-in-islam.html | indexed | 2026-12-20 | 2026-12-21 | was unknown to Google |
 | /ramadan-traditions-for-kids.html | indexed | 2026-12-21 | 2026-12-22 | published 2026-12-20 |
 | /gentle-parenting-for-muslim-dads.html | indexed | 2026-12-21 | 2026-12-22 | new article |
-| /how-strict-should-muslim-parents-be.html | requested | 2026-12-22 | 2026-12-22 | was unknown to Google; new article |
-| /welcoming-a-newborn-in-islam.html | pending | | 2026-12-23 | new article; Chrome froze on 23 Dec so not requested yet |
+| /how-strict-should-muslim-parents-be.html | indexed | 2026-12-22 | 2026-12-24 | new article |
+| /welcoming-a-newborn-in-islam.html | requested | 2026-12-24 | 2026-12-24 | was unknown to Google; new article |
+| /raising-muslim-kids-in-the-west.html | requested | 2026-12-24 | 2026-12-24 | was unknown to Google; new article |
+| /new-year-goals-for-muslim-moms.html | requested | 2026-12-24 | 2026-12-24 | was unknown to Google; new article |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -98,3 +100,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-23 | 0 | 0 | Chrome stopped answering after Search Console loaded (the Inspect bar would not take typing, then every Chrome command timed out), so no requests and no checks today. welcoming-a-newborn-in-islam is added as pending for the next run. Free salah tracker is still waiting (re-request after 2026-12-30). |
 | 2026-12-23 | pending | | raising-muslim-kids-in-the-west: new article, not yet requested (daily task will request it) |
 | 2026-12-24 | pending | | new-year-goals-for-muslim-moms: new article, not yet requested (daily task will request it) |
+| 2026-12-24 | 3 | 1 | Requested the 3 new articles (welcoming a newborn, raising Muslim kids in the West, New Year goals); all worked first time. Newly indexed: how-strict-should-muslim-parents-be. Free salah tracker is still not on Google (re-request after 2026-12-30). Quota not hit. |
