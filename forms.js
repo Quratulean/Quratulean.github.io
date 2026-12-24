@@ -31,7 +31,7 @@ window.SITE_FORMS = { signup: "mailerlite", mlAccount: "2818911", contact: "http
   var done = false;
   function ok(){ var els = document.querySelectorAll(".ml-form-successBody, .row-success, .ml-form-successContent");
     for (var i=0;i<els.length;i++){ var e=els[i]; if (e.offsetParent !== null && getComputedStyle(e).display !== "none" && (e.textContent||"").trim().length) return true; } return false; }
-  function go(){ if (done) return; done = true; var g = document.querySelector(".signup[data-gift]"); var to = g ? "thank-you-" + g.getAttribute("data-gift") + ".html" : "thank-you.html";
+  function go(){ if (done) return; done = true; if (window.gtag) gtag("event", "generate_lead", { form: "mailerlite", page: location.pathname }); var g = document.querySelector(".signup[data-gift]"); var to = g ? "thank-you-" + g.getAttribute("data-gift") + ".html" : "thank-you.html";
     setTimeout(function(){ location.href = to; }, 1200); }
   try { new MutationObserver(function(){ if (ok()) go(); }).observe(document.body, {subtree:true, childList:true, attributes:true, attributeFilter:["style","class"]}); } catch(e){}
 })();
