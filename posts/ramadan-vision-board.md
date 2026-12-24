@@ -92,6 +92,8 @@ If you prefer a screen, use a free design app or a Pinterest board. Create a 100
 
 Small hands love a small board. Give each child a sheet of paper with four boxes: "I want to pray," "I want to help," "I want to learn," "I want to enjoy." They can draw or stick pictures in each. It becomes a keepsake and a talking point at suhoor.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=large+white+poster+board&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Large poster or foam board</a></li><li><a href="https://www.amazon.com/s?k=kids+safety+scissors+and+glue+sticks&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Child-safe scissors and glue sticks</a></li><li><a href="https://www.amazon.com/s?k=cork+board+with+push+pins&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A cork board, if you want to move cards around</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## Ramadan Vision Board Ideas to Copy
 
 Here are quick ideas for each category. Choose a few, not all.
