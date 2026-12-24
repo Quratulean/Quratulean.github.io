@@ -21,6 +21,7 @@ PINS = [
  dict(name='saidso', num='', head='Stop saying <em>“Because I said so”</em>', sub='Say this instead.', btn='Get the exact words', link=S+'how-strict-should-muslim-parents-be.html', title='Stop Saying "Because I Said So." Say This Instead'),
  dict(name='newborn7', num='7', head='things to know <em>before</em> your baby\'s 7th day', sub='No. 6 is for you, Mama.', btn='See all 7', link=S+'welcoming-a-newborn-in-islam.html', title='7 Things to Know Before Your Newborn\'s 7th Day in Islam'),
  dict(name='printablesfree', num='', head='Free printables for <em>tired</em> Muslim moms', sub='Trackers, planners and checklists.', btn='Grab yours', link=S+'printables.html', title='Free Printables for Muslim Moms: Trackers, Planners and Checklists'),
+ dict(name='plannermom', num='', head='Will your kids <em>remember</em> this Ramadan?', sub='19 printable pages to plan it together.', btn='See inside the planner', link=S+'ramadan-planner.html', title='Will Your Kids Remember This Ramadan? $7 Family Planner'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
