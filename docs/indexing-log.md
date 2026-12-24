@@ -81,6 +81,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /welcoming-a-newborn-in-islam.html | requested | 2026-12-24 | 2026-12-24 | was unknown to Google; new article |
 | /raising-muslim-kids-in-the-west.html | requested | 2026-12-24 | 2026-12-24 | was unknown to Google; new article |
 | /new-year-goals-for-muslim-moms.html | requested | 2026-12-24 | 2026-12-24 | was unknown to Google; new article |
+| /muslim-child-asks-about-christmas.html | pending | | | |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |

@@ -137,3 +137,4 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 | 2026-12-22 | welcoming-a-newborn-in-islam | cluster (islamic-parenting-guide) | 2,551 | live, IndexNow sent, 3 pins queued |
 | 2026-12-23 | raising-muslim-kids-in-the-west | cluster (islamic-parenting-guide) | 2,300 | live, IndexNow sent, 3 pins queued |
 | 2026-12-24 | new-year-goals-for-muslim-moms | cluster (islamic-parenting-guide) | 2,355 | live, IndexNow sent, 3 pins queued |
+| 2026-12-24 | muslim-child-asks-about-christmas | cluster (islamic-parenting-guide) | 2,438 | live, IndexNow sent, 3 pins queued |
