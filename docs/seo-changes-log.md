@@ -13,3 +13,11 @@ Changed: title + description on 10 articles (URLs unchanged); 38 unposted pin ti
 Check again about 2027-01-03: CTR for discipline, fajr and lunchbox; Pinterest outbound clicks. Don't retitle before then.
 
 Same day, second pass: wording from docs/parent-language.md applied to five articles (discipline, yelling, teaching salah, sibling rivalry, teen praying) and 7 unposted pins. No data had come in yet from the first pass.
+
+## 2026-12-25: quick fixes from the SEO audit
+No titles or URLs changed. The discipline, fajr and ramadan-with-kids article texts were not edited.
+Links: extra links in to sibling rivalry, halal lunchbox, Ramadan vision board, 7-7-7 rule, welcoming a newborn, hospital bag, prepare for Ramadan, Ramadan gifts and the three free printable pages; trending.html now linked from the blog sidebar.
+Content: how-to text on the three free printable pages; short intro on the four topic pages; About page says how Quran and hadith are used.
+Data: Product on ramadan-planner and goals-habit-kit, Book on book.html. Four long descriptions trimmed.
+Corrected: the salah tracker has a box for every prayer, not one box a day.
+Check again about 2027-01-22: positions for the pages above.

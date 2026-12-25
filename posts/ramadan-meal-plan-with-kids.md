@@ -1,6 +1,6 @@
 ---
 title: Ramadan Meal Plan for Families: Easy Suhoor and Iftar Ideas
-description: A realistic Ramadan meal plan for families with kids: easy suhoor and iftar ideas, a weekly rhythm, batch cooking tips and what to do when you are too tired to cook.
+description: A realistic Ramadan meal plan for families with kids: easy suhoor and iftar ideas, a weekly rhythm, batch cooking tips and help for days you are too tired to cook.
 date: 2026-12-07
 kicker: RAMADAN WITH KIDS
 type: cluster
@@ -27,7 +27,7 @@ So the goal is not a feast every night. It is **nourishing, simple, shared food*
 
 1. **Plan the week, not the month.** A month is too big. One week at a time is kind.
 2. **Repeat meals.** Children (and tired mothers) love predictable favorites.
-3. **Cook once, eat twice.** Make double portions and freeze half. Leftovers also make easy [school lunchbox ideas](halal-lunchbox-ideas-for-kids.html) for children who are not fasting.
+3. **Cook once, eat twice.** Make double portions and freeze half. Leftovers also make easy [school lunchbox ideas](halal-lunchbox-ideas-for-kids.html) for children who are not fasting, and the free [weekly lunchbox planner](free-lunchbox-planner.html) keeps them in one place.
 4. **Keep one "no-cook" night.** One evening a week, everyone eats simple things from the fridge. No guilt.
 
 ## Suhoor: Slow Energy for a Long Day
@@ -92,7 +92,7 @@ Repeat this pattern each week with small changes. By week two, you will not need
 
 ## Batch Cooking: Your Best Friend
 
-If you do one thing from this article, do this: **spend two or three hours before Ramadan cooking and freezing.**
+If you do one thing from this article, do this: **spend two or three hours before Ramadan cooking and freezing.** It is one part of [preparing for Ramadan with kids](prepare-for-ramadan-with-kids.html).
 
 What freezes well:
 

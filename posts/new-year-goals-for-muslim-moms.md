@@ -146,7 +146,7 @@ Your youngest usually sets the timetable. Pick two habits from your row and leav
 | 8 to 12 years | Habits 2 and 6 | After Maghrib | Doing it all alone |
 | Teens | Habits 5 and 6 | Car rides, late evenings | Lectures |
 
-With a new baby, "sleep when you can" is the goal. The prayers are lifted during postnatal bleeding, and dhikr and du'a stay open to you. For rulings on reciting Quran in those days, ask a scholar you trust.
+With a new baby, "sleep when you can" is the goal. The prayers are lifted during postnatal bleeding, and dhikr and du'a stay open to you. For rulings on reciting Quran in those days, ask a scholar you trust. If the baby is still on the way, make your one goal a packed [hospital bag](hospital-bag-checklist-for-muslim-moms.html).
 
 ## A 2-week start plan
 

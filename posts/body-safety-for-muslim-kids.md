@@ -1,6 +1,6 @@
 ---
 title: Body Safety for Muslim Kids: A Gentle Islamic Guide
-description: Body safety for Muslim kids in plain words: private parts, the secret rule, consent and asking permission, with age-by-age scripts and what the Quran actually says.
+description: Body safety for Muslim kids in plain words: private parts, the secret rule, consent and asking permission, with age-by-age scripts and what the Quran says.
 date: 2026-12-07
 kicker: ISLAMIC PARENTING
 type: cluster

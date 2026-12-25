@@ -116,7 +116,7 @@ Every Ramadan home has one: the stretch before iftar when children are hungry, m
 
 ## Make Kindness Visible
 
-Children understand generosity best when they can see it. A simple kindness tracker, such as a jar where a bead goes in for every good deed, turns an abstract idea into something to hold. At the end of the month, count the beads together and talk about which acts felt best.
+Children understand generosity best when they can see it. A simple kindness tracker, such as a jar where a bead goes in for every good deed, turns an abstract idea into something to hold. At the end of the month, count the beads together and talk about which acts felt best. If your child prefers ticking boxes, print the free [good deeds checklist](free-good-deeds-checklist.html).
 
 You can also choose one giving project for the whole family. Fill a box with food for a neighbour, donate outgrown clothes, or let each child pick a charity gift with their own pocket money. Let the children decide as much as possible. A child who chooses to give learns more than a child who is told to.
 
@@ -144,7 +144,7 @@ If you prefer to have it all in one place, our [Ramadan Family Planner & Kids Ac
 
 - **Pinterest pressure.** Copying someone else's perfect month will drain you.
 - **Too many activities.** One meaningful thing beats five rushed ones.
-- **Making it a competition.** Avoid ranking siblings by who did more.
+- **Making it a competition.** Avoid ranking siblings by who did more. If it already ends in tears, here is help with [sibling rivalry in Islam](sibling-rivalry-islamic-parenting.html).
 - **Forgetting the point.** Ask, "How did this help us love Allah or help others?"
 - **No rest.** Build a rest day into the plan.
 

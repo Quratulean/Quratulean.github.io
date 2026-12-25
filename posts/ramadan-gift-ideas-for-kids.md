@@ -71,7 +71,7 @@ Preteens want to feel grown up, so gifts that treat them as capable work best.
 
 Teens can be the hardest to buy for and the most in need of something that honours them.
 
-- **A quality notebook or planner for Ramadan goals.** Let them set their own targets, and promise not to check unless they ask.
+- **A quality notebook or planner for Ramadan goals.** Let them set their own targets (a [Ramadan vision board](ramadan-vision-board.html) is a good first page), and promise not to check unless they ask.
 - **A beautiful mushaf or a Quran app subscription with a reciter they love.** Many teens connect more easily through listening.
 - **A book that speaks to their real questions.** Choose carefully and read the first chapter yourself.
 - **Headphones or a speaker for Quran and nasheeds.** Only if it fits your family's approach to devices.

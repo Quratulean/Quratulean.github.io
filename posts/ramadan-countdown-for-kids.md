@@ -13,7 +13,7 @@ Your seven-year-old asks, "Is it Ramadan yet?" for the fourth time this week. Yo
 
 A **Ramadan countdown for kids** is simply a way to turn the weeks before Ramadan into anticipation instead of a last-minute scramble. This guide gives you a calm, low-cost plan: what to do in the final two months, a 30-day calendar of tiny ideas, and how to make it feel special, not like homework.
 
-*Ramadan 2027 is expected to begin around 8 February 2027, depending on the moon sighting. Today, that is roughly nine weeks away.*
+*Ramadan 2027 is expected to begin around 8 February 2027, depending on the moon sighting.*
 
 ## Why a Countdown Helps
 
@@ -31,9 +31,9 @@ Think of your countdown in three phases. You do not need to do everything. Pick 
 
 - **Talk about Ramadan**, not as a list of rules, but as a story. Tell them your own favorite Ramadan memory.
 - **Read a Ramadan picture book** each week. Your library or masjid may have some.
-- **Make the plan together.** Sit with your child and ask, "What would make Ramadan feel special for you?" Write down their ideas. Our guide on [Ramadan planners for kids](ramadan-planner-for-kids.html) shows how.
+- **Make the plan together.** Sit with your child and ask, "What would make Ramadan feel special for you?" Write down their ideas, or turn them into a [family Ramadan vision board](ramadan-vision-board.html). Our guide on [Ramadan planners for kids](ramadan-planner-for-kids.html) shows how.
 - **Start the sleep reset.** If bedtime has crept later, shift it earlier by 10 to 15 minutes every few nights. See [how much sleep your child needs](how-much-sleep-does-my-child-need.html).
-- **Clear one thing** from your schedule for Ramadan so you have room to breathe.
+- **Clear one thing** from your schedule for Ramadan so you have room to breathe. Our [Ramadan preparation guide](prepare-for-ramadan-with-kids.html) has the full plan.
 
 ### Phase 2: 30 to 7 Days Before (Build the Excitement)
 

@@ -54,9 +54,9 @@ page('thank-you.html', 'Thank you', 'Your free Calm Mama Starter Kit is ready to
 # sign-up to thank-you-<slug>.html (the [data-gift] on .signup), which has the PDF download.
 GATED = {
  'salah-tracker': ('Free 30-Day Salah Tracker Printable', '30-Day Salah Tracker',
-   'Get the free 30-day Salah tracker printable for kids: colour one box each day all five prayers are done. A gentle, visual way to build the prayer habit.',
-   'A gentle, visual way to build the prayer habit. Your child colours one box for each day all five prayers are done. A missed day is not a failure, just a fresh box tomorrow.',
-   ['30 days on one page, prints on A4 or US Letter', 'Kids colour a box or add a star sticker after the last prayer', 'Prefer a screen? Try the free <a href="tracker.html">interactive tracker</a> too'],
+   'Get the free 30-day Salah tracker printable for kids: colour a box for every prayer, Fajr to Isha. A gentle, visual way to build the prayer habit.',
+   'A gentle, visual way to build the prayer habit. Your child colours a box for every prayer, from Fajr to Isha. A missed box is not a failure. There is a fresh row tomorrow.',
+   ['30 days on one page, prints on A4 or US Letter', 'Kids colour a box or add a star sticker after each prayer', 'Prefer a screen? Try the free <a href="tracker.html">interactive tracker</a> too'],
    'The printable 30-day Salah Tracker'),
  'good-deeds-checklist': ('Free Good Deeds Checklist for Kids', 'Daily Good Deeds Checklist',
    'Get the free daily good deeds checklist for Muslim kids: seven small, beautiful deeds to tick off every day of the week. Prints on A4 or US Letter.',
@@ -69,6 +69,66 @@ GATED = {
    ['A weekly planner with the five-part lunchbox for every day', 'A shopping column, so one shop covers the week', 'A page of 40 halal lunchbox ideas'],
    'Printable weekly lunchbox planner and a page of 40 halal lunchbox ideas'),
 }
+# Helpful text under each sign-up box, so the page answers the question even before the download.
+MORE = {
+ 'salah-tracker': """<h2>How to use the salah tracker</h2>
+<ol><li><b>Print it and write their name on it.</b> A child looks after a page that is theirs. There are 30 rows, one for each day, and five boxes in each row: Fajr, Dhuhr, Asr, Maghrib and Isha.</li>
+<li><b>Hang it where you pray.</b> Beside the prayer mats works better than a drawer. Keep one pencil or a sheet of stickers next to it.</li>
+<li><b>Colour the box straight after the prayer.</b> Doing it right away keeps it honest and makes it part of the routine.</li>
+<li><b>Look at it together once a week.</b> Ask, "Which prayer felt easiest? Which one needs my help?" Then choose one small thing to try.</li></ol>
+<h2>Which ages is it for?</h2>
+<table><thead><tr><th>Age</th><th>How to use it</th></tr></thead><tbody>
+<tr><td>4 to 6</td><td>Colour a box whenever they join you for any prayer. One a day is lovely.</td></tr>
+<tr><td>7 to 9</td><td>Start with one or two prayers they can keep, then add another when it feels steady.</td></tr>
+<tr><td>10 and up</td><td>Let them fill it in on their own. Ask before you look.</td></tr></tbody></table>
+<p>For what to teach at each stage, read <a href="teaching-salah-by-age.html">how to teach kids salah by age</a>.</p>
+<h2>Keep it kind</h2>
+<p>A tracker should help a child notice progress. It should never be used to shame. Don't compare brothers and sisters, and don't take away colours already earned. If there is a gap, try this:</p>
+<div class="script">"I see Asr was tricky this week. What would make it easier? Shall we pray it together tomorrow?"</div>
+<p>If mornings are the hard part, here is <a href="get-kids-up-for-fajr.html">how to get kids up for Fajr without shouting</a>.</p>
+<h2>Questions moms ask</h2>
+<h3>Can I print it more than once?</h3><p>Yes. Print a new one each month and one for each child. It is free for personal and family use.</p>
+<h3>Can we use it in Ramadan?</h3><p>Yes, 30 rows suit the month well. For fasting, Quran and good deeds pages too, see the <a href="ramadan-planner.html">Ramadan Family Planner</a>.</p>
+<h3>What about an older girl on days she does not pray?</h3><p>Leave those rows blank or draw a small flower, and let her know in private that this is normal and nothing to explain to anyone.</p>""",
+ 'good-deeds-checklist': """<h2>What is on the checklist</h2>
+<p>Seven good deeds down the side and the days of the week across the top. Your child ticks a box each time:</p>
+<ol><li>Said Bismillah before eating</li><li>Read Quran today, even one ayah</li><li>Gave sadaqah or shared something</li><li>Smiled and made someone feel welcome</li><li>Made du'a for their parents by name</li><li>Said Alhamdulillah for something specific</li><li>Helped someone without being asked</li></ol>
+<p>At the bottom there is a line to finish: "My favorite good deed this week was..."</p>
+<h2>How to use it with your kids</h2>
+<ul><li><b>Pick a moment.</b> After Maghrib or before bed works well. It takes two minutes.</li>
+<li><b>Ask for the story, not the score.</b> "Who did you help today?" teaches more than "How many did you get?"</li>
+<li><b>Fill one in yourself.</b> Children copy what they see. Let them catch you doing number seven.</li>
+<li><b>Start small.</b> Under six, choose two or three deeds and leave the rest for later.</li></ul>
+<div class="script">"I saw you give your sister the bigger piece. You didn't even look at me first. That was between you and Allah."</div>
+<h2>Will a checklist make my child do good only for ticks?</h2>
+<p>It can, if the ticks become the point. So don't pay for them or compare children. Talk about who was helped and about pleasing Allah, and after a few weeks put the page away for a while. The habit should be able to stand without the paper.</p>
+<h2>A good deeds chart for Ramadan</h2>
+<p>Print four or five copies and you have a simple good deeds chart for the whole month. You can pair it with our <a href="ramadan-activities-for-muslim-kids.html">Ramadan activities for kids</a>, or use the 30-day good deeds calendar inside the <a href="ramadan-planner.html">Ramadan Family Planner</a>.</p>
+<h2>Questions moms ask</h2>
+<h3>What age is it best for?</h3><p>About 4 to 10. Younger children can point while you tick. Older ones may like to write their own deeds on the back.</p>
+<h3>Can I use it in a class or weekend school?</h3><p>It is free for personal and family use. For a class, please <a href="contact.html">send me a message</a> first.</p>
+<p>For more words that notice good character, read <a href="phrases-every-child-needs-to-hear.html">phrases every child needs to hear</a>.</p>""",
+ 'lunchbox-planner': """<h2>How the lunchbox planner works</h2>
+<p>You are not trying to invent five new lunches. You fill the same five spaces each day: <b>main, protein, fruit, veg and one small extra</b>. The page has a row for Monday to Friday, room for a note under the lid, a shopping list and a night-before check.</p>
+<ol><li><b>Sunday, ten minutes.</b> Choose five mains from the 40 ideas on page two. Let each child pick one.</li>
+<li><b>Fill in the rest.</b> Repeat fruit and veg through the week. Nobody is marking you.</li>
+<li><b>Write the shopping list as you go.</b> One shop, less waste.</li>
+<li><b>Each night, tick the check.</b> Lunch packed, water bottle filled, flask set out, note under the lid.</li></ol>
+<h2>A sample week</h2>
+<table><thead><tr><th>Day</th><th>Main</th><th>Fruit and veg</th><th>Extra</th></tr></thead><tbody>
+<tr><td>Mon</td><td>Chicken and sweetcorn wrap</td><td>Apple slices, cucumber</td><td>Yoghurt pot</td></tr>
+<tr><td>Tue</td><td>Pasta salad with sweetcorn</td><td>Clementine, peas</td><td>Two dates</td></tr>
+<tr><td>Wed</td><td>Falafel and hummus</td><td>Grapes cut lengthwise, carrot sticks</td><td>Rice cakes</td></tr>
+<tr><td>Thu</td><td>Leftover biryani in a flask</td><td>Banana, cucumber</td><td>Plain popcorn</td></tr>
+<tr><td>Fri</td><td>Cheese and cucumber pinwheels</td><td>Apple slices, sweetcorn</td><td>Banana oat muffin</td></tr></tbody></table>
+<p>Popcorn and whole grapes are choking risks for little ones, so leave popcorn out for under-fives and always cut grapes lengthwise. Check your school's allergy rules too.</p>
+<h2>Is it halal? Two things to check</h2>
+<p>Look for gelatine in sweets, marshmallows and some yoghurts, and check that any meat is halal. If you are unsure about an ingredient, ask the maker or a scholar you trust.</p>
+<h2>Questions moms ask</h2>
+<h3>What if my child brings it all back?</h3><p>Pack less, and keep one food you know they eat. Try one new thing a week, in a tiny amount.</p>
+<h3>Can older children use it themselves?</h3><p>Yes. Stick the ideas page on the fridge, let them fill in their own row, and check the box together the first few times.</p>
+<p>Want the ideas with more detail? See all <a href="halal-lunchbox-ideas-for-kids.html">40 halal lunchbox ideas for kids</a>. In Ramadan, our <a href="ramadan-meal-plan-with-kids.html">family Ramadan meal plan</a> covers suhoor and iftar.</p>""",
+}
 for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
     lis = ''.join(f'<li>{b}</li>' for b in bullets)
     page(f'free-{slug}.html', title, desc,
@@ -80,6 +140,8 @@ for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
 <p class="sm">Your download opens the second you sign up, no waiting for an email. You will also get gentle emails from me with new printables. Unsubscribe with one click.</p></div>
 <p class="needs-signup-off sm" id="soon">Sign-up is loading. If it does not appear, please refresh the page.</p>
 </div></div></section>
+<section class="wrap art">{MORE[slug]}
+<p class="btns"><a class="btn" href="#kit-signup">Get the free {name}</a></p></section>
 <script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}}}});</script>''', on='printables.html')
     page(f'thank-you-{slug}.html', 'Thank you', f'Your free {name} is ready to download.',
      f'''<section class="wrap art c"><div class="kick">THANK YOU</div><h1>Your {name} is ready</h1>

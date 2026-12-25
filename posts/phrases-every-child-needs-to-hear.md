@@ -37,7 +37,7 @@ This links love to gratitude. Children are a blessing, a "comfort to the eyes" (
 
 ### 3. "I'm proud of you."
 
-Be specific. Praise effort, kindness, honesty and courage, not just results.
+Be specific. Praise effort, kindness, honesty and courage, not just results. A simple [good deeds checklist](free-good-deeds-checklist.html) gives you something real to notice each day.
 
 *Try:* "I'm proud of how you kept trying even when it was hard."
 
@@ -173,7 +173,7 @@ If you hear yourself using the phrases in the left column, be gentle with yourse
 
 ## Make It a Habit
 
-- **Create rituals:** a kiss on the forehead at bedtime, a note in a lunchbox, a special handshake before school.
+- **Create rituals:** a kiss on the forehead at bedtime, a note in a [lunchbox](halal-lunchbox-ideas-for-kids.html), a special handshake before school.
 - **Say it out loud**, not only in your heart.
 - **Say it in different ways:** words, notes, hugs, du'a.
 - **Repeat often.** Children need to hear loved and valued many times.

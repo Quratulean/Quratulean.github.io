@@ -1,6 +1,6 @@
 ---
 title: Ramadan Crafts for Kids: 10 Easy Ramadan and Eid Crafts
-description: Easy Ramadan crafts for kids, plus Eid crafts: a moon-phase plate, a masjid collage, Quran bookmarks, Eid cards and more, with ages, supplies and free templates.
+description: Easy Ramadan crafts for kids, plus Eid crafts: a moon-phase plate, a masjid collage, Quran bookmarks, Eid cards and more, with ages, supplies and templates.
 date: 2026-12-13
 kicker: RAMADAN WITH KIDS
 type: cluster
@@ -88,7 +88,7 @@ This is lovely for toddlers who want to "pray" alongside you. If that is your st
 
 ### 7. Thirty Hearts Kindness Chain (ages 3 and up)
 
-Cut thirty paper hearts. Each evening, your child writes or draws one kind thing they did that day on a heart, and you staple it to the chain. By the end of the month, a long chain of good deeds hangs across the room.
+Cut thirty paper hearts. Each evening, your child writes or draws one kind thing they did that day on a heart, and you staple it to the chain. By the end of the month, a long chain of good deeds hangs across the room. Need ideas for the hearts? Our free [daily good deeds checklist](free-good-deeds-checklist.html) has seven.
 
 *Talk while you make:* "Ramadan is not only about stopping food. It is also about adding good things. What good thing did your hands do today?"
 
@@ -104,7 +104,7 @@ Giving cards to non-Muslim neighbours is a lovely way to share your joy and invi
 
 ### 9. Decorated Eidi Envelopes (ages 4 and up)
 
-Many families give children a little money or a small gift at Eid. Let children decorate the envelopes they will *give* to younger cousins or siblings, not only the ones they receive. Fold a square of paper into an envelope, decorate the front, and add a sticker to seal it.
+Many families give children a little money or a small gift at Eid. Let children decorate the envelopes they will *give* to younger cousins or siblings, not only the ones they receive. Fold a square of paper into an envelope, decorate the front, and add a sticker to seal it. For what to put inside, see our [Ramadan gift ideas for kids](ramadan-gift-ideas-for-kids.html).
 
 *Talk while you make:* "Eid is happiest when we give. Who would you like to make smile on Eid morning?"
 

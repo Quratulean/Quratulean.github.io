@@ -23,6 +23,13 @@ TOPICS = [  # (pillar slug, name, file, blurb)
     ('teaching-salah-by-age', 'Salah & Quran', 'topic-salah-and-quran.html', 'Teaching prayer and Quran with love, from toddlers on the prayer mat to Fajr with teens.'),
     ('ramadan-with-kids', 'Ramadan', 'topic-ramadan.html', 'Making Ramadan joyful for children: traditions, first fasts and a calm family plan.'),
 ]
+# Short, helpful introduction on each topic page: where to begin, by situation
+TOPIC_INTRO = {
+ 'islamic-parenting-guide': 'New here? Read the guide below first. Then go to what you need today: <a href="phrases-every-child-needs-to-hear.html">kind words your child needs to hear</a>, <a href="daily-duas-for-kids.html">daily du\'as to learn together</a>, or <a href="raising-muslim-kids-in-the-west.html">raising Muslim kids in the West</a>. If you are running on empty, start with <a href="muslim-mom-burnout.html">Muslim mom burnout</a>.',
+ 'gentle-parenting-in-islam': 'Gentle does not mean letting everything go. It means staying kind while you hold the limit. Is today about <a href="toddler-tantrums-islamic-parenting.html">a tantrum</a>, <a href="sibling-rivalry-islamic-parenting.html">fighting siblings</a> or <a href="how-to-stop-yelling-at-your-kids.html">your own shouting</a>? Go straight there. For the bigger picture, begin with the guide below.',
+ 'teaching-salah-by-age': 'Start with your child\'s age, not with what other families are doing. The guide below shows what to teach and when. You can also print the free <a href="free-salah-tracker.html">30-day salah tracker</a>, get help with <a href="get-kids-up-for-fajr.html">waking kids for Fajr</a>, or learn what to do <a href="when-your-teen-stops-praying.html">when a teen stops praying</a>.',
+ 'ramadan-with-kids': 'Not sure where to begin? <b>Weeks before:</b> <a href="prepare-for-ramadan-with-kids.html">prepare your home and children</a> and start a <a href="ramadan-countdown-for-kids.html">countdown</a>. <b>During the month:</b> follow a <a href="ramadan-family-routine.html">simple family routine</a>, an easy <a href="ramadan-meal-plan-with-kids.html">meal plan</a> and a few <a href="ramadan-activities-for-muslim-kids.html">activities</a>. <b>First fasts:</b> read <a href="teach-kids-to-fast-ramadan.html">how to teach kids to fast</a>.',
+}
 TNAME = {t[0]: t[1] for t in TOPICS}
 TFILE = {t[0]: t[2] for t in TOPICS}
 
@@ -98,7 +105,7 @@ def sidebar():
 <div class="box"><b>Categories</b><ul class="topics">{topics}</ul></div>
 <div class="box"><b>Start here</b><ul class="pop">{pop}</ul></div>
 <div class="box book"><a href="book.html"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"></a><b>Hearts Before Habits</b><p>The complete guide: the 4 C's, scripts, du'as and a 30-day plan.</p><a href="book.html">About the book →</a></div>
-<div class="box"><a class="btn pinbtn" href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Follow on Pinterest</a></div>
+<div class="box"><a class="btn pinbtn" href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Follow on Pinterest</a><p><a href="trending.html">See what Muslim moms are pinning now →</a></p></div>
 </aside>'''
 
 
@@ -192,7 +199,7 @@ for slug, name, fname, blurb in TOPICS:
     posts = [a for a in posts if a['slug'] == slug] + sorted([a for a in posts if a['slug'] != slug], key=lambda a: a['date'], reverse=True)
     page(fname, f'{name} — Islamic Parenting 101 Blog', f'{blurb} Posts for Muslim moms on {name.lower()}.', f'''
 <section class="bloghead"><div class="wrap"><div class="kick">TOPIC</div><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p></div></section>
-<div class="wrap blog"><div class="main"><h2 class="sec">Start with the guide</h2>{card(posts[0], big=True)}
+<div class="wrap blog"><div class="main"><p>{TOPIC_INTRO[slug]}</p><h2 class="sec">Start with the guide</h2>{card(posts[0], big=True)}
 <h2 class="sec">More on {html.escape(name.lower())}</h2><div class="cards two">{''.join(card(a) for a in posts[1:])}</div>
 <p class="c"><a href="articles.html">← All posts</a></p></div>{sidebar()}</div>''')
 

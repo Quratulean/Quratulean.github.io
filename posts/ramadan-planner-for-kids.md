@@ -44,7 +44,7 @@ Ramadan is a month of generosity. A simple list of small acts works well: smile 
 One line per week for the plans that involve everyone: a family iftar, a masjid visit, a donation day, a craft, a call to grandparents. This is also where you write your *one* realistic goal for the week.
 
 ### 5. A simple Eid page
-A short checklist for the last days: Eid clothes, zakat al-fitr, gifts, cards, food and who you will visit. Putting it in the same planner stops the last-minute rush.
+A short checklist for the last days: Eid clothes, zakat al-fitr, [gifts for the children](ramadan-gift-ideas-for-kids.html), cards, food and who you will visit. Putting it in the same planner stops the last-minute rush.
 
 ## Choose Goals by Age
 
@@ -91,9 +91,9 @@ A small reward is fine, such as a family outing at the end of the month, but kee
 
 ## How to Start Before Ramadan (Your 8-Week Countdown)
 
-Planning early is the real secret. Here is a light timeline.
+Planning early is the real secret. Here is a light timeline. For the home, meals and worship side, see [how to prepare for Ramadan with kids](prepare-for-ramadan-with-kids.html).
 
-- **8 weeks before:** Choose three family goals. Decide which of your child's habits to track. Order or print supplies.
+- **8 weeks before:** Choose three family goals (a [Ramadan vision board](ramadan-vision-board.html) makes this fun). Decide which of your child's habits to track. Order or print supplies, such as a free [salah tracker](free-salah-tracker.html).
 - **6 weeks before:** Start two small habits now, such as one du'a at dinner or ten minutes of Quran. A habit started in Sha'ban is easier to keep in Ramadan.
 - **4 weeks before:** Print or draw the planner. Let children decorate it. Talk about what Ramadan feels like.
 - **2 weeks before:** Plan the first week of iftars, a shopping list and a freezer meal batch. Check sleep schedules (see our guide on [how much sleep your child needs](how-much-sleep-does-my-child-need.html)).

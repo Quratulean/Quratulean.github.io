@@ -184,7 +184,7 @@ page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Ki
 <div class="gifts">
   <a class="gift" href="free-starter-kit.html"><img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"><div><span class="chip">Free gift</span><b>The Calm Mama Starter Kit</b><span>4 printable cards for gentler days: 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine and a one-step planner.</span><em>Get the free gift →</em></div></a>
   <a class="gift" href="tracker.html"><img src="img/gifts/salah-tracker-app.jpg" alt="The interactive 30-day Salah Tracker on a phone" width="1200" height="800" loading="lazy"><div><span class="chip">Free app</span><b>30-Day Salah Tracker</b><span>Tap a box on your phone after each day your family prays together. Saves your streak on your device, works offline, no sign-up.</span><em>Open the tracker →</em></div></a>
-  <a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Salah Tracker (printable)</b><span>Colour one box for each day all five prayers are done — a gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
+  <a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Salah Tracker (printable)</b><span>Colour a box for every prayer, Fajr to Isha — a gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
   <a class="gift" href="free-good-deeds-checklist.html"><img src="img/gifts/good-deeds-checklist.jpg" alt="The printable Daily Good Deeds checklist" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day of the week.</span><em>Get it free →</em></div></a>
 </div>
 
@@ -211,12 +211,12 @@ EXTRAS_HTML += ('<div class="box book" style="margin-top:30px;text-align:center"
                 '<p><a class="btn" href="book.html">Kindle $4.99 · Paperback $14.99</a></p></div>')
 
 page('printables.html', 'Free Islamic Printables for Muslim Kids',
-     'Free printable Salah tracker, good-deeds checklist, lunchbox planner, one-page dad guide and craft templates, plus a 30-day Salah tracker app that works offline.', '''
+     'Free printable Salah tracker, good-deeds checklist, lunchbox planner, one-page dad guide and craft templates, plus an offline 30-day Salah tracker app.', '''
 <section class="bloghead"><div class="wrap"><div class="kick">FREE RESOURCES</div><h1>Free Printables</h1>
 <p class="lead">Use them on screen or print at home, free for personal and family use. Some download straight away; for the others, just tell me where to send them.</p></div></section>
 <section class="wrap hsec" style="padding-top:34px"><div class="gifts three">
 <a class="gift" href="tracker.html"><img src="img/gifts/salah-tracker-app.jpg" alt="The interactive 30-day Salah Tracker on a phone" width="1200" height="800"><div><span class="chip">Free app · works offline</span><b>30-Day Salah Tracker, interactive</b><span>Tap a box on your phone after each day. Saves your streak on your device, works offline, no sign-up.</span><em>Open the tracker →</em></div></a>
-<a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800"><div><span class="chip">Free PDF · A4 / Letter</span><b>30-Day Salah Tracker</b><span>Colour one box for each day all five prayers are done. A gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
+<a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800"><div><span class="chip">Free PDF · A4 / Letter</span><b>30-Day Salah Tracker</b><span>Colour a box for every prayer, Fajr to Isha. A gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
 <a class="gift" href="free-good-deeds-checklist.html"><img src="img/gifts/good-deeds-checklist.jpg" alt="The printable Daily Good Deeds checklist" width="1200" height="800"><div><span class="chip">Free PDF · A4 / Letter</span><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day.</span><em>Get it free →</em></div></a>
 <a class="gift" href="free-lunchbox-planner.html"><img src="img/gifts/lunchbox-planner.jpg" alt="Printable weekly lunchbox planner and a page of 40 halal lunchbox ideas" width="1200" height="800"><div><span class="chip">Free PDF · 2 pages</span><b>Lunchbox Planner</b><span>Plan a week of school lunches in five minutes, plus 40 halal lunchbox ideas for the fridge.</span><em>Get it free →</em></div></a>
 <a class="gift" href="printables/muslim-dad-guide.pdf" download><img src="img/gifts/muslim-dad-guide.jpg" alt="One-page guide with 7 habits of a gentle Muslim dad and the words to say" width="1200" height="800"><div><span class="chip">Free PDF · 1 page</span><b>The One-Page Dad Guide</b><span>Seven Sunnah habits with the exact words to say. Made to send to your husband.</span><em>Download PDF ↓</em></div></a>
@@ -424,6 +424,10 @@ def nav_for(f):
     return '<nav>' + ''.join(out) + SOC + '</nav>'
 
 
+PRODUCTS = {  # page: (name, price, image, buy link; no link = not on sale, so no Product data)
+    'ramadan-planner.html': ('Ramadan Family Planner & Kids Activity Pack', '7.00', 'img/shop/ramadan-planner.jpg', SHOP),
+    'goals-habit-kit.html': ('2027 Goals & Habit Kit for Muslim Moms', '9.00', 'img/shop/goals-kit.jpg', KIT),
+}
 for f in sorted(glob.glob('*.html')):
     s = open(f, encoding='utf-8').read()
     s = re.sub(r'<footer>.*?</footer>', lambda m: FOOTER, s, count=1, flags=re.S)
@@ -470,6 +474,17 @@ for f in sorted(glob.glob('*.html')):
                                "description": html.unescape(_d.group(1)),
                                "url": url}, ensure_ascii=False)
             s = s.replace('</head>', f'<script type="application/ld+json">{_web}</script>\n</head>', 1)
+    # Product data for the two paid printables (prices match the buttons on each page)
+    if f in PRODUCTS and '"@type": "Product"' not in s:
+        _n, _price, _img, _buy = PRODUCTS[f]
+        if _buy:
+            _d = re.search(r'<meta name="description" content="([^"]*)">', s)
+            _prod = json.dumps({"@context": "https://schema.org", "@type": "Product", "name": _n,
+                                "description": html.unescape(_d.group(1)), "image": f'{BASE}/{_img}', "url": url,
+                                "brand": {"@type": "Brand", "name": "Islamic Parenting 101"},
+                                "offers": {"@type": "Offer", "price": _price, "priceCurrency": "USD",
+                                           "availability": "https://schema.org/InStock", "url": url}}, ensure_ascii=False)
+            s = s.replace('</head>', f'<script type="application/ld+json">{_prod}</script>\n</head>', 1)
     if f == '404.html':  # served from any path, so links must be absolute
         s = re.sub(r'(href|src)="(?!https?:|#|/|mailto:)([^"]+)"', r'\1="/\2"', s)
     # one home address: link to / so analytics does not split it with /index.html

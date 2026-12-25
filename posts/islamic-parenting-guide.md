@@ -76,6 +76,8 @@ For the full picture, read our companion hub: [Gentle Parenting in Islam: The Co
 | 8–12 | Understanding and responsibility | Teach reasons, build prayer habits, discuss values, encourage service, give choices and chores |
 | 13+ | Identity, trust and independence | Respect their questions, mentor rather than manage, protect the relationship, make a lot of du'a |
 
+You may have seen these stages called the [7-7-7 rule of parenting](7-7-7-rule-of-parenting-in-islam.html). That guide explains where the saying comes from and how to use it wisely. Expecting, or just home from the hospital? Start with [welcoming a newborn in Islam](welcoming-a-newborn-in-islam.html).
+
 ## Daily Habits That Make the Biggest Difference
 
 You don't need a perfect homeschool timetable. A few small daily habits give you most of the benefit:
@@ -92,7 +94,7 @@ You don't need a perfect homeschool timetable. A few small daily habits give you
 
 ## What to Say When Things Go Wrong
 
-Every home has hard moments: a tantrum in the supermarket, a lie, a fight between siblings, a broken vase. Instead of reacting automatically, try this three-part approach:
+Every home has hard moments: a tantrum in the supermarket, a lie, a [fight between siblings](sibling-rivalry-islamic-parenting.html), a broken vase. Instead of reacting automatically, try this three-part approach:
 
 1. **Calm yourself first.** Seek refuge in Allah, take a breath, and if you are standing, sit down (Sunan Abi Dawud). See [How to Stop Yelling at Your Kids](how-to-stop-yelling-at-your-kids.html).
 2. **Name the behaviour, not the child.** "You hit your sister" instead of "You are a bad boy."

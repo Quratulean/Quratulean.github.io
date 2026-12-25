@@ -21,7 +21,7 @@ If you're **raising Muslim kids in the West**, this moment will come, probably m
 
 Feeling different is not a sign you've done something wrong. It's a sign your child is paying attention.
 
-Children want to belong. At four, belonging means having the same lunchbox. At ten it means knowing the same songs and shows. At fourteen it means not being the one people look at. Meanwhile your family does things that most of the class doesn't: prayer, fasting, modest dress, halal food, no party for certain days.
+Children want to belong. At four, belonging means having the same lunchbox (our [halal lunchbox ideas](halal-lunchbox-ideas-for-kids.html) help there). At ten it means knowing the same songs and shows. At fourteen it means not being the one people look at. Meanwhile your family does things that most of the class doesn't: prayer, fasting, modest dress, halal food, no party for certain days.
 
 Notice what's really going on. Most of the time your child isn't rejecting Islam. They're asking, "Is it okay that I'm not like them?" And underneath that: "Am I still okay with you?"
 
@@ -117,7 +117,7 @@ The last one deserves a note. A single word like "haram" with no warmth can soun
 Telling a child it's okay to be different works better when there's something warm on the other side. That means building a family culture they'd miss if it was gone.
 
 - Keep **a family tradition** that's all yours. A Friday dinner, a Ramadan lantern, a "dua jar". The [Ramadan traditions for kids](ramadan-traditions-for-kids.html) list is a good place to start.
-- **Celebrate Eid loudly.** Gifts, outfits, photos, a day off if you can arrange it. Let them take sweets to school.
+- **Celebrate Eid loudly.** [Gifts](ramadan-gift-ideas-for-kids.html), outfits, photos, a day off if you can arrange it. Let them take sweets to school.
 - **Read stories with Muslim children in them.** Seeing someone like themselves as the hero matters a lot.
 - **Talk about Allah in warm ways**, as in [how to teach kids about Allah](teach-kids-about-allah.html).
 - **Say sorry when you get it wrong.** It teaches them that faith and humility go together.

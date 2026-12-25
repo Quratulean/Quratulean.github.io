@@ -126,6 +126,7 @@ Keep the consequence if one is needed. The child who threw the toy still loses t
 
 ## Gentle Dad Habits by Age
 
+- **Before the birth:** Pack the [hospital bag](hospital-bag-checklist-for-muslim-moms.html) together, and read about [welcoming a newborn in Islam](welcoming-a-newborn-in-islam.html) so you know your part on day one.
 - **Baby to 2:** Do the night walk, the nappies and the adhkar in their ear while you rock them. You don't need to wait until they're "interesting".
 - **3 to 6:** Floor play, piggyback rides, the same short dua every night. Keep instructions to five words: "Shoes on, then we go."
 - **7 to 11:** Take them along to the masjid, the hardware shop, a friend's house. Let them see how you treat a cashier. This is also the age to make [salah a warm habit](teaching-salah-by-age.html).

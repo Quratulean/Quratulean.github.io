@@ -97,7 +97,7 @@ And if your baby cries mid-prayer, remember this. The Prophet ﷺ said he would 
 
 Your youngest usually decides your schedule. Find your row.
 
-**Newborn to 6 months.** Sleep is broken and nothing is predictable. Stay on the survival row without apology. Keep audio Quran near your feeding spot and a tasbih counter on your finger.
+**Newborn to 6 months.** Sleep is broken and nothing is predictable. Stay on the survival row without apology. Keep audio Quran near your feeding spot and a tasbih counter on your finger. Our guide to [welcoming a newborn in Islam](welcoming-a-newborn-in-islam.html) covers the first days.
 
 **6 months to 2 years.** Naps become your window. Use the first five minutes of one nap for Quran, *before* the dishes. The dishes will wait. Your energy won't.
 

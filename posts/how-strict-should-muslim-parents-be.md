@@ -136,7 +136,7 @@ What counts as fair changes as they grow. These are rough guides, not rules of t
 | 10 to 12 | Prayer, screens, manners | Friends, hobbies, their room | "You choose the time for homework. It has to be done before bed." |
 | 13 and up | A few clear limits, safety, respect | Much more of their own decisions, with you close by | "Help me understand. Then let's agree on something." |
 
-Seven is when the Sunnah begins the training for prayer: "Command your children to pray when they become seven years old" (Abu Dawud 495). Notice how early that is, years of gentle practice before adulthood. The rest of that narration mentions discipline at ten, and you can read about it in [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
+Seven is when the Sunnah begins the training for prayer: "Command your children to pray when they become seven years old" (Abu Dawud 495). Notice how early that is, years of gentle practice before adulthood. (It is also why people talk about a [7-7-7 rule of parenting](7-7-7-rule-of-parenting-in-islam.html).) The rest of that narration mentions discipline at ten, and you can read about it in [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
 
 With teenagers, tightening every screw tends to push things underground. If your teen has stopped praying, please read [what to do when your teen stops praying](when-your-teen-stops-praying.html) before you add another rule.
 
