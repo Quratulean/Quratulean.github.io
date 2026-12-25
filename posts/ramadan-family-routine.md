@@ -28,36 +28,43 @@ If Ramadan feels like a marathon with children, you are not doing it wrong. Your
 Here is a realistic outline for a family with school-age children. Move the times to match your location.
 
 ### Before Fajr: Suhoor
+
 - Wake 30–45 minutes before Fajr. Let older children choose whether to join; for younger ones, a short, light suhoor may be enough.
 - Eat slow-release foods: oats, eggs, yoghurt, fruit, water. The Prophet ﷺ said, "Take suhoor, for in suhoor there is blessing" (reported in Bukhari and Muslim).
 - Pray Fajr together if you can, then let children sleep again if there is school or work later. If waking is the hard part, here is [how to get kids up for Fajr](get-kids-up-for-fajr.html).
 
 ### Morning: Gentle Start
+
 - A calm routine: dress, school bag, breakfast for non-fasting children.
 - Keep the morning free of extras. Save activities for later.
 
 ### Midday and Afternoon: Low-Energy Hours
+
 - For fasting mothers: rest while children nap or have quiet time.
 - For children: school, homework, outdoor play in the cool hours and a short rest.
 - Prepare iftar earlier in the day if you can, such as chopping or marinating, so the late afternoon is not frantic.
 
 ### Late Afternoon: The Hardest Hour
 This is when everyone is tired and hungry. Plan something soft:
+
 - Quiet activities such as colouring, stories or a bath.
 - A short Quran recitation by older children.
 - Avoid big discipline moments; our guide on [how to stop yelling](how-to-stop-yelling-at-your-kids.html) can help you stay calm, and if a correction can't wait, see [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
 
 ### Maghrib: Iftar
+
 - Break the fast with dates and water if you can, then pray Maghrib.
 - Say the du'a together. A report in Abu Dawud gives a well-known du'a for breaking the fast; many families also simply say "Bismillah" and make their own du'a.
 - Eat gently. A heavy first meal can make children sleepy and uncomfortable.
 
 ### Evening: Isha and Taraweeh
+
 - Pray Isha. If you attend taraweeh at the masjid, plan the logistics (see below).
 - Younger children can pray a few rak'ahs at home, then go to bed.
 - Keep screens off close to bedtime.
 
 ### Bedtime
+
 - A short, consistent routine: wash, du'a, story, lights out.
 - Aim for the sleep children need, even if bedtime shifts later than usual.
 
@@ -84,6 +91,26 @@ You do not need elaborate recipes. Plan a simple pattern:
 - **Hydration:** drink water between iftar and bed rather than all at once.
 
 If someone is ill, elderly, pregnant or breastfeeding, rulings and health needs differ. Consult a doctor and a qualified scholar.
+
+## When There Is No Time Left for Your Children
+
+Cooking, cleaning, guests, taraweeh, Quran: it is possible to spend all of Ramadan working *for* your family and hardly sit *with* them. One mother asked a counselling page how to find time for her children on days this busy. You do not need an extra hour. Try ten protected minutes, and let them be the same ten each day.
+
+**Pick one slot you already have:**
+
+- **Before iftar:** your child sets out the dates and water while you talk about one good thing from the day.
+- **After Fajr or before school:** two minutes of du'a in their own words, then a hug.
+- **Bedtime:** one story and one question.
+
+**Let them into the work.** Washing fruit, folding prayer mats or choosing tomorrow's suhoor is slower with a child helping. It is also time together that you were not going to find anywhere else.
+
+**Tell them what is different this month.** "Ramadan makes me busier and more tired. After iftar I'm yours for ten minutes." Then keep that promise, with your phone in another room.
+
+**Ask for help with one job.** Name it exactly: "Can you do the washing up on weekdays?" is easier to say yes to than "I need more help."
+
+<div class="script"><b>Say this:</b> "These ten minutes are yours. What shall we do with them?"</div>
+
+And if a day passes with none of it, begin again tomorrow. Caring for your children is not time stolen from your Ramadan.
 
 ## Hard-Day Plan (Write It Down)
 

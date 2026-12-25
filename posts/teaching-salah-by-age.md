@@ -33,6 +33,7 @@ We want our children to feel that coolness — not dread. So the plan below is b
 At this age, your child does not need to pray. They need to *see* prayer and feel it is safe and lovely.
 
 **What to do:**
+
 - Pray where they can see you. Let them crawl, sit on your lap or climb on your back. The Prophet ﷺ carried his granddaughter Umamah while praying ([Sahih al-Bukhari 5996](https://sunnah.com/bukhari:5996) and Sahih Muslim), and he allowed his grandson to climb on his back during sujood (Musnad Ahmad, Sunan an-Nasa'i). A child on the mat is not a failure of khushu'; it is Sunnah.
 - Say "Allahu Akbar" out loud in a happy voice when you start.
 - Give them a small mat of their own.
@@ -49,6 +50,7 @@ Now the child can copy movements, listen to short words and enjoy routines. This
 <figure class="inline"><img src="img/photos/teaching-salah-by-age-child-folding-prayer-mat.jpg" alt="A young child folding a small colourful prayer mat in a living room" width="1200" height="800" loading="lazy"></figure>
 
 **What to do:**
+
 - Turn salah into a "special time." A little mat, a pretty scarf, a particular spot in the house.
 - Teach the movements one at a time: standing, bowing (ruku'), prostration (sujood), sitting. Use a short rhyme or song.
 - Teach *Subhan Allah, Alhamdulillah, Allahu Akbar* and one or two short surahs (Al-Fatihah, Al-Ikhlas) by repetition and gentle praise.
@@ -59,13 +61,14 @@ Now the child can copy movements, listen to short words and enjoy routines. This
 
 **Avoid:** Comparing them to a sibling or friend, or using fear ("Allah will be angry"). Love for Allah comes first.
 
-<div class="tip"><b>Try this tonight:</b> Pick *one* prayer — often Maghrib, because the family is home — and invite your child to pray it beside you for a week. Not five prayers. One. Success builds confidence.</div>
+<div class="tip"><b>Try this tonight:</b> Pick <em>one</em> prayer — often Maghrib, because the family is home — and invite your child to pray it beside you for a week. Not five prayers. One. Success builds confidence.</div>
 
 ## Stage 3: Ages 7–9 — Build the Habit, Gently
 
 This is the age the narration refers to as the beginning of formal training. Your child can now understand reasons, remember more and take responsibility.
 
 **What to do:**
+
 - Teach wudu properly, then the full salah — standing, recitation, ruku', sujood, tashahhud — step by step, over weeks.
 - Teach the *meaning* of Al-Fatihah in simple words so they know what they are saying.
 - Set a **family prayer time**, at least for one or two prayers a day. When the family prays together, the child doesn't feel singled out.
@@ -84,6 +87,7 @@ This is the age the narration refers to as the beginning of formal training. You
 Children at this age are ready for more independence — and often start pushing back. Stay close.
 
 **What to do:**
+
 - Ask what is hard: "Which prayer feels hardest for you?" Listen without correcting. Most of the time it is Fajr or the one that falls during school or play.
 - Make a plan *together*: an alarm they choose, a prayer spot they like, a buddy system.
 - Teach more: the meaning of the surahs they recite, the du'as after prayer, the wisdom behind the times.
@@ -101,6 +105,7 @@ Fajr can be especially tough in these years. We have a full guide: [How to Get K
 Teenagers need dignity and trust more than reminders. Your job shifts from manager to mentor.
 
 **What to do:**
+
 - Pray visibly yourself and keep your home peaceful enough for prayer to feel natural.
 - Offer a calm door to doubt: "You can ask me anything, even if it feels uncomfortable."
 - Link salah to *their* life: stress before exams, friendships, big decisions. Teach them to ask Allah for help in sujood.
@@ -118,6 +123,27 @@ Teenagers need dignity and trust more than reminders. Your job shifts from manag
 <li><a href="https://www.amazon.com/s?k=learning+salah+book+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A picture book about learning to pray</a></li>
 </ul>
 <small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
+## When They Say, "I Only Pray Because You Tell Me To"
+
+It stings to hear it. One mother, writing to a counselling page, put the fear this way: she did not want her children to end up hating prayer because they were forced. If you have felt that too, start by treating the sentence as good news. Your child trusts you enough to tell you the truth.
+
+**Stay calm first.** If honesty brings a lecture, the next honest sentence will not come. Try: "Thank you for telling me. I'd rather know."
+
+**Find the real reason.** "I don't like it" usually hides something smaller and easier to help with. Ask one gentle question and then wait:
+
+| What your child says | What may be underneath | What you can try |
+|---|---|---|
+| "It's boring." | They don't know what the words mean | Learn the meaning of one line this week |
+| "You always call me in the middle of things." | Prayer feels like the end of play | Give a five-minute warning, or let them choose which prayer comes first |
+| "My friends don't pray." | They feel different | Talk about it openly, and find one friend or cousin to pray with |
+| "I keep getting it wrong." | They are afraid of being corrected | Practise at a quiet time, never in the middle of the prayer |
+
+**Keep the habit and add warmth.** You do not have to choose between encouraging the prayer and protecting their feelings. Invite them, stand beside them, and notice the effort. Liking salah often grows more slowly than doing it.
+
+**Give them one thing that is theirs.** A mat they chose, a du'a they want to ask in their own words, or the job of saying the iqamah at home.
+
+<div class="script"><b>Say this:</b> "You don't have to feel something big every time. Some days I don't either. We can keep showing up together, and you can tell me when it's hard."</div>
 
 ## A Simple Family Salah Routine
 
