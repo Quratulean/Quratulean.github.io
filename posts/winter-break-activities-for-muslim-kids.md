@@ -15,7 +15,7 @@ You don't need a craft cupboard or a big budget for this. Below are 25 **winter 
 
 <!-- owner: add real story -->
 
-<div class="tip"><b>Before you start:</b> if you want something already printed for the fridge, the <a href="free-starter-kit.html"><b>free Calm Mama Starter Kit</b></a> has calm phrases, a bedtime routine and a weekly planner you can fill in for the break.</div>
+<div class="tip"><b>Before you start:</b> if you want something already printed for the fridge, the <a href="free-starter-kit.html"><b>free Calm Parent Starter Kit</b></a> has calm phrases, a bedtime routine and a weekly planner you can fill in for the break.</div>
 
 ## Why these two weeks are worth a small plan
 

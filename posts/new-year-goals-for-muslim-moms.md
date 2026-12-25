@@ -15,7 +15,7 @@ Most **new year goals for Muslim moms** don't fail because we're weak. They fail
 
 So let's write them for you. Below are 7 habits small enough for a tired day, the Quran or Sunnah reason behind the ones that have one, and a two-week way to start. You don't need all seven. Please don't try all seven on Monday.
 
-<div class="tip"><b>Before you start:</b> if you want something already printed to stick on the fridge, the <a href="free-starter-kit.html"><b>free Calm Mama Starter Kit</b></a> has phrases, calm-down steps, a bedtime routine and a weekly planner.</div>
+<div class="tip"><b>Before you start:</b> if you want something already printed to stick on the fridge, the <a href="free-starter-kit.html"><b>free Calm Parent Starter Kit</b></a> has phrases, calm-down steps, a bedtime routine and a weekly planner.</div>
 
 ## Is January even "our" new year?
 

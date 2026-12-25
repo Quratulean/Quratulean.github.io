@@ -145,7 +145,7 @@ If anyone in your family is ill, pregnant, nursing or has a health condition, sp
 
 Pick one: write "Ramadan expected ~8 Feb" on the calendar, ask each child what they want from Ramadan, or move bedtime 15 minutes earlier. That's it.
 
-For a free gentle start, grab the [Calm Mama Starter Kit](free-starter-kit.html), and for warm words to use all through the month, see my book [Hearts Before Habits](book.html).
+For a free gentle start, grab the [Calm Parent Starter Kit](free-starter-kit.html), and for warm words to use all through the month, see my book [Hearts Before Habits](book.html).
 
 <!-- owner: add real story — one true line about a Ramadan you were not ready for, or one thing that made a Ramadan calmer -->
 

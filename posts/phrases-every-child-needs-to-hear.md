@@ -13,7 +13,7 @@ You tuck your daughter in at night and, almost without thinking, say what you sa
 
 Words are one of the strongest tools a parent has. A child can forget what they were told to do and still remember, decades later, how a mother's words made them feel. These **10 phrases every child needs to hear** build a sense of safety, worth and faith. They are inspired by how the Prophet ﷺ spoke to children, and you can use them from toddlerhood to the teenage years. This article is part of our hub guide [Islamic Parenting: The Complete Guide](islamic-parenting-guide.html).
 
-<div class="tip"><b>Free for you:</b> Get the phrases as a printable card for your fridge, so the words are ready on the days your mind goes blank. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
+<div class="tip"><b>Free for you:</b> Get the phrases as a printable card for your fridge, so the words are ready on the days your mind goes blank. <a href="free-starter-kit.html"><b>Get the free Calm Parent Starter Kit &rarr;</b></a></div>
 
 ## Why Words Matter So Much
 

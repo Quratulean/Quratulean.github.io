@@ -15,7 +15,7 @@ Or maybe it went the other way. She asked, you said no, she asked again, and fif
 
 So **how strict should Muslim parents be?** Here's the short answer: firm about a few things that really matter, flexible about most of the rest, and warm the whole way through. The long answer is knowing which is which, and that's what this page is for. You'll find eight signs you've tipped too far into strict, three signs you've gone too soft, and words you can use tonight.
 
-<div class="tip"><b>Before you read on:</b> if your days feel like one long argument, the <a href="free-starter-kit.html"><b>free Calm Mama Starter Kit</b></a> gives you something small to start with while you work on the bigger picture.</div>
+<div class="tip"><b>Before you read on:</b> if your days feel like one long argument, the <a href="free-starter-kit.html"><b>free Calm Parent Starter Kit</b></a> gives you something small to start with while you work on the bigger picture.</div>
 
 ## How Strict Should Muslim Parents Be? Look at What Islam Asks
 

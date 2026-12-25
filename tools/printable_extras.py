@@ -92,7 +92,7 @@ with real words to say on the hard days. <b>Heart first. Habit second.</b></p>
 <p><b>Kindle $4.99 &middot; Paperback $14.99</b></p>
 <a class="go" href="{SITE}/book.html">Get the book &rarr;</a>
 <div class="url">islamicparenting101.com/book.html</div></div></div>
-<div class="box kit"><h2>Free: the Calm Mama Starter Kit</h2>
+<div class="box kit"><h2>Free: the Calm Parent Starter Kit</h2>
 <p>4 printable cards for calmer days, sent to your inbox, plus new printables as soon as they are ready.</p>
 <a class="go" href="{SITE}/free-starter-kit.html">Send me the free kit &rarr;</a>
 <div class="url">islamicparenting101.com/free-starter-kit.html</div></div>

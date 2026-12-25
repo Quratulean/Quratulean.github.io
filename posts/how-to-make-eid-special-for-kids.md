@@ -177,7 +177,7 @@ Fourteen small tasks, so nothing lands on that last night.
 
 Behind already? Do 1, 4, 13 and 14. That is still a real Eid.
 
-If you're planning the whole month, the [Ramadan Family Planner](ramadan-planner.html) keeps trackers and kids' pages in one place, and our full [Ramadan with kids](ramadan-with-kids.html) guide covers the weeks before. Want something free first? Grab the [Calm Mama Starter Kit](free-starter-kit.html).
+If you're planning the whole month, the [Ramadan Family Planner](ramadan-planner.html) keeps trackers and kids' pages in one place, and our full [Ramadan with kids](ramadan-with-kids.html) guide covers the weeks before. Want something free first? Grab the [Calm Parent Starter Kit](free-starter-kit.html).
 
 ## Common Mistakes to Avoid
 

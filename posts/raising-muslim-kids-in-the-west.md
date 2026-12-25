@@ -15,7 +15,7 @@ Or it's a birthday party invitation, a swimming lesson, a class party with a the
 
 If you're **raising Muslim kids in the West**, this moment will come, probably many times. What you say in the first thirty seconds matters more than any rule you've ever made. This page gives you seven things to say when your child feels different, what to expect at each age, and a plan for the first two weeks.
 
-<div class="tip"><b>Start small:</b> the <a href="free-starter-kit.html"><b>free Calm Mama Starter Kit</b></a> has short cards you can keep on the fridge for hard moments like this one.</div>
+<div class="tip"><b>Start small:</b> the <a href="free-starter-kit.html"><b>free Calm Parent Starter Kit</b></a> has short cards you can keep on the fridge for hard moments like this one.</div>
 
 ## Why Your Child Feels Different (and Why It's Not a Failure)
 

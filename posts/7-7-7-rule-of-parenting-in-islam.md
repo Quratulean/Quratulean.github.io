@@ -91,7 +91,7 @@ Here's how I'd use it. Keep the emphasis of each stage, and keep all three jobs 
 | 14–17 | Listening, asking their view | Firm lines on the few things that matter | Winning every argument | "What do you think we should do?" |
 | 18–21 | Counsel when asked | Du'a for them, open door, good food | Running their life | "Do you want my opinion or just my ears?" |
 
-<div class="tip"><b>Want the words for the hard moments too?</b> The free <a href="free-starter-kit.html">Calm Mama Starter Kit</a> has gentle scripts and du'as for the days when the chart goes out of the window. Print it and keep it in the kitchen.</div>
+<div class="tip"><b>Want the words for the hard moments too?</b> The free <a href="free-starter-kit.html">Calm Parent Starter Kit</a> has gentle scripts and du'as for the days when the chart goes out of the window. Print it and keep it in the kitchen.</div>
 
 ## Stage one in real life: "play with them" when you're exhausted
 

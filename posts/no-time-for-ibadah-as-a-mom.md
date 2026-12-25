@@ -155,7 +155,7 @@ If intrusive religious doubts or repeating your wudu and prayer are eating your 
 
 Heart first, habit second. That's the idea behind [Hearts Before Habits](book.html), the book I wrote for mothers who want faith at home to feel warm instead of forced. Your children are watching a mother who comes back to Allah on messy days. That's a lesson too.
 
-If you'd like something free to start with, the [calm mama starter kit](free-starter-kit.html) is made for exactly this season.
+If you'd like something free to start with, the [calm parent starter kit](free-starter-kit.html) is made for exactly this season.
 
 ## FAQ
 

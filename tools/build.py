@@ -115,7 +115,7 @@ page('book.html', 'Hearts Before Habits — Islamic Parenting for Muslim Parents
 <li><a href="teaching-salah-by-age.html">How to Teach Kids Salah by Age</a></li></ul>
 <div class="authorbox"><img src="img/tabasum.jpg" alt="Tabasum Majeed" width="80" height="80" loading="lazy"><div><b>About the author</b>
 <p>I'm Tabasum Majeed, a Muslim mom writing gentle, Sunnah-rooted help for other moms at Islamic Parenting 101. Quran and hadith in the book are quoted with their sources; for fiqh questions, please ask a qualified scholar. <a href="about.html">More about me</a></p></div></div>
-<div class="signup" hidden><h3>Not ready to buy? Start with the free Calm Mama Starter Kit</h3><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine with du'as and a weekly planner.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
+<div class="signup" hidden><h3>Not ready to buy? Start with the free Calm Parent Starter Kit</h3><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine with du'as and a weekly planner.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
 <p class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HHDYLG3W?tag=islamicparent-20" target="_blank" rel="sponsored noopener" onclick="window.gtag&amp;&amp;gtag('event','book_click',{{format:'kindle'}})">Get Hearts Before Habits on Kindle — $4.99</a></p>
 <p class="sm">As an Amazon Associate I earn from qualifying purchases.</p></section>''')
 

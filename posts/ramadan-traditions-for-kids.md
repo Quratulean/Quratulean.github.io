@@ -13,7 +13,7 @@ It is the second night of Ramadan. You have just cleared iftar, the toddler has 
 
 That is how Ramadan traditions for kids begin. Not with a perfect box from a shop, but with something small that happens again. This list gives you 20 of them, with the age each one suits, what it costs you in time, and the exact words for the awkward moments. You don't need all 20. Please don't try. Pick three, and keep them.
 
-<div class="tip"><b>Free for you:</b> 4 printable cards for calmer days, so you have a kind sentence ready when the hungry hour gets loud. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
+<div class="tip"><b>Free for you:</b> 4 printable cards for calmer days, so you have a kind sentence ready when the hungry hour gets loud. <a href="free-starter-kit.html"><b>Get the free Calm Parent Starter Kit &rarr;</b></a></div>
 
 ## Why Ramadan traditions for kids matter
 

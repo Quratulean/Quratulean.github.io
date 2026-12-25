@@ -100,7 +100,7 @@ def sidebar():
     return f'''<aside class="side">
 <div class="box author"><img src="img/tabasum.jpg" alt="A Muslim mother in hijab holding wildflowers at sunrise" width="110" height="110" loading="lazy"><b>Assalamu alaykum, I'm Tabasum</b>
 <p>I write gentle, Sunnah-rooted help for Muslim parents — less yelling, more connection, and children whose good habits grow from a loving heart.</p><a href="about.html">More about me →</a></div>
-<div class="box gift"><span class="chip">Free gift</span><b>Calm Mama Starter Kit</b><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine and a planner.</p><a class="btn" href="free-starter-kit.html">Get it free</a></div>
+<div class="box gift"><span class="chip">Free gift</span><b>Calm Parent Starter Kit</b><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine and a planner.</p><a class="btn" href="free-starter-kit.html">Get it free</a></div>
 <div class="box"><span class="chip">New</span><a href="ramadan-planner.html"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner" width="1200" height="800" loading="lazy"></a><b>Ramadan Family Planner &amp; Kids Pack</b><p>19 printable pages to plan a calm, joyful Ramadan.</p><a href="ramadan-planner.html">See inside →</a></div>
 <div class="box"><b>Categories</b><ul class="topics">{topics}</ul></div>
 <div class="box"><b>Start here</b><ul class="pop">{pop}</ul></div>
@@ -151,11 +151,11 @@ page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Parent
 <p class="c lead narrow">Each guide is a complete, step-by-step starting point. Pick the one closest to what your home needs right now.</p>
 <div class="guides">{''.join(guide_card(a) for a in guides)}</div></section>
 
-<section class="giftband"><div class="wrap gb"><div><span class="chip">Free gift</span><h2>The Calm Mama Starter Kit</h2>
+<section class="giftband"><div class="wrap gb"><div><span class="chip">Free gift</span><h2>The Calm Parent Starter Kit</h2>
 <p>4 printable cards for gentler, calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine with du'as, and a simple weekly planner.</p>
 <div class="signup" hidden>{SIGNUP_FORM}</div>
 <p><a class="btn ghost" href="free-starter-kit.html">See what's inside the kit</a></p></div>
-<img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"></div></section>
+<img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Parent Starter Kit" width="1200" height="800" loading="lazy"></div></section>
 
 <section class="wrap hsec"><div class="kick c">FROM THE BLOG</div><h2 class="c">Latest posts</h2>
 <!--CARDS--><div class="cards">{''.join(card(a) for a in REG[:6])}</div><!--/CARDS-->

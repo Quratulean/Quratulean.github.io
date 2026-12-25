@@ -34,7 +34,7 @@
   var gift=null;
   if(isPost&&!seen&&!/free-starter-kit|thank-you/.test(location.pathname)){
     gift=document.createElement('aside');gift.className='giftpop';gift.setAttribute('role','dialog');gift.setAttribute('aria-label','Free gift');
-    gift.innerHTML='<button class="x" aria-label="Close">×</button><b>A free gift for you, mama</b><p>The Calm Mama Starter Kit: 4 printable cards for gentler, calmer days.</p><a class="btn" href="free-starter-kit.html">Get it free</a>';
+    gift.innerHTML='<button class="x" aria-label="Close">×</button><b>A free gift for you</b><p>The Calm Parent Starter Kit: 4 printable cards for gentler, calmer days.</p><a class="btn" href="free-starter-kit.html">Get it free</a>';
     document.body.appendChild(gift);
     gift.querySelector('.x').addEventListener('click',function(){gift.classList.remove('show');try{localStorage.setItem('ip101-gift','1')}catch(e){}gift=null;});
     gift.querySelector('.btn').addEventListener('click',function(){try{localStorage.setItem('ip101-gift','1')}catch(e){}});

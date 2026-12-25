@@ -15,7 +15,7 @@ Welcoming a newborn in Islam is meant to be a joy, not a to-do list that adds to
 
 This guide walks through **the first 7 days of a newborn in Islam**, in order, and says honestly which parts come from authentic hadith and which parts scholars differ on. It is written for you, mama, with a baby in your arms. 
 
-<div class="tip"><b>Free help for your first weeks:</b> our <a href="free-starter-kit.html">free Calm Mama Starter Kit</a> is 4 printable cards for gentler days, including a bedtime routine and a weekly planner you can keep near the bed.</div>
+<div class="tip"><b>Free help for your first weeks:</b> our <a href="free-starter-kit.html">free Calm Parent Starter Kit</a> is 4 printable cards for gentler days, including a bedtime routine and a weekly planner you can keep near the bed.</div>
 
 ## The First 7 Days at a Glance
 

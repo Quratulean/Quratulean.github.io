@@ -27,10 +27,10 @@ def page(fname, title, desc, body, noindex=False, on=None):
     foot = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', foot, flags=re.S)  # About-page Person schema
     open(fname, 'w', encoding='utf-8').write(head + '<main>' + body + '</main>' + foot)
 
-page('free-starter-kit.html', 'Free Calm Mama Starter Kit',
- 'Get the free Calm Mama Starter Kit: 4 printable cards for gentler, calmer days — phrases, Sunnah calm-down steps, a bedtime routine and a weekly planner.',
- f'''<section class="wrap art kitpage"><div class="kit"><img class="cover" src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800"><div>
-<div class="kick">FREE GIFT</div><h1>The Calm Mama Starter Kit</h1>
+page('free-starter-kit.html', 'Free Calm Parent Starter Kit',
+ 'Get the free Calm Parent Starter Kit: 4 printable cards for gentler, calmer days — phrases, Sunnah calm-down steps, a bedtime routine and a weekly planner.',
+ f'''<section class="wrap art kitpage"><div class="kit"><img class="cover" src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Parent Starter Kit" width="1200" height="800"><div>
+<div class="kick">FREE GIFT</div><h1>The Calm Parent Starter Kit</h1>
 <p class="lead">Four printable cards for gentler, calmer days with your children. Print them, stick them on the fridge — and start with just one.</p>
 <ul class="chk"><li><b>10 Phrases Every Child Needs to Hear</b> — words that build confidence and faith</li><li><b>7 Sunnah Steps Before You Raise Your Voice</b> — what to do in the heat of the moment</li><li><b>A Calm Bedtime Routine</b> — ten minutes, with du'as</li><li><b>Your One Step This Week</b> — a simple planner so change actually sticks</li></ul>
 <p class="sm"><b>Free forever</b> — prints in 2 minutes on A4 or US Letter, unsubscribe with one click, no spam. Your download link appears the second you sign up — no waiting for an email. Tip: print card 2 first — the 7 Sunnah steps are the one you'll reach for in the heat of the moment.</p>
@@ -42,9 +42,9 @@ page('free-starter-kit.html', 'Free Calm Mama Starter Kit',
 <p class="c"><a class="btn" href="#kit-signup">Send me the free kit</a></p></div></section>
 <script>document.addEventListener("DOMContentLoaded",function(){{if(window.SITE_FORMS&&window.SITE_FORMS.signup){{var s=document.getElementById("soon");if(s)s.hidden=true;}});</script>''', on='free-starter-kit.html')
 
-page('thank-you.html', 'Thank you', 'Your free Calm Mama Starter Kit is ready to download.',
+page('thank-you.html', 'Thank you', 'Your free Calm Parent Starter Kit is ready to download.',
  '''<section class="wrap art c"><div class="kick">THANK YOU</div><h1>Your kit is ready</h1>
-<p class="lead">Jazakillahu khayran for joining. Download your <b>Calm Mama Starter Kit</b> below, print it, and choose <b>one</b> card to start with this week.</p>
+<p class="lead">Jazakillahu khayran for joining. Download your <b>Calm Parent Starter Kit</b> below, print it, and choose <b>one</b> card to start with this week.</p>
 <p><a class="btn" href="gift/calm-mama-starter-kit.pdf" download>Download the Starter Kit (PDF)</a></p>
 <p class="sm">Tip: print on A4 or US Letter ("fit to page"). Stick card 1 on the fridge and card 3 by the bedroom door.</p>
 <p>While you are here: start with <a href="gentle-parenting-in-islam.html">Gentle Parenting in Islam: The Complete Guide</a>, or <a href="how-to-stop-yelling-at-your-kids.html">How to Stop Yelling at Your Kids</a>.</p></section>''', noindex=True)
@@ -135,7 +135,7 @@ for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
      f'''<section class="wrap art kitpage"><div class="kit"><img class="cover" src="img/gifts/{slug}.jpg" alt="{alt}" width="1200" height="800"><div>
 <div class="kick">FREE PRINTABLE</div><h1>{name}</h1>
 <p class="lead">{lead}</p>
-<ul class="chk">{lis}<li><b>Bonus:</b> the Calm Mama Starter Kit, free as a thank-you</li></ul>
+<ul class="chk">{lis}<li><b>Bonus:</b> the Calm Parent Starter Kit, free as a thank-you</li></ul>
 <div class="signup" id="kit-signup" data-gift="{slug}" hidden style="margin-top:20px"><h2>Where should I send it?</h2>{SIGNUP_FORM}
 <p class="sm">Your download opens the second you sign up, no waiting for an email. You will also get gentle emails from me with new printables. Unsubscribe with one click.</p></div>
 <p class="needs-signup-off sm" id="soon">Sign-up is loading. If it does not appear, please refresh the page.</p>
@@ -147,7 +147,7 @@ for slug, (title, name, desc, lead, bullets, alt) in GATED.items():
      f'''<section class="wrap art c"><div class="kick">THANK YOU</div><h1>Your {name} is ready</h1>
 <p class="lead">Jazakillahu khayran for joining. Download it below, print it, and put it where your family will see it.</p>
 <p><a class="btn" href="printables/{slug}.pdf" download>Download the {name} (PDF)</a></p>
-<p>And as a thank-you, here is the <b>Calm Mama Starter Kit</b>: 4 printable cards for calmer days.</p>
+<p>And as a thank-you, here is the <b>Calm Parent Starter Kit</b>: 4 printable cards for calmer days.</p>
 <p><a class="btn ghost" href="gift/calm-mama-starter-kit.pdf" download>Download the Starter Kit (PDF)</a></p>
 <p class="sm">Tip: print on A4 or US Letter ("fit to page").</p>
 <p>More free printables are on the <a href="printables.html">printables page</a>, and the full guide is in <a href="book.html">Hearts Before Habits</a>.</p></section>''', noindex=True)
@@ -157,7 +157,7 @@ page('contact.html', 'Contact', 'Contact Tabasum Majeed at Islamic Parenting 101
 <p class="lead">Questions, feedback, or a topic you would love me to write about? I read every message.</p>
 <h2>What you can write to me about</h2>
 <ul><li><b>A parenting question.</b> Tell me your child's age and the moment you are stuck on. I cannot give religious rulings, but I can point you to a gentle next step and suggest a qualified scholar for fiqh questions.</li><li><b>An article idea.</b> The best posts here began as a mother's question. Tell me what you are struggling with.</li><li><b>A problem with a printable or the free kit.</b> Say which page or file, and what device you are using, and I will fix it.</li><li><b>Feedback.</b> What helped, what did not, and what you wish was here.</li></ul>
-<p>I usually reply within a few days. While you wait, browse the <a href="articles.html">full article library</a>, grab the <a href="free-starter-kit.html">free Calm Mama Starter Kit</a>, or see the <a href="printables.html">free printables</a>.</p>
+<p>I usually reply within a few days. While you wait, browse the <a href="articles.html">full article library</a>, grab the <a href="free-starter-kit.html">free Calm Parent Starter Kit</a>, or see the <a href="printables.html">free printables</a>.</p>
 <div class="needs-contact" hidden><form class="cform contact-form" novalidate>
 <input type="text" name="name" placeholder="Your name" required autocomplete="name"><input type="email" name="email" placeholder="Your email" required autocomplete="email">
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><textarea name="message" placeholder="Your message" required></textarea>

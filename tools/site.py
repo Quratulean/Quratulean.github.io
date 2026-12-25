@@ -104,7 +104,7 @@ page('privacy.html', 'Privacy Policy', 'How Islamic Parenting 101 collects, uses
 <section class="wrap art"><div class="kick">LEGAL</div><h1>Privacy Policy</h1><p class="sm">Last updated: {UPDATED}</p>
 <p>Islamic Parenting 101 ({html.escape(DOMAIN)}) is run by Tabasum Majeed. This policy explains what information is collected when you visit, and how it is used. If you have questions, please use the <a href="contact.html">contact page</a>.</p>
 <h2>Information you give us</h2>
-<ul><li><b>Email sign-up.</b> When you request the free Calm Mama Starter Kit, your name (optional) and email address are stored by our email provider, <b>MailerLite</b>, so we can send you the kit and occasional emails. Every email has an unsubscribe link.</li>
+<ul><li><b>Email sign-up.</b> When you request the free Calm Parent Starter Kit, your name (optional) and email address are stored by our email provider, <b>MailerLite</b>, so we can send you the kit and occasional emails. Every email has an unsubscribe link.</li>
 <li><b>Contact form.</b> Messages sent through the contact form are delivered by <b>Formspree</b> and used only to reply to you.</li>
 <li><b>Purchases.</b> When you buy a printable, the order is handled by our shop provider (<b>Payhip</b>) and its payment processors (such as Stripe or PayPal). They receive your name, email and payment details to complete the order and deliver your download. We see your name, email and what you bought, never your full card details.</li></ul>
 <h2>Information collected automatically</h2>
@@ -175,14 +175,14 @@ for title, items in GROUPS:
                   f'{badge}<b>{html.escape(name)}</b><span>{html.escape(why)}</span><em>{cta}</em></a>')
     cards += '</div>'
 page('resources.html', 'Free Gifts & Recommended Islamic Resources for Muslim Kids',
-     'Free Calm Mama Starter Kit and printables, plus hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
+     'Free Calm Parent Starter Kit and printables, plus hand-picked Islamic books, Ramadan activities, prayer mats and learning tools for Muslim children of every age.', f'''
 <section class="wrap art"><div class="kick">RESOURCES</div><h1>Free Gifts &amp; Recommended Resources</h1>
 <p class="lead">Start with the free stuff — it's genuinely free, forever. Then, if you want more, the picks below are grouped by age — specific best-selling books, a few hand-picked Ramadan favourites, and Amazon's current best sellers for things like prayer mats. <b>If you only get one thing: a cozy book at bedtime does more than a shelf full of unread ones</b> — start there.</p>
 <p class="sm"><i>As an Amazon Associate I earn from qualifying purchases, at no extra cost to you. <a href="disclaimer.html">Read the full affiliate disclosure</a>.</i></p>
 
 <h2>Free first — no cost, no strings</h2>
 <div class="gifts">
-  <a class="gift" href="free-starter-kit.html"><img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"><div><span class="chip">Free gift</span><b>The Calm Mama Starter Kit</b><span>4 printable cards for gentler days: 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine and a one-step planner.</span><em>Get the free gift →</em></div></a>
+  <a class="gift" href="free-starter-kit.html"><img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Parent Starter Kit" width="1200" height="800" loading="lazy"><div><span class="chip">Free gift</span><b>The Calm Parent Starter Kit</b><span>4 printable cards for gentler days: 10 phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a calm bedtime routine and a one-step planner.</span><em>Get the free gift →</em></div></a>
   <a class="gift" href="tracker.html"><img src="img/gifts/salah-tracker-app.jpg" alt="The interactive 30-day Salah Tracker on a phone" width="1200" height="800" loading="lazy"><div><span class="chip">Free app</span><b>30-Day Salah Tracker</b><span>Tap a box on your phone after each day your family prays together. Saves your streak on your device, works offline, no sign-up.</span><em>Open the tracker →</em></div></a>
   <a class="gift" href="free-salah-tracker.html"><img src="img/gifts/salah-tracker.jpg" alt="The printable 30-day Salah Tracker" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Salah Tracker (printable)</b><span>Colour a box for every prayer, Fajr to Isha — a gentle, visual way to build the habit.</span><em>Get it free →</em></div></a>
   <a class="gift" href="free-good-deeds-checklist.html"><img src="img/gifts/good-deeds-checklist.jpg" alt="The printable Daily Good Deeds checklist" width="1200" height="800" loading="lazy"><div><span class="chip">Free PDF</span><b>Daily Good Deeds Checklist</b><span>Seven small, beautiful deeds for kids to tick off every day of the week.</span><em>Get it free →</em></div></a>
@@ -224,10 +224,10 @@ page('printables.html', 'Free Islamic Printables for Muslim Kids',
 <a class="gift" href="printables/ramadan-grocery-list.pdf" download><img src="img/gifts/ramadan-grocery-list.jpg" alt="The printable Ramadan grocery list and weekly grocery list" width="1200" height="800"><div><span class="chip">Free PDF · 2 pages</span><b>Ramadan Grocery List</b><span>A stock-up list for easy suhoor and iftar, plus a weekly list to print each week of Ramadan.</span><em>Download PDF ↓</em></div></a>
 </div>
 '''+EXTRAS_HTML+'''
-<div class="giftband in"><div class="gb"><div><span class="chip">Free gift</span><h2>Want more? The Calm Mama Starter Kit</h2>
+<div class="giftband in"><div class="gb"><div><span class="chip">Free gift</span><h2>Want more? The Calm Parent Starter Kit</h2>
 <p>4 printable cards for calmer days: phrases every child needs to hear, 7 Sunnah steps before you raise your voice, a bedtime routine with du'as and a one-step planner.</p>
 <p><a class="btn" href="free-starter-kit.html">Get the free kit</a></p></div>
-<img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Mama Starter Kit" width="1200" height="800" loading="lazy"></div></div></section>''', og='img/gifts/salah-tracker.jpg')
+<img src="img/gifts/starter-kit.jpg" alt="The four cards of the free Calm Parent Starter Kit" width="1200" height="800" loading="lazy"></div></div></section>''', og='img/gifts/salah-tracker.jpg')
 
 page('trending.html', 'Trending on Pinterest: Muslim Mom & Ramadan Ideas',
      'What parents are searching and pinning on Pinterest right now, from vision boards to screen-free play and Ramadan planners, with our guides for each.', """
@@ -337,7 +337,7 @@ page('tracker.html', '30-Day Salah Tracker — Free Interactive Habit Chart',
 <p id="tstat" class="lead" style="font-weight:900">Day 0 of 30 · current streak: 0</p>
 <p class="sm">Colour the day even if it was a messy day and you only prayed one prayer together — <b>consistency beats perfection</b>, and Allah sees the effort (see <a href="teaching-salah-by-age.html">Teaching Salah by Age</a> for what to expect at each age).</p>
 <div class="btns"><button class="btn ghost" id="treset" type="button">Reset tracker</button> <a class="btn" href="printables.html">Prefer paper? Get the PDF</a></div>
-<div class="signup" data-gift="salah-tracker" hidden style="margin-top:22px"><h3>Get the printable tracker + weekly tips</h3><p>Prefer paper on the fridge? Get the printable 30-day Salah Tracker, plus the Calm Mama Starter Kit as a bonus and gentle parenting tips by email. Your download opens the second you sign up.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
+<div class="signup" data-gift="salah-tracker" hidden style="margin-top:22px"><h3>Get the printable tracker + weekly tips</h3><p>Prefer paper on the fridge? Get the printable 30-day Salah Tracker, plus the Calm Parent Starter Kit as a bonus and gentle parenting tips by email. Your download opens the second you sign up.</p><div class="ml-embedded" data-form="JjOyLM"></div></div>
 
 <h2>Add it to your phone (free)</h2>
 <ul class="chk"><li><b>Android (Chrome):</b> tap the ⋮ menu → "Add to Home screen" → Install. It opens like an app, with our icon.</li>

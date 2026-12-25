@@ -144,7 +144,7 @@ def build_post(meta, body_md, registry):
     if others:
         related = '<section class="related"><h2>Keep reading</h2><div class="cards">' + ''.join(card(a) for a in others) + '</div></section>'
     promo = ('<div class="cta"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner"><div><b>Plan a calm, joyful Ramadan</b><p>19 printable pages: good-deeds calendar, fasting and salah trackers for kids, Quran tracker, du\'as, word search and more.</p><a class="btn" href="ramadan-planner.html">See the Ramadan Planner</a></div></div>' if 'ramadan' in meta['slug'] else '')
-    signup = '<div class="signup" hidden><h3>Get the free Calm Mama Starter Kit</h3><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine and a weekly planner.</p>' + SIGNUP_FORM + '</div>'
+    signup = '<div class="signup" hidden><h3>Get the free Calm Parent Starter Kit</h3><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine and a weekly planner.</p>' + SIGNUP_FORM + '</div>'
     schema = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": meta['title'],
                          "description": meta['description'], "datePublished": meta['date'],
                          "author": {"@type": "Person", "name": AUTHOR}, "image": f'{BASE}/{img}',
