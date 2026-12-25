@@ -27,7 +27,7 @@ Notes for our niche: a lot of our visitors are in India and Pakistan, which pay 
 
 ## 3. Traffic engine (what grows sessions)
 - **Pins:** 5 a day now, 10 a day from February, 15-20 a day from May, every pin checked against his save checklist: headline readable at phone size, the exact search words, a number or a promise, text on a solid block, useful on its own. Same link at most once a week. Make 2 versions per post (short 2-word headline vs list headline) and let saves decide.
-- **Posts:** 1 a day from the blog writer. At least **2 a week are numbered "ideas" listicles** (his best-earning post type: "25 Ramadan Activities for Kids", "30 Eid Gift Ideas for Kids", "21 Islamic Books for Kids"): one heading, one picture and a few useful lines per idea, 5-10 pins per post, an affiliate link where it fits, one matching freebie. Seasonal listicles go up 45-90 days early and get refreshed each year.
+- **Posts:** 3 a week from the blog writer (Mon, Wed, Fri; owner, 25 Dec 2026), each deeply researched. At least **1 a week is a numbered "ideas" listicle** (his best-earning post type: "25 Ramadan Activities for Kids", "30 Eid Gift Ideas for Kids", "21 Islamic Books for Kids"): one heading, one picture and a few useful lines per idea, 5-10 pins per post, an affiliate link where it fits, one matching freebie. Seasonal listicles go up 45-90 days early and get refreshed each year.
 - **Google:** same posts, plus what an AI summary cannot replace: our own scripts, printables, real steps. Slow; counts from month 4 onward.
 - **One more source later, not now:** Facebook Page posts linking to posts (already started); later maybe YouTube. On scroll platforms, link the free starter kit, not a random post.
 

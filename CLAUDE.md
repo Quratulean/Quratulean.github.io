@@ -108,4 +108,4 @@ See `docs/` for the content plan and the Amazon sales outlook, and the project d
 - **Pregnancy & New Baby category (2026-12-14, from the owner's saved Pinterest pins):** first entry in tools/categories.json. Starts with 3 fitting posts; optional "soon" list in categories.json shows planned guides on the page (blog.py). Planned articles are in docs/content-gaps.md.
 
 
-- **CONTENT RULES (owner, 2026-12-16):** before making any pin or planning any article read `docs/content-rules.md` (click-first pins: side by side, top and bottom or one big photo with text in the middle; listicles, "you must", signs, "do you know", curious questions; 5 pins a day, 7 articles a week from `docs/week-plan.md`). It overrides older pin-format advice.
+- **CONTENT RULES (owner, 2026-12-16):** before making any pin or planning any article read `docs/content-rules.md` (click-first pins: side by side, top and bottom or one big photo with text in the middle; listicles, "you must", signs, "do you know", curious questions; 5 pins a day every day, 3 well-researched articles a week on Mon/Wed/Fri from `docs/week-plan.md`). It overrides older pin-format advice.

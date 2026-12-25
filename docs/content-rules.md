@@ -31,15 +31,17 @@ Add a dict to `PINS` in the tool, run `python tools/<tool> <name>`, then LOOK at
 6. Expressive faces (worried then happy, crying then laughing), warm light, modest dress, mothers in hijab, photos made free in Google Flow.
 7. Brand colours, no year, unique description that does not give the answer away.
 
-## Every day: 5 pins
-- 3 pins for the day's article, one in each layout (queued only after the owner says "publish").
-- 2 pins for older live pages: one to a live article, one to a freebie or the $7 Ramadan planner.
+## Every day: 5 pins go out
+- The cloud task posts 5 a day from `docs/pin-queue.json`, every day, whether or not there is a new article. The queue must never run dry.
+- Article days (Mon, Wed, Fri): make 3 pins for the new article, one in each layout (queued only after the owner says "publish"), plus 2 for older live pages.
+- Other days: make 2 pins for older live pages, or 5 if fewer than 100 pins are waiting.
+- Older pages: mostly live articles with few pins, plus one freebie or the $7 Ramadan planner.
 - Mix layouts and headline types. Never the same layout or the same link twice in a row.
-- If no article was published, still make enough pins that the queue never runs dry.
 
-## Every week: 7 articles
-- One a day, from `docs/week-plan.md`. The Sunday head agent writes the next week.
-- At least 4 of the 7 have a click-worthy headline shape: a numbered list, signs, mistakes, "do you know" or a question moms type.
+## Every week: 3 really good articles (owner, 25 Dec 2026; replaces 7 a week)
+- Monday, Wednesday and Friday, from `docs/week-plan.md`. Never more than 3 new articles a week from all agents together. A missed article is not caught up on another day.
+- Research first: a short brief in `docs/research/<slug>.md` (5 top results read in full, 8 real questions from moms, trustworthy sources for health and child-development claims, checked Quran and hadith, 3 things we add that page 1 lacks). No 3 things = pick another topic.
+- At least 2 of the 3 have a click-worthy headline shape: a numbered list, signs, mistakes, "do you know" or a question moms type.
 - Plan the article and its pin headline together: if the pin will say "8 signs", the article has 8 signs.
 - One free-gift or product box right after the intro or the most helpful section.
 - All of `docs/article-rules.md` still applies. Never present a popular saying as hadith; if it is not authentic, say so.

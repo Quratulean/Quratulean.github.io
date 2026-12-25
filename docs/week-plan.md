@@ -1,62 +1,42 @@
-# Content schedule: Mon 21 Dec 2026 to Sun 17 Jan 2027
-Pin rules: `docs/content-rules.md`. The blog writer takes the row for its date. Each article waits for the owner to reply "publish". The owner wants 4 weeks scheduled ahead: on Sundays the head agent keeps the future rows (changing one only for a clear reason), drops past ones and adds days so 4 weeks are always planned.
+# Content schedule: Mon 28 Dec 2026 to Sun 24 Jan 2027
+**Owner's rule (25 Dec 2026): 3 articles a week, on Monday, Wednesday and Friday. Each one must be properly researched and really good. Pins still go out every day, 5 a day.** Pin rules: `docs/content-rules.md`. The blog writer takes the row for its date and does a research brief first; it may swap a weak topic for a stronger one from the Backlog. Each article waits for the owner to reply "publish". On Sundays the head agent keeps the future rows (changing one only for a clear reason), drops past ones and adds rows so 4 weeks are always planned.
 
-## Week 1: 21 to 23 Dec
+Topics for Ramadan (about 8 Feb 2027) come first, so Google and Pinterest have time to show them. Search demand for these topics has not been measured yet: the research brief checks it.
+
 | Date | Article | Pin headline to build it around | Pillar | Affiliate fit |
 |---|---|---|---|---|
-| Mon 21 Dec | How strict should Muslim parents be? | 8 signs you're too strict (and 3 that you're too soft) | gentle-parenting-in-islam | no |
-| Tue 22 Dec | Welcoming a newborn in Islam: the first 7 days | 7 things you MUST know before your baby's 7th day (soften if any is not required) | islamic-parenting-guide | yes |
-| Wed 23 Dec | Raising Muslim kids in the West: what to say when they feel different | "Why can't I, Mama?" Do you know what to say? | islamic-parenting-guide | yes (books) |
+| Mon 28 Dec | Suhoor with picky kids | 15 suhoor foods even picky kids will eat | ramadan-with-kids | yes |
+| Wed 30 Dec | Ramadan shopping list for families (link the $7 planner) | 30 things to buy before Ramadan, so you can rest in it | ramadan-with-kids | yes |
+| Fri 1 Jan | Mistakes moms make in the month before Ramadan | 7 mistakes that will exhaust you before Ramadan starts | ramadan-with-kids | yes |
+| Mon 4 Jan | Ramadan when you are pregnant or nursing (rulings to a scholar, health to a doctor) | Pregnant or nursing this Ramadan? 6 things you MUST know | ramadan-with-kids | no |
+| Wed 6 Jan | Islamic bedtime routine for kids | 6 things you MUST do before your child falls asleep | islamic-parenting-guide | yes |
+| Fri 8 Jan | Eid outfits and Eid prep without the stress (must differ from how-to-make-eid-special-for-kids) | 10 things to do for Eid NOW so you can enjoy it | ramadan-with-kids | yes |
+| Mon 11 Jan | When your child lies: an Islamic response | Do you know why your child lies to you? | gentle-parenting-in-islam | no |
+| Wed 13 Jan | Manners to teach Muslim kids | 15 manners every Muslim child should know by 10 | islamic-parenting-guide | yes (books) |
+| Fri 15 Jan | Prophet stories for bedtime | 12 Prophet stories your child will beg to hear again | teaching-salah-by-age | yes (books) |
+| Mon 18 Jan | Strong-willed Muslim child | 7 things to say to a child who never listens | gentle-parenting-in-islam | yes (books) |
+| Wed 20 Jan | Child is shy about being Muslim or wearing hijab | "Mama, I don't want to wear it." What do you say? | islamic-parenting-guide | no |
+| Fri 22 Jan | Postpartum for Muslim moms: the 40 days (general health, see a doctor; rulings to a scholar) | 10 things no one tells you about your first 40 days | islamic-parenting-guide | yes |
 
 The pin headlines are targets. Change the number to match what the finished article really contains.
 
-## Week 2: 24 to 30 Dec
-| Date | Article | Pin headline to build it around | Pillar | Affiliate fit |
-|---|---|---|---|---|
-| Thu 24 Dec | New Year goals for Muslim moms (link the Goals & Habit Kit) | 7 small habits a tired Muslim mom can actually keep | islamic-parenting-guide | yes |
-| Fri 25 Dec | What to say when your Muslim child asks about Christmas | "Why don't we have Christmas, Mama?" Do you know what to say? | islamic-parenting-guide | yes (books) |
-| Sat 26 Dec | Winter family days at home for Muslim families | 25 things to do with your kids this winter break | islamic-parenting-guide | yes |
-| Sun 27 Dec | Islamic bedtime routine for kids | 6 things you MUST do before your child falls asleep | islamic-parenting-guide | yes |
-| Mon 28 Dec | When your child lies: an Islamic response | Do you know why your child lies to you? | gentle-parenting-in-islam | no |
-| Tue 29 Dec | Postpartum for Muslim moms: the 40 days (general health, see a doctor; rulings to a scholar) | 10 things no one tells you about your first 40 days | islamic-parenting-guide | yes |
-| Wed 30 Dec | Manners to teach Muslim kids | 15 manners every Muslim child should know by 10 | islamic-parenting-guide | yes (books) |
+## Backlog (good ideas with no date yet)
+- Family Quran goals for the year: "How much Quran can your family finish before Ramadan?"
+- Signs your child feels loved: "8 signs your child feels safe with you"
+- Islamic worksheets and activities for young kids: "15 easy ways to teach Islam to a 4-year-old"
+- School mornings for Muslim families: "Stop saying 'Hurry up!' Say this instead"
+- When your child is bullied for being Muslim: "Signs your child is being bullied (and not telling you)"
+- Teaching kids gratitude: "Do you know what your child hears you complain about?"
+- Ramadan chores for kids: only if clearly different from ramadan-good-deeds-for-kids
 
-## Week 3: 31 Dec to 6 Jan
-| Date | Article | Pin headline to build it around | Pillar | Affiliate fit |
-|---|---|---|---|---|
-| Thu 31 Dec | Family Quran goals for the year | How much Quran can your family finish before Ramadan? | teaching-salah-by-age | yes |
-| Fri 1 Jan | Signs your child feels loved, and what to do if not | 8 signs your child feels safe with you | gentle-parenting-in-islam | no |
-| Sat 2 Jan | Islamic worksheets and activities for young kids | 15 easy ways to teach Islam to a 4-year-old | islamic-parenting-guide | yes |
-| Sun 3 Jan | School mornings for Muslim families | Stop saying "Hurry up!" Say this instead | gentle-parenting-in-islam | yes |
-| Mon 4 Jan | When your child is bullied for being Muslim | Signs your child is being bullied (and not telling you) | islamic-parenting-guide | no |
-| Tue 5 Jan | Ramadan shopping list for families (link the $7 planner) | 30 things to buy before Ramadan, so you can rest in it | ramadan-with-kids | yes |
-| Wed 6 Jan | Strong-willed Muslim child | 7 things to say to a child who never listens | gentle-parenting-in-islam | yes (books) |
+## Pins: 5 a day, every day
+The cloud task "Post Pinterest pins" posts 5 a day from `docs/pin-queue.json`. On 25 Dec, 130 pins were waiting (about 26 days).
+| Day | New pins to make |
+|---|---|
+| Mon, Wed, Fri | 3 for the new article (side by side, top and bottom, one big photo), queued after "publish", plus 2 for older pages |
+| Tue, Thu, Sat, Sun | 2 for older pages; 5 if fewer than 100 pins are waiting |
 
-## Week 4: 7 to 17 Jan
-| Date | Article | Pin headline to build it around | Pillar | Affiliate fit |
-|---|---|---|---|---|
-| Thu 7 Jan | Prophet stories for bedtime | 12 Prophet stories your child will beg to hear again | teaching-salah-by-age | yes (books) |
-| Fri 8 Jan | (keep to chores; ramadan-good-deeds-for-kids already covers deeds) Ramadan chores and good-deed jobs for kids | 20 Ramadan jobs kids love to do, by age | ramadan-with-kids | yes |
-| Sat 9 Jan | WRITTEN 25 DEC, pick a new topic: Last 10 nights of Ramadan with kids (slug last-10-nights-of-ramadan-with-kids; rulings to a scholar) | 10 things to do with your kids in the last 10 nights | ramadan-with-kids | yes |
-| Sun 10 Jan | Suhoor with picky kids | 15 suhoor foods even picky kids will eat | ramadan-with-kids | yes |
-| Mon 11 Jan | Ramadan when you are pregnant or nursing (rulings to a scholar, health to a doctor) | Pregnant or nursing this Ramadan? 6 things you MUST know | ramadan-with-kids | no |
-| Tue 12 Jan | Mistakes moms make in the month before Ramadan | 7 mistakes that will exhaust you before Ramadan starts | ramadan-with-kids | yes |
-| Wed 13 Jan | Eid outfits and Eid prep without the stress | 10 things to do for Eid NOW so you can enjoy it | ramadan-with-kids | yes |
-| Thu 14 Jan | WRITTEN 25 DEC, pick a new topic: Screen time for Muslim kids: signs it is too much and what to do (moved from 18 Dec) | 7 signs your child has had too much screen time | islamic-parenting-guide | yes |
-| Fri 15 Jan | WRITTEN 25 DEC, pick a new topic: My child hates Quran time: reasons and what helps (moved from 19 Dec) | 9 reasons your child hates Quran time | teaching-salah-by-age | yes |
-| Sat 16 Jan | Child is shy about being Muslim or wearing hijab (moved from 9 Jan) | "Mama, I don't want to wear it." What do you say? | islamic-parenting-guide | no |
-| Sun 17 Jan | Teaching kids gratitude: making Alhamdulillah a habit | Do you know what your child hears you complain about? | islamic-parenting-guide | yes (books) |
-
-## Pins: 5 a day, the same pattern every week
-| Day | 3 for the new article | 2 for older pages |
-|---|---|---|
-| Thu | side by side + top and bottom + one big photo | 1 live article + $7 Ramadan planner |
-| Fri | top and bottom + one big photo + side by side | 1 live article + free Salah Tracker |
-| Sat | one big photo + side by side + top and bottom | 1 live article + $7 Ramadan planner |
-| Sun | side by side + top and bottom + one big photo | 1 live article + free starter kit |
-| Mon | top and bottom + one big photo + side by side | 1 live article + $7 Ramadan planner |
-| Tue | one big photo + side by side + top and bottom | 1 live article + free printables |
-| Wed | side by side + top and bottom + one big photo | 1 live article + $7 Ramadan planner |
+Older pages: mostly live articles with few pins, plus one freebie or the $7 Ramadan planner.
 
 ## Pin schedule, next 7 posting days (queue order from pin 47; re-ordered 20 Dec)
 The poster works in queue order, so if it misses a day these move back a day.
