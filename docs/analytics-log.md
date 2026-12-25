@@ -17,6 +17,7 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-22 | 1 | 26 | 49 | -47% | (direct) 14 | / 12 | DROP, SALE? (Yesterday shows only 1 session, probably because GA is still counting California time. Google 5, Pinterest 4 (+1 pinterest.com), Bing 1, Facebook 1. /resources.html 8 views. 2 click events (where they went was not checked), 1 file download, no purchases or key events. Numbers are small but the drop has lasted many days.) |
 | 2026-12-23 | 3 | 26 | 45 | -42% | (direct) 14 | / 12 | DROP, SALE? (Small numbers, but the drop has lasted many days. Google 5, Pinterest 3 (+1 pinterest.com), Bing 1, ChatGPT 1, Facebook 1. /resources.html 8 views. 2 click events (where they went was not checked), 1 file download; no purchases or key events. Tag looks fine: sessions are recorded every day.) |
 | 2026-12-24 | 8 | 33 | 39 | -15% | (direct) 15 | / 14 | SALE? (The drop has eased: 8 sessions yesterday. Google 6, Pinterest 6, Facebook 3, Bing 1, ChatGPT 1. One click to an Amazon affiliate link (muslin swaddle blankets), 2 file downloads; no purchases or key events.) |
+| 2026-12-25 | 7 | 38 | 37 | +3% | (direct) 19 | / 17 | SALE? (Steady week. Google is up to 8 sessions, Pinterest 6 (4 of them pinterest.com), Facebook 2, Bing 1, ChatGPT 1. 2 clicks to Amazon affiliate links (cork board with push pins, muslin swaddle blankets), 2 file downloads (starter kit, Ramadan craft templates); no purchases or key events.) |
 
 ## Weekly (Mondays)
 
