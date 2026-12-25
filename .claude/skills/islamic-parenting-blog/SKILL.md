@@ -23,7 +23,7 @@ Full checklist in `docs/article-rules.md`: research first, rich content, every Q
 
 The blog is run as a **hub-and-spoke system**, not a pile of posts. Project doc `claude/blog-content-plan.md` holds the plan: keyword map, signature voice, pillar → cluster map, internal-linking rules, cadence and seasonal calendar. Read it first and keep it current.
 
-- **Pillars** (broad head keyword, ~2,200–2,600 words) and **clusters** (one long-tail keyword each, ~1,900–2,200 words). Current pillars: `islamic-parenting-guide`, `gentle-parenting-in-islam`, `teaching-salah-by-age`, `ramadan-with-kids`.
+- **Pillars** (broad head keyword, ~2,200–2,600 words) and **clusters** (one long-tail keyword each, usually ~1,300–2,300 words). Current pillars: `islamic-parenting-guide`, `gentle-parenting-in-islam`, `teaching-salah-by-age`, `ramadan-with-kids`.
 - Front matter for every post: `type: pillar|cluster` and, for clusters, `pillar: <pillar-slug>`. publish.py then adds a "Part of the guide" box, a "More in this guide" list on pillars, and related articles from the same pillar first.
 - **Internal-link rules**: each cluster links to its pillar once (descriptive anchor), 2 siblings, `book.html` once, `printables.html` when relevant; each pillar links to every cluster; no orphans; never change a published slug.
 - **Keyword research**: no paid tool is connected, so say honestly that volumes are unknown; use live search-result review (who ranks, what angle, what is missing) and mom phrasing. Our lane: practical scripts + Sunnah + warm voice.
