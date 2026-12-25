@@ -9,174 +9,152 @@ keywords: child refuses quran class, my child doesn't want to go to quran class,
 image: img/photos/child-refuses-quran-class.jpg
 ---
 
-It is ten to five. The bag is by the door with the qaida inside it, and your daughter is under the dining table holding on to a chair leg. "My tummy hurts," she says. Last Tuesday it was her head. You can feel two things rising at once: *we are going to be late*, and, underneath, much colder, *does my child hate the Quran?*
+When a **child refuses Quran class**, start by finding out which part they are refusing. It is usually something you can name: the hour, the noise, a page that is too hard, one child who laughs, one adult who snaps. Very few children are refusing the Quran.
 
-Breathe out. When a **child refuses Quran class**, they are nearly always refusing something *about* the class: the hour, the noise, a hard page, a sharp voice, a feeling of being the slowest one. The Quran itself is seldom the problem. Find the real reason and you can usually fix it. Push harder without finding it, and you may win Tuesday and lose something bigger.
+That is hard to remember at ten to five, with the bag by the door and your daughter under the table saying her tummy hurts. So this page is in the order you'll need it: is she safe, what to say in the next two minutes, how to work out the reason, and what to do over the next fortnight.
 
-This is a home guide, with nothing to sell you at the end. Eight reasons, the words to use, and a two-week plan.
+<!-- owner: add real story: one or two true lines about your own Quran class as a child, or a day one of your children didn't want to go -->
 
-## First, Rule Out the One Thing That Can't Wait
+## First, make sure nobody is hurting them
 
-Before any plan, ask yourself whether your child might be **afraid** of someone there.
+Most Quran teachers are kind people doing a tiring job. A few are not kind. In 2011 a UK research group, IPPR, [surveyed 179 madrasas](https://ippr-org.files.svdcdn.com/production/Downloads/inside-madrassas_Nov2011_8301.pdf) and interviewed pupils, parents and teachers. Most of what they heard was warm. But some former pupils spoke of being hit, one of being threatened with a stick, and about one madrasa in ten did no criminal record checks on its teachers. The report is old and I hope things are better now. It is still worth one calm question.
 
-Watch for a refusal that starts suddenly, bed-wetting, bruises, a new terror of one adult, or a child who goes quiet when you name the teacher. Ask in the car or at bath time, with your eyes somewhere else:
+Ask in the car or at bath time, when you aren't looking straight at each other:
 
-<div class="script">"Has anyone at class ever hit you, or shouted in your face, or touched you, or told you to keep a secret from me? You won't be in trouble. I'll believe you."</div>
+<div class="script">"Has anyone at class ever hit you, or scared you, or touched you, or asked you to keep a secret from me? You won't be in trouble. I'll believe you."</div>
 
-If the answer is yes, or you simply aren't sure, your child stays home while you find out. Being hit or humiliated isn't a price anybody has to pay for learning the Quran. Tell the people who run the class, and go to your doctor, the police or a child-protection service if your child was hurt. Our page on [body safety for Muslim kids](body-safety-for-muslim-kids.html) has more words for this talk.
+Take it seriously if the refusal began suddenly, if there are bruises or new bed-wetting, or if your child goes quiet at one person's name. Keep them home while you find out. If your child has been hurt, contact the police or your local child-protection service, and see a doctor. Our page on [body safety for Muslim kids](body-safety-for-muslim-kids.html) has more words for this talk.
 
-If fear isn't the reason, carry on. The rest is ordinary, and it's fixable.
+If the answer is a puzzled "no", carry on reading.
 
-## Why Your Child Refuses Quran Class: 8 Real Reasons
+## What to say when you're already late
 
-Don't ask "Why don't you want to go?" Most children honestly don't know. Look at the clues instead.
+You can't solve this in the doorway, so don't try. You only need a sentence that keeps the peace until you can.
 
-| What you see | Likely reason | First thing to try |
+**"I hate it. I'm not going."**
+
+<div class="script">"Something about it feels horrible today. Come and show me which bit. I'll stay for the first ten minutes."</div>
+
+**"My tummy hurts."**
+
+<div class="script">"I believe you. Sometimes tummies hurt when we're worried. Let's bring some water, and tell me in the car what you think will happen today."</div>
+
+The tummy ache may well be real. Doctors at the [American Academy of Pediatrics](https://www.healthychildren.org/english/health-issues/conditions/emotional-problems/pages/school-avoidance.aspx) say children who avoid school often get headaches and stomach aches they aren't choosing to have, and that these usually disappear at weekends. That is a useful clue. Does the tummy ache come on days when there is no class? If it does, or there is fever, vomiting or weight loss, see your doctor about the tummy first.
+
+When you collect them, leave the questions for later. "What did you learn? Recite it for me!" is one more test at the end of a long day. Give them a drink, and ask at bedtime what the best and worst minute was.
+
+Try not to say "Allah will be angry with you." You'll get a child into the car with it, and she'll think of it every time she opens the mushaf.
+
+## Why your child refuses Quran class: 8 reasons to check
+
+"Why don't you want to go?" nearly always gets "I don't know", and that's honest. Young children often can't say. Offer guesses instead and let them tell you you're wrong. Children love telling us we're wrong.
+
+[YoungMinds](https://www.youngminds.org.uk/parent/parents-a-z-mental-health-guide/school-anxiety-and-refusal/), a children's mental health charity, suggests drawing an iceberg: the bit everyone can see goes on top ("I won't go"), and you fill in the hidden part together. It works on the back of an envelope.
+
+| What you notice | What it may be | Try this first |
 |---|---|---|
-| Fine at class, melts down before it | 1. Tired or hungry | Snack and 20 minutes of nothing first |
-| "It's boring" | 2. No idea what the words mean | One line of meaning a week, at home |
-| Guesses, hides the page, jokes | 3. It's too hard | Go back two pages for a week |
-| Finishes first, then gets told off | 4. It's too easy | Ask for a longer portion or a new group |
-| "Everyone laughs at me" | 5. Shame in front of others | Ask the teacher to hear them quietly |
-| Cries about one person | 6. A sharp teacher or an unkind child | Sit in on a lesson |
-| Refuses only that day | 7. They're missing something they love | Move the day, not the child |
-| Squints, loses the line, tires fast | 8. Sight, hearing or a reading difficulty | Eye and hearing check, then school |
+| Fine once there, awful before | 1. Tired or hungry after school | Food and 20 quiet minutes before you mention class |
+| "It's boring" | 2. Reading sounds with no idea what they mean | Tell them the meaning of one line they already know |
+| Guesses, jokes, hides the page | 3. The page is too hard | Ask to go back two pages for a week |
+| Finishes early, then gets told off | 4. It's too easy | Ask for a longer portion or an older group |
+| "Everyone laughs at me" | 5. Reading aloud in front of others | Ask if they can read to the teacher alone |
+| Names one person every time | 6. A sharp teacher or an unkind child | Sit in on a lesson |
+| Refuses on one day only | 7. They're missing football, or a cousin | Change the day |
+| Loses the line, squints, mixes up letters in English too | 8. Eyesight, hearing or a reading difficulty | Eye and hearing test, then talk to their school |
 
-Reason 8 is easy to miss. A child who swaps letters or loses their place in English as well may need support with reading, and no amount of scolding will supply it. Get it checked before you call it laziness.
+The IPPR interviews back several of these up. Children were tired because class came after a full school day. One former pupil compared his madrasa to "jail". What made it feel like that was fairly ordinary: too few breaks, sitting on a hard floor for a long time, not being allowed to talk, and only ever reciting.
 
-Two or three reasons often sit together. A tired child finds hard pages harder.
+Pupils who loved their madrasa talked about friends, and about growing braver by speaking in front of people. The researchers also found children got more from classes that explained what the words meant. So if you're choosing a class, watch the children's faces for ten minutes. It'll tell you more than the timetable.
 
-## What Allah and His Messenger ﷺ Say to the Child Who Struggles
+## The man who talked in the middle of the prayer
 
-Some of us grew up with a stick near the Quran. What was sent down sounds different.
+If you grew up being shouted at over a qaida, you may half believe that's how it has to be. There's a hadith I'd like every Quran teacher to have on the wall.
 
-Allah says, "And We have certainly made the Qur'ān easy for remembrance" ([Quran 54:17](https://quran.com/54/17)). He told His Prophet ﷺ that if he had been "rude [in speech] and harsh in heart," people would have left him ([Quran 3:159](https://quran.com/3/159)). Those were grown men, his own companions. A seven-year-old under a table is allowed to feel the same.
+Mu'awiya ibn al-Hakam was new to Islam. In the middle of the congregational prayer a man sneezed, and Mu'awiya answered him out loud. People stared. They slapped their thighs to hush him. You can imagine how hot his face was. When the prayer finished, the Prophet ﷺ spoke to him, and this is how he told it later: he had never seen a better teacher, and "he did not scold, beat or revile me" ([Sahih Muslim 537a](https://sunnah.com/muslim:537a)). He was simply told, clearly, what prayer is for.
 
-The Prophet ﷺ taught that the one who recites with great difficulty has a double reward ([Sahih al-Bukhari 4937](https://sunnah.com/bukhari:4937)). Tell your child that one tonight. The stumbling itself is worth something. And he told those he sent out to teach: "Make things easy for the people, and do not make it difficult for them" ([Sahih al-Bukhari 6125](https://sunnah.com/bukhari:6125)).
+He was a grown man who had made his mistake in front of everyone. Your child, stuck on a letter in front of twelve others, needs at least that much gentleness.
 
-None of this means the Quran is optional in your home. It means that *how* we bring a child to it matters as much as whether they arrive.
+And tell your child this one tonight, because children who struggle often decide they're the bad ones. The Prophet ﷺ said that the person who recites the Quran "with great difficulty, will have a double reward" ([Sahih al-Bukhari 4937](https://sunnah.com/bukhari:4937)). So the slow, stumbling line they're embarrassed about is worth a great deal.
 
-## What to Say in the Doorway
+## Talk to the teacher before you change the teacher
 
-You have about ninety seconds and one shoe on. Keep it short.
+The teacher may have no idea there are tears at home, because children often hold it together until they see us. Go on a day when you aren't cross, leave your child at home, and say thank you for something first. Then ask:
 
-**When they say "I hate it":**
+1. What is my child like in the first five minutes?
+2. What do you do when someone makes a mistake?
+3. Is this page too hard, or too easy?
+4. Could they read to you alone for two weeks, instead of in front of the group?
+5. What is one small thing we should practise, and for how many minutes?
+6. Are the staff background-checked, and may I sit in on a lesson?
 
-<div class="script">"Something about it feels horrible today. I want to know which bit. Tell me on the way, or draw it for me when we get back."</div>
+If you're shy about asking, send it as a message:
 
-**When they cry or their tummy hurts:**
+<div class="script">"Assalamu alaikum. Thank you for teaching [name]. They've been upset before class for a few weeks and I'd like to help. Could I have ten minutes with you this week, and would it be all right if I sat in once?"</div>
 
-<div class="script">"Your tummy might be telling us you're worried. I'm coming in with you. We'll stay for ten minutes, and then you and I will decide together."</div>
+A good teacher will be relieved you asked. If the answer is that parents may never watch, or that a slap does them good, look for another class. You don't need to win the argument first.
 
-**When it becomes a daily fight:**
+## The 2-week Quran reset
 
-<div class="script">"Learning Quran is something our family does. <i>How</i> we do it can change. Help me change it. What's the worst part, the time, the page or the people?"</div>
+Doctors warn that with school, the longer a child stays home, the harder it is to go back. I'd be careful in the same way here. A pause is fine if it has an end date and your child knows it. "We're having one week off, and you'll go with me next Thursday" is a pause. "Fine, don't go then" is how a week becomes a year.
 
-Look at that last one again. It holds the line and opens a door. You aren't asking *whether*. You're asking *which part*.
+**Week 1: no testing**
 
-Here is what to leave out, however tired you are:
+- **Day 1:** Tell them, "Nobody is going to test you for a week." Tell the teacher too.
+- **Day 2:** They choose a reciter. Play it quietly at breakfast.
+- **Day 3:** You read a short surah *to* them and say what it means. They don't repeat anything.
+- **Day 4:** Speak to the teacher.
+- **Day 5:** Read two lines together from a page they know well, then stop, even if it's going beautifully.
+- **Day 6:** Find what they'd change. Better pen? A cushion? Sitting by a friend? Do one of them.
+- **Day 7:** Nothing at all, except this du'a together: "My Lord, increase me in knowledge" ([Quran 20:114](https://quran.com/20/114)).
 
-| Instead of | Try |
-|---|---|
-| "Allah will be angry with you" | "Allah sees you trying, even now" |
-| "Your cousin finished two juz" | "You read a line today you couldn't read in May" |
-| "After all the money we pay!" | "I want this to go better for you" |
-| "Fine, never go again" | "We're taking a pause to fix it" |
+**Week 2: going back**
 
-<div class="tip"><b>Try this tonight:</b> At bedtime, open the mushaf, read one line very slowly with your finger under the words, and ask your child to find you one letter they know. Then say, "I'm still learning too." Thirty seconds. No lesson after it.</div>
+- **Day 8:** Five minutes' reading, after food.
+- **Day 9:** The same. If there are tears, do three minutes.
+- **Day 10:** They teach one line to a baby brother, Nani on the phone, or a teddy. The Prophet ﷺ said the best of you are "those who learn the Qur'an and teach it" ([Sahih al-Bukhari 5027](https://sunnah.com/bukhari:5027)). Tell them that's them today.
+- **Day 11:** Go to the class together just to say salaam. Then leave.
+- **Day 12:** Stay for half a lesson, with you in the building if that's allowed.
+- **Day 13:** Tell them one true thing you noticed: "You went back and fixed that word yourself."
+- **Day 14:** A whole lesson, then chips on the way home.
 
-## Talk to the Teacher Before You Change the Teacher
+It won't go in a straight line. If day 12 is a disaster, go back to day 8. If you miss three days because the baby was ill, carry on from where you stopped.
 
-Many teachers have thirty children, one room and no idea that yours cries at home. Go on a calm day, without your child, and begin with thanks. Then ask:
+<div class="tip"><b>Free for you:</b> the <a href="free-starter-kit.html">Calm Parent Starter Kit</a> has four printable cards, including ten phrases every child needs to hear. One of them fits inside a Quran bag.</div>
 
-1. How does my child seem in the first five minutes?
-2. What happens when a child makes a mistake?
-3. Is this page too hard or too easy for them?
-4. Could they recite to you alone for two weeks, rather than in front of the group?
-5. What one small thing should we practise at home, and for how long?
-6. May I sit in once?
+## What if this class just isn't right?
 
-A good teacher will be glad you came. If a mistake is met with a slap or mockery, or you're told you may never watch, that is your answer. Find somewhere else.
+Changing the class isn't giving up on the Quran. A shy child who dreads reading aloud may do well one-to-one, online or in person. A child who falls apart after school may be cheerful on a Saturday morning. A four-year-old may simply be four, and happier listening to you at home until next year.
 
-## Class, Online or Home: Which Suits Your Child?
+They'll need a qualified teacher for tajweed at some stage. A few gentle weeks at home first won't ruin that, and our guide on [how to teach Quran to kids at home](teach-quran-to-kids-at-home.html) will help you fill them. If your child is twelve or older, let them help choose the teacher and the time. If prayer has slipped as well, read [when your teen stops praying](when-your-teen-stops-praying.html) before you bring up class.
 
-| Your child | May do best with |
-|---|---|
-| Loves friends, copies others | A small group at the masjid |
-| Shy, ashamed of mistakes | One-to-one, in person or online |
-| Falls apart after school | A weekend morning, or 15 minutes after Fajr |
-| Under six | Listening and play at home, no pressure |
-| Wants to know why | A teacher who explains meaning too |
+One thing I'd stop today, whichever class you choose: using the Quran as a punishment. "You were rude, go and read a page" makes it the same as being sent to your room.
 
-Correct recitation does need a qualified teacher at some stage. But a pause of a few weeks with warmth at home isn't falling behind. Our guide on [how to teach Quran to kids at home](teach-quran-to-kids-at-home.html) will carry you through it.
+## When to get more help
 
-## The 2-Week Quran Reset
+Speak to your doctor if your child is panicking, being sick or not sleeping before class and two or three weeks of changes haven't helped. The same goes if they're starting to avoid school or friends as well. Anxiety in children is common and it can be treated. It says nothing about their iman, or yours.
 
-The aim isn't pages. The aim is that your child stops flinching when the bag comes out.
+If your child has a disability or finds learning hard, ask other mothers at the masjid which teacher they use. Somebody usually knows a patient one.
 
-**Week 1: take the weight off**
+And if you're the one with the bad memories of Quran class, this may be a hard page to read. You may be more frightened in that doorway than your child is. You're allowed to choose something gentler for them.
 
-- **Day 1:** Tell them, "For one week, nobody is testing you."
-- **Day 2:** Let them choose a reciter they like. Play it at breakfast, low.
-- **Day 3:** Read one short surah *to* them, with its meaning. No repeating.
-- **Day 4:** Message the teacher and ask for ten minutes to talk.
-- **Day 5:** Do two lines together from a page they already know well. End there.
-- **Day 6:** Make their spot: a cushion, a lamp, a bookmark they decorate.
-- **Day 7:** Rest, and say the du'a together: "My Lord, increase me in knowledge" ([Quran 20:114](https://quran.com/20/114)).
-
-**Week 2: put a little back**
-
-- **Day 8:** Five minutes at the same time each day. Stop while it's still going well.
-- **Day 9:** Snack first, always.
-- **Day 10:** They teach the line to a toddler, a grandparent or a teddy.
-- **Day 11:** Visit the class with you beside them, just to say salaam.
-- **Day 12:** Go for half a lesson.
-- **Day 13:** Say one true thing you noticed: "You went back and fixed that word yourself."
-- **Day 14:** Go for the full lesson. Then do something ordinary and nice, like chips on a park bench.
-
-If day 12 goes badly, go back to day 8. You haven't lost. You've learned which part is still too heavy.
-
-"The best among you (Muslims) are those who learn the Qur'an and teach it," the Prophet ﷺ said ([Sahih al-Bukhari 5027](https://sunnah.com/bukhari:5027)). On day 10, that is your child, with a teddy.
-
-<div class="tip"><b>Free for you:</b> the <a href="free-starter-kit.html">Calm Parent Starter Kit</a> has four printable cards, including ten phrases every child needs to hear. Tape one inside the Quran bag.</div>
-
-## By Age: How Much to Expect
-
-- **Ages 3–5:** Listening, letters in sand, one tiny surah by ear. A class is a bonus. If they cry every week, wait a term.
-- **Ages 6–8:** Ten to fifteen minutes of real focus is plenty. Praise effort in detail.
-- **Ages 9–11:** They want to be good at it and hate looking silly. Private correction, public praise.
-- **Ages 12+:** Give them a say in the teacher, the time and the goal. If they've stepped back from prayer as well, read [when your teen stops praying](when-your-teen-stops-praying.html) before you talk about class.
-
-## Common Mistakes
-
-- **Bribing for every lesson.** A treat now and then is love. A treat each time is a wage, and one day it won't be enough.
-- **Using Quran as a punishment.** "You were rude, go and read a page" ties the two together for years.
-- **Quizzing at the door.** "What did you learn? Recite it!" Let them have a drink first.
-- **Making Dad or Grandma the threat.** Children should run to the family, not brace for it.
-- **Deciding it's bad character.** Far more often you're looking at a tired child with a hard page.
-
-## When It Is Harder
-
-If your child panics, vomits or can't sleep before class, and gentle changes make no difference after a few weeks, talk to your doctor. Anxiety in children is common and treatable, and it isn't a sign of weak iman. If they have a disability or learning difference, look for a teacher who has taught children like yours; other mothers at the masjid often know a name.
-
-And if you carry your own memories of a cruel Quran class, they may be in the doorway with you. It's all right to notice that. You can give your child something you weren't given.
-
-## FAQ
+## Questions moms ask
 
 ### Should I force my child to go to Quran class?
-Keep learning Quran as a family habit, but don't drag a frightened child through the door. Find out what they're refusing, change that part, and rebuild in small steps. If there is any chance they're being hurt, stop at once.
+Keep Quran as something your family does, but don't drag a crying child through the door. Find the part they're refusing, change it, and go back in small steps with a date. If there's any chance someone is hurting them, stop at once.
 
-### What if my child says they hate the Quran?
-Stay calm. Most children mean the lesson, not the Book. Say, "Tell me about the worst bit," and keep the Quran present in kind ways at home: a beautiful recitation, a story, your own reading.
+### My child says they hate the Quran. What do I say?
+Try "Tell me about the worst bit," and nothing else. Most children mean the lesson. Then let them hear it somewhere kind, like your own voice reading while they fall asleep.
 
-### At what age should a child start Quran class?
-There's no fixed age. Many families start listening and letters at four or five and a proper class around six or seven. Readiness, sleep and a kind teacher matter more than a birthday.
+### What age should a child start Quran class?
+There's no fixed age. Many families begin letters at four or five and a proper class at six or seven. A child who can sit for ten minutes, ask for the toilet and cope with being corrected is probably ready.
 
-### How long should a child practise at home?
-Five minutes for a beginner and ten to fifteen for a primary-age child, most days. Little and regular works better than one long, tearful hour.
+### How long should they practise at home?
+Five minutes for a beginner, ten to fifteen for an older primary child, most days. Stop before they've had enough.
 
-## Your One Step This Week
+## Before the next class
 
-Don't solve all of it. Before the next class, fill in one sentence: *"I think the part my child is refusing is ______."* Then change only that. For how Quran and prayer grow side by side, see our main guide to [teaching salah by age](teaching-salah-by-age.html), and if you want the thinking behind heart first, habit second, it's in my book, [Hearts Before Habits](book.html).
+Finish this sentence, on paper if you can: *"I think the part they're refusing is ______."* If you've no idea, ask to sit in on one lesson. That's enough for this week.
+
+For how Quran and prayer grow together over the years, see our guide to [teaching salah by age](teaching-salah-by-age.html). Reaching the heart before the habit is what my book, [Hearts Before Habits](book.html), is about.
 
 **Read next:** [How to teach kids about Allah](teach-kids-about-allah.html)
