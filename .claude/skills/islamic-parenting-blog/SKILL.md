@@ -27,9 +27,9 @@ The blog is run as a **hub-and-spoke system**, not a pile of posts. Project doc 
 - Front matter for every post: `type: pillar|cluster` and, for clusters, `pillar: <pillar-slug>`. publish.py then adds a "Part of the guide" box, a "More in this guide" list on pillars, and related articles from the same pillar first.
 - **Internal-link rules**: each cluster links to its pillar once (descriptive anchor), 2 siblings, `book.html` once, `printables.html` when relevant; each pillar links to every cluster; no orphans; never change a published slug.
 - **Keyword research**: no paid tool is connected, so say honestly that volumes are unknown; use live search-result review (who ranks, what angle, what is missing) and mom phrasing. Our lane: practical scripts + Sunnah + warm voice.
-- **Signature voice — The Wise Older Sister**: tagline *Heart first. Habit second.*; open with a mom's real moment; short paragraphs; real scripts (`<div class="script">`); a "Try this tonight" tip box; a table (Instead of / Try, or By age); an honest "when it's harder" paragraph; end with "Your one step this week" and a soft book/printable mention. Never shame, never perfection language.
+- **Signature voice — The Wise Older Sister**: tagline *Heart first. Habit second.* Follow `docs/article-rules.md` section D (owner, 25 Dec 2026: no "AI slop", real value, a human touch). Answer first, one real finding from a source read in full, exact words to say, an honest opinion, what to do when it goes wrong. Vary the opening, section order and ending every time; use tables, scripts and tip boxes only where they help. Never invent a story. Never shame, never perfection language.
 - Every new article also gets ~3 pin ideas added to the tracker backlog.
-- Word-count honesty: check the word count publish.py prints; do not call an article done under 1,900 words.
+- Length: whatever answers the question well, usually 1,300–2,300 words. Never pad to reach a number.
 
 ## Writing an article
 
@@ -37,7 +37,7 @@ The blog is run as a **hub-and-spoke system**, not a pile of posts. Project doc 
 Topics come from the content plan, the tracker backlog, this week's pins (every tip pin should have a matching article), seasonal moments 45–90 days ahead (Ramadan, Eid, Dhul Hijjah, back to school), or the user. Do 2–4 quick web searches to find how moms actually phrase it ("how to stop yelling at kids islam", "teach kids salah age 7") and what top results cover. Choose one main keyword phrase and 4–6 related ones. Aim to be more practical and more heartfelt than what ranks now — not a copy of it.
 
 ### 2. Outline (show it only if the user wants input; otherwise just write)
-Target **1,900–2,300 words** — long enough to fully answer, never padded. A reliable shape:
+Usually **1,300–2,300 words**, never padded. `docs/article-rules.md` section D wins over this list. Pick the parts that suit the topic and change the shape from the last 3 articles. Possible parts:
 1. **Hook** (100–150 words): name the mom's real moment ("You've asked three times. Your voice rises..."), promise what she'll get.
 2. **Why it matters / root cause** (200–300): Islamic perspective first, supported by gentle developmental insight.
 3. **The core method** (900–1,200): 5–10 numbered H2/H3 steps or sections, each with *what to do*, *why (Quran/Sunnah)*, and a *real example or script* she can use tonight.
@@ -74,7 +74,7 @@ Target **1,900–2,300 words** — long enough to fully answer, never padded. A 
    ```
 2. Images: add the slug to `ART` in `tools/featured.py` (short headline, icon, tint) and run `python3 tools/featured.py <slug>` — it makes `img/articles/<slug>.jpg` (picked up automatically, no `image:` needed) and the tall pin `pins/<slug>.jpg` (public URL for the Pinterest API). Set `image:` only to override with a different picture.
 3. Run the full build: `python3 tools/publish.py && python3 tools/pages.py && python3 tools/blog.py && python3 tools/site.py`. publish.py builds `<slug>.html` (header/footer, byline, reading time, TOC, Save-to-Pinterest, share buttons, author box, disclaimer note, related articles, book CTA, Article + Breadcrumb schema), sitemap and articles.json; blog.py rebuilds the home page, Blog page (search + topics), topic pages and RSS feed; site.py syncs nav, footer, legal pages and the Amazon/AdSense switches. New article images: add it to `ART` in tools/featured.py and run `python3 tools/featured.py <slug>` first.
-4. Check it: count words (aim 1,900–2,300), screenshot the page on phone (390 px) and desktop with Playwright, and read the rendered text once for typos, broken links and anything religious you're unsure of.
+4. Check it: check nothing is padded or repeated, screenshot the page on phone (390 px) and desktop with Playwright, and read the rendered text once for typos, broken links and anything religious you're unsure of.
 5. Commit and push: `git add -A && git -c user.name="Tabasum Majeed" -c user.email="noreply@github.com" commit -m "Add article: <title>" && git -c push.negotiate=true push origin main`. GitHub Pages updates in about a minute; verify the live URL with WebFetch.
 6. Update the tracker's Pillar/cluster status table (words, status), run an orphan/link check, then: article live URL, link the matching pin to it, note the date. Tell the user in two or three lines: title, link, word count — and which pin now points to it.
 
@@ -87,7 +87,7 @@ Target **1,900–2,300 words** — long enough to fully answer, never padded. A 
 - **Never** delete pages that pins already link to — Pinterest links live for years. If a page must move, leave a small page at the old URL that links to (or meta-refreshes to) the new one.
 
 ## Quality bar before saying "done"
-- 1,900–2,300 words of real substance; every section helps a mom do something.
+- Real substance, no padding; every section helps a mom do something.
 - Every Quran/hadith reference is accurate and attributed; nothing invented.
 - Main keyword in title, description, first paragraph and one H2; 2–3 internal links; book mentioned once, naturally.
 - Page renders well on phone and desktop; live URL works; tracker updated.

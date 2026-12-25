@@ -18,14 +18,13 @@ Google submission.
 5. Save 5 bullet notes of the research in the commit message or `docs/research-log.md`.
 
 ## B. Content must be rich (a reader should not need a second article)
-- 1,900–2,500 words (pillars 2,300–2,800). Never padded.
-- Every article has: a real-moment opening (not "In today's world"), 1 table, 1–2 scripts
-  (`<div class="script">`), 1 "Try this tonight" tip box, an age breakdown, common mistakes,
-  an honest "when it is harder / seek help" section, "Your one step this week".
+- As long as the question needs, usually 1,300–2,300 words (pillars up to 2,800). Never padded.
+- Choose only the parts that help this topic: a table, scripts, a tip box, an age breakdown, common mistakes, a plan. Not all of them every time (see D).
+- Always say honestly when to seek help if health, safety or feelings are involved.
 - At least 3 concrete specifics a competitor lacks (an exact script, a 2-week plan, a
   troubleshooting table, numbers, a worked example).
 - 3+ internal links (pillar once, 2 siblings), book once, printable/planner when it fits.
-- FAQ block of 3–5 real questions at the end (also gives rich-result chances).
+- A few real questions at the end, only ones the article has not already answered (also gives rich-result chances).
 
 ## C. Religious accuracy (non-negotiable)
 - **Never quote from memory.** Open quran.com / sunnah.com, read the full text, quote exactly,
@@ -35,16 +34,27 @@ Google submission.
   qualified scholar". No invented "Islamic proverbs".
 - Only state a statistic if we have the source link. Otherwise "research suggests" or leave it out.
 
-## D. 100% human voice (honest: no tool can *guarantee* passing every AI detector)
-- Voice: "The Wise Older Sister". Warm, direct, a little humor, short paragraphs.
-- Include something only a real mother would say: a small believable scene, a specific time of
-  day, a real objection ("but my 4-year-old won't sit still"). Ask the owner for one true
-  personal line per article when possible (marked `<!-- owner: add real story -->`).
-- Vary sentence length. Contractions. Occasional fragment. No lists of adjectives.
-- **Banned phrases:** "In today's fast-paced world", "navigate", "delve", "tapestry", "it is
-  important to note", "unlock", "game-changer", "journey" (overused), "Moreover/Furthermore"
-  chains, "In conclusion".
-- Read the draft aloud once; fix anything that sounds like a brochure.
+## D. Written by a person, for a person (owner, 25 Dec 2026: "I don't want my articles to be AI slop... give them a human touch... that will help people")
+What went wrong before: all 52 articles ended with "Your one step this week", about half opened with a clock time and a tired-mom scene, and nearly all had the same boxes in the same order. One article was fine; three in a row felt like a machine.
+
+**Real value (every article needs all of these)**
+1. **Answer first.** The main question is answered in the first two or three sentences. A scene may come after it, or not at all.
+2. **Something found, not just said.** At least one finding the reader has not met on page 1: a study or report opened and read in full, real numbers with a link, or a hadith with its story told properly. Say how old or small a study is.
+3. **Words she can use today:** an exact sentence to say, a message to send, a list to take with her.
+4. **An opinion.** Say what we would do and why, and when the advice does not fit. Do not list every option as equal.
+5. **What happens when it goes wrong.** Real plans fail on day 3. Say what to do then.
+
+**Human voice**
+- Plain words, contractions, the way a kind older sister talks. Particular things (chips, Nani on the phone, the baby's sock), not "a special moment".
+- Vary the shape. Check the last 3 articles: do not repeat their type of opening, section order or closing heading. No fixed boxes: use a table, script, tip box or age list only where it helps. Never use the heading "Your One Step This Week" again in new articles.
+- Avoid the machine habits: "It's not X, it's Y"; neat one-line morals at the end of sections; groups of three all the time; "Here's the thing"; "Breathe out"; strings of short fragments; the same comfort line in every article; em dashes everywhere.
+- Length is whatever answers the question well, usually 1,300 to 2,300 words. Cut anything said twice.
+
+**Honesty (never break)**
+- Never invent a story, a child, a reader, a quote or an experience and present it as real. Imagined scenes are "you" or "your daughter", never "my son" or "a mom told me".
+- True stories come only from the owner. In the approval message ask ONE easy question about her own life that fits the topic, and put her answer in, in her words. If she does not answer, remove the marker and publish without a story.
+
+**Last check:** read the whole article aloud. Cut every sentence that could sit in any other parenting article.
 
 ## E. Plagiarism check (before publish — free, no CAPTCHA)
 1. Pick 3 distinctive sentences (not Quran/hadith) from the finished article.
