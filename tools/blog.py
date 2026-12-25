@@ -99,13 +99,13 @@ def sidebar():
     pop = ''.join(f'<li><a href="{a["slug"]}.html">{html.escape(a["title"])}</a></li>' for a in popular)
     return f'''<aside class="side">
 <div class="box author"><img src="img/tabasum.jpg" alt="A Muslim mother in hijab holding wildflowers at sunrise" width="110" height="110" loading="lazy"><b>Assalamu alaykum, I'm Tabasum</b>
-<p>I write gentle, Sunnah-rooted help for Muslim moms — less yelling, more connection, and children whose good habits grow from a loving heart.</p><a href="about.html">More about me →</a></div>
+<p>I write gentle, Sunnah-rooted help for Muslim parents — less yelling, more connection, and children whose good habits grow from a loving heart.</p><a href="about.html">More about me →</a></div>
 <div class="box gift"><span class="chip">Free gift</span><b>Calm Mama Starter Kit</b><p>4 printable cards for calmer days: phrases, Sunnah calm-down steps, a bedtime routine and a planner.</p><a class="btn" href="free-starter-kit.html">Get it free</a></div>
 <div class="box"><span class="chip">New</span><a href="ramadan-planner.html"><img src="img/shop/ramadan-planner.jpg" alt="Ramadan Family Planner" width="1200" height="800" loading="lazy"></a><b>Ramadan Family Planner &amp; Kids Pack</b><p>19 printable pages to plan a calm, joyful Ramadan.</p><a href="ramadan-planner.html">See inside →</a></div>
 <div class="box"><b>Categories</b><ul class="topics">{topics}</ul></div>
 <div class="box"><b>Start here</b><ul class="pop">{pop}</ul></div>
 <div class="box book"><a href="book.html"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" loading="lazy"></a><b>Hearts Before Habits</b><p>The complete guide: the 4 C's, scripts, du'as and a 30-day plan.</p><a href="book.html">About the book →</a></div>
-<div class="box"><a class="btn pinbtn" href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Follow on Pinterest</a><p><a href="trending.html">See what Muslim moms are pinning now →</a></p></div>
+<div class="box"><a class="btn pinbtn" href="https://www.pinterest.com/digitalallio428/" target="_blank" rel="noopener">Follow on Pinterest</a><p><a href="trending.html">See what Muslim parents are pinning now →</a></p></div>
 </aside>'''
 
 
@@ -115,7 +115,7 @@ FILTERS = ('<div class="filters" role="group" aria-label="Filter posts by topic"
 # ---------- home
 HOME_SCHEMA = json.dumps({"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Islamic Parenting 101",
-     "description": "A gentle Islamic parenting blog for Muslim moms.", "publisher": {"@id": BASE + "/#org"},
+     "description": "A gentle Islamic parenting blog for Muslim parents.", "publisher": {"@id": BASE + "/#org"},
      "potentialAction": {"@type": "SearchAction", "target": BASE + "/articles.html?q={search_term_string}", "query-input": "required name=search_term_string"}},
     {"@type": "Organization", "@id": BASE + "/#org", "name": "Islamic Parenting 101", "url": BASE + "/",
      "logo": BASE + "/img/icon-512.png", "sameAs": ["https://www.pinterest.com/digitalallio428/"],
@@ -136,10 +136,10 @@ def guide_card(a):
 hero_imgs = [a.get('image') for a in guides[:3] if a.get('image')]
 collage = ''.join(f'<img class="h{i}" src="{im}" alt="" width="1200" height="800">' for i, im in enumerate(hero_imgs))
 PET = ''.join(f'<i style="left:{l}%;animation-delay:-{d}s;animation-duration:{t}s;--s:{sc}"></i>' for l, d, t, sc in [(6,0,14,1),(18,5,17,.7),(31,9,15,.9),(47,2,19,.6),(63,7,16,1.1),(78,11,18,.8),(90,4,15,.7)])
-page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
-     'Gentle, practical Islamic parenting for Muslim moms: Quran and Sunnah help on salah, Ramadan, discipline without yelling and raising kids who love Allah.', f'''
+page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Parents',
+     'Gentle, practical Islamic parenting for Muslim parents: Quran and Sunnah help on salah, Ramadan, discipline without yelling and raising kids who love Allah.', f'''
 <section class="hero home"><div class="flor" aria-hidden="true"></div><div class="petals" aria-hidden="true">{PET}</div>
-<div class="wrap hg"><div><div class="kick">FOR MUSLIM MOMS</div>
+<div class="wrap hg"><div><div class="kick">FOR MUSLIM PARENTS</div>
 <h1>Raise children who love Allah — from the heart.</h1>
 <p class="lead">Gentle, practical Islamic parenting from the Quran and Sunnah. Less yelling, more connection, and good habits that grow from a loving heart.</p>
 <div class="btns"><a class="btn" href="free-starter-kit.html">Get the free starter kit</a><a class="btn ghost" href="#start">Start here</a></div>
@@ -177,7 +177,7 @@ page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
 
 <section class="wrap hsec"><div class="aboutrow"><img src="img/tabasum.jpg" alt="A Muslim mother in hijab holding wildflowers at sunrise" width="200" height="200" loading="lazy">
 <div><div class="kick">ASSALAMU ALAYKUM</div><h2>I'm Tabasum, and I'm so glad you're here.</h2>
-<p>I write for Muslim mothers who love their children deeply and want to raise them close to Allah, without the yelling, guilt and power struggles. Everything here is rooted in the Quran and the example of the Prophet ﷺ, and written to be used tonight, not someday.</p>
+<p>I write for Muslim parents who love their children deeply and want to raise them close to Allah, without the yelling, guilt and power struggles. Everything here is rooted in the Quran and the example of the Prophet ﷺ, and written to be used tonight, not someday.</p>
 <p><a href="about.html">Read my story →</a></p></div></div></section>
 
 <section class="band c"><div class="wrap"><h2>Daily ideas on Pinterest</h2><p>Save gentle reminders, du'as and printables for your family.</p>
@@ -185,7 +185,7 @@ page('index.html', 'Islamic Parenting 101 — Gentle Parenting for Muslim Moms',
 <script type="application/ld+json">{HOME_SCHEMA}</script>''', on='index.html')
 
 # ---------- all posts
-page('articles.html', 'Blog — Islamic Parenting 101', 'Every post on the Islamic Parenting 101 blog: gentle, Sunnah-rooted help for Muslim moms on salah, Quran, Ramadan, discipline and faith.', f'''
+page('articles.html', 'Blog — Islamic Parenting 101', 'Every post on the Islamic Parenting 101 blog: gentle, Sunnah-rooted help for Muslim parents on salah, Quran, Ramadan, discipline and faith.', f'''
 <section class="bloghead"><div class="wrap"><div class="kick">THE BLOG</div><h1>All posts</h1><p class="lead">Gentle, Sunnah-rooted help for everyday parenting moments.</p></div></section>
 <div class="wrap blog"><div class="main">
 <label class="search"><span class="sr">Search posts</span><input type="search" id="q" placeholder="Search posts — e.g. fajr, tantrums, Ramadan" autocomplete="off"></label>
@@ -197,7 +197,7 @@ page('articles.html', 'Blog — Islamic Parenting 101', 'Every post on the Islam
 for slug, name, fname, blurb in TOPICS:
     posts = [a for a in REG if topic_of(a) == slug]
     posts = [a for a in posts if a['slug'] == slug] + sorted([a for a in posts if a['slug'] != slug], key=lambda a: a['date'], reverse=True)
-    page(fname, f'{name} — Islamic Parenting 101 Blog', f'{blurb} Posts for Muslim moms on {name.lower()}.', f'''
+    page(fname, f'{name} — Islamic Parenting 101 Blog', f'{blurb} Posts for Muslim parents on {name.lower()}.', f'''
 <section class="bloghead"><div class="wrap"><div class="kick">TOPIC</div><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p></div></section>
 <div class="wrap blog"><div class="main"><p>{TOPIC_INTRO[slug]}</p><h2 class="sec">Start with the guide</h2>{card(posts[0], big=True)}
 <h2 class="sec">More on {html.escape(name.lower())}</h2><div class="cards two">{''.join(card(a) for a in posts[1:])}</div>
@@ -224,7 +224,7 @@ for a in REG[:20]:
               f'<description>{html.escape(a["description"])}</description><enclosure url="{img}" type="image/jpeg" length="0"/></item>\n')
 rss = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
        f'<title>Islamic Parenting 101</title><link>{BASE}/</link><atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>'
-       f'<description>Gentle Islamic parenting for Muslim moms, from the Quran and Sunnah.</description><language>en</language>\n{items}</channel></rss>\n')
+       f'<description>Gentle Islamic parenting for Muslim parents, from the Quran and Sunnah.</description><language>en</language>\n{items}</channel></rss>\n')
 open('feed.xml', 'w', encoding='utf-8').write(rss)
 
 # ---------- sitemap

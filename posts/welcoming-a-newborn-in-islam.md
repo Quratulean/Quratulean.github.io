@@ -55,7 +55,7 @@ Abu Rafi' said: "I saw the Messenger of Allah (ﷺ) uttering the call to prayer 
 
 Here is the honest part. Scholars of hadith have graded this narration differently: some say hasan (acceptable), others say weak. Because of that, scholars differ on how strongly to recommend it. Some call it recommended, others a permissible custom. It is not a harm either way. If your family does it, do it gently and quietly. If you skip it, nobody has to feel guilty.
 
-A softer idea many moms love: whisper "Allah" or "Bismillah" while you hold your baby skin to skin. It costs nothing and it is the first thing your baby hears from you.
+A softer idea many parents love: whisper "Allah" or "Bismillah" while you hold your baby skin to skin. It costs nothing and it is the first thing your baby hears from you.
 
 ## 3. A Good Name (Day 1 to Day 7)
 
@@ -94,7 +94,7 @@ The hadith in Abu Dawud 2838 says the baby's head is shaved on the seventh day. 
 
 A narration in Jami' at-Tirmidhi (1519) says the Prophet (ﷺ) told Fatimah to shave the head of her son Hasan and give the weight of his hair in silver as charity. Scholars have graded this narration differently (some hasan, some weak), so many treat it as a nice custom, not a must. The idea behind it is lovely: your baby's first act in the world becomes a gift to someone in need.
 
-**A practical note for moms today:** if shaving feels like too much, or the baby's skin is delicate, ask a scholar and your doctor. Many families simply give a small amount to charity on the seventh day on behalf of the baby, and that is a sweet way to mark it.
+**A practical note for parents today:** if shaving feels like too much, or the baby's skin is delicate, ask a scholar and your doctor. Many families simply give a small amount to charity on the seventh day on behalf of the baby, and that is a sweet way to mark it.
 
 ## 6. The One Everyone Forgets: Your Rest
 

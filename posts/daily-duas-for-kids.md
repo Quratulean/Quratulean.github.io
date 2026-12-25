@@ -15,7 +15,7 @@ This guide gives you **12 daily duas for kids**: short, authentic supplications 
 
 *A note on accuracy:* below we give transliteration and meaning, with the source. For exact Arabic pronunciation, learn from a teacher or a trusted printed source and check any Arabic text before putting it on posters or printables.
 
-<div class="tip"><b>Free for you, mama:</b> 4 printable cards for calmer days, including a bedtime routine with du'as you can say with your child tonight. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
+<div class="tip"><b>Free for you:</b> 4 printable cards for calmer days, including a bedtime routine with du'as you can say with your child tonight. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
 
 ## Why Teach Duas Early?
 

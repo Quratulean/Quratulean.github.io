@@ -1,6 +1,6 @@
 ---
 title: How to Teach Quran to Kids at Home: A Gentle Guide
-description: How to teach Quran to kids at home — a simple daily routine, ideas by age, memorisation tips and what the Sunnah says, for busy Muslim moms.
+description: How to teach Quran to kids at home — a simple daily routine, ideas by age, memorisation tips and what the Sunnah says, for busy Muslim parents.
 date: 2026-11-23
 kicker: TEACHING KIDS SALAH & QURAN
 type: cluster
@@ -79,7 +79,7 @@ Here is a routine that works for most families:
 - Respect their questions, and treat them seriously. The Quran invites reflection (Quran 47:24).
 - Share how the Quran helps you in your own struggles.
 
-## Memorisation Tips That Work for Busy Moms
+## Memorisation Tips That Work for Busy Parents
 
 - **Short and often beats long and rare.** Five minutes daily beats one hour weekly.
 - **Listen, listen, listen.** Playing the same verses repeatedly while they play or eat quietly builds memory.

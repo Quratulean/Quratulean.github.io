@@ -68,8 +68,8 @@ ARTICLES = [
 # ---------- home
 cards = ''.join(f'''<a class="card" href="{f}">{f'<img src="{img}" alt="">' if img else '<div class="ph">☾</div>'}<div><h3>{t}</h3><p>{d}</p></div></a>''' for f, t, img, d, _ in ARTICLES)
 page('index.html', 'Islamic Parenting 101 — Gentle, Heart-First Muslim Parenting',
- 'Practical Islamic parenting for Muslim moms: gentle tips from the Quran and Sunnah, free printables, and the book Hearts Before Habits.',
- f'''<section class="hero">{FLOR}<div class="wrap hg"><div><div class="kick">FOR MUSLIM MOMS</div>
+ 'Practical Islamic parenting for Muslim parents: gentle tips from the Quran and Sunnah, free printables, and the book Hearts Before Habits.',
+ f'''<section class="hero">{FLOR}<div class="wrap hg"><div><div class="kick">FOR MUSLIM PARENTS</div>
 <h1>Raise children who love Allah — from the heart.</h1>
 <p class="lead">Gentle, practical Islamic parenting from the Quran and Sunnah. Less yelling, more connection — and children whose good habits grow from a loving heart.</p>
 <div class="btns"><a class="btn" href="book.html">Discover the book</a><a class="btn ghost" href="printables.html">Free printables</a></div></div>
@@ -83,7 +83,7 @@ page('index.html', 'Islamic Parenting 101 — Gentle, Heart-First Muslim Parenti
 <section class="band"><div class="wrap c"><h2>Free Salah Tracker for kids</h2><p>Print it, stick it on the fridge, and watch the habit grow — one colored box at a time.</p><a class="btn" href="printables.html">Get the free printables</a></div></section>''')
 
 # ---------- book
-page('book.html', 'Hearts Before Habits — Islamic Parenting for Muslim Moms',
+page('book.html', 'Hearts Before Habits — Islamic Parenting for Muslim Parents',
  'Hearts Before Habits by Tabasum Majeed: an Islamic parenting guide built on the 4 C\'s — Connection, Character, Consciousness and Correction.',
  f'''<section class="wrap book">{FLOR}<img class="cover big" src="img/cover.jpg" alt="Hearts Before Habits book cover">
 <div><div class="kick">THE BOOK</div><h1>Hearts Before Habits</h1><p class="lead">Islamic Parenting Guide to Raise Righteous Children — by Tabasum Majeed</p>
@@ -120,7 +120,7 @@ page('book.html', 'Hearts Before Habits — Islamic Parenting for Muslim Moms',
 <p class="sm">As an Amazon Associate I earn from qualifying purchases.</p></section>''')
 
 # ---------- articles index
-page('articles.html', 'Articles — Islamic Parenting 101', 'Gentle Islamic parenting articles for Muslim moms.',
+page('articles.html', 'Articles — Islamic Parenting 101', 'Gentle Islamic parenting articles for Muslim parents.',
  f'<section class="wrap"><h1 class="c">Articles</h1><div class="cards">{cards}</div></section>')
 
 for f, t, img, d, body in ARTICLES:

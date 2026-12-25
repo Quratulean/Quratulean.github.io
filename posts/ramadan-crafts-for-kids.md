@@ -152,7 +152,7 @@ To make the trickiest crafts easier, we made a free 3-page printable: the **moon
 
 Craft time can turn into shouting about glue on the sofa. A few small habits help:
 
-- **Choose a time when you have energy.** For many fasting mums that is after Asr, before cooking starts, or on a weekend morning.
+- **Choose a time when you have energy.** For many fasting parents that is after Asr, before cooking starts, or on a weekend morning.
 - **Cover the table** with an old cloth or newspaper before you begin, so you are not anxious about mess.
 - **Prepare the hard parts the night before.** Pre-cut shapes save tears.
 - **Keep it short.** Twenty minutes is plenty. Stop while they still want more.

@@ -55,7 +55,7 @@ And listen to Luqman, the model of a wise parent. He speaks to his son with the 
 
 ## Gentle Is Not the Same as Permissive
 
-Many moms fear that gentleness means losing control. It helps to look at the difference.
+Many parents fear that gentleness means losing control. It helps to look at the difference.
 
 | | Permissive | Harsh | Gentle and firm |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Every parent snaps sometimes. What matters is what happens next. Go back, get lo
 
 ## Gentle Parenting and Worship
 
-Many moms worry that gentleness will make their children careless about prayer. In fact, the opposite tends to happen. Salah that is connected to love and calm routines becomes something the child *wants*; salah pushed through anger becomes something the child dreads.
+Many parents worry that gentleness will make their children careless about prayer. In fact, the opposite tends to happen. Salah that is connected to love and calm routines becomes something the child *wants*; salah pushed through anger becomes something the child dreads.
 
 The well-known narration about teaching children to pray at seven (in Sunan Abi Dawud) describes training them *gradually*, over years. Scholars discuss how to understand its mention of firmness at ten, and contemporary scholars stress that nothing in it allows harm or humiliation — if you have questions about it, please ask a qualified scholar you trust. What we can say with confidence is that the Prophet ﷺ was gentle with children, and prayer is meant to be the coolness of the eye, not a battleground. Our guide [Teaching Kids Salah by Age](teaching-salah-by-age.html) shows what this looks like from toddlerhood to the teens, and [How to Get Kids Up for Fajr Without a Fight](get-kids-up-for-fajr.html) tackles the hardest prayer of all.
 
@@ -142,6 +142,6 @@ Say them often, slowly, for each child by name. A mother's du'a is never wasted.
 
 Choose *one* gentle habit and practise it for seven days. Maybe it is getting down to your child's eye level before you correct. Maybe it is saying "I'm sorry" once when you are too loud. Or maybe it is adding a kiss on the forehead to your goodbye. Small, repeated acts are what shape a childhood.
 
-If you want a complete, step-by-step plan with scripts, du'as and a 30-day program, my book [Hearts Before Habits](book.html) was written for moms exactly like you — and you can start today with the free [printable routines](printables.html).
+If you want a complete, step-by-step plan with scripts, du'as and a 30-day program, my book [Hearts Before Habits](book.html) was written for parents exactly like you — and you can start today with the free [printable routines](printables.html).
 
 *Heart first. Habit second. You are doing better than you think.*

@@ -111,7 +111,7 @@ If your child cries because they couldn't finish: "I'm proud of you for trying. 
 - **Making failure shameful.** Shame backfires.
 - **Ignoring warning signs.** If your child looks unwell, stop.
 
-## For Moms Who Are Also Fasting
+## For Parents Who Are Also Fasting
 
 You're doing double duty: fasting yourself while caring for kids. Plan simple meals, ask for help, rest when you can, and remember that your patience is worship. See [How to Stop Yelling at Your Kids](how-to-stop-yelling-at-your-kids.html) if afternoon tempers get short. If you're pregnant, nursing, ill or recovering, ask your doctor and a qualified scholar about your own situation.
 

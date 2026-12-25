@@ -86,7 +86,7 @@ MORE = {
 <p>A tracker should help a child notice progress. It should never be used to shame. Don't compare brothers and sisters, and don't take away colours already earned. If there is a gap, try this:</p>
 <div class="script">"I see Asr was tricky this week. What would make it easier? Shall we pray it together tomorrow?"</div>
 <p>If mornings are the hard part, here is <a href="get-kids-up-for-fajr.html">how to get kids up for Fajr without shouting</a>.</p>
-<h2>Questions moms ask</h2>
+<h2>Questions parents ask</h2>
 <h3>Can I print it more than once?</h3><p>Yes. Print a new one each month and one for each child. It is free for personal and family use.</p>
 <h3>Can we use it in Ramadan?</h3><p>Yes, 30 rows suit the month well. For fasting, Quran and good deeds pages too, see the <a href="ramadan-planner.html">Ramadan Family Planner</a>.</p>
 <h3>What about an older girl on days she does not pray?</h3><p>Leave those rows blank or draw a small flower, and let her know in private that this is normal and nothing to explain to anyone.</p>""",
@@ -104,7 +104,7 @@ MORE = {
 <p>It can, if the ticks become the point. So don't pay for them or compare children. Talk about who was helped and about pleasing Allah, and after a few weeks put the page away for a while. The habit should be able to stand without the paper.</p>
 <h2>A good deeds chart for Ramadan</h2>
 <p>Print four or five copies and you have a simple good deeds chart for the whole month. You can pair it with our <a href="ramadan-activities-for-muslim-kids.html">Ramadan activities for kids</a>, or use the 30-day good deeds calendar inside the <a href="ramadan-planner.html">Ramadan Family Planner</a>.</p>
-<h2>Questions moms ask</h2>
+<h2>Questions parents ask</h2>
 <h3>What age is it best for?</h3><p>About 4 to 10. Younger children can point while you tick. Older ones may like to write their own deeds on the back.</p>
 <h3>Can I use it in a class or weekend school?</h3><p>It is free for personal and family use. For a class, please <a href="contact.html">send me a message</a> first.</p>
 <p>For more words that notice good character, read <a href="phrases-every-child-needs-to-hear.html">phrases every child needs to hear</a>.</p>""",
@@ -124,7 +124,7 @@ MORE = {
 <p>Popcorn and whole grapes are choking risks for little ones, so leave popcorn out for under-fives and always cut grapes lengthwise. Check your school's allergy rules too.</p>
 <h2>Is it halal? Two things to check</h2>
 <p>Look for gelatine in sweets, marshmallows and some yoghurts, and check that any meat is halal. If you are unsure about an ingredient, ask the maker or a scholar you trust.</p>
-<h2>Questions moms ask</h2>
+<h2>Questions parents ask</h2>
 <h3>What if my child brings it all back?</h3><p>Pack less, and keep one food you know they eat. Try one new thing a week, in a tiny amount.</p>
 <h3>Can older children use it themselves?</h3><p>Yes. Stick the ideas page on the fridge, let them fill in their own row, and check the box together the first few times.</p>
 <p>Want the ideas with more detail? See all <a href="halal-lunchbox-ideas-for-kids.html">40 halal lunchbox ideas for kids</a>. In Ramadan, our <a href="ramadan-meal-plan-with-kids.html">family Ramadan meal plan</a> covers suhoor and iftar.</p>""",

@@ -1,5 +1,5 @@
 ---
-title: Ramadan with Kids: The Complete Guide for Muslim Moms
+title: Ramadan with Kids: The Complete Guide for Muslim Parents
 description: Ramadan with kids made joyful — how to prepare, what to do by age, simple traditions, fasting tips and a month-long plan for a calm, meaningful Ramadan.
 date: 2026-11-23
 kicker: RAMADAN WITH KIDS
@@ -10,7 +10,7 @@ image: img/photos/ramadan-with-kids.jpg
 
 It is the last week of Shaban. The shopping list is long, the house is a bit of a mess, and you are quietly worried. Last year Ramadan flew by in a blur of cooking, tired tempers and "I'll do better next time." This year you want something different: a Ramadan your children will remember with a smile, not just a month of cranky afternoons and a kitchen full of dishes.
 
-The good news is that **Ramadan with kids** doesn't need to be perfect or Pinterest-fancy. It needs a little planning, a lot of warmth, and a few simple traditions that repeat every day. This guide gives you exactly that: how to prepare, what to do at each age, how to handle fasting gently, ideas for the last ten nights, and a realistic daily rhythm for a busy mom.
+The good news is that **Ramadan with kids** doesn't need to be perfect or Pinterest-fancy. It needs a little planning, a lot of warmth, and a few simple traditions that repeat every day. This guide gives you exactly that: how to prepare, what to do at each age, how to handle fasting gently, ideas for the last ten nights, and a realistic daily rhythm for a busy parent.
 
 *A note on timing:* Ramadan 2027 is expected to begin around early-to-mid February 2027, depending on the moon sighting in your area. That means the best time to start preparing is now, in the weeks before.
 
@@ -34,7 +34,7 @@ Start two to four weeks before Ramadan.
 
 **Get the printables ready.** Our free [Salah tracker and good-deeds checklist](printables.html) works beautifully through Ramadan.
 
-**Lighten your own load.** Cook and freeze meals if you can, simplify the menu, and agree on shared household jobs. A calmer mom makes for a calmer Ramadan.
+**Lighten your own load.** Cook and freeze meals if you can, simplify the menu, and agree on shared household jobs. A calmer parent makes for a calmer Ramadan.
 
 <div class="tip"><b>Try this tonight:</b> Ask each child: "What is one thing you'd like our family to do together this Ramadan?" Write every answer down. Choose two or three to make real.</div>
 
@@ -61,7 +61,7 @@ Toddlers don't fast and don't need to understand the details. What they remember
 - Decorate with them: moon-and-star paper chains, a little lantern, a "Ramadan Mubarak" banner.
 - Let them hold a date and say "Bismillah" before eating it at iftar.
 - Bring them near you when you pray, even briefly.
-- Keep the same bedtime as much as possible; a rested toddler makes a calmer mom.
+- Keep the same bedtime as much as possible; a rested toddler makes a calmer parent.
 
 ### Little Kids (4–7): Make It a Treasure Hunt
 

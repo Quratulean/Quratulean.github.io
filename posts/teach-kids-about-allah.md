@@ -1,6 +1,6 @@
 ---
 title: How to Teach Kids About Allah: Love First, Always
-description: How to teach kids about Allah with love, not fear — simple words by age, stories, Allah's names, answers to hard questions and everyday habits for Muslim moms.
+description: How to teach kids about Allah with love, not fear — simple words by age, stories, Allah's names, answers to hard questions and everyday habits for Muslim parents.
 date: 2026-11-23
 kicker: ISLAMIC PARENTING
 type: cluster

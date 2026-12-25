@@ -5,7 +5,7 @@ date: 2026-12-08
 kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
-keywords: ramadan vision board, ramadan vision board ideas, ramadan goals for muslim moms, ramadan intentions, ramadan vision board for kids, muslim vision board
+keywords: ramadan vision board, ramadan vision board ideas, ramadan goals for muslim parents, ramadan intentions, ramadan vision board for kids, muslim vision board
 image: img/photos/ramadan-vision-board.jpg
 ---
 
@@ -205,4 +205,4 @@ If you are going through illness, grief, a new baby or a difficult season, simpl
 
 Write three intentions for Ramadan on a sheet of paper. Choose one picture for each, and put them on your fridge. You have started your board.
 
-For a full month-long plan, see our guide to [Ramadan with kids](ramadan-with-kids.html), and the [30-day Ramadan countdown for kids](ramadan-countdown-for-kids.html) to build excitement. For the heart behind it all, the book [Hearts Before Habits](book.html) is written for Muslim mothers. Heart first. Habit second.
+For a full month-long plan, see our guide to [Ramadan with kids](ramadan-with-kids.html), and the [30-day Ramadan countdown for kids](ramadan-countdown-for-kids.html) to build excitement. For the heart behind it all, the book [Hearts Before Habits](book.html) is written for Muslim parents. Heart first. Habit second.

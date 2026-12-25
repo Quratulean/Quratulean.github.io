@@ -201,4 +201,4 @@ If your child cannot stop, becomes very angry or distressed when screens are rem
 
 Pick **one** screen-free anchor, such as no screens at Maghrib or at meals, and one replacement from the list. Tell your child the plan the night before, keep it light and keep it for a full week.
 
-For more calm, practical help for the whole family, see [Islamic Parenting: The Complete Guide](islamic-parenting-guide.html), and the book [Hearts Before Habits](book.html), written for Muslim mothers. Heart first. Habit second.
+For more calm, practical help for the whole family, see [Islamic Parenting: The Complete Guide](islamic-parenting-guide.html), and the book [Hearts Before Habits](book.html), written for Muslim parents. Heart first. Habit second.

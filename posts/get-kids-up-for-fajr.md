@@ -158,7 +158,7 @@ Don't panic. Teach the child the practical and spiritual rule in a loving way: i
 
 ## If Fajr Is Hard for You Too
 
-Many mothers are exhausted, especially with babies. Allah knows your situation. Pray when you can, make up what you miss, and ask a scholar if you have questions about your circumstances. Do not let guilt steal your peace. A tired mom who is trying is still pleasing to Allah.
+Many mothers are exhausted, especially with babies. Allah knows your situation. Pray when you can, make up what you miss, and ask a scholar if you have questions about your circumstances. Do not let guilt steal your peace. A tired parent who is trying is still pleasing to Allah.
 
 ## FAQ
 

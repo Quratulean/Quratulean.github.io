@@ -5,7 +5,7 @@ date: 2026-12-02
 kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
-keywords: ramadan family routine, ramadan daily schedule for families, ramadan routine with kids, ramadan schedule for moms, ramadan suhoor routine, ramadan taraweeh with kids
+keywords: ramadan family routine, ramadan daily schedule for families, ramadan routine with kids, ramadan schedule for parents, ramadan suhoor routine, ramadan taraweeh with kids
 image: img/photos/ramadan-family-routine.jpg
 ---
 
@@ -80,7 +80,7 @@ Many mothers feel torn between prayer and children. A few ideas:
 
 For related guidance, see [Praying With Kids Around You](praying-with-kids-around-you.html).
 
-## Easy Meals for Tired Moms
+## Easy Meals for Tired Parents
 
 You do not need elaborate recipes. Plan a simple pattern:
 

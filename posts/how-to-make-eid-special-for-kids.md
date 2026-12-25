@@ -1,5 +1,5 @@
 ---
-title: How to Make Eid Special for Kids: A Calm Mom's Plan
+title: How to Make Eid Special for Kids: A Calm Parent's Plan
 description: How to make Eid special for kids without wearing yourself out: Sunnah traditions, an Eid morning timeline, ideas by age, scripts and a 2-week plan.
 date: 2026-12-10
 kicker: RAMADAN WITH KIDS

@@ -162,7 +162,7 @@ def build_post(meta, body_md, registry):
              f'<a href="https://www.facebook.com/sharer/sharer.php?u={enc(url)}" target="_blank" rel="noopener">Facebook</a>'
              f'<a href="mailto:?subject={enc(meta["title"])}&amp;body={enc(url)}">Email</a></div>')
     authorbox = ('<div class="authorbox"><img src="img/tabasum.jpg" alt="Tabasum Majeed, author of Islamic Parenting 101" width="80" height="80" loading="lazy"><div><b>Written by Tabasum Majeed</b>'
-                 '<p>Author of <i>Hearts Before Habits</i>. I share gentle, Sunnah-rooted help for Muslim moms — heart first, habit second. '
+                 '<p>Author of <i>Hearts Before Habits</i>. I share gentle, Sunnah-rooted help for Muslim parents — heart first, habit second. '
                  '<a href="about.html">About me</a> · <a href="articles.html">More posts</a></p></div></div>')
     main = f'''<article class="wrap art">
 <div class="kick">{html.escape(meta.get("kicker", "ISLAMIC PARENTING"))}</div>

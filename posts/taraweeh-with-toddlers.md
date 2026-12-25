@@ -1,11 +1,11 @@
 ---
-title: Taraweeh With Toddlers: A Calm Plan for Muslim Moms
+title: Taraweeh With Toddlers: A Calm Plan for Muslim Parents
 description: Taraweeh with toddlers feels impossible. Here is a calm, realistic plan: home or masjid options, a quiet bag, scripts for little ones and guilt-free choices.
 date: 2026-12-07
 kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
-keywords: taraweeh with toddlers, ramadan with toddlers, taraweeh with kids, praying taraweeh with a baby, ramadan toddler routine, mom ramadan guilt
+keywords: taraweeh with toddlers, ramadan with toddlers, taraweeh with kids, praying taraweeh with a baby, ramadan toddler routine, parent ramadan guilt
 image: img/photos/taraweeh-with-toddlers.jpg
 ---
 

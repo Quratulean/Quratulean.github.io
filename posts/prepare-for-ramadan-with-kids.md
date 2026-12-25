@@ -11,7 +11,7 @@ image: img/photos/prepare-for-ramadan-with-kids.jpg
 
 It is the night before the first fast. You are standing in the kitchen at 11 pm, no suhoor groceries in the house, a child who has "forgotten" how to sleep before 10, and a very quiet voice in your head: *I wanted this year to be different.*
 
-Every mom knows that night. The good news is that Ramadan 2027 is expected around **8 February** (the exact day depends on moon sighting), and you are reading this weeks early. That is the whole secret of a calm Ramadan: the preparation is not a big list on the last weekend. It is a few small changes, spread over a month or six weeks. This guide shows **how to prepare for Ramadan with kids**, what the Prophet ﷺ did before Ramadan, and a simple week-by-week plan. It is part of our guide [Ramadan with Kids](ramadan-with-kids.html).
+Every parent knows that night. The good news is that Ramadan 2027 is expected around **8 February** (the exact day depends on moon sighting), and you are reading this weeks early. That is the whole secret of a calm Ramadan: the preparation is not a big list on the last weekend. It is a few small changes, spread over a month or six weeks. This guide shows **how to prepare for Ramadan with kids**, what the Prophet ﷺ did before Ramadan, and a simple week-by-week plan. It is part of our guide [Ramadan with Kids](ramadan-with-kids.html).
 
 ## What Did the Prophet ﷺ Do Before Ramadan?
 
@@ -33,7 +33,7 @@ None of this asks anything of your children. Children are not required to fast. 
 
 ## Why Starting Early Helps Kids
 
-Children do badly with sudden change. When the whole house shifts on day one (new sleep, new meals, new rules), tired kids melt down and tired moms yell. When the changes come slowly, they feel like part of normal life.
+Children do badly with sudden change. When the whole house shifts on day one (new sleep, new meals, new rules), tired kids melt down and tired parents yell. When the changes come slowly, they feel like part of normal life.
 
 Allah says Ramadan is the month "in which was revealed the Qur'an, a guidance for the people", and also: "Allah intends for you ease and does not intend for you hardship" (Quran 2:185). Preparing early is how you bring that ease into your home. Fasting was prescribed "that you may become righteous" (Quran 2:183). The goal is a heart that grows, not a house that survives.
 

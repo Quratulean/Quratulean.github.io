@@ -12,7 +12,7 @@ Your five-year-old has rolled out their little prayer mat, stood on it for exact
 
 Take a breath. Teaching salah is one of the longest, most rewarding projects of parenthood — and it is not meant to be done in a week. This guide shows you **how to teach kids salah** step by step, from toddlers to teens, using the Sunnah's own approach: start early, keep it loving, build slowly, and stay patient. You will find what to do at each age, what to say, what to avoid, and a simple home routine.
 
-<div class="tip"><b>Free for you, mama:</b> A 30-day Salah Tracker to print and stick on the fridge. Your child colours a box for each prayer, so you can stop reminding and start cheering. <a href="free-salah-tracker.html"><b>Get the free Salah Tracker &rarr;</b></a></div>
+<div class="tip"><b>Free for you:</b> A 30-day Salah Tracker to print and stick on the fridge. Your child colours a box for each prayer, so you can stop reminding and start cheering. <a href="free-salah-tracker.html"><b>Get the free Salah Tracker &rarr;</b></a></div>
 
 ## Start With the Big Idea: Love Before Rules
 

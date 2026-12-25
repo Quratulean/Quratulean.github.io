@@ -23,9 +23,9 @@ UPDATED = 'November 24, 2026'
 
 FOOTER = f'''<footer><div class="wrap">
 <div class="fcols"><div class="fbrand"><div class="fl"><img src="img/logo-v2.jpg" alt="" width="64" height="64"><div><b>Islamic Parenting 101</b><br>Nurturing children's hearts before shaping their habits.</div></div>
-<p class="sm">Gentle, Sunnah-rooted help for Muslim moms, by Tabasum Majeed.</p><span class="socrow">{SOC}</span></div>
+<p class="sm">Gentle, Sunnah-rooted help for Muslim parents, by Tabasum Majeed.</p><span class="socrow">{SOC}</span></div>
 <div><b class="fh">Read</b><a href="articles.html">All posts</a><a href="topic-islamic-parenting.html">Islamic Parenting</a><a href="topic-gentle-parenting.html">Gentle Parenting</a><a href="topic-salah-and-quran.html">Salah &amp; Quran</a><a href="topic-ramadan.html">Ramadan</a></div>
-<div><b class="fh">Free resources</b><a href="free-starter-kit.html">Free Starter Kit</a><a href="printables.html">Free Printables</a><a href="tracker.html">Salah Tracker App</a><a href="resources.html">Recommended</a></div>
+<div><b class="fh">Free resources</b><a href="free-starter-kit.html">Free Starter Kit</a><a href="kids.html">Kids Activities</a><a href="printables.html">Free Printables</a><a href="tracker.html">Salah Tracker App</a><a href="resources.html">Recommended</a></div>
 <div><b class="fh">Shop &amp; more</b><a href="book.html">Hearts Before Habits</a><a href="ramadan-planner.html">Ramadan Planner</a><a href="goals-habit-kit.html">2027 Goals Kit</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><a href="{PIN}" target="_blank" rel="noopener">Pinterest</a></div></div>
 <p class="sm legal"><a href="privacy.html">Privacy Policy</a> · <a href="disclaimer.html">Disclaimer &amp; Affiliate Disclosure</a> · <a href="terms.html">Terms of Use</a> · <a href="refund-policy.html">Refund Policy</a></p>
 <p class="sm">© 2026 Tabasum Majeed · Islamic Parenting 101. This site shares general educational and spiritual guidance; it is not a substitute for professional or scholarly advice. As an Amazon Associate I earn from qualifying purchases. Some images on this site are AI-generated, for illustration only.</p></div></footer>'''
@@ -207,7 +207,7 @@ for _slug, (_name, _items) in EXTRAS.items():
                         f'<b>{html.escape(_n)}</b><span>{html.escape(_w)}</span><em>{_cta}</em></a>')
     EXTRAS_HTML += '</div>'
 EXTRAS_HTML += ('<div class="box book" style="margin-top:30px;text-align:center"><img src="img/cover.jpg" alt="Hearts Before Habits book cover" width="150">'
-                '<h2>Hearts Before Habits</h2><p>The gentle Islamic parenting guide for Muslim moms. Heart first. Habit second.</p>'
+                '<h2>Hearts Before Habits</h2><p>The gentle Islamic parenting guide for Muslim parents. Heart first. Habit second.</p>'
                 '<p><a class="btn" href="book.html">Kindle $4.99 · Paperback $14.99</a></p></div>')
 
 page('printables.html', 'Free Islamic Printables for Muslim Kids',
@@ -231,7 +231,7 @@ page('printables.html', 'Free Islamic Printables for Muslim Kids',
 
 page('trending.html', 'Trending on Pinterest: Muslim Mom & Ramadan Ideas',
      'What parents are searching and pinning on Pinterest right now, from vision boards to screen-free play and Ramadan planners, with our guides for each.', """
-<section class="wrap art"><div class="kick">TRENDING</div><h1>Trending on Pinterest for Muslim Moms</h1>
+<section class="wrap art"><div class="kick">TRENDING</div><h1>Trending on Pinterest for Muslim Parents</h1>
 <p class="lead">What parents are searching for right now, and the guides we wrote for each idea. Updated 8 December 2026 from Pinterest's public ideas pages and its 2026 Parenting Trend Report.</p>
 <h2>Parenting trends</h2>
 <div class="recs">
@@ -271,7 +271,7 @@ INSIDE = [('Family intentions & pre-Ramadan checklist', 'Start calm, two weeks b
           ('Last ten nights planner', 'A small, special plan for each night.'),
           ('Kids pages', 'Word search with answers, colouring page, My Ramadan journal and a Ramadan Star award.')]
 page('ramadan-planner.html', 'Ramadan Family Planner & Kids Activity Pack (Printable)',
-     'A 19-page printable Ramadan planner for Muslim moms: good-deeds calendar, fasting and salah trackers, Quran tracker, du\'as and kids activities.', f'''
+     'A 19-page printable Ramadan planner for Muslim parents: good-deeds calendar, fasting and salah trackers, Quran tracker, du\'as and kids activities.', f'''
 <section class="wrap art" style="max-width:1000px"><div class="kick">RAMADAN 2027 · PRINTABLE PACK</div>
 <h1>Our Family Ramadan Planner &amp; Kids Activity Pack</h1>
 <p class="lead">19 gentle, printable pages to plan a calm Ramadan — and help your children <b>love</b> the blessed month, not just get through it.</p>
@@ -302,10 +302,10 @@ KIN = [('Looking back at 2026 &amp; my intentions for 2027', 'Start with gratitu
        ('Weekly planner &amp; kids’ good-habits chart', 'Your week on one page, plus a star chart for each child.'),
        ('Monthly check-in, du’a list, mama refill menu', 'Ten quiet minutes a month to adjust without guilt.'),
        ('Ramadan 2027 head start', 'A January to-do list so Ramadan doesn’t sneak up on you.')]
-page('goals-habit-kit.html', '2027 Goals & Habit Kit for Muslim Moms (Printable)',
-     'An 18-page printable 2027 goal planner and habit tracker for Muslim moms: salah and Quran trackers, monthly check-ins, a weekly planner and a kids habit chart.', f'''
+page('goals-habit-kit.html', '2027 Goals & Habit Kit for Muslim Parents (Printable)',
+     'An 18-page printable 2027 goal planner and habit tracker for Muslim parents: salah and Quran trackers, monthly check-ins, a weekly planner and a kids habit chart.', f'''
 <section class="wrap art" style="max-width:1000px"><div class="kick">2027 · PRINTABLE KIT</div>
-<h1>The 2027 Goals &amp; Habit Kit for Muslim Moms</h1>
+<h1>The 2027 Goals &amp; Habit Kit for Muslim Parents</h1>
 <p class="lead">18 gentle, printable pages to set a few real goals, build small daily habits — salah, Quran, rest, family — and check in each month <b>without guilt</b>.</p>
 <p class="btns">{kbuy}</p>
 <p class="meta" style="text-align:center;margin:-6px 0 18px"><b>Instant PDF download</b> · US Letter &amp; A4 · print the monthly pages as often as you like</p>
@@ -398,7 +398,7 @@ MENU = ('<button class="menubtn" type="button" aria-label="Open menu" aria-expan
 # sitewide book announcement bar (docs/book-500-system.md): one offer, under the header,
 # injected before <main> with markers so the pass stays idempotent; skipped on book.html
 ANNBAR = ('<!--ANNBAR--><div class="annbar"><span>Hearts Before Habits is here — '
-          'the gentle Islamic parenting guide for Muslim moms</span>'
+          'the gentle Islamic parenting guide for Muslim parents</span>'
           '<a href="book.html">Kindle $4.99 · Paperback $14.99 →</a></div><!--/ANNBAR-->\n')
 ICONS = ('<link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">'
          '<link rel="apple-touch-icon" href="/img/icon-180.png">'
@@ -426,7 +426,7 @@ def nav_for(f):
 
 PRODUCTS = {  # page: (name, price, image, buy link; no link = not on sale, so no Product data)
     'ramadan-planner.html': ('Ramadan Family Planner & Kids Activity Pack', '7.00', 'img/shop/ramadan-planner.jpg', SHOP),
-    'goals-habit-kit.html': ('2027 Goals & Habit Kit for Muslim Moms', '9.00', 'img/shop/goals-kit.jpg', KIT),
+    'goals-habit-kit.html': ('2027 Goals & Habit Kit for Muslim Parents', '9.00', 'img/shop/goals-kit.jpg', KIT),
 }
 for f in sorted(glob.glob('*.html')):
     s = open(f, encoding='utf-8').read()

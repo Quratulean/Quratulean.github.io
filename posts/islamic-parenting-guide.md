@@ -1,6 +1,6 @@
 ---
-title: Islamic Parenting: The Complete Guide for Muslim Moms
-description: Islamic parenting explained simply — the Quran and Sunnah foundations, daily habits, discipline, faith and character, with real scripts for Muslim moms.
+title: Islamic Parenting: The Complete Guide for Muslim Parents
+description: Islamic parenting explained simply — the Quran and Sunnah foundations, daily habits, discipline, faith and character, with real scripts for Muslim parents.
 date: 2026-11-23
 kicker: ISLAMIC PARENTING
 type: pillar
@@ -8,7 +8,7 @@ keywords: islamic parenting, how to raise muslim children, tarbiyah, muslim pare
 image: img/photos/islamic-parenting-guide.jpg
 ---
 
-You tucked the kids into bed an hour ago, and now you are lying awake with the same quiet question that visits many Muslim mothers: *Am I raising them well? Will they love Allah? Will they stay close to us and to their deen when they grow up?*
+You tucked the kids into bed an hour ago, and now you are lying awake with the same quiet question that visits many Muslim parents: *Am I raising them well? Will they love Allah? Will they stay close to us and to their deen when they grow up?*
 
 If that question has ever kept you up, you are in good company. **Islamic parenting** is not about being perfect, memorising a list of rules, or raising "perfect" children. It is about walking a path of love, mercy, example and du'a, and trusting Allah with the results. This guide gives you the big picture: the foundations from the Quran and Sunnah, the habits that matter most, how to handle discipline and mistakes, and where to go next for practical help.
 

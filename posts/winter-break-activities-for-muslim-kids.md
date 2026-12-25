@@ -167,7 +167,7 @@ Feeling left out isn't weak faith. If bigger questions are coming, we have [calm
 
 Some breaks are heavy. Maybe you're working, ill, alone with the children, or money is tight. Then your list is numbers 1, 3 and 5, and that's a good break. Ask one friend to swap an afternoon with you.
 
-If your child seems very low, very worried or not themselves for more than a couple of weeks, please speak to your doctor or a qualified counsellor. The same goes for you, Mama. Dark months can weigh on people, and asking for help is a strong thing to do.
+If your child seems very low, very worried or not themselves for more than a couple of weeks, please speak to your doctor or a qualified counsellor. The same goes for you. Dark months can weigh on people, and asking for help is a strong thing to do.
 
 If you'd like the bigger picture behind all this, start with our [Islamic parenting guide](islamic-parenting-guide.html). And if you want faith at home to feel warm instead of forced, that's the heart of my book, [Hearts Before Habits](book.html).
 

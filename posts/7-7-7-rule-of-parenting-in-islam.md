@@ -56,7 +56,7 @@ This is the part I wish travelled as fast as the graphic. There *are* authentic 
 
 > "Command your children to pray when they become seven years old, and beat them for it (prayer) when they become ten years old; and arrange their beds (to sleep) separately." (Sunan Abi Dawud 495, graded hasan sahih by al-Albani)
 
-I've given you the whole narration, because moms deserve the whole text and not a trimmed one. The line about ten is the one that makes many of us uneasy. Scholars have discussed it at length and placed heavy limits on it, and it is never permission to hurt a child, to hit in anger or to hit the face. If this part troubles you, or it was used against you as a child, please speak to a qualified scholar you trust. I've written more in [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
+I've given you the whole narration, because parents deserve the whole text and not a trimmed one. The line about ten is the one that makes many of us uneasy. Scholars have discussed it at length and placed heavy limits on it, and it is never permission to hurt a child, to hit in anger or to hit the face. If this part troubles you, or it was used against you as a child, please speak to a qualified scholar you trust. I've written more in [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
 
 Notice the shape of it, though. Three years between being told to pray and any talk of consequences. That's a lot of prayer times of inviting, showing and praying beside them first.
 
@@ -177,7 +177,7 @@ Pick one child. Write their name on a sticky note with one word under it: *play*
 
 That's all the method you need. The heart goes first and the habits follow, which is the whole idea behind my book [Hearts Before Habits](book.html), if you'd like to keep going. And for the bigger picture from birth to the teen years, start with our [Islamic parenting guide](islamic-parenting-guide.html).
 
-## Questions moms ask
+## Questions parents ask
 
 ### Is the 7-7-7 rule a hadith?
 

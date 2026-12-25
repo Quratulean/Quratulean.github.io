@@ -15,7 +15,7 @@ If that moment feels familiar, you are not a bad mother. You are a tired one, ca
 
 This article walks you through seven steps you can start using today, why each one works, and what to actually say in the heat of the moment.
 
-<div class="tip"><b>Free for you, mama:</b> Print the Sunnah calm-down steps and put them where you usually lose it, so they are in front of you before your voice goes up. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
+<div class="tip"><b>Free for you:</b> Print the Sunnah calm-down steps and put them where you usually lose it, so they are in front of you before your voice goes up. <a href="free-starter-kit.html"><b>Get the free Calm Mama Starter Kit &rarr;</b></a></div>
 
 ## Why Do I Yell at My Kids So Much?
 
@@ -59,7 +59,7 @@ A simple script while you stay quiet: put up a gentle hand and say, "I need a mo
 
 The Prophet ﷺ taught: "If one of you becomes angry while standing, let him sit down. If the anger leaves him, well and good; otherwise let him lie down" (Abu Dawud).
 
-This is beautifully practical. Standing over a child is a position of power and confrontation. Sitting down — on the sofa, on the floor, on the stairs — lowers your body, slows your breathing and changes the whole feeling of the moment. Many moms find that getting down to the child's eye level does half the work on its own.
+This is beautifully practical. Standing over a child is a position of power and confrontation. Sitting down — on the sofa, on the floor, on the stairs — lowers your body, slows your breathing and changes the whole feeling of the moment. Many parents find that getting down to the child's eye level does half the work on its own.
 
 ### Step 5: Cool down with water, or step away
 

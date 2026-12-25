@@ -181,7 +181,7 @@ For children who cannot read yet, draw a heart, a smiling sun or a crescent moon
 4. **Set out the flask** if you are sending something warm, so you only need to heat and pour.
 5. **Write the note** and tuck it under the lid.
 
-That is it. Five minutes at night saves twenty minutes of panic in the morning, and your children see a calm, prepared mum instead of a rushed one.
+That is it. Five minutes at night saves twenty minutes of panic in the morning, and your children see a calm, prepared parent instead of a rushed one.
 
 ## Make Mornings Calmer With a Plan
 
@@ -193,7 +193,7 @@ If you want more ideas to fill the afternoons after school, our list of [screen-
 
 ## When It Is Harder
 
-Some weeks you will be running on empty, and lunch will be crackers, cheese and an apple. That is okay. A loving mum who packs a simple lunch is doing far better than she thinks. Feeding your children is an act of care, and Allah sees every early morning and every lunchbox you have ever washed.
+Some weeks you will be running on empty, and lunch will be crackers, cheese and an apple. That is okay. A loving parent who packs a simple lunch is doing far better than she thinks. Feeding your children is an act of care, and Allah sees every early morning and every lunchbox you have ever washed.
 
 If money is tight, lean on the cheaper staples: eggs, lentils, rice, pasta, bananas and frozen vegetables all make filling lunches for very little.
 
