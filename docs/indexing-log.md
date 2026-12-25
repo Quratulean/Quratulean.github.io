@@ -103,3 +103,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-24 | pending | | new-year-goals-for-muslim-moms: new article, not yet requested (daily task will request it) |
 | 2026-12-24 | 3 | 1 | Requested the 3 new articles (welcoming a newborn, raising Muslim kids in the West, New Year goals); all worked first time. Newly indexed: how-strict-should-muslim-parents-be. Free salah tracker is still not on Google (re-request after 2026-12-30). Quota not hit. |
 | 2026-12-25 | 1 | 3 | Requested the new article muslim-child-asks-about-christmas; it worked first time. Newly indexed: welcoming a newborn, raising Muslim kids in the West, New Year goals. Free salah tracker is still not on Google ('discovered, not crawled'; re-request after 2026-12-30). Quota not hit. |
+| 2026-12-25 | pending | | winter-break-activities-for-muslim-kids: new article, not yet requested (daily task will request it) |
