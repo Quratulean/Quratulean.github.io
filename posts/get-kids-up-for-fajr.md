@@ -45,6 +45,8 @@ Here is a routine that many families find works:
 
 <div class="tip"><b>Try this tonight:</b> Tell your child: "Tomorrow, I'll wake you with a hug and a quiet nasheed. No hurry, no shouting." Predictability reduces resistance.</div>
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=sunrise+alarm+clock+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A sunrise alarm clock that wakes them with light</a></li><li><a href="https://www.amazon.com/s?k=kids+step+stool+bathroom&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A small step stool for wudu at the sink</a></li><li><a href="https://www.amazon.com/s?k=kids+prayer+mat&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A child-size prayer mat</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## The Sunnah's Example of Waking Family Gently
 
 The Prophet ﷺ knocked on the door of his daughter Fatimah and his son-in-law Ali one night and asked, "Won't you pray?" (Sahih al-Bukhari and Sahih Muslim). He didn't shout or shame; he invited them, and when Ali gave an honest reply, he left without argument, reciting a verse of the Quran. Allah also says, "Enjoin prayer upon your family and be steadfast in it" (Quran 20:132). Invite, stay steady, and let your own consistency do the talking.

@@ -22,6 +22,7 @@ PINS = [
  dict(name='bigsigns', kick='NEW YEAR GOALS', head='Are your goals <em>too big,</em> Mama?', sub='5 signs. Is No. 5 you?', btn='Check all 5 signs', link=S+'new-year-goals-for-muslim-moms.html', title='5 Signs Your New Year Goals Are Too Big, Mama'),
  dict(name='xmashook', kick='WHEN THEY ASK ABOUT CHRISTMAS', head='Stop saying <em>“Because we don\'t!”</em>', sub='Say this instead.', btn='Get the scripts by age', link=S+'muslim-child-asks-about-christmas.html', title='Stop Saying "Because We Don\'t." Say This When Your Child Asks'),
  dict(name='trackerboxes', kick='FREE PRINTABLE', head='How many boxes would <em>your child</em> colour?', sub='30 days of salah on one page.', btn='Get the free tracker', link=S+'free-salah-tracker.html', title='Free Salah Tracker for Kids: How Many Boxes Would Yours Colour?'),
+ dict(name='wintergifts', kick='WINTER BREAK, MUSLIM KIDS', head='“Everyone else is getting <em>presents.”</em>', sub='Do you know what to say back?', btn='Get the exact words', link=S+'winter-break-activities-for-muslim-kids.html', title='"Everyone Else Is Getting Presents." What to Tell Muslim Kids'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

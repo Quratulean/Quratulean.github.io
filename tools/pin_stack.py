@@ -22,6 +22,7 @@ PINS = [
  dict(name='visionpics', num='', head='Vision board? Don\'t start with <em>pictures</em>', sub='Answer 5 questions first.', btn='Get the 5 questions', link=S+'ramadan-vision-board.html', title='Ramadan Vision Board With Kids: Do Not Start With Pictures'),
  dict(name='goalsfeb', num='', head='Why do your goals <em>die by February?</em>', sub='It is not weak imaan, Mama.', btn='See why, and the fix', link=S+'new-year-goals-for-muslim-moms.html', title='Why Do Your Mom Goals Fail by February? Here Is the Fix'),
  dict(name='xmasstack', num='6', head='mistakes when kids ask about <em>Christmas</em>', sub='Are you doing No. 1?', btn='See all 6', link=S+'muslim-child-asks-about-christmas.html', title='6 Mistakes Muslim Moms Make When Kids Ask About Christmas'),
+ dict(name='winter25', num='25', head='things to do with kids <em>this winter break</em>', sub='Have you ever tried No. 13?', btn='See all 25', link=S+'winter-break-activities-for-muslim-kids.html', title='25 Winter Break Activities for Muslim Kids at Home'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
