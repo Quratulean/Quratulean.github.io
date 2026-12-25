@@ -9,6 +9,51 @@
     "pillar": "islamic-parenting-guide"
   },
   {
+    "slug": "best-islamic-parenting-books",
+    "title": "Best Islamic Parenting Books: 6 Picks by What You Need",
+    "description": "The best Islamic parenting books for Muslim parents, matched to your need: toddlers, teens, life in the West, classical advice or a short, easy read.",
+    "date": "2026-12-25",
+    "image": "img/photos/best-islamic-parenting-books.jpg",
+    "type": "cluster",
+    "pillar": "islamic-parenting-guide"
+  },
+  {
+    "slug": "child-refuses-quran-class",
+    "title": "Child Refuses Quran Class? 8 Reasons and What to Say",
+    "description": "When your child refuses Quran class, find the real reason first. 8 common causes, gentle words for the doorway, questions for the teacher and a 2-week reset.",
+    "date": "2026-12-25",
+    "image": "img/photos/child-refuses-quran-class.jpg",
+    "type": "cluster",
+    "pillar": "teaching-salah-by-age"
+  },
+  {
+    "slug": "last-10-nights-of-ramadan-with-kids",
+    "title": "Last 10 Nights of Ramadan with Kids: 21 Calm Ideas",
+    "description": "Make the last 10 nights of Ramadan with kids special without losing sleep: 21 calm ideas, a night plan by age, short du'as and words for tired children.",
+    "date": "2026-12-25",
+    "image": "img/photos/last-10-nights-of-ramadan-with-kids.jpg",
+    "type": "cluster",
+    "pillar": "ramadan-with-kids"
+  },
+  {
+    "slug": "ramadan-good-deeds-for-kids",
+    "title": "30 Ramadan Good Deeds for Kids: A Day-by-Day List",
+    "description": "30 Ramadan good deeds for kids, one for each day: easy kindness ideas for ages 3 to 13, a good-deeds jar to make tonight and what to say when kids resist.",
+    "date": "2026-12-25",
+    "image": "img/photos/ramadan-good-deeds-for-kids.jpg",
+    "type": "cluster",
+    "pillar": "ramadan-with-kids"
+  },
+  {
+    "slug": "screen-time-for-muslim-kids",
+    "title": "Screen Time for Muslim Kids: 7 Rules by Age That Hold",
+    "description": "Screen time for Muslim kids without the nightly fight: 7 rules built around salah, limits by age, words for \"five more minutes\" and a reset plan.",
+    "date": "2026-12-25",
+    "image": "img/photos/screen-time-for-muslim-kids.jpg",
+    "type": "cluster",
+    "pillar": "gentle-parenting-in-islam"
+  },
+  {
     "slug": "new-year-goals-for-muslim-moms",
     "title": "New Year Goals for Muslim Moms: 7 Small Habits to Keep",
     "description": "New year goals for Muslim moms that survive real life: 7 small habits with Sunnah roots, a 2-week start plan, and what to do on the days you miss.",
@@ -280,7 +325,7 @@
   },
   {
     "slug": "praying-with-kids-around-you",
-    "title": "Praying With Kids Around You: Busy Parent's Calm Salah Routine",
+    "title": "Praying With Kids Around You: A Parent's Calm Salah Routine",
     "description": "Kids climbing on you or fighting while you pray? A gentle salah routine by age, what the Sunnah shows about children near salah, and how to stay calm.",
     "date": "2026-12-01",
     "image": "img/photos/praying-with-kids-around-you.jpg",
@@ -351,7 +396,7 @@
   {
     "slug": "teach-kids-about-allah",
     "title": "How to Teach Kids About Allah: Love First, Always",
-    "description": "How to teach kids about Allah with love, not fear — simple words by age, stories, Allah's names, answers to hard questions and everyday habits for Muslim parents.",
+    "description": "How to teach kids about Allah with love, not fear — simple words by age, stories, Allah's names, answers to hard questions and daily habits for Muslim parents.",
     "date": "2026-11-23",
     "image": "img/photos/teach-kids-about-allah.jpg",
     "type": "cluster",

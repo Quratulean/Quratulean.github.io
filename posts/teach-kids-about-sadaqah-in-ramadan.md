@@ -172,7 +172,7 @@ It is a good habit if the child chooses it. Invite them, give a choice of amount
 Respect it and try again another day. Offer small choices, like which cause or which day, so giving stays their decision.
 
 ### How do I teach sadaqah without showing off?
-Practise secret sadaqah. Each child does one quiet good deed and tells nobody. Talk about it only at Eid, if they choose to.
+Practise secret sadaqah. (Day 22 on our list of [30 Ramadan good deeds](ramadan-good-deeds-for-kids.html) is the same idea.) Each child does one quiet good deed and tells nobody. Talk about it only at Eid, if they choose to.
 
 ## Your One Step This Week
 

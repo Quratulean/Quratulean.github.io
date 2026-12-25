@@ -42,7 +42,7 @@ Pick one of these three shapes, or mix them:
 
 **Plan A: Home taraweeh.** You pray after Isha at home, once the children are asleep or settled. You can pray two rak'ahs or ten, short surahs or longer ones. This is the plan for most mothers of babies and toddlers, and there is nothing lesser about it.
 
-**Plan B: Masjid on chosen nights.** Maybe the weekends, or the nights your spouse is home, or the last ten nights. Choose three or four nights and give those your full effort.
+**Plan B: Masjid on chosen nights.** Maybe the weekends, or the nights your spouse is home, or the [last ten nights](last-10-nights-of-ramadan-with-kids.html). Choose three or four nights and give those your full effort.
 
 **Plan C: Take turns.** One parent goes for the first half of the month, the other for the second half. Or you alternate nights. The one at home puts the children to bed; the one who went home brings back the calm and the du'as.
 

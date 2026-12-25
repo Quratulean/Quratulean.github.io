@@ -113,7 +113,7 @@ If you have several children, let each one choose the color of their own cushion
 
 ## A Four-Week Starter Plan
 
-If you are starting from zero, try this gradual plan. It works for ages 4 to 10, with simple adjustments.
+If your child already goes to a class and fights it, start with [what to do when a child refuses Quran class](child-refuses-quran-class.html). If you are starting from zero, try this gradual plan. It works for ages 4 to 10, with simple adjustments.
 
 **Week 1: Listening only.** Choose Al-Ikhlas. Play it three times a day (after Fajr, in the car, at bedtime). The Prophet ﷺ said that reciting it is equal to a third of the Quran (Sahih al-Bukhari), which is a lovely fact to share. Do not ask your child to repeat it. Just let it settle into the ear.
 

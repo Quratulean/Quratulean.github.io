@@ -103,7 +103,7 @@ Pray one prayer together each day, even if the toddler climbs on your back throu
 
 ### 17. The last ten nights den
 
-Make a nest of cushions for one of the last ten nights. A dim lamp, quiet Quran, a short du'a list the children wrote. Aisha (may Allah be pleased with her) said that when the last ten began, the Prophet ﷺ worked hard in worship, prayed through the night and woke his family (Sahih al-Bukhari 2024). For young children, "woke" can be gentle: a short time up, then back to bed. Ages 5 and up.
+Make a nest of cushions for one of the last ten nights. A dim lamp, quiet Quran, a short du'a list the children wrote. Aisha (may Allah be pleased with her) said that when the last ten began, the Prophet ﷺ worked hard in worship, prayed through the night and woke his family (Sahih al-Bukhari 2024). For young children, "woke" can be gentle: a short time up, then back to bed. Ages 5 and up. Our plan for the [last 10 nights of Ramadan with kids](last-10-nights-of-ramadan-with-kids.html) goes night by night.
 
 ## Traditions that close the month
 

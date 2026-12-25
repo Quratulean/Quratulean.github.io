@@ -106,4 +106,4 @@ If they do: sit down tonight, print or write the agreement, and both sign it. Th
 
 And one thing for you: tonight, when you tell them phones go to the kitchen, put yours in the kitchen too. Every rule in this article that you follow yourself will be argued with once. Every rule you break will be argued with forever.
 
-For the foundations this rests on, read [Islamic Parenting: The Complete Guide](islamic-parenting-guide.html) and [Teaching Kids About Allah](teach-kids-about-allah.html). My book [Hearts Before Habits](book.html) covers the teen years in depth.
+Have younger ones at home too? Start them with these [screen time rules by age](screen-time-for-muslim-kids.html). For the foundations this rests on, read [Islamic Parenting: The Complete Guide](islamic-parenting-guide.html) and [Teaching Kids About Allah](teach-kids-about-allah.html). My book [Hearts Before Habits](book.html) covers the teen years in depth.

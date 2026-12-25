@@ -21,3 +21,12 @@ Content: how-to text on the three free printable pages; short intro on the four 
 Data: Product on ramadan-planner and goals-habit-kit, Book on book.html. Four long descriptions trimmed.
 Corrected: the salah tracker has a box for every prayer, not one box a day.
 Check again about 2027-01-22: positions for the pages above.
+
+## 2026-12-25: second round, missing articles and image speed
+New articles: screen-time-for-muslim-kids, child-refuses-quran-class, best-islamic-parenting-books, last-10-nights-of-ramadan-with-kids, ramadan-good-deeds-for-kids.
+Links: in to the new articles from related posts, the resources page and the pillar guides. No existing titles or URLs changed. The discipline, fajr and ramadan-with-kids article texts were not edited.
+Images: tools/images.py (run by tools/site.py) gives every image a width and height and adds small WebP copies, so phones download less.
+Fixed: 12 lists that were showing as one run-on paragraph, in five articles.
+Search volumes are not known (no paid keyword data). Not done: About page (owner: nothing for now), other sites linking to us (needs the owner to sign in).
+Check again about 2027-01-22: positions for the five new pages, and mobile loading speed.
+Also fixed after the "both parents" update: one title (praying-with-kids-around-you) and one description (teach-kids-about-allah) were 2 letters too long and stopped the build, so both were trimmed; kids.html is now kept in the sitemap; the "In this article" heading sits above its list on desktop.

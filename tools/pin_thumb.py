@@ -26,6 +26,9 @@ PINS = [
  dict(name='xmasside', num='', head='“Why don\'t we have <em>Christmas,</em> Mama?”', sub='Do you know what to say?', btn='Get the words', link=S+'muslim-child-asks-about-christmas.html', title='"Why Don\'t We Have Christmas, Mama?" Do You Know What to Say?'),
  dict(name='praytoddler', num='6', head='steps to pray with a <em>toddler</em> around', sub='Have you tried No. 3?', btn='See all 6', link=S+'praying-with-kids-around-you.html', title='6 Steps to Pray in Peace With a Toddler Around You'),
  dict(name='winterbored', num='', head='Stop saying <em style="white-space:nowrap">“Go and play!”</em>', sub='Say this when they\'re bored this winter.', btn='Get the words', link=S+'winter-break-activities-for-muslim-kids.html', title='Bored Kids on Winter Break? Stop Saying "Go and Play!"'),
+ dict(name='screentime', num='7', head='screen rules that <em style="white-space:nowrap">actually hold</em>', sub='No. 7 is the one we parents break.', btn='See all 7', link=S+'screen-time-for-muslim-kids.html', title='7 Screen Time Rules for Muslim Kids That Actually Hold'),
+ dict(name='quranclass', num='8', head='reasons kids <em>refuse</em> Quran class', sub='None of them is “a bad child.”', btn='Find yours', link=S+'child-refuses-quran-class.html', title='8 Reasons Your Child Refuses Quran Class'),
+ dict(name='pbooks', num='', head='Too many books? <em style="white-space:nowrap">Pick just one.</em>', sub='Which one fits your hardest hour?', btn='Find your book', link=S+'best-islamic-parenting-books.html', title='Too Many Islamic Parenting Books? How to Pick Just One'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

@@ -23,6 +23,9 @@ PINS = [
  dict(name='goalsfeb', num='', head='Why do your goals <em>die by February?</em>', sub='It is not weak imaan, Mama.', btn='See why, and the fix', link=S+'new-year-goals-for-muslim-moms.html', title='Why Do Your Mom Goals Fail by February? Here Is the Fix'),
  dict(name='xmasstack', num='6', head='mistakes when kids ask about <em>Christmas</em>', sub='Are you doing No. 1?', btn='See all 6', link=S+'muslim-child-asks-about-christmas.html', title='6 Mistakes Muslim Moms Make When Kids Ask About Christmas'),
  dict(name='winter25', num='25', head='things to do with kids <em>this winter break</em>', sub='Have you ever tried No. 13?', btn='See all 25', link=S+'winter-break-activities-for-muslim-kids.html', title='25 Winter Break Activities for Muslim Kids at Home'),
+ dict(name='screenage', num='', head='How much screen time <em>at every age?</em>', sub='The limits, and what to say at “time\'s up.”', btn='See the chart', link=S+'screen-time-for-muslim-kids.html', title='How Much Screen Time for Muslim Kids? Limits by Age'),
+ dict(name='quranwhy', num='', head='“My tummy hurts.” <em>Every Quran class.</em>', sub='What is your child really telling you?', btn='Read what to say', link=S+'child-refuses-quran-class.html', title='"My Tummy Hurts" Before Every Quran Class? What to Say'),
+ dict(name='bookpick', num='6', head='Islamic parenting books, <em>matched to you</em>', sub='Toddlers, teens or just tired?', btn='See all 6', link=S+'best-islamic-parenting-books.html', title='6 Best Islamic Parenting Books, Matched to What You Need'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

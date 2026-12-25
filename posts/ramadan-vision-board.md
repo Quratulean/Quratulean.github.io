@@ -99,28 +99,33 @@ Small hands love a small board. Give each child a sheet of paper with four boxes
 Here are quick ideas for each category. Choose a few, not all.
 
 **Worship**
+
 - A Quran stand on a table with the words "a page a day"
 - A prayer mat with "pray on time"
 - Dhikr beads with "SubhanAllah, Alhamdulillah, Allahu Akbar"
 - A tiny crescent and star with "make du'a every day"
 
 **Family**
+
 - A lantern with "light up our home"
 - An iftar table with "eat together"
 - A picture of children reading with "story night"
 - A heart with "no yelling, only mercy"
 
 **Kindness and giving**
+
 - A charity box with "give a little each day"
 - A food basket with "feed someone"
 - A kind note with "say something kind daily"
 
 **Health and rest**
+
 - A glass of water and dates with "break the fast gently"
 - A cup of tea with "rest for ten minutes"
 - A pillow with "protect sleep"
 
 **Growth**
+
 - A notebook with "write three gratitudes"
 - A flower with "grow, step by step"
 - "Forgive and let go"

@@ -36,14 +36,14 @@ The pin headlines are targets. Change the number to match what the finished arti
 | Date | Article | Pin headline to build it around | Pillar | Affiliate fit |
 |---|---|---|---|---|
 | Thu 7 Jan | Prophet stories for bedtime | 12 Prophet stories your child will beg to hear again | teaching-salah-by-age | yes (books) |
-| Fri 8 Jan | Ramadan chores and good-deed jobs for kids | 20 Ramadan jobs kids love to do, by age | ramadan-with-kids | yes |
-| Sat 9 Jan | Last 10 nights of Ramadan with kids (slug last-10-nights-of-ramadan-with-kids; rulings to a scholar) | 10 things to do with your kids in the last 10 nights | ramadan-with-kids | yes |
+| Fri 8 Jan | (keep to chores; ramadan-good-deeds-for-kids already covers deeds) Ramadan chores and good-deed jobs for kids | 20 Ramadan jobs kids love to do, by age | ramadan-with-kids | yes |
+| Sat 9 Jan | WRITTEN 25 DEC, pick a new topic: Last 10 nights of Ramadan with kids (slug last-10-nights-of-ramadan-with-kids; rulings to a scholar) | 10 things to do with your kids in the last 10 nights | ramadan-with-kids | yes |
 | Sun 10 Jan | Suhoor with picky kids | 15 suhoor foods even picky kids will eat | ramadan-with-kids | yes |
 | Mon 11 Jan | Ramadan when you are pregnant or nursing (rulings to a scholar, health to a doctor) | Pregnant or nursing this Ramadan? 6 things you MUST know | ramadan-with-kids | no |
 | Tue 12 Jan | Mistakes moms make in the month before Ramadan | 7 mistakes that will exhaust you before Ramadan starts | ramadan-with-kids | yes |
 | Wed 13 Jan | Eid outfits and Eid prep without the stress | 10 things to do for Eid NOW so you can enjoy it | ramadan-with-kids | yes |
-| Thu 14 Jan | Screen time for Muslim kids: signs it is too much and what to do (moved from 18 Dec) | 7 signs your child has had too much screen time | islamic-parenting-guide | yes |
-| Fri 15 Jan | My child hates Quran time: reasons and what helps (moved from 19 Dec) | 9 reasons your child hates Quran time | teaching-salah-by-age | yes |
+| Thu 14 Jan | WRITTEN 25 DEC, pick a new topic: Screen time for Muslim kids: signs it is too much and what to do (moved from 18 Dec) | 7 signs your child has had too much screen time | islamic-parenting-guide | yes |
+| Fri 15 Jan | WRITTEN 25 DEC, pick a new topic: My child hates Quran time: reasons and what helps (moved from 19 Dec) | 9 reasons your child hates Quran time | teaching-salah-by-age | yes |
 | Sat 16 Jan | Child is shy about being Muslim or wearing hijab (moved from 9 Jan) | "Mama, I don't want to wear it." What do you say? | islamic-parenting-guide | no |
 | Sun 17 Jan | Teaching kids gratitude: making Alhamdulillah a habit | Do you know what your child hears you complain about? | islamic-parenting-guide | yes (books) |
 

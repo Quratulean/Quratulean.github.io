@@ -38,7 +38,7 @@ One page showing all thirty days. A **Ramadan calendar for kids** is usually the
 Choose three or four habits at most, such as the five prayers, a few verses of Quran, one good deed and one du'a. More than four and the chart becomes a chore. Each child gets one row.
 
 ### 3. A good-deeds or kindness list
-Ramadan is a month of generosity. A simple list of small acts works well: smile at a neighbour, help set the iftar table, send a kind message, give something to charity, forgive a sibling. Children tick one a day.
+Ramadan is a month of generosity. If you want one ready, copy our [30 Ramadan good deeds for kids](ramadan-good-deeds-for-kids.html). A simple list of small acts works well: smile at a neighbour, help set the iftar table, send a kind message, give something to charity, forgive a sibling. Children tick one a day.
 
 ### 4. A weekly family page
 One line per week for the plans that involve everyone: a family iftar, a masjid visit, a donation day, a craft, a call to grandparents. This is also where you write your *one* realistic goal for the week.
@@ -61,9 +61,10 @@ For fasting, always follow your child's health and maturity. Our guide on [teach
 
 ## A Simple Weekly Layout You Can Copy
 
-Draw this on one page and repeat it four times.
+Draw this on one page and repeat it four times. If you'd rather print than draw, the [ready-made Ramadan planner](ramadan-planner.html) has the pages done for you.
 
 **Week at a glance**
+
 - **Focus of the week:** one word, such as *patience*, *giving*, *Quran* or *gratitude*.
 - **Family goal:** one thing we all do together, such as reading five minutes of Quran after Maghrib.
 - **Kindness challenge:** one act we will do for someone outside our home.
@@ -75,6 +76,7 @@ The **hard-day plan** is the part most planners miss. Writing it in advance mean
 ## Which Habits to Track (and Which to Leave Out)
 
 **Good to track:**
+
 - The five daily prayers (for children who are practising them)
 - A small daily Quran portion
 - One good deed
@@ -82,6 +84,7 @@ The **hard-day plan** is the part most planners miss. Writing it in advance mean
 - Giving charity, even a coin
 
 **Better to leave out:**
+
 - Anything that turns worship into a competition between siblings
 - Long lists of tasks for young children
 - Grades, points or rewards that make a child feel worse on a missed day

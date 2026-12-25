@@ -24,7 +24,7 @@ Islam gives us principles, not a stopwatch. There is no ruling that says "one ho
 - **The heart needs real connection.** Children learn love, patience and faith from people, not from screens. The Prophet ﷺ played with children, and he raced his wife Aisha (may Allah be pleased with her) on foot (Sunan Abi Dawud, graded sahih). Play and presence are Sunnah.
 - **Guard the heart.** Allah reminds us not to let our wealth and children distract us from His remembrance (Quran 63:9). The same applies to us as parents: our own phones count too.
 
-On the practical side, pediatric organisations generally advise very little screen time for toddlers and a balanced approach, with plenty of sleep, play and family time, for older children. Ask your pediatrician about what suits your child. The aim is not to ban screens and not to feel guilty. It is to make sure screens do not crowd out the things children need.
+On the practical side, pediatric organisations generally advise very little screen time for toddlers and a balanced approach, with plenty of sleep, play and family time, for older children. Ask your pediatrician about what suits your child. For limits you can use at home and words for the hard minute when it ends, see our [screen time rules by age](screen-time-for-muslim-kids.html). The aim is not to ban screens and not to feel guilty. It is to make sure screens do not crowd out the things children need.
 
 ## Why Screen-Free Time Is Rising on Everyone's Mind
 

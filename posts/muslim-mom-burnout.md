@@ -18,6 +18,7 @@ If that sounds like you, you are not weak and you are not ungrateful. You may be
 Burnout is deep, long-lasting exhaustion that comes from carrying too much for too long without enough rest or support. It's not simply "being tired." It can affect your body, your emotions and your faith.
 
 **Common signs:**
+
 - Constant exhaustion, even after sleeping
 - Short temper, snapping at the children, then feeling awful
 - Feeling numb, detached or "going through the motions"

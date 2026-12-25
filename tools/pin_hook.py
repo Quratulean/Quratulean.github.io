@@ -23,6 +23,9 @@ PINS = [
  dict(name='xmashook', kick='WHEN THEY ASK ABOUT CHRISTMAS', head='Stop saying <em>“Because we don\'t!”</em>', sub='Say this instead.', btn='Get the scripts by age', link=S+'muslim-child-asks-about-christmas.html', title='Stop Saying "Because We Don\'t." Say This When Your Child Asks'),
  dict(name='trackerboxes', kick='FREE PRINTABLE', head='How many boxes would <em>your child</em> colour?', sub='30 days of salah on one page.', btn='Get the free tracker', link=S+'free-salah-tracker.html', title='Free Salah Tracker for Kids: How Many Boxes Would Yours Colour?'),
  dict(name='wintergifts', kick='WINTER BREAK, MUSLIM KIDS', head='“Everyone else is getting <em>presents.”</em>', sub='Do you know what to say back?', btn='Get the exact words', link=S+'winter-break-activities-for-muslim-kids.html', title='"Everyone Else Is Getting Presents." What to Tell Muslim Kids'),
+ dict(name='screenrules', kick='SCREEN TIME, MUSLIM KIDS', head='“Just five<br><em>more minutes!”</em>', sub='Do you know what to say back?', btn='Get the exact words', link=S+'screen-time-for-muslim-kids.html', title='"Just Five More Minutes!" What to Say at Screen Time'),
+ dict(name='quranno', kick='BEFORE QURAN CLASS', head='“I don’t<br>want <em>to go!”</em>', sub='Say this at the door instead of “hurry up.”', btn='Get the words', link=S+'child-refuses-quran-class.html', title='"I Don’t Want to Go to Quran Class!" What to Say'),
+ dict(name='onebook', kick='FOR TIRED MUSLIM MOMS', head='Eleven tabs open. <em>One book</em> to read.', sub='Which one is for you, this year?', btn='Find your book', link=S+'best-islamic-parenting-books.html', title='Which Islamic Parenting Book Should You Read First?'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

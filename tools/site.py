@@ -163,7 +163,10 @@ GROUPS = [
 NO_BADGE = {'dp:B09PRPXMMZ', 'dp:B0DKP1W3Q7'}
 cards = ''
 for title, items in GROUPS:
-    cards += f'<h2>{html.escape(title)}</h2><div class="recs">'
+    cards += f'<h2>{html.escape(title)}</h2>'
+    if title == 'For you, mama':
+        cards += '<p>Not sure which one to read first? See our guide to the <a href="best-islamic-parenting-books.html">best Islamic parenting books</a>, matched to what you need.</p>'
+    cards += '<div class="recs">'
     for name, why, q in items:
         if q.startswith('dp:'):
             # badge only the books checked as best sellers; newer product picks get no badge
@@ -499,9 +502,13 @@ elif os.path.exists('ads.txt'):
 
 sm = open('sitemap.xml', encoding='utf-8').read()
 lastmod = re.search(r'<lastmod>(.*?)</lastmod>', sm).group(1)
-for p in ('ramadan-planner.html', 'goals-habit-kit.html', 'trending.html', 'printables.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
+for p in ('ramadan-planner.html', 'goals-habit-kit.html', 'trending.html', 'printables.html', 'kids.html', 'refund-policy.html', 'resources.html', 'privacy.html', 'disclaimer.html', 'terms.html'):
     if f'/{p}</loc>' not in sm:
         sm = sm.replace('</urlset>', f'  <url><loc>{BASE}/{p}</loc><lastmod>{lastmod}</lastmod></url>\n</urlset>')
 open('sitemap.xml', 'w', encoding='utf-8').write(sm)
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import images
+images.run()
 on = [k for k in ('adsense_client', 'amazon_tag', 'ga4_id') if CFG.get(k)]
 print(f'site pass done for {DOMAIN}; switched on: {", ".join(on) or "nothing yet"}')

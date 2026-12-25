@@ -68,6 +68,7 @@ Never force a child to fast, and never shame a child who can't. The aim is love,
 The Prophet ﷺ said, "Eat suhoor, for in suhoor there is blessing" (Sahih al-Bukhari and Sahih Muslim). Good suhoor helps children cope with the day.
 
 **Suhoor ideas:**
+
 - Oats, eggs, yoghurt, fruit, nuts, whole-grain bread, smoothies.
 - Slow-release foods help: oats, beans, whole grains.
 - Plenty of water, though not so much that it upsets the stomach.

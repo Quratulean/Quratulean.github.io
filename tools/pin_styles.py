@@ -223,6 +223,19 @@ PINS = [
       head='How to Teach Kids About Sadaqah', sub='What to say by age + a 4-week plan',
       title='How to Teach Kids About Sadaqah in Ramadan | Plan by Age',
       desc='How to teach kids about sadaqah in Ramadan: what to say at each age, a simple four-week giving plan, a sadaqah jar you can make in ten minutes and scripts for when they say it is my money.'),
+ dict(name='last10-huge', style='huge', slug='last-10-nights-of-ramadan-with-kids', board='ramadan',
+      head='\u201cWhat if I\u2019m asleep and I <span>miss</span> it?\u201d', sub='What to say to your child about Laylatul Qadr.',
+      title='How to Explain Laylatul Qadr to a Child Who Is Tired?',
+      desc='How to explain Laylatul Qadr to a child, including the little one who is scared of sleeping through it. Simple words for ages 2 to 13+, a gentle script and one short du\u2019a to make together before bed.'),
+ dict(name='gooddeeds-check', style='check', slug='ramadan-good-deeds-for-kids', board='ramadan', kick='FREE IDEAS · RAMADAN',
+      head='30 Good Deeds<br>for Ramadan', sub='One small deed a day. Tick them off!',
+      items=['Set the iftar table', 'Say salaam first', 'Take dates next door', 'Call a grandparent', 'Donate a toy', 'Help make iftar', 'Draw a card for a neighbour', 'Do one secret good deed', 'Forgive someone', 'Pray for the whole family'],
+      title='30 Ramadan Good Deeds for Kids | A Day-by-Day Kindness List',
+      desc='30 Ramadan good deeds for kids, one for every day: setting the iftar table, taking dates to a neighbour, donating a toy and one secret kindness. Easy ideas for ages 3 to 13 plus a good deeds jar to make tonight.'),
+ dict(name='gooddeeds-band', style='band', slug='ramadan-good-deeds-for-kids', board='ramadan', kick='RAMADAN GOOD DEEDS',
+      head='Ramadan Good Deeds for Kids', sub='30 easy ideas + a jar to make tonight',
+      title='Ramadan Good Deeds for Kids: 30 Easy Kindness Ideas by Week',
+      desc='Looking for Ramadan good deeds for kids? Here are 30 small kindness ideas grouped by week, from caring at home to giving quietly, with a ten-minute good deeds jar and gentle scripts for when kids resist.'),
 ]
 
 def render(p, out, tmp):

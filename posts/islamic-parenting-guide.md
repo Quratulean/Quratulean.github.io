@@ -132,6 +132,6 @@ All your best efforts need Allah's help. Some Quranic du'as to carry with you:
 
 Pick just *one* of the five foundations and do one small thing for it this week. Perhaps it's the bedtime du'a with a hand on each child's head. Perhaps it is ten minutes of undivided attention. That is enough for a start.
 
-If you'd like a complete, gentle program, my book [Hearts Before Habits](book.html) walks you through each step with scripts, du'as and a 30-day plan, and the free [printables](printables.html) help you build routines at home. For the season ahead, read [Ramadan with Kids: The Complete Guide](ramadan-with-kids.html).
+If you'd like a complete, gentle program, my book [Hearts Before Habits](book.html) walks you through each step with scripts, du'as and a 30-day plan, and the free [printables](printables.html) help you build routines at home. If you like to read, here are the [best Islamic parenting books](best-islamic-parenting-books.html), matched to what you need. For the season ahead, read [Ramadan with Kids: The Complete Guide](ramadan-with-kids.html).
 
 *Heart first. Habit second. You are the right mother for your children.*

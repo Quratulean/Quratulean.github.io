@@ -5,7 +5,7 @@ date: 2026-12-10
 kicker: RAMADAN WITH KIDS
 type: cluster
 pillar: ramadan-with-kids
-keywords: how to make eid special for kids, eid traditions for kids, eid with kids, eid morning routine for families, eid ideas for muslim kids, eid al fitr with children
+keywords: how to make eid special for kids, eid traditions for kids, eid with kids, eid morning routine for families, eid ideas for muslim kids, eid al fitr with children, eid activities for kids, eid crafts for preschoolers, eid games for kids
 image: img/photos/how-to-make-eid-special-for-kids.jpg
 ---
 
@@ -14,8 +14,6 @@ It is 11 pm, the night before Eid. The moon has been seen, your phone won't stop
 Here's the good news about **how to make Eid special for kids**: they don't need a magazine house. They need a few things that happen every single year, a mother who isn't running on empty, and the feeling that this day belongs to them too.
 
 This is the plan I'd hand a younger sister. Sunnah first, then the fun, then the meltdowns (there will be one).
-
-*Eid al-Fitr 2027 is expected around 9 or 10 March, depending on the moon sighting.*
 
 <!-- owner: add real story -->
 
@@ -81,6 +79,36 @@ Take the photo *before* you leave. After the prayer someone will have chocolate 
 | 13+ | Real say in the day, time with friends | Run the photo, drive the games, give in their own name | Being treated like a helper only |
 
 Choose one thing from your child's row. One is plenty.
+
+## 15 Eid Activities for Kids (Mostly Free, Mostly at Home)
+
+Between the prayer and the visits there are long, sugary gaps. These **Eid activities for kids** fill them without a trip to the shop. Choose three. Keep the rest for the second day.
+
+**For preschoolers (ages 2 to 5)**
+
+- **1. Moon and star stickers.** Fold a paper plate, cut a crescent, and hand over a sheet of stars. The easiest Eid craft for preschoolers there is.
+- **2. Sponge-stamp Eid cards.** Cut a sponge into a crescent, dip, press. Deliver one next door.
+- **3. Balloon salaam.** Keep one balloon in the air. Whoever taps it says a kind word to somebody.
+- **4. Date bowl counting.** One, three, five. Stop at an odd number.
+- **5. Dress-up parade.** Down the hallway in Eid clothes while the grown-ups say the takbir.
+
+**For ages 6 to 9**
+
+- **6. Eidi treasure hunt.** Six clues, one envelope. Older cousins write the clues.
+- **7. Pass the parcel, Eid rules.** Under each layer is a sweet *and* a question: "Who taught you something this Ramadan?"
+- **8. Family photo booth.** A bedsheet, a lamp, and the silliest hats in the house.
+- **9. Biscuit decorating.** Plain biscuits, icing, one tray each, so nobody fights over sprinkles.
+- **10. Eid memory jar.** Everyone writes the best thing that happened today. Open it next Eid.
+
+**For ages 10 and up**
+
+- **11. Interview a grandparent.** Three questions about Eid when they were small, recorded on a phone.
+- **12. Run the little ones' games.** Give them the whistle and real authority.
+- **13. Cook one dish alone.** Their name goes on a card beside it.
+- **14. Cousins' quiz.** They write ten questions about the family and about Ramadan.
+- **15. Plan the giving.** They choose where the "give" envelopes go and carry them there.
+
+If a game ends in tears, it ran ten minutes too long. That happens in every house on Eid.
 
 ## Set Up the Night Before (This Is the Magic Part)
 

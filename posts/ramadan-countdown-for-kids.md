@@ -73,7 +73,7 @@ Here is a simple calendar. Each day is **one small thing**, five to ten minutes 
 | 16 | Write a kind note to a neighbor or relative |
 | 15 | Look at the moon together and talk about the calendar |
 | 14 | Plan a special first iftar |
-| 13 | Make a chart for good deeds (not a prize chart) |
+| 13 | Make a chart for [good deeds](ramadan-good-deeds-for-kids.html) (not a prize chart) |
 | 12 | Call a grandparent and ask about their Ramadan memories |
 | 11 | Learn a du'a for forgiveness |
 | 10 | Make iftar bags or plan to share food |

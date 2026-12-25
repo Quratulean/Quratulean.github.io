@@ -311,3 +311,6 @@ ul.soon li::before{content:"\2661  ";color:var(--terracotta,#A8553F)}
 .listen b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:19px}
 .listen span{display:block;color:#7a6a5a;font-size:14px;margin-bottom:8px}
 .listen audio{width:100%;display:block}
+
+/* article contents box: heading above the list (the header nav flex rule was reaching it) */
+nav.toc{display:block}

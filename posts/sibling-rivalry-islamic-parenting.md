@@ -112,11 +112,13 @@ Do not force a perfect apology. A forced "sorry" teaches lying. A real one, even
 You do not have to change everything. Try this slowly.
 
 **Week 1: Reduce the fuel**
+
 - Day 1–2: Notice when fights happen. Write the times down. You will probably spot a pattern (often just before dinner).
 - Day 3–4: Add a snack and a calm ten minutes at the "danger" hour.
 - Day 5–7: Give each child ten minutes alone with you. Say it plainly: "This time is yours."
 
 **Week 2: Add the skills**
+
 - Day 8–9: Teach the "I felt... I need..." sentence when everyone is calm, not mid-fight.
 - Day 10–11: Start the five-step reset every time, even if it takes longer at first.
 - Day 12–14: Praise out loud every time you catch them being kind to each other. "You gave him the red one without being asked. I saw that."
