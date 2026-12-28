@@ -29,6 +29,7 @@ PINS = [
  dict(name='screentime', num='7', head='screen rules that <em style="white-space:nowrap">actually hold</em>', sub='No. 7 is the one we parents break.', btn='See all 7', link=S+'screen-time-for-muslim-kids.html', title='7 Screen Time Rules for Muslim Kids That Actually Hold'),
  dict(name='quranclass', num='8', head='reasons kids <em>refuse</em> Quran class', sub='None of them is “a bad child.”', btn='Find yours', link=S+'child-refuses-quran-class.html', title='8 Reasons Your Child Refuses Quran Class'),
  dict(name='pbooks', num='', head='Too many books? <em style="white-space:nowrap">Pick just one.</em>', sub='Which one fits your hardest hour?', btn='Find your book', link=S+'best-islamic-parenting-books.html', title='Too Many Islamic Parenting Books? How to Pick Just One'),
+ dict(name='suhoorwords', num='', head='Stop saying <em style="white-space:nowrap">“Just eat it!”</em>', sub='Say this at suhoor instead.', btn='Get the exact words', link=S+'suhoor-ideas-for-picky-kids.html', title='Stop Saying "Just Eat It!" at Suhoor. Try This Instead'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
