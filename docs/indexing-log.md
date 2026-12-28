@@ -70,7 +70,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-crafts-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
 | /teach-kids-about-sadaqah-in-ramadan.html | indexed | 2026-12-15 | 2026-12-16 | |
 | /hospital-bag-checklist-for-muslim-moms.html | indexed | 2026-12-15 | 2026-12-16 | |
-| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-28 | discovered, not crawled yet; re-request after 2026-12-30 |
+| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-28 | now shows as unknown to Google; re-request after 2026-12-30 |
 | /free-good-deeds-checklist.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /free-lunchbox-planner.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /category-pregnancy-and-new-baby.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
@@ -82,13 +82,14 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /raising-muslim-kids-in-the-west.html | indexed | 2026-12-24 | 2026-12-25 | was unknown to Google; new article |
 | /new-year-goals-for-muslim-moms.html | indexed | 2026-12-24 | 2026-12-25 | was unknown to Google; new article |
 | /muslim-child-asks-about-christmas.html | indexed | 2026-12-25 | 2026-12-28 | was discovered, not crawled; new article |
-| /winter-break-activities-for-muslim-kids.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
-| /screen-time-for-muslim-kids.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
-| /child-refuses-quran-class.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
-| /best-islamic-parenting-books.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
-| /last-10-nights-of-ramadan-with-kids.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
-| /ramadan-good-deeds-for-kids.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
-| /kids.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new page |
+| /winter-break-activities-for-muslim-kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
+| /screen-time-for-muslim-kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
+| /child-refuses-quran-class.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
+| /best-islamic-parenting-books.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
+| /last-10-nights-of-ramadan-with-kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
+| /ramadan-good-deeds-for-kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
+| /kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new page |
+| /suhoor-ideas-for-picky-kids.html | requested | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -114,3 +115,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-25 | pending | | screen-time-for-muslim-kids, child-refuses-quran-class, best-islamic-parenting-books, last-10-nights-of-ramadan-with-kids, ramadan-good-deeds-for-kids, kids.html: new pages, not yet requested (daily task will request them) |
 | 2026-12-28 | 7 | 1 | Requested the 7 new pages (winter break activities, screen time, child refuses Quran class, best parenting books, last 10 nights, Ramadan good deeds, kids page); all worked first time. Newly indexed: muslim-child-asks-about-christmas. Free salah tracker is still not on Google ('discovered, not crawled'; re-request after 2026-12-30). Quota not hit. Monday search numbers (28 days to 26 Dec): 14 clicks, 740 impressions, CTR 1.9%, average position 22.2. |
 | 2026-12-28 | pending | | suhoor-ideas-for-picky-kids: new article, not yet requested (daily task will request it) |
+| 2026-12-28 | 1 | 7 | Second run today. Requested the new suhoor ideas article; it worked first time. Newly indexed: all 7 pages requested earlier today (winter break, screen time, child refuses Quran class, best parenting books, last 10 nights, Ramadan good deeds, kids page). Free salah tracker is still not on Google (now shows as unknown to Google; re-request after 2026-12-30). Quota not hit. Analytics numbers were the same as the row already logged today, so no second row was added there. |
