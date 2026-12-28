@@ -9,208 +9,142 @@ keywords: ramadan family routine, ramadan daily schedule for families, ramadan r
 image: img/photos/ramadan-family-routine.jpg
 ---
 
-It is 3:40 am. The alarm goes off. You stumble to the kitchen, your toddler is awake and wants to help, your older child refuses to eat anything, and you are already counting how many hours until you can sit down. By afternoon you are exhausted, and iftar is still two hours away.
+In London and New York, iftar will fall between about five and six in the evening this Ramadan. That's an ordinary children's dinner time, and it changes everything about your **Ramadan family routine**. Leave the little ones' bedtime exactly where it is, and move your own earlier. Do anything difficult before noon. Then put most of your planning into one stretch of the day: from school pick-up to Maghrib.
 
-If Ramadan feels like a marathon with children, you are not doing it wrong. Your whole day shifts: sleep, meals, energy and mood all change. A realistic **Ramadan family routine** will not make the month effortless, but it can make it calmer, so that the time you do have goes to worship, family and rest.
+Below there's a sample day from suhoor to taraweeh, sunset times for eight cities, easy meals, and a plan for the day it all falls over. Ramadan is expected to start around 8 February, depending on the moon.
 
-*Ramadan 2027 is expected to begin around 8 February 2027, depending on the moon sighting. Timings below are examples; use your local prayer times.*
+## First, look at your sunset
 
-## Principles of a Good Ramadan Routine
+A routine copied from somebody in another country may not fit your house at all. These are roughly the first and last days of the month. Your own mosque's timetable is the one to follow.
 
-1. **Protect sleep first.** Most Ramadan struggles trace back to tiredness. See our guide on [how much sleep your child needs](how-much-sleep-does-my-child-need.html).
-2. **Lower expectations.** Ramadan is about worship and mercy, not a perfect schedule. Allah says He intends ease for you, not hardship (Quran 2:185).
-3. **Anchor the day around meals and prayers.** Suhoor, Maghrib/iftar and Isha anchor the rhythm.
-4. **Do the important thing first.** If you only keep one habit, choose it and protect it.
-5. **Plan for the hard day.** Decide in advance what you will drop when energy is low.
+| City | Fajr | Maghrib |
+|---|---|---|
+| London | 5:51 → 4:55 | 5:02 → 5:54 |
+| Birmingham (UK) | 6:00 → 5:02 | 5:07 → 6:01 |
+| New York | 5:42 → 5:03 | 5:22 → 5:56 |
+| Chicago | 5:37 → 4:56 | 5:15 → 5:50 |
+| Toronto | 6:05 → 5:22 | 5:38 → 6:16 |
+| Dubai | 5:40 → 5:18 | 6:11 → 6:28 |
+| Karachi | 5:53 → 5:32 | 6:21 → 6:38 |
+| Sydney | 4:51 → 5:24 | 7:55 → 7:22 |
 
-## A Sample Day (Adjust to Your Timings)
+*Worked out for 8 February and 9 March with an online prayer time calculator.*
 
-Here is a realistic outline for a family with school-age children. Move the times to match your location.
+**If Maghrib is before half past six,** everybody can eat together and small children can still be asleep by half past seven. The price is that Fajr creeps earlier: in London you'll be up almost an hour sooner by the end than you were at the beginning.
 
-### Before Fajr: Suhoor
+**If you're in Sydney,** or anywhere else with a late sunset, feed the children at their usual time. Let them have a second little iftar of dates and water with you, in pyjamas, on the days they can stay awake for it.
 
-- Wake 30–45 minutes before Fajr. Let older children choose whether to join; for younger ones, a short, light suhoor may be enough.
-- Eat slow-release foods: oats, eggs, yoghurt, fruit, water. The Prophet ﷺ said, "Take suhoor, for in suhoor there is blessing" (reported in Bukhari and Muslim).
-- Pray Fajr together if you can, then let children sleep again if there is school or work later. If waking is the hard part, here is [how to get kids up for Fajr](get-kids-up-for-fajr.html).
+## A Ramadan family routine for one day, suhoor to taraweeh
 
-### Morning: Gentle Start
+This is for the middle of the month in a northern city, with Fajr around 5:25 and Maghrib around 5:30. Move it to suit yours.
 
-- A calm routine: dress, school bag, breakfast for non-fasting children.
-- Keep the morning free of extras. Save activities for later.
-
-### Midday and Afternoon: Low-Energy Hours
-
-- For fasting mothers: rest while children nap or have quiet time.
-- For children: school, homework, outdoor play in the cool hours and a short rest.
-- Prepare iftar earlier in the day if you can, such as chopping or marinating, so the late afternoon is not frantic.
-
-### Late Afternoon: The Hardest Hour
-This is when everyone is tired and hungry. Plan something soft:
-
-- Quiet activities such as colouring, stories or a bath.
-- A short Quran recitation by older children.
-- Avoid big discipline moments; our guide on [how to stop yelling](how-to-stop-yelling-at-your-kids.html) can help you stay calm, and if a correction can't wait, see [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
-
-### Maghrib: Iftar
-
-- Break the fast with dates and water if you can, then pray Maghrib.
-- Say the du'a together. A report in Abu Dawud gives a well-known du'a for breaking the fast; many families also simply say "Bismillah" and make their own du'a.
-- Eat gently. A heavy first meal can make children sleepy and uncomfortable.
-
-### Evening: Isha and Taraweeh
-
-- Pray Isha. If you attend taraweeh at the masjid, plan the logistics (see below).
-- Younger children can pray a few rak'ahs at home, then go to bed.
-- Keep screens off close to bedtime.
-
-### Bedtime
-
-- A short, consistent routine: wash, du'a, story, lights out.
-- Aim for the sleep children need, even if bedtime shifts later than usual.
-
-## Taraweeh With Little Children
-
-Many mothers feel torn between prayer and children. A few ideas:
-
-- **Pray at home** for some nights if the children are young. Many scholars allow this for those with excuses; ask a qualified scholar about what applies to you.
-- **Take turns.** One parent goes while the other stays, then switch.
-- **Go early and sit at the back** with a small bag of quiet things.
-- **Shorten your plan.** Even a few rak'ahs, done calmly, are a gift.
-- **Do not compare.** What is right for your season of life is right.
-
-For related guidance, see [Praying With Kids Around You](praying-with-kids-around-you.html).
-
-## Easy Meals for Tired Parents
-
-You do not need elaborate recipes. Plan a simple pattern:
-
-- **Suhoor:** overnight oats, boiled eggs, bananas, yoghurt, whole-grain toast.
-- **Iftar:** dates, soup, one main dish and a salad.
-- **Batch cooking:** make a double portion on a calm weekend and freeze half.
-- **One theme night per week:** pasta night, rice night, etc., so decisions are easy.
-- **Hydration:** drink water between iftar and bed rather than all at once.
-
-If someone is ill, elderly, pregnant or breastfeeding, rulings and health needs differ. Consult a doctor and a qualified scholar.
-
-## When There Is No Time Left for Your Children
-
-Cooking, cleaning, guests, taraweeh, Quran: it is possible to spend all of Ramadan working *for* your family and hardly sit *with* them. One mother asked a counselling page how to find time for her children on days this busy. You do not need an extra hour. Try ten protected minutes, and let them be the same ten each day.
-
-**Pick one slot you already have:**
-
-- **Before iftar:** your child sets out the dates and water while you talk about one good thing from the day.
-- **After Fajr or before school:** two minutes of du'a in their own words, then a hug.
-- **Bedtime:** one story and one question.
-
-**Let them into the work.** Washing fruit, folding prayer mats or choosing tomorrow's suhoor is slower with a child helping. It is also time together that you were not going to find anywhere else.
-
-**Tell them what is different this month.** "Ramadan makes me busier and more tired. After iftar I'm yours for ten minutes." Then keep that promise, with your phone in another room.
-
-**Ask for help with one job.** Name it exactly: "Can you do the washing up on weekdays?" is easier to say yes to than "I need more help."
-
-<div class="script"><b>Say this:</b> "These ten minutes are yours. What shall we do with them?"</div>
-
-And if a day passes with none of it, begin again tomorrow. Caring for your children is not time stolen from your Ramadan.
-
-## Hard-Day Plan (Write It Down)
-
-On a hard day, decide in advance what you will drop. For example:
-
-- Skip the craft and do a family Quran page instead.
-- Order or reheat food.
-- Move chores to the weekend.
-- Rest while children watch a short, wholesome show.
-- Ask for help from your spouse, parents or older children.
-
-Writing this in your planner gives you permission to rest. For printable pages, see our [Ramadan Family Planner & Kids Activity Pack](ramadan-planner.html), and our guide to [Ramadan planners for kids](ramadan-planner-for-kids.html).
-
-## The First Three Days Are a Reset, Not a Test
-
-Here is what nobody tells you: the first few days of Ramadan are rough for almost every family. Bodies are adjusting, nobody is sleeping on time, and the children are grumpy by 4 pm. Mothers often decide in that first week that they are "bad at Ramadan."
-
-You are not. Treat days one to three as a trial run. Keep the plan very small, eat simply, accept early bedtimes and notice what actually goes wrong. Then change one thing. Maybe the toddler needs the afternoon nap earlier, or the older child eats better if suhoor is shorter. A routine you tweak after three days will serve you better than a perfect one you wrote in January and never touched.
-
-## Weekdays and Weekends Are Different Months
-
-A school-and-work Monday and a free Saturday will never look the same, so do not force one schedule onto both.
-
-- **On weekdays,** think of the day in three blocks: before school, after school, and the evening. Make each block simple and keep all the extras for the evening block, when everyone has eaten.
-- **On weekends,** you can allow a late morning and a longer rest. Use that time for the one bigger thing: a family Quran circle, a craft, or cooking a double batch of iftar food for the freezer.
-
-A useful habit is to choose your weekend "big thing" on Thursday, not on Saturday morning. Deciding in advance means you do not spend the energy deciding at all.
-
-## When One Child Is Fasting and Another Is Not
-
-This causes more tension than people admit. An eight-year-old who is fasting wants applause, while the five-year-old sees food and wants a snack. A few ways to keep peace:
-
-- Praise the effort, not the number of hours. A child who fasted until lunch has done something real.
-- Give the younger child their own small "Ramadan job," such as setting the iftar mats or counting the dates. Everyone should feel part of the table.
-- Keep meals for non-fasting children calm and quick, and out of the fasting child's way where possible, rather than making a big show of eating.
-- Never shame a child who could not finish. Scholars differ on when fasting becomes required, and children differ in what they can manage, so ask a qualified scholar about your own situation.
-
-For more on introducing fasting gently, read our guide to [teaching kids to fast](teach-kids-to-fast-ramadan.html).
-
-## The Last Ten Nights: Plan Ahead
-
-The second half of Ramadan often brings a second wave of tiredness, just when the most beloved nights arrive. A report in Bukhari and Muslim describes how the Prophet ﷺ would stay awake in the last ten nights and wake his family. Many families ask what that looks like with small children.
-
-A realistic version might be one calm late night with the older children, a short du'a time with the little ones before bed, and an early night for everyone on the other evenings. You are allowed to scale this to your season of life. The aim is to make the last ten nights feel special, not to wear everyone out before Eid.
-
-It also helps to prepare for Eid early: clothes ready, a simple gift plan, and a few easy meals frozen. Then the last nights belong to worship and family, not to errands.
-
-## What to Do When the Routine Falls Apart
-
-It will, at least once. A child gets sick, guests arrive, or you simply sleep through suhoor. When that happens:
-
-1. Skip the guilt and keep the one anchor habit, even if it is only two minutes.
-2. Go back to the plan at the next meal, not "tomorrow" or "next week."
-3. Tell the children honestly: "Today was messy, and that's okay. Let's start again at iftar."
-
-Children learn more from watching you recover calmly than from watching you manage a flawless day.
-
-## Routines by Age
-
-| Age | What helps most |
+| Time | What happens |
 |---|---|
-| Toddlers | Naps, simple meals, a Ramadan sticker chart, short routines |
-| 5–8 | Visual schedule, one daily job, an earlier bedtime |
-| 9–12 | A personal goal, shared decisions, a quiet space for Quran |
-| Teens | Autonomy, a family meeting about the plan, respect for sleep |
+| 4:45 | Adults up. Water first, then suhoor. Anyone else who's fasting is woken at 5:00 |
+| 5:25 | Fajr, a page of Quran if you can, then **back to bed** |
+| 7:00 | Children up, breakfast, school |
+| 9:00–12:00 | The hard jobs: work, shopping, cooking tonight's main dish |
+| 12:30 | Dhuhr, then lie down for 20 minutes with your phone in another room |
+| 3:30 | Everyone home. A proper snack for whoever isn't fasting, then Asr |
+| 4:15 | Homework or quiet play, then **ten minutes with the children** (more on that below) |
+| 5:00 | Table laid by the children. No new cooking |
+| 5:30 | Dates, water, du'a, Maghrib, dinner |
+| 6:30 | Bath, teeth, story |
+| 7:15 | Little ones asleep |
+| 8:00 | Seven-to-twelves asleep. Isha and taraweeh, at the mosque or at home |
+| 10:00 | Adults in bed, dishes or no dishes |
 
-## Common Mistakes
+If you did only one thing on that list, I'd make it the last line. Ten until a quarter to five, plus an hour after Fajr, comes to nearly eight hours. Midnight until a quarter to five doesn't, and by the second week the children are the ones who pay for it.
 
-- **Late nights, no naps.** The result is tired, grumpy children.
-- **Over-scheduling.** Too many visits and gatherings in the first week.
-- **A heavy iftar.** It leaves everyone sluggish.
-- **No plan for suhoor.** Last-minute chaos at 3 am.
-- **Forgetting yourself.** If you are depleted, the routine will fall apart. Read [Muslim mom burnout](muslim-mom-burnout.html).
+There's room for that in the Sunnah. The Prophet ﷺ disliked sleeping before Isha and sitting up talking after it ([Sahih al-Bukhari 568](https://sunnah.com/bukhari:568)). Suhoor doesn't need to be at three in the morning either: Zayd ibn Thabit described the gap between the Prophet's ﷺ suhoor and the prayer as about as long as it takes to recite fifty verses ([Sahih al-Bukhari 1921](https://sunnah.com/bukhari:1921)).
 
-## FAQ
+## How to protect everyone's sleep
 
-### What is a good Ramadan schedule for kids?
-A steady wake time, light activities in the morning, rest in the afternoon, iftar and prayer together, and an early enough bedtime. Adjust to school and work.
+A [review of 24 studies](https://doi.org/10.1007/s11325-019-01986-1), mostly of young adults, found that sleep dropped from about 7.2 hours a night to 6.4 in Ramadan. That's from its summary.
 
-### How do I handle suhoor with young children?
-Keep it simple and light, let older children join if they wish, and let younger ones sleep. A bedtime snack can help them.
+I read a newer one in full. [Researchers in the Emirates](https://doi.org/10.1186/s42506-026-00207-4) followed 25 women at university from the week before Ramadan into the second week, with full sleep-tracker results for 19 of them. Their sleep didn't change in any way the researchers could be sure of. The surprise was the starting point. They were *already* far too sleepy in the week before, scoring nearly 14 out of 24 on a scale where 10 is too much, and they scored about 12 while fasting.
 
-### How do I manage Ramadan with a toddler?
-Keep naps, lower your expectations, prepare food earlier and use short, soft activities. Accept help whenever it is offered.
+It's a tiny study of students, none of them with a toddler. Still, it made me think that a lot of what we blame on Ramadan walks in with us. So use the days before. Go to bed 15 minutes earlier every other night, starting now, and you'll begin the month less behind.
 
-### Should children go to taraweeh?
-It depends on their age and temperament. Many families bring children for part of the prayer or pray at home on some nights. Ask a qualified scholar for guidance on your situation.
+As for children, I looked for a good study of how they sleep in Ramadan and couldn't find one. What we do have is the normal advice, which doesn't pause for the month: 10 to 13 hours in 24 for ages three to five, naps included, and 9 to 12 hours for ages six to twelve. There's more in [how much sleep does my child need](how-much-sleep-does-my-child-need.html). For a nine-year-old who's getting up at five for suhoor, a quarter to eight is just enough. If she's awake until ten for taraweeh, let her sleep through suhoor and practise fasting another day.
 
-### How can I stop Ramadan from feeling exhausting?
-Protect sleep, plan simple meals, limit commitments and write a hard-day plan so you can rest without guilt.
+[Getting kids up for Fajr](get-kids-up-for-fajr.html) has gentler ways to do the waking.
 
-## Quick Summary
+## The hour before Maghrib
 
-- Build the day around suhoor, prayers and iftar.
-- Protect sleep, lower expectations and plan easy meals.
-- Choose one anchor habit and keep it.
-- Write a hard-day plan so tiredness is not failure.
+You're hungry, they're tired, the oil is hot and somebody has just spilled the Rooh Afza. If shouting is going to happen, it'll be now. The Prophet ﷺ said that Allah has no need of someone giving up food and drink if they don't give up false speech and bad conduct ([Sahih al-Bukhari 1903](https://sunnah.com/bukhari:1903)), and I suspect a good many of us hear that one ringing in our ears at ten past five.
 
-## Your One Step This Week
+So take things out of that hour.
 
-Write your sample Ramadan day on one page: suhoor, school or work, rest, iftar, Isha, bedtime. Put your one anchor habit at the top and your hard-day plan at the bottom.
+- **Cook before noon, or the day before.** Only heating and frying is left, and I'd fry twice a week at most.
+- **Give the children the table.** One counts dates, one pours water, one does the spoons. A four-year-old will take eleven minutes over napkins, which is exactly what you want.
+- **Feed the hungry one.** A child who isn't fasting doesn't have to wait for you. Bread and cheese at half past four saves the evening.
+- **Say it before it starts:**
 
-For more calm routines and scripts, see my book [Hearts Before Habits](book.html), and browse the free [printables](printables.html).
+<div class="script">"I'm fasting and I'm getting grumpy. It isn't your fault. I'm going to be quiet until the adhan, and I'd love some help with the dates."</div>
+
+If it goes wrong anyway, these are the steps we use for [how to stop yelling](how-to-stop-yelling-at-your-kids.html), and they work on an empty stomach too.
+
+## Ten minutes that belong to them
+
+Before the kitchen takes over, sit on the floor with no phone for ten minutes and let them choose. Colouring, a Prophet's story, lying across your legs complaining about maths. On a bad day it can be instead of the Quran page you'd planned, and I wouldn't feel guilty about that. They'll remember what the house was like in Ramadan long after you've forgotten how many pages you read.
+
+If they like something to tick off, our [Ramadan Family Planner & Kids Activity Pack](ramadan-planner.html) has their pages and yours together, and here's [how to use a Ramadan planner with kids](ramadan-planner-for-kids.html) without it turning into homework.
+
+## Easy meals, and the vegetables that vanish
+
+In that Emirates study fruit roughly doubled in the first week, thanks to dates, and vegetables slid from about a cup a day to just over half. I'd guess it's the same at our tables, once the samosas arrive.
+
+Repeat yourself on purpose. Give each weeknight a type of meal and stop deciding: soup and bread on Monday, rice and one curry on Tuesday, something from the freezer on Wednesday. Put a plate of cucumber and carrots down five minutes *before* the adhan, where the children can reach it. They'll eat it out of boredom.
+
+We've done the thinking for you in the [Ramadan meal plan with kids](ramadan-meal-plan-with-kids.html), the printable [grocery list](printables/ramadan-grocery-list.pdf) and these [suhoor ideas for picky kids](suhoor-ideas-for-picky-kids.html).
+
+## When one child is fasting and one isn't
+
+Children don't have to fast before puberty, so in the same house you may have an eleven-year-old doing a full day and a six-year-old with a cheese string. Give them each a job with a name. The younger one can be in charge of calling "Maghrib!" The older one gets first pick of the dates.
+
+<div class="script">"Your brother's fasting today and you're not old enough yet, so you're my iftar helper. It isn't a race. You'll get your turn."</div>
+
+Ask the little one to eat at the table and not to wave crisps about. If they do, deal with it as you would on any other day, and [our discipline guide](how-to-discipline-a-child-in-islam.html) can help. How many hours to try at which age is all in [how to teach kids to fast](teach-kids-to-fast-ramadan.html).
+
+## Taraweeh when you have small children
+
+You could take turns: one parent goes to the mosque on odd nights and the other on even. Praying at home is good too. The Prophet ﷺ said that apart from the obligatory prayers, the best prayer is the one a person prays at home ([Sahih al-Bukhari 731](https://sunnah.com/bukhari:731)). Two rak'ahs next to a cot count.
+
+There's more in [taraweeh with toddlers](taraweeh-with-toddlers.html) and, for being climbed on, [praying with kids around you](praying-with-kids-around-you.html).
+
+## Weekdays, weekends and the first three days
+
+Expect the first three days to be a bit of a mess. Treat them as a trial, and on the third night ask each other one question: what was the worst twenty minutes? Change that, and leave the rest alone.
+
+Keep school days plain. Save the guests, the baking, the late mosque night and the lie-in for the weekend. One iftar invitation a week is plenty with young children, and you can say so:
+
+<div class="script">"We'd love to come. We're only doing Saturdays this Ramadan because of the kids' bedtime. Would the 20th work?"</div>
+
+In the last ten nights the Prophet ﷺ prayed through the night and woke his family for it ([Sahih al-Bukhari 2024](https://sunnah.com/bukhari:2024)). Get ready by doing less beforehand. Have Eid clothes sorted by day fifteen and freeze five dinners. Then choose with your husband who sleeps and who stays up on which night. Here's how we'd do [the last ten nights with kids](last-10-nights-of-ramadan-with-kids.html).
+
+## The plan for a really bad day
+
+Somebody's been sick, you slept three hours and there's nothing in the fridge. Do only this:
+
+1. Pray the fard prayers on time.
+2. Everyone eats something. Eggs and toast is an iftar.
+3. Children in bed by the usual time, washed or not.
+4. You in bed within an hour of Isha.
+5. No catching up tomorrow. Yesterday's pages are gone, so begin with today's.
+
+Allah says in the verses about Ramadan that He "intends for you ease and does not intend for you hardship" ([Quran 2:185](https://quran.com/2/185)). And Aisha, may Allah be pleased with her, told us that when the Prophet ﷺ had a choice between two things he took the easier, as long as it wasn't a sin ([Sahih al-Bukhari 3560](https://sunnah.com/bukhari:3560)).
+
+If you're ill, pregnant or breastfeeding, speak to your doctor and to a scholar you trust before the month starts, so you aren't trying to decide at suhoor. And if it's been bad for weeks and not just a day, please read [this page on burnout](muslim-mom-burnout.html).
+
+## What to put on the fridge
+
+A whole timetable will be ignored by day four. Write three lines on a piece of paper and stick it up:
+
+- Little ones asleep by ______
+- Nothing gets cooked after ______
+- Grown-ups in bed by ______
+
+Fill them in with your husband tonight, from your own sunset. When Ramadan is wobbling, check those three first.
+
+For everything else, from the first moon to Eid morning, go to our [guide to Ramadan with kids](ramadan-with-kids.html). There are free pages on the [printables page](printables.html), and if you want to work on patience before the month arrives, [*Hearts Before Habits*](book.html) has a 30-day program you can start now.

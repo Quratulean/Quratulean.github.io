@@ -9,131 +9,120 @@ keywords: how to stop yelling at your kids, anger in Islam, Islamic parenting, g
 image: img/photos/how-to-stop-yelling-at-your-kids.jpg
 ---
 
-You asked nicely. Then you asked again. By the third time, the shoes are still in the hallway, the baby is crying, the pot is boiling over — and the words leave your mouth louder than you ever meant them to. The house goes quiet. Your child's face changes. And a few minutes later, the guilt arrives.
+You probably yell because it works, for about a minute. You asked nicely for the shoes four times and nobody moved. You shouted once and everybody did. So if you want to know **how to stop yelling at your kids**, the shout itself is the wrong place to start. Ask once, from close up. Learn the sign your body gives you beforehand. Then have one small thing ready to do in its place. The Sunnah gives us several of those things, and the first takes two seconds.
 
-If that moment feels familiar, you are not a bad mother. You are a tired one, carrying a lot. And the good news is that learning **how to stop yelling at your kids** is not about becoming a different person overnight. It is about learning a few small, repeatable habits — and the Sunnah of the Prophet ﷺ gives us exactly those habits, more than fourteen centuries before anyone wrote a parenting book about "co-regulation."
-
-This article walks you through seven steps you can start using today, why each one works, and what to actually say in the heat of the moment.
+I've put them in seven steps, with the words to say, and what to do on the evening you shout anyway.
 
 <div class="tip"><b>Free for you:</b> Print the Sunnah calm-down steps and put them where you usually lose it, so they are in front of you before your voice goes up. <a href="free-starter-kit.html"><b>Get the free Calm Parent Starter Kit &rarr;</b></a></div>
 
-## Why Do I Yell at My Kids So Much?
+## Why do I yell at my kids so much?
 
-Most yelling isn't really about the shoes or the spilled juice. It comes from what is already happening inside us: too little sleep, too many tasks, feeling unheard, or old memories of how we were spoken to as children. The child's behaviour is the spark; the fuel was already there.
+Look at when it happens before you decide what it says about you. For three days, put a mark on the calendar each time you shout, with the hour next to it. That's all, no diary. You may well find the marks huddle together: the ten minutes before school, or the stretch when dinner is half made and the baby wants to be held.
+
+Then look at the night before. [Researchers followed 151 mothers of babies](https://doi.org/10.1093/sleep/zsac090) and found that after a night worse than their own usual, they had less patience the next day. (I could only read the summary of that one.) You didn't need a study to tell you, but it does mean that "go to bed at half past nine" is a real answer to shouting.
+
+The other common cause is asking from the wrong place. A sentence called from the kitchen to a child on the living room floor is easy not to hear. By the fourth time you're furious, and as far as they're concerned you've only just started.
 
 <figure class="inline"><img src="img/photos/how-to-stop-yelling-at-your-kids-toy-blocks-on-rug.jpg" alt="Colourful wooden toy blocks and a lone sock scattered on a living room rug" width="1200" height="800" loading="lazy"></figure>
 
-When we are triggered, the brain's alarm system takes over and the calm, thinking part of us struggles to stay in charge. In that state we say things we would never say on a quiet afternoon. And for the child, a raised voice usually works only for a moment. They comply out of fear, not understanding. Over time they learn to tune out anything said at normal volume — or they learn to shout back.
+## Have I already damaged them?
 
-Islam is honest about this. Anger itself is a natural human emotion; what matters is what we do with it. A man once asked the Prophet ﷺ for advice, and he said, "Do not become angry." The man asked again and again, and each time the answer was the same: "Do not become angry" (Sahih al-Bukhari). Out of everything he could have said, he chose this — and repeated it.
+This is the question that keeps mothers awake, so here is what one careful study found, and what it didn't.
 
-Allah also describes the people of Paradise as "those who restrain anger and who pardon the people — and Allah loves the doers of good" (Quran 3:134). Restraining anger is not weakness. It is described as a mark of the people Allah loves.
+[Two researchers followed 976 families](https://doi.org/10.1111/cdev.12143) with young teenagers in Pennsylvania. When the children were 13, 45% of the mothers and 42% of the fathers said they had shouted, sworn at their child or called them something like dumb or lazy in the past year. Those children went on to have more behaviour problems and more low mood by 14, and a warm relationship the rest of the time didn't cancel it out.
 
-> The strong person is not the one who overcomes others by force. The strong person is the one who controls himself when angry. — Sahih al-Bukhari and Sahih Muslim
+I read that paper from start to finish, and three details matter if you're reading this feeling sick.
 
-## The 7 Sunnah Steps to Calm Down Before You Correct
+- It put shouting together with swearing and name-calling, so it can't tell us what one loud "SHOES!" does.
+- The children were 13 and 14, all from two-parent homes. It wasn't about toddlers.
+- It ran both ways. Harsh words led to worse behaviour, and worse behaviour led to more harsh words. Families were going round in a circle, and somebody had to step out of it first.
 
-These steps work best when you practise them on easy days, so they are ready on hard ones. You won't need all seven every time; often the first two are enough.
+What I take from it is this: if you can only fix one thing this month, fix the insults. "You're so lazy", "What's wrong with you?", "Your brother never does this." A loud voice about shoes is about shoes. Those sentences are about the child.
+
+## How to stop yelling at your kids: 7 Sunnah steps
+
+A man once asked the Prophet ﷺ for advice. "Do not become angry," he said. The man asked again, and again, and got the same answer each time ([Sahih al-Bukhari 6116](https://sunnah.com/bukhari:6116)). It must have been hard advice in Madinah too. What helps is that we were also told what to do with the anger once it arrives.
+
+### 1. Learn your warning sign
+
+Two men were insulting each other near the Prophet ﷺ, and one had gone red in the face. The Prophet ﷺ noticed, and said he knew a phrase that would make the anger leave him ([Sahih al-Bukhari 6115](https://sunnah.com/bukhari:6115)). The face gave it away before anything worse happened.
+
+Yours might be a tight jaw, a hot neck, or that very quiet, very polite voice your children already know to fear. Find it once and you've got a few seconds you didn't have before.
+
+### 2. Say a'udhu billahi minash-shaytanir-rajim
+
+That was the phrase: seeking refuge with Allah from Shaytan. In the same hadith the angry man was told about it and snapped that he wasn't mad. I find that oddly comforting. Nobody wants the advice while they're angry, which is why you should practise it when you're not. Say it today over spilled milk, so it's there on Thursday for something bigger.
+
+### 3. Say nothing for a moment
+
+A narration in [Al-Adab al-Mufrad 245](https://sunnah.com/adab:245) tells us to teach, to make things easy, and to go quiet when we're angry. The silence only has to last until your first sentence has gone past. That first sentence is almost always the one you'd want back.
+
+If they stare at you, point to your closed mouth and hold up a finger. Children find it very odd, and odd is useful.
+
+### 4. Sit down
+
+The Prophet ﷺ taught that whoever is angry while standing should sit, and if it doesn't pass, lie down ([Abu Dawud 4782](https://sunnah.com/abudawud:4782), graded sahih by Al-Albani). Sit on the stairs or the kitchen floor. It's quite hard to tower over somebody from there, and little ones often come and sit on you, which is annoying and also ends the argument.
+
+### 5. Use water
+
+Splash your face, rinse your wrists, or make wudu. There is a narration that links wudu with anger ([Abu Dawud 4784](https://sunnah.com/abudawud:4784)), and you'll see it everywhere, but its chain was graded weak, so I wouldn't tell your children "the Prophet said" about this one. Wudu is worship whenever you do it, and it gets you out of the room with a good excuse. Make sure the baby is somewhere safe first.
+
+People will also tell you to let it out: scream into a pillow, go for a hard run. A [review of 154 studies](https://doi.org/10.1016/j.cpr.2024.102414) found that things which calm the body down lowered anger, while things which wind it up, like venting or jogging, on the whole didn't. (Again, that's from the summary.) Sitting, silence and cool water are all on the calming side.
 
 <figure class="inline"><img src="img/photos/how-to-stop-yelling-at-your-kids-tea-on-windowsill.jpg" alt="A cup of steaming tea on a sunlit windowsill beside a small potted plant" width="1200" height="800" loading="lazy"></figure>
 
-### Step 1: Notice your warning signs early
+### 6. Make one short du'a, in any language
 
-You cannot stop a wave you don't see coming. Most of us have early signals: a tight jaw, a hot face, clenched hands, a sharper tone, repeating the same instruction faster. Take a quiet moment this week to write down your three warning signs. When you notice one, that is your cue to start step 2 — before the shout, not after it.
+"Ya Allah, help me with this child" is a complete du'a. When you have more breath, there's the one in the Quran: "Our Lord, grant us from among our wives and offspring comfort to our eyes" ([Quran 25:74](https://quran.com/25/74)). I notice that it asks for the thing you have the least of at ten to eight in the morning.
 
-<div class="tip"><b>Try this:</b> Tell your children your warning sign in a calm moment: “When Mama starts talking fast, I’m getting frustrated, and I’m going to take a breath.” Now they become your helpers, not your audience.</div>
+### 7. Now correct them, close up, and then make peace
 
-### Step 2: Seek refuge in Allah
+You still have to deal with the shoes. Walk over, get low, say their name, and use one sentence. Then stay there until it starts happening. That is slower than shouting for about a week.
 
-Two men were arguing near the Prophet ﷺ and one of them grew red with anger. The Prophet ﷺ said that he knew a phrase which, if the man said it, would take away what he felt: *A'udhu billahi min ash-shaytan ir-rajim* — "I seek refuge in Allah from the accursed Shaytan" (Sahih al-Bukhari and Sahih Muslim).
+Anas, who served the Prophet ﷺ for ten years from boyhood, said he was never once spoken to harshly or asked "why did you do that?" ([Sahih al-Bukhari 6038](https://sunnah.com/bukhari:6038)). I can't manage ten minutes of that on some days, and I doubt you can either. As a direction to walk in, though, I don't know a better one.
 
-Say it under your breath the moment you notice your warning signs. It does two things at once: it turns your heart to Allah, and it gives you a pause of a few seconds — and those few seconds are often the difference between a reaction and a response.
+When it's done, touch their shoulder or make a silly face. They need to know the telling-off has finished.
 
-### Step 3: Stay silent for a moment
+## What to say when you're about to shout
 
-The Prophet ﷺ said, "If one of you becomes angry, let him be silent" (Musnad Ahmad). Silence is powerful because the words spoken in anger are the ones we regret most. You don't have to answer your child's rudeness or fix the mess this very second. Nothing is lost by waiting thirty seconds.
-
-A simple script while you stay quiet: put up a gentle hand and say, "I need a moment." That's all. You are modelling, in real time, the very skill you want your child to learn.
-
-### Step 4: Change your position
-
-The Prophet ﷺ taught: "If one of you becomes angry while standing, let him sit down. If the anger leaves him, well and good; otherwise let him lie down" (Abu Dawud).
-
-This is beautifully practical. Standing over a child is a position of power and confrontation. Sitting down — on the sofa, on the floor, on the stairs — lowers your body, slows your breathing and changes the whole feeling of the moment. Many parents find that getting down to the child's eye level does half the work on its own.
-
-### Step 5: Cool down with water, or step away
-
-There is a well-known narration in Abu Dawud that anger comes from Shaytan, who was created from fire, and that fire is put out with water — so the angry person should make wudu. Some scholars consider its chain weak, so we mention it gently rather than as a firm ruling. But the wisdom is easy to see: cool water on your face and hands, a few unhurried breaths and the familiar steps of wudu give your body a chance to settle.
-
-If you can't make wudu right then, step away safely for a few minutes. Make sure little ones are safe, then say: "I'm going to the kitchen for two minutes to calm down. I'll come back and we'll sort this out together." Then come back — that promise matters.
-
-### Step 6: Make a short du'a
-
-Before you speak, make one quiet, specific du'a: "Ya Allah, give me patience. Help me respond with wisdom right now." You are not just managing an emotion; you are asking the One who turns hearts to soften yours and your child's.
-
-Over time, this du'a becomes a habit your children notice. One day you may hear your child whisper it when their little sibling knocks over their tower. That is tarbiyah happening in front of you.
-
-### Step 7: Correct gently — then reconnect
-
-Once you are calm, the correction itself can be short and clear. The Prophet ﷺ said, "Allah is gentle and loves gentleness in all things" (Sahih al-Bukhari and Sahih Muslim), and "Gentleness is not found in anything except that it beautifies it, and it is not removed from anything except that it disfigures it" (Sahih Muslim).
-
-Use this three-part shape:
-
-1. **Name what happened, calmly:** "You hit your brother when he took your car."
-2. **State the boundary and why:** "We don't hurt each other in our family. Hitting hurts his body and his heart."
-3. **Give the next step:** "Let's check he's okay, and then you can tell me with words what you wanted."
-
-Then reconnect — a hug, a hand on the shoulder, "I love you. We'll get it right together." Your child should walk away from every correction knowing two things: what they did was not okay, and they are still completely loved.
-
-## What to Say Instead of Shouting
-
-Having ready-made words helps when your brain is overwhelmed. Keep a few of these on your fridge.
-
-| Instead of shouting… | Try saying… |
+| It's about to come out as | Try, from an arm's length away |
 |---|---|
-| "How many times do I have to tell you?!" | "I've asked twice. Come and look at me — what do you need to do now?" |
-| "Stop crying right now!" | "I can see you're really upset. I'm right here. Let's breathe together." |
-| "You never listen!" | "I need you to hear me. I'll wait until your eyes are on mine." |
-| "Get in the car NOW!" | "We're leaving in two minutes. Do you want to carry your bag or your water bottle?" |
-| "Why are you so naughty?" | "That choice wasn't okay. You're a good boy who made a wrong choice — let's fix it." |
+| "How many TIMES do I have to tell you?" | "Shoes. Now, please. I'll stand here while you do it." |
+| "Stop fighting, both of you!" | "I'm sitting between you two until it's quiet." |
+| "What is WRONG with you?" | "You're not allowed to hit. Come here to me." |
+| "I can't take this any more!" | "I'm getting angry, so I'm going to sit down for a minute. Then we'll sort it out." |
+| "Fine, no tablet for a month!" | "The tablet's away for today. We'll talk after dinner." |
 
-Notice what these have in common: a calm voice, eye contact, and a clear next step. Children cooperate far more when they feel connected and know exactly what to do.
+The fourth is worth learning by heart. They hear what anger looks like when somebody is steering it, and they'll copy that sooner or later, probably at your mother-in-law's.
 
-## By Age: What Calm Correction Looks Like
+For consequences that fit what they did, see [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html).
 
-| Age | What's really going on | What helps |
-|---|---|---|
-| Toddlers (1–3) | Big feelings, few words, can't control impulses yet | Get low, hold them close, keep words very short: "Gentle hands." Remove them from the situation calmly. |
-| Little kids (4–7) | Testing limits, learning cause and effect | Warnings before transitions, simple choices, praise the effort you want to see more of. |
-| Older kids (8–12) | Want fairness and to be heard | Ask "What happened?" first. Agree family rules together and write them down. |
-| Teens (13+) | Need dignity and some independence | Never correct in front of friends or siblings. Talk side by side — in the car or on a walk — not face to face. |
+## When you've shouted anyway
 
-## Common Mistakes That Keep the Yelling Going
+You will. Wait until you've both cooled down, keep it short, and leave out the word "but".
 
-- **Waiting until you explode.** If you only start the steps at boiling point, they feel impossible. Start at the first warning sign.
-- **Repeating instructions from another room.** Calling from the kitchen invites being ignored, which invites yelling. Walk over, get down, make eye contact, speak once.
-- **Running on empty.** Hunger, no sleep and no break are the biggest triggers of all. Your rest is not selfish — it protects your children from the version of you that hasn't slept.
-- **Expecting perfection.** You will slip. The goal is fewer, shorter and gentler — not never.
-- **Skipping the repair.** If you yelled, apologise. "I spoke too loudly earlier. That wasn't fair to you, and I'm sorry." This teaches your child that mistakes are survivable and relationships matter more than pride.
+<div class="script">"I shouted at you about the shoes. That was wrong of me and I'm sorry. The shoes still need to go on when I ask. Next time I'm going to come over and tell you."</div>
 
-**When it's their dad who shouts:** correcting him in front of the children rarely helps. Our guide to [gentle parenting for Muslim dads](gentle-parenting-for-muslim-dads.html) has a kind message to send him and a one-page list of what to say instead.
+"I'm sorry I shouted, *but* you never listen" hands the blame back to them. Saying sorry doesn't cancel the rule either. You can apologise for the voice and keep the shoes.
 
-## When It Feels Harder Than This
-
-Some days the anger feels bigger than any list of steps. If you often feel out of control, frightened of what you might do, or your anger is tied to deep sadness, anxiety or past hurt, please don't carry it alone. Speak to a qualified counselor, therapist or your doctor — ideally someone who understands your faith. Seeking help is taking the means, like tying your camel. It is not a sign of weak iman.
+Then turn to Allah about it, quickly, and carry on with the evening. Paradise is described as prepared for the righteous, and among them are those "who restrain anger and who pardon the people" ([Quran 3:133–134](https://quran.com/3/133-134)). You need forgiveness from the same children who need it from you, and they tend to be generous. If the words won't come, we've collected [phrases every child needs to hear](phrases-every-child-needs-to-hear.html).
 
 <figure class="inline"><img src="img/photos/how-to-stop-yelling-at-your-kids-quiet-moment-with-a-mug.jpg" alt="A woman's hands wrapped around a warm mug at a quiet kitchen table" width="1200" height="800" loading="lazy"></figure>
 
-And if your child ever seems unsafe, or you feel unsafe around them, reach out for help right away.
+## If it's their father who shouts
 
-## Your One Step This Week
+Don't raise it in the middle, and don't correct him in front of the children unless somebody is being hurt or frightened. Choose a quiet hour and talk about a time of day: "Bedtime keeps ending in shouting, from both of us. Can we try it differently this week?" There's a message you can send and a one-page list for the fridge in [gentle parenting for Muslim dads](gentle-parenting-for-muslim-dads.html).
 
-You don't need to master all seven steps at once. Choose just one — maybe saying *A'udhu billah* at your first warning sign, or sitting down before you correct. Practise it every day for a week. Then add another.
+## When you need more than seven steps
 
-Remember how Anas ibn Malik (RA), who served the Prophet ﷺ for ten years as a boy, described him: in all that time, the Prophet ﷺ never once said to him "Uff," and never asked him "Why did you do that?" (Sahih al-Bukhari and Sahih Muslim). That gentleness didn't make Anas careless. It made him devoted.
+Please talk to a doctor, a counselor or a therapist if you're frightened by your own anger, if you shout most days and can't remember when you last enjoyed your children, or if you've felt low for more than two weeks. Going for help is what a careful mother does.
 
-Your calm voice can do the same for your children.
+If a child is being hit, or hurt, or is afraid to be at home, get help right away, whoever is doing it. Call your local emergency number or a child protection line.
 
-If you'd like more help, the book [Hearts Before Habits](book.html) has a full chapter on managing your anger as a parent, plus a personal anger plan and ready-to-use scripts. And for a gentle daily routine your whole family can follow, grab the free [Salah tracker and good-deeds checklist](printables.html).
+## How you'll know it's working
 
-This article is part of our guide [Gentle Parenting in Islam](gentle-parenting-in-islam.html). Read [How to Discipline a Child in Islam](how-to-discipline-a-child-in-islam.html) and [10 Phrases Every Child Needs to Hear](phrases-every-child-needs-to-hear.html) next — both are built on the same idea: connection first, correction second.
+Go back to the calendar. After two weeks, look at the marks and compare them with your first three days. I'd hope for fewer, and I'd be just as pleased with shorter: a shout that stops after three words, or a "sorry" that comes in five minutes where it used to take until bedtime.
+
+If nothing has changed, don't try harder at all seven. Pick the hour with the most marks and change that hour. Clothes laid out at night, dinner moved earlier, screens off before the hungry stretch, or you in bed by ten.
+
+Yelling is one piece of a bigger picture, and [our guide to gentle parenting in Islam](gentle-parenting-in-islam.html) shows how firm and kind fit together. If you'd like a plan to fill in, [*Hearts Before Habits*](book.html) has a chapter on managing anger with a personal anger plan and more scripts, and there are free pages for the fridge on the [printables page](printables.html).
