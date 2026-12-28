@@ -55,3 +55,7 @@ Insert entries in `docs/pin-queue.json` (keep `board_id`, renumber `n`, `day = (
 - Owner's picks: two photos side by side or top and bottom with text in the middle, listicles, "you must", signs, "do you know", curious questions.
 - First test: compare outbound clicks by layout on 30 Dec 2026 and make more of the winner. Record the result here.
 - 20 Dec: too early to compare layouts (click pins started 16 Dec). 30-day outbound clicks: 2, on Ramadan gift ideas and 30 Ramadan activities. Teaching salah leads saves (3) and impressions.
+- 28 Dec: first look at layouts, pins posted since 16 Dec. One big photo: 2 outbound clicks from 29 views (one pin, "Stop Saying 'Go and Pray!'"). Side by side: 1 from 14 views (one pin, "6 Mistakes That Can Push Kids Away From Salah"). Top and bottom: 0. Those views belong to the pins that got clicks, not to the whole layout, and most new pins have 10 views or fewer, so **no winner yet**. Look again on 10 Jan.
+- 28 Dec: in 30 days, 10 outbound clicks from 4 pins: 30 activities by age (5), gift ideas (2), "Go and Pray!" (2), 6 salah mistakes (1). Salah and Ramadan bring the visits. "Stop saying..." and "mistakes" are the headlines to repeat.
+- 28 Dec: pins that give the answer get seen and saved but not visited: "10 Phrases Every Child Needs to Hear" had 229 views and 0 visits, "Teaching Salah by Age: A Gentle Guide" 214 views, 21 pin clicks and 0 visits.
+- Pins need weeks: the views in December came mostly from pins posted 3 to 15 Dec and older.

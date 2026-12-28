@@ -1,21 +1,20 @@
-# Priorities: week of 21 to 27 Dec 2026 (set by the head agent, 20 Dec)
+# Priorities: week of 28 Dec 2026 to 3 Jan 2027 (set by the head agent, 28 Dec)
 
-**Goal:** get more email sign-ups and the first $7 planner sale before Ramadan (about 8 Feb 2027).
+**Goal:** more visits from Pinterest that turn into email sign-ups, and the first $7 planner sale before Ramadan (about 8 Feb 2027).
 
 ## Top 3, in order
-1. **Email.** 2 subscribers, 0 new this month. Every visitor from Pinterest must see the free Starter Kit or the salah tracker early in the page.
-2. **Pins keep posting, 5 a day.** No queue pin was seen after 18 Dec. 109 pins are waiting, so on days without an article make only 2 (owner, 25 Dec).
-3. **Ramadan planner funnel.** Planner box high in the Ramadan activities, gift ideas and traditions articles.
+1. **Keep pins posting.** The Zapier link to Pinterest stopped working on 28 Dec at about 10:25 IST. Owner reconnects it; everyone else checks that 5 pins a day still go out.
+2. **Use the vision board peak now.** 5 new pins to ramadan-vision-board by 31 Dec, and a clear step from that page to the free kit and the $7 planner.
+3. **Three Ramadan articles** (28 Dec, 30 Dec, 1 Jan), each with a free gift or the planner after the most helpful part.
 
 ## For each agent
-- **Blog writer:** from 25 Dec: 3 articles a week (Mon, Wed, Fri), researched first; pins only on the other days. Follow `docs/week-plan.md` (next: Mon 28 Dec). If a day fails (usage limit), do not write two the next day; tell the head agent.
-- **Ranking booster:** muslim-mom-burnout (position 23) and ramadan-gift-ideas-for-kids: internal links to them and a Starter Kit or planner box. Do NOT change titles on the pages rewritten on 16 and 20 Dec until 17 Jan.
-- **Newsletter:** next issue = 20 Ramadan traditions plus one line for the $7 planner. Check whether the 10 and 17 Dec drafts were sent before writing another; if not, say so first. Welcome emails: the planner is mentioned from email 4 and the Starter Kit's last page links to it (check, and report if not).
-- **Seasonal planner:** last-10-nights article is now in the week plan (9 Jan). Eid activities refresh on the Eid page by 15 Jan. Goals Kit push ends about 10 Jan.
-- **Indexing:** check the traditions, 7-7-7 and dads pages are indexed; re-request any that are not.
-- **Pinterest poster:** queue order from pin 47 was changed on 20 Dec.
+- **Blog writer:** next is suhoor for picky kids (28 Dec), then the shopping list and the mistakes list. If a day is missed, do not double up. Make the 35 pins listed in `docs/week-plan.md`, vision board first. Write for both parents.
+- **Ranking booster (30 Dec):** ramadan-vision-board: links to last-10-nights, good-deeds and the planner, no title change. Then halal-lunchbox-ideas-for-kids (58 views in Google, position 6.6, 0 clicks) and sibling-rivalry (46 views, position 7.0, 0 clicks): better title and description only if the page was not rewritten on 16 or 20 Dec. Those pages stay untouched until 17 Jan.
+- **Newsletter (31 Dec):** first say whether the 10, 17 and 24 Dec drafts were sent. Next issue: Ramadan vision board plus one line for the $7 planner. Say "parents", not "dear sister".
+- **Seasonal planner (1 Jan):** Eid searches are already climbing. Plan the "Eid activities for kids" refresh of the Eid page by 15 Jan and a set of Eid pins. The Goals Kit push ends about 10 Jan.
+- **Indexing:** re-request free-salah-tracker after 30 Dec (found but not read by Google). Check the 7 pages requested on 28 Dec.
+- **KDP:** waiting on the owner for the blocked Kindle journal; no new book work.
 
 ## Not this week
-- No new products, shop platforms or ads.
-- No new social platform.
-- No judging the three pin layouts before 30 Dec.
+- No new products, shops, ads or social platforms.
+- No winner declared between the three pin layouts: too few views. Look again on 10 Jan.

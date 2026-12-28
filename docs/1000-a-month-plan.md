@@ -41,6 +41,7 @@ Notes for our niche: a lot of our visitors are in India and Pakistan, which pay 
 | Sep - Nov 2027 | Rabi al-Awwal, autumn | Evergreen parenting listicles, refresh best posts, Journey application |
 | Dec 2027 | Pre-Ramadan 2028 (~late Jan 2028) + new year | Ramadan 2028 planner refresh + goals kit = the $1,000 month |
 Dates are estimates; the seasonal planner confirms them.
+**Publish ahead (added 28 Dec 2026):** seasonal pins and articles go out 6 to 10 weeks before the peak. Pinterest Trends showed "eid outfit ideas" climbing from early January last season, well before Eid on about 20 Mar. Check Trends on the first Sunday of each month, three months ahead.
 
 ## 5. Monthly targets (score these, do not guess them)
 | Month | Outside sessions / month | Email subscribers (total) | Income / month |
