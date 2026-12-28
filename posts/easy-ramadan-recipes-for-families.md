@@ -184,6 +184,8 @@ Knowing what keeps well saves you from waste, which is part of the Sunnah of mod
 
 Always cool food quickly, store it in clean, covered containers, and reheat until piping hot. If food has been left out for hours, discard it.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=glass+overnight+oats+jars+with+lids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Glass jars with lids for overnight oats</a></li><li><a href="https://www.amazon.com/s?k=silicone+muffin+pan&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A silicone muffin tray for the egg muffins</a></li><li><a href="https://www.amazon.com/s?k=freezer+soup+containers+with+lids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Freezer tubs for soup and curry</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## Smart Shopping for Ramadan
 
 A short, planned shopping list saves money, time and waste.

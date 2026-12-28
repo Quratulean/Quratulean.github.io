@@ -26,6 +26,7 @@ PINS = [
  dict(name='screenrules', kick='SCREEN TIME, MUSLIM KIDS', head='“Just five<br><em>more minutes!”</em>', sub='Do you know what to say back?', btn='Get the exact words', link=S+'screen-time-for-muslim-kids.html', title='"Just Five More Minutes!" What to Say at Screen Time'),
  dict(name='quranno', kick='BEFORE QURAN CLASS', head='“I don’t<br>want <em>to go!”</em>', sub='Say this at the door instead of “hurry up.”', btn='Get the words', link=S+'child-refuses-quran-class.html', title='"I Don’t Want to Go to Quran Class!" What to Say'),
  dict(name='onebook', kick='FOR TIRED MUSLIM MOMS', head='Eleven tabs open. <em>One book</em> to read.', sub='Which one is for you, this year?', btn='Find your book', link=S+'best-islamic-parenting-books.html', title='Which Islamic Parenting Book Should You Read First?'),
+ dict(name='suhoornothing', kick='SUHOOR WITH PICKY KIDS', head='“I’m not <em>hungry!”</em>', sub='What do you say at 4 am?', btn='Get the words', link=S+'suhoor-ideas-for-picky-kids.html', title='"I’m Not Hungry!" What to Say When Kids Won’t Eat Suhoor'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
