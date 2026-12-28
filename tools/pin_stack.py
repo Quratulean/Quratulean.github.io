@@ -26,6 +26,7 @@ PINS = [
  dict(name='screenage', num='', head='How much screen time <em>at every age?</em>', sub='The limits, and what to say at “time\'s up.”', btn='See the chart', link=S+'screen-time-for-muslim-kids.html', title='How Much Screen Time for Muslim Kids? Limits by Age'),
  dict(name='quranwhy', num='', head='“My tummy hurts.” <em>Every Quran class.</em>', sub='What is your child really telling you?', btn='Read what to say', link=S+'child-refuses-quran-class.html', title='"My Tummy Hurts" Before Every Quran Class? What to Say'),
  dict(name='bookpick', num='6', head='Islamic parenting books, <em>matched to you</em>', sub='Toddlers, teens or just tired?', btn='See all 6', link=S+'best-islamic-parenting-books.html', title='6 Best Islamic Parenting Books, Matched to What You Need'),
+ dict(name='sleephours', num='', head='Cranky all day? Check their <em>sleep hours</em>', sub='The right number changes with age.', btn='See the age chart', link=S+'how-much-sleep-does-my-child-need.html', title='Cranky All Day? Check Your Child\'s Sleep Hours by Age'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
