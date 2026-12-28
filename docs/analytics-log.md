@@ -18,6 +18,7 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-23 | 3 | 26 | 45 | -42% | (direct) 14 | / 12 | DROP, SALE? (Small numbers, but the drop has lasted many days. Google 5, Pinterest 3 (+1 pinterest.com), Bing 1, ChatGPT 1, Facebook 1. /resources.html 8 views. 2 click events (where they went was not checked), 1 file download; no purchases or key events. Tag looks fine: sessions are recorded every day.) |
 | 2026-12-24 | 8 | 33 | 39 | -15% | (direct) 15 | / 14 | SALE? (The drop has eased: 8 sessions yesterday. Google 6, Pinterest 6, Facebook 3, Bing 1, ChatGPT 1. One click to an Amazon affiliate link (muslin swaddle blankets), 2 file downloads; no purchases or key events.) |
 | 2026-12-25 | 7 | 38 | 37 | +3% | (direct) 19 | / 17 | SALE? (Steady week. Google is up to 8 sessions, Pinterest 6 (4 of them pinterest.com), Facebook 2, Bing 1, ChatGPT 1. 2 clicks to Amazon affiliate links (cork board with push pins, muslin swaddle blankets), 2 file downloads (starter kit, Ramadan craft templates); no purchases or key events.) |
+| 2026-12-28 | 3 | 45 | 33 | +36% | (direct) 29 | / 22 | SALE? (Good week, up from 33. Best day was 26 Dec with 11 sessions. Yesterday shows 3, but GA may still be adding visits. Google 7, Pinterest 5 (4 of them pinterest.com), Facebook 2, ChatGPT 1. 1 click to an Amazon affiliate link (cork board with push pins), 1 file download (Ramadan craft templates); no purchases or key events.) |
 
 ## Weekly (Mondays)
 
@@ -43,3 +44,15 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
   1. Google is now bringing more visitors. Add links from the halal lunchbox article to the free lunchbox planner and other useful pages.
   2. Pinterest fell from 11 to 6 sessions. Pin the Ramadan activities article more (3 visits came from Pinterest to it) and keep a steady daily pinning habit.
   3. Ramadan is getting closer. Link the Ramadan planner, activities and new traditions articles to each other.
+
+### Week to 27 Dec 2026
+- Sessions: 45 (previous week 33, up 36%).
+- Top sources: direct 29, Google 7, Pinterest 5 (4 of them pinterest.com).
+- Top pages (views): / 22, /free-lunchbox-planner.html 7, /teaching-salah-by-age.html 5, then /free-salah-tracker.html and /islamic-parenting-guide.html at 4 each.
+- Countries: United States 21, India 11, France 3, Germany 3, United Kingdom 2.
+- Google search (28 days to 26 Dec): 14 clicks, 740 impressions, 1.9% CTR, average position 22.2 (last Monday: 9 clicks, 627 impressions).
+- Google traffic landed on: Ramadan vision board 2, then home, book, mom burnout, Ramadan meal plan and the Christmas article 1 each.
+- Suggestions:
+  1. Pin teaching salah by age and Ramadan activities more. All 5 Pinterest visits this week went to these two pages.
+  2. Halal lunchbox ideas (58 views in Google, position 6.6) and sibling rivalry (46 views, position 7) show high in Google but got 0 clicks in 28 days. Try clearer, more inviting titles and descriptions.
+  3. The Ramadan vision board article gets the most Google visits. Link from it to the Ramadan planner and the new last 10 nights and good deeds articles.
