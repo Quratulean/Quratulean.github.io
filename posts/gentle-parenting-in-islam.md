@@ -8,140 +8,141 @@ keywords: gentle parenting in islam, islamic discipline, positive parenting isla
 image: img/photos/gentle-parenting-in-islam.jpg
 ---
 
-It is 6:45 p.m. Dinner is half-cooked, your toddler is lying flat on the kitchen floor, and your seven-year-old has just told you, with great confidence, that you are "the worst mum in the world." You feel the heat rise in your chest. A voice in your head says, *Be firm or they will walk all over you.* Another voice says, *Be gentle — but how, exactly, when I'm this tired?*
+The Prophet ﷺ once took a date out of his little grandson's mouth. Al-Hasan had helped himself to one that belonged to charity, and the Prophet ﷺ said, "Kakh, kakh!", the sort of noise you'd make at a toddler with a fistful of soil. Then he told him why: "Don't you know that we do not eat the Sadaqa?" ([Sahih al-Bukhari 3072](https://sunnah.com/bukhari:3072), and [1485](https://sunnah.com/bukhari:1485) for taking it out).
 
-If you have ever felt stuck between "too soft" and "too strict," this guide is for you. **Gentle parenting in Islam** is not a new trend borrowed from a book. It is the way the Prophet ﷺ treated children fourteen centuries ago: warm, respectful, clear about right and wrong, and never harsh for the sake of being harsh. In this guide you will see what the Quran and Sunnah actually say, what gentle parenting is *not*, and how to use it in real moments — with real words you can say tonight.
+That's **gentle parenting in Islam** in about five seconds. The date came out, so he wasn't being soft. Nobody was shamed or hit, and a very small boy was given the real reason. Mercy in the voice, and a limit that holds.
 
-## What "Gentle Parenting" Means in Islam
+If you've been told that being gentle means letting children do as they like, or you've tried it and ended up with a four-year-old running the house, this page is for you. It has what the Quran and Sunnah show us, what a study of real gentle parents found, six habits, and the words to use.
 
-Gentle parenting is often misunderstood as "no rules" or "never saying no." Islam does not teach that. We are told, "O you who believe, protect yourselves and your families from the Fire" (Quran 66:6), and the Prophet ﷺ said, "Each of you is a shepherd, and each of you is responsible for his flock" (Sahih al-Bukhari and Sahih Muslim). A shepherd who does nothing is not gentle; he is absent.
+## Is gentle parenting allowed in Islam, or is it a Western idea?
 
-So the Islamic picture has two hands working together:
+The name is new. It was made popular in the last ten years or so by a British author, and plenty of what's sold under it online has nothing to do with us. You don't have to take the whole package.
 
-- **One hand holds the heart:** mercy, warmth, listening, patience, play, and affection.
-- **One hand holds the path:** clear boundaries, good manners, prayer, truthfulness and accountability.
+Gentleness itself is ours. The Prophet ﷺ taught that Allah is kind and loves kindness, and gives for it what He doesn't give for harshness ([Sahih Muslim 2593](https://sunnah.com/muslim:2593)). When Allah sent Musa and Harun, peace be upon them, to Pharaoh, He told them to "speak to him with gentle speech" ([Quran 20:44](https://quran.com/20/44)). I think about that verse a good deal around bath time. If Pharaoh was owed a gentle voice, so is a child who won't get out of the water.
 
-Gentle parenting is simply doing the second *with* the first. You can say "no" firmly, and still say it kindly. You can hold a boundary and still hold your child.
+And responsibility is ours as well. Each of us is a guardian who will be asked about those in our care ([Sahih al-Bukhari 7138](https://sunnah.com/bukhari:7138)), and believers are told, "protect yourselves and your families from a Fire" ([Quran 66:6](https://quran.com/66/6)). A guardian who never says no isn't guarding much.
 
-> Allah is gentle and loves gentleness in all matters. — Sahih al-Bukhari and Sahih Muslim
-
-## What the Prophet ﷺ Showed Us About Children
-
-The Sunnah is full of small, human moments with children. They are worth slowing down for, because they show a *pattern* rather than a single rule.
+Listen to how Luqman talks to his boy. "O my son," he begins, and then come plain instructions: "establish prayer", "lower your voice", "do not turn your cheek [in contempt] toward people" ([Quran 31:13–19](https://quran.com/31/13-19)). This is only my own reflection, but the tender name and the firm "do not" are in the same breath, and neither seems to spoil the other.
 
 <figure class="inline"><img src="img/photos/gentle-parenting-in-islam-walking-hand-in-hand.jpg" alt="An adult holding a toddler's hand while walking along a garden path" width="1200" height="800" loading="lazy"></figure>
 
-**He kissed and cuddled them openly.** When the Prophet ﷺ kissed his grandson Hasan, a man named al-Aqra' said he had ten children and had never kissed one of them. The Prophet ﷺ looked at him and said, "He who shows no mercy will not be shown mercy" (Sahih al-Bukhari and Sahih Muslim). Affection is not spoiling; it is Sunnah.
+## The errand Anas didn't run
 
-**He made room for them, even in prayer.** He carried his granddaughter Umamah while he prayed, placing her down when he prostrated and lifting her when he stood (Sahih al-Bukhari and Sahih Muslim). In another narration, found in Musnad Ahmad and Sunan an-Nasa'i, he made a long prostration when his grandson climbed on his back, and explained afterwards that he did not want to rush him.
+This story should be told more often. Anas was a boy serving in the Prophet's ﷺ house. One day he was sent on an errand, and he said, "By Allah, I would not go", although in his heart he meant to. He went out, came across some boys playing in the street, and you can guess the rest.
 
-**He kept prayer kind to families.** The Prophet ﷺ said that he would begin a prayer intending to make it long, then hear a child crying and shorten it, because he knew the mother's heart would be troubled (Sahih al-Bukhari and Sahih Muslim). The needs of a baby and a mother mattered to him *in the middle of worship*.
+Then a hand took hold of the back of his neck. He turned round, and the Prophet ﷺ was smiling at him. He called him by a pet name and asked, "Unais, did you go where I commanded you?" ([Sahih Muslim 2310a](https://sunnah.com/muslim:2310a)). Yes, said Anas, I'm going now.
 
-**He played with them and spoke to them by name.** He used to joke gently with a small boy, asking, "Abu Umayr, what happened to the little nightingale?" (Sahih al-Bukhari and Sahih Muslim). A little boy with a pet bird mattered enough to be asked about.
+Look at what the Prophet ﷺ did with a boy who had refused out loud and then been caught. He went to him, so there was no shouting down the street. He smiled, and used the fond version of his name. And he still asked about the errand. Anas had to go.
 
-**He taught by gentle correction, not humiliation.** A young boy, Umar ibn Abi Salamah, was eating and his hand was moving all over the dish. The Prophet ﷺ said, "Young man, say Bismillah, eat with your right hand, and eat from what is in front of you" (Sahih al-Bukhari and Sahih Muslim). Three short, clear instructions. No lecture, no shame.
+Most of us can do one half of that. We smile and let the errand drop, or we see that it's done and nobody smiles for an hour.
 
-**He never struck or insulted.** His wife Aisha (RA) reported that he never hit anything with his hand — not a servant, not a woman — except in the cause of Allah (Sahih Muslim). And Anas (RA), who served him from childhood, said that in all those years the Prophet ﷺ never once said "Uff" to him, nor asked, "Why did you do that?" (Sahih al-Bukhari and Sahih Muslim).
+## Permissive, harsh, or gentle and firm?
 
-Put these together and you see the pattern: affection, attention, patience, short clear teaching, and respect for the child as a person.
+| When | Too soft, or too hard | Gentle and firm |
+|---|---|---|
+| He keeps kicking bath water | **Soft:** "Please stop, sweetie. Please?" **Hard:** "Get OUT, you're a nightmare!" | "Water stays in the bath. If you kick again, bath is over." He kicks. Out he comes, in a towel, with a cuddle |
+| She won't pray, and she's eight | **Soft:** nobody mentions it again. **Hard:** threats and a lecture on Hell | "I'm praying now and your mat's next to mine. Come." The same tomorrow |
+| He hits his sister | **Soft:** "He's only tired." **Hard:** he gets hit, to teach him not to hit | You hold his hand. "I won't let you hit. Sit by me until you're ready" |
+| What they learn | **Soft:** no means ask again. **Hard:** don't get caught | She means it, and she loves me |
 
-## The Quranic Roots: Mercy Is the Method
+If you aren't sure how tight to hold the reins at different ages, we go into it in [how strict should Muslim parents be](how-strict-should-muslim-parents-be.html).
 
-Allah says to the Prophet ﷺ, "It was by mercy from Allah that you were gentle with them. Had you been harsh and hard-hearted, they would have dispersed from around you" (Quran 3:159). If that is how the best of creation led adults, what should our tone be with our own children?
+## What happened when researchers asked gentle parents
 
-Even when Allah sent Musa and Harun to face Pharaoh — the worst tyrant — the instruction was, "Speak to him with gentle speech, perhaps he may be reminded or fear Allah" (Quran 20:44). Gentle speech is not weakness; it is the recommended starting point even with someone who is wrong.
+Although millions of people talk about gentle parenting, hardly anyone had studied it until [two American researchers asked 100 parents](https://doi.org/10.1371/journal.pone.0307492) of children aged two to seven. About half called themselves gentle. I read the whole paper, and it explained a lot.
 
-And listen to Luqman, the model of a wise parent. He speaks to his son with the tender words "O my dear son" again and again, and teaches him tawhid, prayer, patience and humility (Quran 31:13–19). He ends with, "Lower your voice, for the harshest of voices is the braying of donkeys" (Quran 31:19). The first parenting advice in the Quran about the voice is to lower it.
+**Most described it as being about themselves.** Around 59% of the gentle parents defined it by their own self-control, above all staying calm. Only 28% mentioned limits when they told the researchers how they'd handled bad behaviour.
 
-## Gentle Is Not the Same as Permissive
+**In real moments they split.** Some leaned firm and some followed the child, with no very clear limit. On average they tried three different things in a single incident. You'll know that one: explain, bargain, then threaten to cancel Eid.
 
-Many parents fear that gentleness means losing control. It helps to look at the difference.
+**A third were hard on themselves without being asked.** About 35% wrote something self-critical, and those parents felt less confident than the rest. One wrote, "I'm hanging on for dear life."
 
-| | Permissive | Harsh | Gentle and firm |
-|---|---|---|---|
-| Boundaries | Few or unclear | Many, enforced by fear | Clear, explained, calmly held |
-| Emotions | Ignored to keep peace | Dismissed ("Stop crying!") | Named and welcomed, behaviour still guided |
-| Mistakes | Excused | Punished loudly | Treated as chances to learn and repair |
-| Child learns | "Rules don't matter" | "Love depends on behaviour" | "I am loved and I am responsible" |
+It's a small study of mostly white, well-educated American mothers, and they were describing themselves, so don't hang too much on it. But I recognise what it shows: if gentle only means "I must never be cross", then the day you are cross you've failed, and your child still doesn't know the rule.
 
-The goal is the third column. The Prophet ﷺ was never lax about Islam — and never cruel in how he taught it.
+A far bigger review of [428 studies from around the world](https://doi.org/10.1037/cdp0000149) looked at warmth and firmness together. I've only read its summary, which says that in every region, parents who were both had children doing better in at least one way, and controlling, cold parenting went with at least one worse result.
 
-## Six Everyday Habits of Gentle Muslim Parenting
-
-### 1. Connect first, then correct
+So my advice is to stop measuring how calm you were. Ask two things at the end of the day: did I speak to them decently, and did what I said would happen, happen?
 
 <figure class="inline"><img src="img/photos/gentle-parenting-in-islam-warm-milk-and-dates.jpg" alt="A mother and child sharing a glass of warm milk beside a plate of dates" width="1200" height="800" loading="lazy"></figure>
 
-A child who feels seen is far more willing to listen. Before you correct, get down to their level, make eye contact and show them you are on their side. Connection is the soil in which every other lesson grows.
+## Six daily habits of gentle parenting in Islam
 
-<div class="script">"I can see you're upset that screen time is over. I get it — it's hard to stop something fun. And the answer is still no more today. Do you want to choose the bedtime story or the pyjamas?"</div>
+Start with one or two. The first makes the others easier.
 
-### 2. Say what you *want*, not just what you don't want
+### 1. Say it once, then move your feet
 
-"Stop running!" tells a child nothing about what to do. "Walking feet inside, please" does. Just like the Prophet's "Say Bismillah, eat with your right hand, eat from what is in front of you," give short, positive, doable instructions.
+Go to them, say it in a sentence, and wait there. If you say it seven times from the sofa, you've taught them that the first six are free.
 
-### 3. Keep calm before you correct
+<div class="script">"Tablet off now, please. I'll wait here while you press the button."</div>
 
-Your calm is your child's best teacher. If you are overwhelmed, pause first. The Sunnah gives us tools for anger — seeking refuge in Allah, staying silent, sitting down, making wudu. Our step-by-step guide, [How to Stop Yelling at Your Kids](how-to-stop-yelling-at-your-kids.html), walks through each one with scripts.
+Screens are where most of us get stuck, so we wrote a whole [guide to screen time for Muslim kids](screen-time-for-muslim-kids.html).
 
-### 4. Use consequences that teach, not punishments that shame
+### 2. Name the feeling, keep the rule
 
-A natural or logical consequence is connected to the behaviour: "You threw the toy, so the toy goes on the shelf for today." A punishment that is humiliating or painful teaches fear, not understanding. Because the Prophet ﷺ never struck anything with his hand, and never demeaned children, we can take his example as the model: keep consequences calm, short and fair. We explore this in detail in [How to Discipline a Child in Islam](how-to-discipline-a-child-in-islam.html).
+You can agree with the feeling and still say no to the biscuit.
 
-### 5. Welcome feelings, guide behaviour
+<div class="script">"You really wanted the blue cup. You're cross. It's in the wash, so today it's the green one."</div>
 
-All feelings are acceptable; not all actions are. "You're allowed to be angry. You're not allowed to hit." This is especially important for little ones, whose big emotions come out as screaming and flopping. For a full toolkit, see [Toddler Tantrums: A Gentle Islamic Approach](toddler-tantrums-islamic-parenting.html).
+Then stop talking. A long explanation in the middle of a meltdown is just more noise. For the full-volume, floor-of-the-supermarket kind, see [toddler tantrums](toddler-tantrums-islamic-parenting.html).
 
-### 6. Repair every rupture
+### 3. Give the reason, in one line
 
-Every parent snaps sometimes. What matters is what happens next. Go back, get low, and say: "I was too loud before. That wasn't fair. I'm sorry. I love you, and I'll try again." Children who see their parents apologise learn that mistakes can be fixed, and they learn to apologise too. That is tarbiyah in action.
+"We don't eat the Sadaqa." It was one line, to a child so small he needed a toddler noise first. "We don't leave food, Allah gave it to us." "We knock, because people like their privacy."
 
-## Gentle Parenting and Worship
+### 4. Teach while your hands are busy
 
-Many parents worry that gentleness will make their children careless about prayer. In fact, the opposite tends to happen. Salah that is connected to love and calm routines becomes something the child *wants*; salah pushed through anger becomes something the child dreads.
+Umar ibn Abi Salama was a boy whose hand wandered all over the dish at mealtimes. The Prophet ﷺ told him to say Allah's name, eat with his right hand and eat what was near him. He grew up and said he'd eaten that way ever since ([Sahih al-Bukhari 5376](https://sunnah.com/bukhari:5376)). It was said once, kindly, at the table, with the food in front of him. Pick the ordinary moment over the family meeting.
 
-The well-known narration about teaching children to pray at seven (in Sunan Abi Dawud) describes training them *gradually*, over years. Scholars discuss how to understand its mention of firmness at ten, and contemporary scholars stress that nothing in it allows harm or humiliation — if you have questions about it, please ask a qualified scholar you trust. What we can say with confidence is that the Prophet ﷺ was gentle with children, and prayer is meant to be the coolness of the eye, not a battleground. Our guide [Teaching Kids Salah by Age](teaching-salah-by-age.html) shows what this looks like from toddlerhood to the teens, and [How to Get Kids Up for Fajr Without a Fight](get-kids-up-for-fajr.html) tackles the hardest prayer of all.
+### 5. Show affection when they've done nothing to earn it
 
-## What This Looks Like by Age
+A man told the Prophet ﷺ he had ten children and had never kissed one. The reply was that whoever shows no mercy will be shown none ([Sahih al-Bukhari 5997](https://sunnah.com/bukhari:5997)). He carried his granddaughter Umama while he prayed ([516](https://sunnah.com/bukhari:516)), and he asked a small boy about his pet bird, by name ([6203](https://sunnah.com/bukhari:6203)).
 
-| Age | What your child needs | A gentle script |
-|---|---|---|
-| Babies and toddlers (0–3) | Safety, closeness, simple limits, lots of repetition | "Gentle hands. Stroke the cat softly. Yes, like that." |
-| Little kids (4–7) | Clear routines, choices, stories, praise for effort | "You can wear the blue shoes or the red ones. Which do you pick?" |
-| Older kids (8–12) | Fairness, responsibility, being heard | "Tell me what happened first. Then we'll work out what to do next." |
-| Teens (13+) | Dignity, trust, privacy, space to ask hard questions | "I'm not angry. I want to understand. Can we talk in the car?" |
+Ask about the bird. In your house it may be a football sticker or a very long story about a slug.
+
+### 6. Repair the same day
+
+<div class="script">"I was too loud with you before. I'm sorry. You still can't jump off the bunk bed."</div>
+
+If shouting is the part you struggle with, start with [how to stop yelling at your kids](how-to-stop-yelling-at-your-kids.html), which goes through what the Prophet ﷺ taught about anger, step by step.
+
+## What about salah? Isn't that where gentleness ends?
+
+There's a well-known hadith about telling children to pray at seven, and being firmer at ten ([Abu Dawud 495](https://sunnah.com/abudawud:495), graded hasan sahih by Al-Albani). Some translations put the second half very bluntly and parents get stuck on it. Scholars have explained its conditions and limits, and I'd ask one you trust before acting on it.
+
+What often gets skipped is the first half: three whole years of teaching and reminding, five times a day, before anything firmer comes up at all. Aisha, may Allah be pleased with her, said the Prophet ﷺ never struck a servant or a woman, or anything with his hand, except when fighting in the path of Allah ([Sahih Muslim 2328a](https://sunnah.com/muslim:2328a)).
+
+There's a plan for those years in [teaching salah by age](teaching-salah-by-age.html), and a separate page on [getting kids up for Fajr](get-kids-up-for-fajr.html), which is a special sort of test.
+
+## "You're spoiling them"
+
+Somebody will say it. Perhaps Nani, on speaker, while the child in question is lying on the floor. She raised you and she loves them, so you needn't win the argument. Try:
+
+<div class="script">"You might be right that I'm softer. He's still not getting the sweets, though. Watch."</div>
+
+Then don't give him the sweets. That will do more for you than anything you could send to the family group.
+
+If your husband thinks gentle means weak, he may prefer to read [something written for dads](gentle-parenting-for-muslim-dads.html).
 
 <figure class="inline"><img src="img/photos/gentle-parenting-in-islam-childs-family-drawing.jpg" alt="A small child's hand colouring a crayon drawing of a family and a house" width="1200" height="800" loading="lazy"></figure>
 
-## Common Misunderstandings (and Kinder Answers)
+## When gentle parenting isn't working
 
-**"If I'm gentle, my child won't respect me."** Respect that comes from fear disappears the moment you leave the room. Respect that comes from trust lasts. The Prophet ﷺ was the most respected man of his people, and he was also the most gentle.
+Give a change two weeks. Children push harder at first when a rule begins to hold, because it always used to give way. If it's still going badly, check these in order.
 
-**"My own parents were strict, and I turned out fine."** Perhaps — and you may also carry some of the sting. It is fine to keep what was good and gently put down what hurt. You are allowed to choose a softer path.
+- **Are you kind but vague?** "Be good at Khala's house" isn't a limit. "Shoes off, and no going upstairs" is.
+- **Are there too many rules?** Pick three that matter and let the odd socks go.
+- **Are they short of sleep?** A tired child can't do what a rested one can. Here's [how much sleep children need](how-much-sleep-does-my-child-need.html) at each age.
+- **Are you running on nothing?** Then no script will hold for long. Read about [Muslim mom burnout](muslim-mom-burnout.html) before you read another word about discipline.
 
-**"Gentle parenting means I can't ever get angry."** You will. The goal is not to never feel anger, but to handle it well and repair afterwards.
+If your child often hurts themselves or other people, has lost words or skills they used to have, or worries you in a way you can't explain, talk to your doctor. See a doctor or counselor for yourself, too, if you're frightened of what you might do when you're angry. If a child isn't safe, get help straight away.
 
-**"We don't have time for all this."** Gentle parenting is often *faster* in the long run: fewer power struggles, fewer meltdowns, more cooperation. And a calm minute now saves a stormy half hour later.
+## Where to go from here
 
-**"I'm doing it wrong because I still lose my temper."** You are doing it as a human. Keep going. Allah looks at your effort and your intention.
+Go by whatever is hardest at the moment:
 
-## When You're Running on Empty
+- They do wrong and you don't know what should happen next: [how to discipline a child in Islam](how-to-discipline-a-child-in-islam.html)
+- They fight each other from breakfast on: [sibling rivalry](sibling-rivalry-islamic-parenting.html)
+- You'd like a page on the fridge to remind you: [free printables](printables.html)
+- You want to be walked through it a day at a time: [*Hearts Before Habits*](book.html) has a 30-day program
 
-You cannot pour from an empty cup. Gentleness takes energy, and mothers often run low on sleep, support and time. The Prophet ﷺ affirmed that your body has a right over you (Sahih al-Bukhari). Rest, a proper meal, a short walk, talking with a friend — these are not selfish; they are part of how you give your children your best self. If you are struggling with heavy sadness, anxiety or anger that frightens you, please speak with a doctor or qualified counselor. Seeking help is part of taking the means, not a lack of faith. Our article on [Muslim Mom Burnout](muslim-mom-burnout.html) is written for exactly those days. And if you're the only one trying to be gentle at home, read [gentle parenting for Muslim dads](gentle-parenting-for-muslim-dads.html) and send your husband the free one-page guide.
-
-## Make Du'a for Your Children
-
-Even the best technique needs Allah's help, and the Quran gives us beautiful du'as for our families:
-
-- "Our Lord, grant us from among our spouses and our children comfort to our eyes, and make us leaders for the righteous" (Quran 25:74).
-- "My Lord, make me an establisher of prayer, and from my descendants" (Quran 14:40).
-
-Say them often, slowly, for each child by name. A mother's du'a is never wasted.
-
-## Your One Step This Week
-
-Choose *one* gentle habit and practise it for seven days. Maybe it is getting down to your child's eye level before you correct. Maybe it is saying "I'm sorry" once when you are too loud. Or maybe it is adding a kiss on the forehead to your goodbye. Small, repeated acts are what shape a childhood.
-
-If you want a complete, step-by-step plan with scripts, du'as and a 30-day program, my book [Hearts Before Habits](book.html) was written for parents exactly like you — and you can start today with the free [printable routines](printables.html).
-
-*Heart first. Habit second. You are doing better than you think.*
+And ask for them, by name, tonight. Ibrahim, peace be upon him, prayed, "My Lord, make me an establisher of prayer, and [many] from my descendants" ([Quran 14:40](https://quran.com/14/40)). He started with himself.
