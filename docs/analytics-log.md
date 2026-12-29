@@ -19,6 +19,7 @@ Baseline 5 Dec 2026 (30 days): 66 sessions; direct 45, facebook 9, google 7, git
 | 2026-12-24 | 8 | 33 | 39 | -15% | (direct) 15 | / 14 | SALE? (The drop has eased: 8 sessions yesterday. Google 6, Pinterest 6, Facebook 3, Bing 1, ChatGPT 1. One click to an Amazon affiliate link (muslin swaddle blankets), 2 file downloads; no purchases or key events.) |
 | 2026-12-25 | 7 | 38 | 37 | +3% | (direct) 19 | / 17 | SALE? (Steady week. Google is up to 8 sessions, Pinterest 6 (4 of them pinterest.com), Facebook 2, Bing 1, ChatGPT 1. 2 clicks to Amazon affiliate links (cork board with push pins, muslin swaddle blankets), 2 file downloads (starter kit, Ramadan craft templates); no purchases or key events.) |
 | 2026-12-28 | 3 | 45 | 33 | +36% | (direct) 29 | / 22 | SALE? (Good week, up from 33. Best day was 26 Dec with 11 sessions. Yesterday shows 3, but GA may still be adding visits. Google 7, Pinterest 5 (4 of them pinterest.com), Facebook 2, ChatGPT 1. 1 click to an Amazon affiliate link (cork board with push pins), 1 file download (Ramadan craft templates); no purchases or key events.) |
+| 2026-12-29 | 3 | 50 | 26 | +92% | (direct) 32 | / 24 | SALE? (Good week, almost double, but numbers are small. Yesterday shows 3, but GA may still be adding visits. 27 Dec now shows 6, not 3. Google 9, Pinterest 5 (4 of them pinterest.com), Facebook 2, ChatGPT 1. 1 click to an Amazon affiliate link (cork board with push pins), the same one as in yesterday's row, and 1 file download (Ramadan craft templates); no purchases or key events.) |
 
 ## Weekly (Mondays)
 
