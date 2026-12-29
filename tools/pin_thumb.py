@@ -30,6 +30,8 @@ PINS = [
  dict(name='quranclass', num='8', head='reasons kids <em>refuse</em> Quran class', sub='None of them is “a bad child.”', btn='Find yours', link=S+'child-refuses-quran-class.html', title='8 Reasons Your Child Refuses Quran Class'),
  dict(name='pbooks', num='', head='Too many books? <em style="white-space:nowrap">Pick just one.</em>', sub='Which one fits your hardest hour?', btn='Find your book', link=S+'best-islamic-parenting-books.html', title='Too Many Islamic Parenting Books? How to Pick Just One'),
  dict(name='suhoorwords', num='', head='Stop saying <em style="white-space:nowrap">“Just eat it!”</em>', sub='Say this at suhoor instead.', btn='Get the exact words', link=S+'suhoor-ideas-for-picky-kids.html', title='Stop Saying "Just Eat It!" at Suhoor. Try This Instead'),
+ dict(name='vision30', num='30', head='minutes to a Ramadan board <em>with your kids</em>', sub='5 steps, and the first one is a snack.', btn='See the 5 steps', link=S+'ramadan-vision-board.html', title='Ramadan Vision Board With Kids in 30 Minutes: 5 Easy Steps'),
+ dict(name='eidall', num='', head='“That’s all?” <em style="white-space:nowrap">on Eid day</em>', sub='Do you know what to say back?', btn='Get the exact words', link=S+'how-to-make-eid-special-for-kids.html', title='"That’s All?" What to Say When Your Child Dislikes an Eid Gift'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

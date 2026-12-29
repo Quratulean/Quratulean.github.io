@@ -28,6 +28,8 @@ PINS = [
  dict(name='onebook', kick='FOR TIRED MUSLIM MOMS', head='Eleven tabs open. <em>One book</em> to read.', sub='Which one is for you, this year?', btn='Find your book', link=S+'best-islamic-parenting-books.html', title='Which Islamic Parenting Book Should You Read First?'),
  dict(name='printsix', kick='FREE PRINTABLES', head='Bored kids and <em>no plan?</em>', sub='6 free PDFs to print at home.', btn='Pick one to print', link=S+'printables.html', title='Bored Kids and No Plan? 6 Free Islamic Printables'),
  dict(name='suhoornothing', kick='SUHOOR WITH PICKY KIDS', head='“I’m not <em>hungry!”</em>', sub='What do you say at 4 am?', btn='Get the words', link=S+'suhoor-ideas-for-picky-kids.html', title='"I’m Not Hungry!" What to Say When Kids Won’t Eat Suhoor'),
+ dict(name='visionblank', kick='RAMADAN VISION BOARD', head='Staring at a <em style="white-space:nowrap">blank board?</em>', sub='Copy ours. We planned every corner.', btn='See the sample board', link=S+'ramadan-vision-board.html', title='Ramadan Vision Board Ideas: Copy Our Sample Family Board'),
+ dict(name='prayedyet', kick='SALAH WITHOUT THE FIBS', head='Stop asking <em>“Have you prayed?”</em>', sub='Say this instead.', btn='Get the exact words', link=S+'teaching-salah-by-age.html', title='Stop Asking "Have You Prayed?" Say This to Your Child Instead'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
