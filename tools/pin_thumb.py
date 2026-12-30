@@ -32,6 +32,7 @@ PINS = [
  dict(name='suhoorwords', num='', head='Stop saying <em style="white-space:nowrap">“Just eat it!”</em>', sub='Say this at suhoor instead.', btn='Get the exact words', link=S+'suhoor-ideas-for-picky-kids.html', title='Stop Saying "Just Eat It!" at Suhoor. Try This Instead'),
  dict(name='vision30', num='30', head='minutes to a Ramadan board <em>with your kids</em>', sub='5 steps, and the first one is a snack.', btn='See the 5 steps', link=S+'ramadan-vision-board.html', title='Ramadan Vision Board With Kids in 30 Minutes: 5 Easy Steps'),
  dict(name='eidall', num='', head='“That’s all?” <em style="white-space:nowrap">on Eid day</em>', sub='Do you know what to say back?', btn='Get the exact words', link=S+'how-to-make-eid-special-for-kids.html', title='"That’s All?" What to Say When Your Child Dislikes an Eid Gift'),
+ dict(name='gooddeeds7', num='7', head='good deeds kids can <em>tick off today</em>', sub='Which one would yours pick first?', btn='Get the free page', link=S+'free-good-deeds-checklist.html', title='7 Good Deeds Kids Can Tick Off Every Day | Free Printable'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
