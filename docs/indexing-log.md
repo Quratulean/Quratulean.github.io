@@ -70,7 +70,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-crafts-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
 | /teach-kids-about-sadaqah-in-ramadan.html | indexed | 2026-12-15 | 2026-12-16 | |
 | /hospital-bag-checklist-for-muslim-moms.html | indexed | 2026-12-15 | 2026-12-16 | |
-| /free-salah-tracker.html | requested | 2026-12-16 | 2026-12-29 | discovered, not crawled; re-request from 2026-12-30 |
+| /free-salah-tracker.html | requested | 2026-12-30 | 2026-12-30 | discovered, not crawled; first requested 2026-12-16; re-request from 2027-01-13 |
 | /free-good-deeds-checklist.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /free-lunchbox-planner.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /category-pregnancy-and-new-baby.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
@@ -117,3 +117,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-28 | pending | | suhoor-ideas-for-picky-kids: new article, not yet requested (daily task will request it) |
 | 2026-12-28 | 1 | 7 | Second run today. Requested the new suhoor ideas article; it worked first time. Newly indexed: all 7 pages requested earlier today (winter break, screen time, child refuses Quran class, best parenting books, last 10 nights, Ramadan good deeds, kids page). Free salah tracker is still not on Google (now shows as unknown to Google; re-request after 2026-12-30). Quota not hit. Analytics numbers were the same as the row already logged today, so no second row was added there. |
 | 2026-12-29 | 0 | 1 | Nothing to request (no new pages in the sitemap). Newly indexed: suhoor ideas for picky kids. Free salah tracker is the only page still waiting ('discovered, not crawled'); it was requested 13 days ago, so it can be requested again from 2026-12-30. |
+| 2026-12-30 | 1 | 0 | No new pages in the sitemap. Requested the free salah tracker again (first asked 14 days ago, still 'discovered, not crawled'); it worked first time. It is the only page still waiting. Quota not hit. |
