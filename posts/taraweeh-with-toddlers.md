@@ -77,6 +77,8 @@ What to pack:
 
 Avoid anything that beeps, lights up, rolls away or squeaks. Skip screens if you can: they pull attention away from the prayer for you and often for the sisters nearby.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=toddler+quiet+book+busy+board&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Quiet book or soft busy board</a></li><li><a href="https://www.amazon.com/s?k=small+magnetic+drawing+board+toddler&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Small magnetic drawing board</a></li><li><a href="https://www.amazon.com/s?k=toddler+ear+defenders&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Toddler ear defenders</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## Step 4: Choose Your Spot
 
 Where you stand changes everything.

@@ -29,6 +29,7 @@ PINS = [
  dict(name='sleephours', num='', head='Cranky all day? Check their <em>sleep hours</em>', sub='The right number changes with age.', btn='See the age chart', link=S+'how-much-sleep-does-my-child-need.html', title='Cranky All Day? Check Your Child\'s Sleep Hours by Age'),
  dict(name='suhoor15', num='15', head='suhoor foods even <em>picky kids</em> will eat', sub='No. 13 isn\'t breakfast food.', btn='See all 15', link=S+'suhoor-ideas-for-picky-kids.html', title='15 Suhoor Foods Even Picky Kids Will Eat'),
  dict(name='vision5', num='5', head='Ramadan vision board <em>mistakes</em>', sub='No. 4 is the one that brings guilt.', btn='See all 5', link=S+'ramadan-vision-board.html', title='5 Ramadan Vision Board Mistakes to Avoid With Your Family'),
+ dict(name='shopputback', num='', head='Stop saying <em style="white-space:nowrap">“Put it back!”</em>', sub='Say this in the shop instead.', btn='Get the exact words', link=S+'ramadan-shopping-list-for-families.html', title='Stop Saying "Put It Back!" Say This on Your Ramadan Shop'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

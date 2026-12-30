@@ -30,6 +30,7 @@ PINS = [
  dict(name='suhoornothing', kick='SUHOOR WITH PICKY KIDS', head='“I’m not <em>hungry!”</em>', sub='What do you say at 4 am?', btn='Get the words', link=S+'suhoor-ideas-for-picky-kids.html', title='"I’m Not Hungry!" What to Say When Kids Won’t Eat Suhoor'),
  dict(name='visionblank', kick='RAMADAN VISION BOARD', head='Staring at a <em style="white-space:nowrap">blank board?</em>', sub='Copy ours. We planned every corner.', btn='See the sample board', link=S+'ramadan-vision-board.html', title='Ramadan Vision Board Ideas: Copy Our Sample Family Board'),
  dict(name='prayedyet', kick='SALAH WITHOUT THE FIBS', head='Stop asking <em>“Have you prayed?”</em>', sub='Say this instead.', btn='Get the exact words', link=S+'teaching-salah-by-age.html', title='Stop Asking "Have You Prayed?" Say This to Your Child Instead'),
+ dict(name='howmanydates', kick='RAMADAN SHOPPING LIST', head='How many <em>dates</em> do you really need?', sub='We did the sums for a family of four.', btn='See the amounts', link=S+'ramadan-shopping-list-for-families.html', title='How Many Dates Do You Need for Ramadan? A Family of Four'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
