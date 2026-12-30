@@ -90,6 +90,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-good-deeds-for-kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
 | /kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new page |
 | /suhoor-ideas-for-picky-kids.html | indexed | 2026-12-28 | 2026-12-29 | was unknown to Google; new article |
+| /ramadan-shopping-list-for-families.html | pending | | | new article, not yet requested (daily task will request it) |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |

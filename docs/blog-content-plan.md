@@ -145,3 +145,4 @@ Main keyword in title, first 100 words, one H2, description · 1,900–2,500 wor
 | 2026-12-25 | last-10-nights-of-ramadan-with-kids | cluster (ramadan-with-kids) | 2,393 | live, IndexNow sent, 3 pins queued |
 | 2026-12-25 | ramadan-good-deeds-for-kids | cluster (ramadan-with-kids) | 2,286 | live, IndexNow sent, 3 pins queued |
 | 2026-12-28 | suhoor-ideas-for-picky-kids | cluster (ramadan-with-kids) | 2,433 | live, IndexNow sent, 3 pins queued |
+| 2026-12-30 | ramadan-shopping-list-for-families | cluster (ramadan-with-kids) | 2,233 | live, IndexNow sent, 3 pins queued |
