@@ -9,164 +9,116 @@ keywords: how to prepare for ramadan with kids, what to do before ramadan, sunna
 image: img/photos/prepare-for-ramadan-with-kids.jpg
 ---
 
-It is the night before the first fast. You are standing in the kitchen at 11 pm, no suhoor groceries in the house, a child who has "forgotten" how to sleep before 10, and a very quiet voice in your head: *I wanted this year to be different.*
+The best way to **prepare for Ramadan with kids** is to spread it out. Give the first two weeks to your own body and your missed fasts, the next two to the children, and the last two to food and the house. Six weeks is comfortable. Three will do. There's a one-week version at the bottom for the year it creeps up on you.
 
-Every parent knows that night. The good news is that Ramadan 2027 is expected around **8 February** (the exact day depends on moon sighting), and you are reading this weeks early. That is the whole secret of a calm Ramadan: the preparation is not a big list on the last weekend. It is a few small changes, spread over a month or six weeks. This guide shows **how to prepare for Ramadan with kids**, what the Prophet ﷺ did before Ramadan, and a simple week-by-week plan. It is part of our guide [Ramadan with Kids](ramadan-with-kids.html).
+I've put your fasts first on purpose. It's the job that gets forgotten while we're choosing bunting, and it has a deadline.
 
-## What Did the Prophet ﷺ Do Before Ramadan?
+## What did the Prophet ﷺ do before Ramadan?
 
-The clearest answer is in the month of **Sha'ban**, the month right before Ramadan.
+He fasted. Aisha said she never saw him fast a whole month except Ramadan, and never saw him fast more in any month than in Sha'ban, the month just before it ([Sahih al-Bukhari 1969](https://sunnah.com/bukhari:1969)).
 
-Aisha (may Allah be pleased with her) said: "I never saw Allah's Messenger (ﷺ) fasting for a whole month except the month of Ramadan, and did not see him fasting in any month more than in the month of Sha'ban" (Sahih al-Bukhari 1969).
+Usamah ibn Zaid noticed too, and asked him about it. The Prophet ﷺ said it was "a month to which people do not pay much attention, between Rajab and Ramadan," and that deeds are taken up to Allah in it, and he liked his to go up while he was fasting ([Sunan an-Nasa'i 2357](https://sunnah.com/nasai:2357), graded hasan).
 
-Why? Usama bin Zaid asked him, and the Prophet ﷺ replied: "That is a month to which people do not pay much attention, between Rajab and Ramadan. It is a month in which the deeds are taken up to the Lord of the worlds, and I like that my deeds be taken up when I am fasting" (Sunan an-Nasa'i 2357, graded hasan).
+I find that comforting. Even then, the weeks before Ramadan were the ones people overlooked.
 
-Three things stand out for a mother:
+And here is a detail for mothers. Aisha said she sometimes had fasts to make up from Ramadan, and couldn't manage them until Sha'ban came round ([Sahih al-Bukhari 1950](https://sunnah.com/bukhari:1950)). A narrator adds that she was busy looking after the Prophet ﷺ. So if you still have seven days sitting on your conscience from last year, you're in very good company. You also have a few weeks left.
 
-- **He prepared in advance.** He did not wait for the crescent to start.
-- **He built up slowly.** More fasting in Sha'ban, not all at once.
-- **He used the quiet month.** People pay little attention to Sha'ban. That makes it the perfect month for a quiet, steady start at home.
+One rule to know: don't fast the last day or two before Ramadan just to be on the safe side, unless it's a fast you'd normally keep ([Sahih al-Bukhari 1914](https://sunnah.com/bukhari:1914)). So plan to finish your make-up days before then. If you were pregnant or nursing, or you have fasts from years back, ask a scholar what you owe.
 
-There is also one gentle boundary. The Prophet ﷺ said: "None of you should fast a day or two before the month of Ramadan unless he has the habit of fasting (Nawafil) (and if his fasting coincides with that day) then he can fast that day" (Sahih al-Bukhari 1914). So build up through Sha'ban, but don't add a fast on the last day or two. For your own situation, ask a qualified scholar.
+## The 6-week plan
 
-None of this asks anything of your children. Children are not required to fast. Their preparation is about warmth, rhythm and excitement, not fasting.
+Find the expected start date on your mosque's calendar and count back. The real start depends on the moon, so treat it as "that day or the next".
 
-## Why Starting Early Helps Kids
-
-Children do badly with sudden change. When the whole house shifts on day one (new sleep, new meals, new rules), tired kids melt down and tired parents yell. When the changes come slowly, they feel like part of normal life.
-
-Allah says Ramadan is the month "in which was revealed the Qur'an, a guidance for the people", and also: "Allah intends for you ease and does not intend for you hardship" (Quran 2:185). Preparing early is how you bring that ease into your home. Fasting was prescribed "that you may become righteous" (Quran 2:183). The goal is a heart that grows, not a house that survives.
-
-<div class="tip"><b>Try this tonight:</b> Open your calendar and write "Ramadan expected ~8 Feb" on that day. Then count back six weeks and write "Start the plan." Seeing the date on paper makes it real, and it takes 30 seconds.</div>
-
-## The 6-Week Plan: A Little Each Week
-
-Do not do everything. Pick one or two items each week. If you only do the weekly **Heart** step, that is still a very good Ramadan.
-
-| Week | Heart (faith) | Home (practical) | Kids' fun |
-|---|---|---|---|
-| **6 weeks out** | Talk about Ramadan. Ask each child what they remember loving last year. | Check dates, school and work schedules. Write down your top 3 hopes. | Pick a Ramadan countdown idea (see below). |
-| **5 weeks out** | Start a short daily Quran time, even 5 minutes together. | Look at your sleep. Move bedtime 15 minutes earlier. | Children draw "My Ramadan wish". |
-| **4 weeks out (about early Sha'ban)** | Begin extra fasting if you are able (adults only), following the Sunnah of Sha'ban. | Plan 10 easy iftar and suhoor meals. | Let each child choose one iftar dish to help with. |
-| **3 weeks out** | Choose one du'a to learn as a family. | Shop for pantry basics and any Eid gifts. | Make a good-deeds jar or chart. |
-| **2 weeks out** | Practise the family's new daily rhythm, even on weekends. | Cook and freeze 5 meals. Clear the calendar of extras. | Decorate together, simply. |
-| **Last week** | Say it out loud: "Our goal is love and effort, not perfect." | Final shop. Decide your night-time plan for taraweeh. | Prepare an iftar basket for a neighbour. |
-
-Let me walk through the parts that matter most.
-
-## Step 1: Talk Before You Plan
-
-Most plans fail because the children were never invited. Ask first, plan second.
-
-<div class="script">"Ramadan is coming in a few weeks. I'm so excited. What was your favourite thing about it last year? What do you want to try this time?"</div>
-
-Write the answers down. If your daughter says, "The lanterns!" and your son says, "Staying up late," you now know what to protect and what to adjust. Children who helped choose are children who join in.
-
-Also be honest about the hard bits.
-
-<div class="script">"Ramadan can be tiring. Some days we'll be grumpy. That's okay. We'll be kind to each other anyway."</div>
-
-That one sentence saves many arguments later.
-
-## Step 2: Move Sleep First
-
-This is the least glamorous step and the one that changes the most. A child who wakes for suhoor on four hours of sleep will not have a gentle Ramadan, and neither will you.
-
-- Move bedtime 10 to 15 minutes earlier every few days, not an hour in one night.
-- Keep the screens off in the last hour. A quiet story or Quran listening works well.
-- For little ones, protect naps. Their body does not know it is Ramadan.
-
-For ideas on a full day's rhythm, see [Ramadan Family Routine: A Realistic Schedule With Kids](ramadan-family-routine.html). If getting up is the hard part, [How to Get Kids Up for Fajr](get-kids-up-for-fajr.html) has gentle steps.
-
-## Step 3: Start a 5-Minute Quran Habit
-
-Not an hour. Five minutes. After Asr, after dinner, or in the car. One short surah or a few ayat, a quiet recitation, or just listening together.
-
-Why so small? Because a habit that is 5 minutes in Sha'ban can grow to 15 in Ramadan. A habit that is an hour in week one is gone by week three. See [How to Teach Quran to Kids at Home](teach-quran-to-kids-at-home.html) for easy ways to start.
-
-## Step 4: Plan the Food Once
-
-The food is where mothers get most tired. Do one planning session now so you don't have to decide every day.
-
-1. **Choose 10 iftar meals** the whole family likes. Repeat them. Nobody minds.
-2. **Choose 5 suhoor meals** that are quick and filling.
-3. **Cook-and-freeze** 5 meals in the last two weeks.
-4. **Let children help.** Even a four-year-old can wash dates or stir.
-
-Our [Ramadan Meal Plan With Kids](ramadan-meal-plan-with-kids.html) gives you a ready layout. Your plan does not need to be fancy. It needs to be repeatable.
-
-## Step 5: Build Excitement Kids Can See
-
-Children understand what they can see and touch. A few simple things go a long way:
-
-- **A countdown.** A paper chain, a calendar, or a jar. See [Ramadan Countdown for Kids](ramadan-countdown-for-kids.html).
-- **A good-deeds jar.** Every kind act is a slip of paper. Open it at Eid.
-- **A simple decoration.** One lantern, one paper-moon chain, no stress. See [Ramadan Decoration Ideas for Kids](ramadan-decoration-ideas-for-kids.html).
-- **A planner.** A simple page on the fridge keeps everyone on the same team. The [Ramadan Planner for Kids](ramadan-planner-for-kids.html) shows how, and the full [Ramadan Family Planner & Kids Activity Pack](ramadan-planner.html) has it all ready to print.
-
-The Prophet ﷺ also reminded us what the month is: "When the month of Ramadan starts, the gates of the heaven are opened and the gates of Hell are closed and the devils are chained" (Sahih al-Bukhari 1899). Share that with your children in simple words. It makes the month feel like a gift, not a burden.
-
-## Preparing by Age
-
-| Age | What to prepare | What not to worry about |
+| When | You | The children |
 |---|---|---|
-| 2–4 | One simple tradition (a moon chain, a bedtime story about Ramadan). Protect naps. | Fasting. Not required at all. |
-| 5–7 | A countdown and a good-deeds jar. Let them "fast" a snack for an hour if they want, as play, not duty. | Perfect behaviour. |
-| 8–12 | A small role: set the table, choose a du'a, plan one iftar dish. Optional short practice fasts if the family decides, and only if healthy. | Matching adults' fasting. |
-| 13+ | Talk about their own goals. A Quran target they choose. Sleep first. | Policing their effort. |
+| 6 weeks | Count missed fasts, book the doctor if needed | Nothing yet |
+| 5 weeks | Fast one or two of them each week | Tell them it's coming |
+| 4 weeks | Look at school and work dates | Choose one thing each |
+| 3 weeks | Start cutting down coffee | Practise that one thing |
+| 2 weeks | Cook double, fill the freezer | Clear a prayer corner together |
+| 1 week | Shop, then stop | Moon night plan, early nights |
 
-For more on children and fasting, see [How to Teach Kids to Fast in Ramadan](teach-kids-to-fast-ramadan.html). In general, scholars teach that fasting becomes obligatory at puberty, and many families begin gently with practice fasts earlier. How and when is your family's decision, and a qualified scholar can advise you.
+### 6 and 5 weeks before: your body and your fasts
 
-## Look After Yourself First
+Write the number of fasts you owe on a bit of paper and put it inside a kitchen cupboard. Cross them off. Mondays and Thursdays are easy to remember, and if it's winter where you live, the days are short.
 
-A tired mother cannot pour from an empty cup. Before Ramadan, do one thing for you:
+If you or your child have diabetes, take regular medicine, or you're pregnant or breastfeeding, see your doctor now. Doses and times may need changing, and that can't be sorted out the evening before.
 
-- Decide what you will **let go of** this Ramadan (a few chores, extra guests, perfect meals).
-- Write down your own small goal: one extra juz', five extra minutes of du'a, an earlier Fajr.
-- Ask your husband or family for the one task that would help most. Say it plainly. "Can you take the 4 pm shift with the kids so I can rest?"
+Tell your husband which days you're fasting. "I'm fasting Thursday, can you do bedtime?" is a better sentence in Sha'ban than on the third night of Ramadan.
 
-If you are carrying a lot, [Muslim Mom Burnout](muslim-mom-burnout.html) may help too.
+### 4 weeks before: one thing each
 
-## Common Mistakes When Preparing for Ramadan
+Sit down with the children for ten minutes and one plate of something nice.
 
-- **Waiting until the last week.** Everything becomes urgent.
-- **Doing too much.** Six new habits in one week will all be gone by week two.
-- **Planning for the ideal child.** Plan for the real one, who is tired at 4 pm.
-- **Making fasting the whole point for little ones.** For small children, joy, love and good deeds are the lessons.
-- **Comparing your house to someone's photos.** Your Ramadan will look like your family. That is enough.
+<div class="script">"Ramadan's coming in about a month. What do you remember from last time? What was boring? If you could do one thing this year, what would it be?"</div>
 
-## When It Is Harder
+Ask about the boring part. You'll learn more from it than from the favourite part. If two of them say taraweeh was too long, you can plan for that.
 
-Some families come into Ramadan under strain: a new baby, illness, a loss, money worries, a very hard work schedule. If that is you, please keep it very small. One du'a, one quiet meal together, one kind word. Allah "intends for you ease and does not intend for you hardship" (Quran 2:185).
+Then each child picks **one** thing. If they choose five, help them put four back.
 
-If anyone in your family is ill, pregnant, nursing or has a health condition, speak to a doctor and to a qualified scholar about fasting. If you or your child are very anxious or struggling, a doctor or counsellor can help, and asking for help is taking the means.
+- **Ages 3 to 5:** put the dates on the table each evening, or say Bismillah for everyone.
+- **Ages 6 to 9:** pray one prayer a day with you, or learn one short surah. [Teaching Quran at home](teach-quran-to-kids-at-home.html) shows how to do it in small pieces.
+- **Ages 10 and up:** a few half-day fasts, cooking one iftar a week, or a charity they run themselves. Read [teaching kids to fast](teach-kids-to-fast-ramadan.html) before anyone promises a full month.
 
-## Your One Step This Week
+Look at the school calendar too. If there's an exam or a sports day in the middle, a short email to the teacher now saves a difficult morning later.
 
-Pick one: write "Ramadan expected ~8 Feb" on the calendar, ask each child what they want from Ramadan, or move bedtime 15 minutes earlier. That's it.
+### 3 weeks before: coffee, and the one thing
 
-For a free gentle start, grab the [Calm Parent Starter Kit](free-starter-kit.html), and for warm words to use all through the month, see my book [Hearts Before Habits](book.html).
+If you drink coffee or tea all day, do this one. In [a survey of 116 hospital staff](https://doi.org/10.1046/j.1526-4610.1999.3907490.x) on the first day of Ramadan, 41% of those fasting got a headache, against 8% of those who weren't. The researchers suggested cutting down on caffeine in the weeks before, and having a strong coffee just before the fast begins. It's an old, small study and I could only read the summary, but it's cheap advice.
 
-<!-- owner: add real story — one true line about a Ramadan you were not ready for, or one thing that made a Ramadan calmer -->
+[A newer one looked at 755 people who have caffeine](https://doi.org/10.1111/head.14483). Just over half had a headache on the first day, and those who did were used to about twice as much caffeine as those who didn't. So the more cups you drink now, the more this is for you. Drop one cup every few days, starting with the latest one. If you get bad headaches or migraines, talk to your doctor.
 
-## FAQ
+Meanwhile the children practise their one thing, badly. That's what the three weeks are for. A six-year-old who has carried dates to the table twenty times doesn't need reminding on the first night.
 
-### When should I start preparing for Ramadan with kids?
+### 2 weeks before: the freezer
 
-About four to six weeks before is comfortable for most families. You do not need to do much: a talk, an earlier bedtime and a food plan are enough.
+Don't have a cooking day. You'll be on your feet for six hours and hate everybody. Cook double of whatever you're making anyway, four or five times, and freeze half. By the end you have a week of dinners.
 
-### What is the Sunnah before Ramadan?
+Label them with what they are. "Brown, maybe lentil" is no help at five in the evening. Our [Ramadan meal plan](ramadan-meal-plan-with-kids.html) has ideas that children will eat, and there's a [shopping list](ramadan-shopping-list-for-families.html) split into trips.
 
-The Prophet ﷺ fasted more in Sha'ban than in any other month apart from Ramadan (Sahih al-Bukhari 1969), and described it as a month people pay little attention to (Sunan an-Nasa'i 2357). He also said not to fast a day or two right before Ramadan unless it falls on a regular habit of fasting (Sahih al-Bukhari 1914). Ask a qualified scholar about your own case.
+Clear a corner for prayer while you're at it. A clean rug, the mats, the Qurans, a basket. Let the children choose where the lamp goes. If they want to decorate, [these ideas](ramadan-decoration-ideas-for-kids.html) are mostly paper and string.
 
-### Do my children have to fast?
+### 1 week before: shop, then stop
 
-No. Fasting is not required of young children. Many families introduce short practice fasts gently, only when the child is healthy and keen. See our guide on teaching kids to fast.
+Do the big shop early in the week. Buy Eid clothes now if you can, so the last ten nights are free of parcels and returns.
 
-### How do I get my kids excited about Ramadan?
+Bring bedtime forward by ten or fifteen minutes a night. If your children will be up for suhoor or taraweeh some nights, decide which nights now and tell them, so it isn't argued about every evening. Our [Ramadan family routine](ramadan-family-routine.html) sets out the day hour by hour.
 
-Ask them what they love, give them a small job, and use something they can see: a countdown, a good-deeds jar, a simple decoration.
+Then plan the night of the moon.
 
-### What if I'm already behind?
+<div class="script">"Tonight we're going to look for the moon. If it's there, or the mosque says it's been seen, we start tomorrow. If not, we get one more day. Either way there's hot chocolate."</div>
 
-Then start with one thing today. A calm last week still helps. Ramadan does not ask for perfection.
+Small children can find "maybe tomorrow" upsetting. The hot chocolate is so that something definitely happens.
+
+## What I'd leave out
+
+You don't need a new activity for every day. You don't need matching pyjamas, a balloon arch or thirty wrapped gifts, unless making those things is how you rest. If you want one countdown, do [one simple countdown](ramadan-countdown-for-kids.html) and let that be plenty.
+
+The test I'd use is this: in the third week, tired, on a school night, will I still be glad I started it? If the answer's no, it belongs to a different family.
+
+The verse about Ramadan has the same mercy in it. Straight after allowing the ill and the traveller to fast on other days, it says, "Allāh intends for you ease and does not intend for you hardship" ([Quran 2:185](https://quran.com/2/185)).
+
+If you're already running on empty before it has begun, read [our article on Muslim mom burnout](muslim-mom-burnout.html) first, and let the plan wait.
+
+## When the plan falls apart
+
+Somebody will get a stomach bug in week four. Skip that week. Don't try to do two weeks in one. The order matters more than the dates: your fasts, then the children's one thing, then the freezer.
+
+If a child refuses to choose anything, leave it. "You can join in when you like" is fine. They often pick something once they see a brother or sister doing theirs.
+
+If your husband isn't as excited as you are, give him one job with an edge to it. "Can you be in charge of suhoor on Saturdays?" gets a better answer than "I need more help this year."
+
+If you like having it all on paper, our [Ramadan planner for kids](ramadan-planner-for-kids.html) shows how to set one up, and the [Ramadan Family Planner and Activity Pack](ramadan-planner.html) is the ready-to-print version we sell. A sheet of paper on the fridge does the job as well.
+
+## Ramadan is next week and I've done nothing
+
+Then do these, in this order, and leave the rest.
+
+1. **Today:** work out whether you owe fasts. Make up what you can before the last day or two. If you can't finish, ask a scholar what to do about the rest.
+2. **Today:** phone the doctor or pharmacist if anyone takes medicine.
+3. **Tomorrow:** one cup less. The day after, one less again.
+4. **Midweek:** buy dates, oats, eggs, rice, lentils, fruit and something frozen. That's a week of suhoor and iftar.
+5. **At the weekend:** ask each child for their one thing.
+6. **The night before:** set the alarm, put water by the bed, and go to sleep.
+
+You'll have done less than the plan and still have what you need for the first morning. For everything after that, there's our [guide to Ramadan with kids](ramadan-with-kids.html), and free pages in the [starter kit](free-starter-kit.html). If the thing you most want ready is your patience, that's what [*Hearts Before Habits*](book.html) is about.
