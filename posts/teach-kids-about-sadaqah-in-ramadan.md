@@ -9,173 +9,131 @@ keywords: teach kids about sadaqah, sadaqah for kids, sadaqah jar for kids, rama
 image: img/photos/teach-kids-about-sadaqah-in-ramadan.jpg
 ---
 
-Your daughter is holding a shiny coin like it is a tiny crown. You have just explained that you are collecting for families who cannot afford iftar, and she has gone very quiet. Then she says it. "But it's MY money."
+To **teach kids about sadaqah**, let them give something that's really theirs, let them choose what and how much, and be ready to hear no. A child who is told to put a coin in the jar learns to follow instructions. A child who decides to is learning to give. Ramadan gives you about four weeks to practice, and below there's a plan for each of them.
 
-You open your mouth to say something about selfishness. Stop for a second. She is five. She worked for that coin (it was her Eid money from last year, if we are honest). Of course it feels huge to her.
+The no is the part we get wrong, so I'll start there.
 
-Teaching kids about sadaqah is one of the most beautiful parts of Ramadan, and one of the easiest to get wrong. Pushed too hard, giving turns into a chore, or a show. Taught gently, it becomes something a child actually wants to do. This guide gives you what to say at each age, a simple four-week plan, a sadaqah jar you can make in ten minutes, and exact words for the tricky moments.
+## The boy who wouldn't give up his turn
 
-## What Is Sadaqah, in Words a Child Understands?
+Somebody brought the Prophet ﷺ a drink, and he drank from it. On his right sat a boy, the youngest person there. On his left were the old men. The cup was due to go to the right, so it was the boy's turn.
 
-Start with one sentence your child can repeat: **"Sadaqah is anything good we give for Allah's sake."**
+The Prophet ﷺ asked him: "O boy! Do you allow me to give the drink to the elder people first?"
 
-That is it. No lecture on zakat versus sadaqah yet. When your child is older, you can explain that zakat is a separate, fixed obligation on adults who have enough wealth, while sadaqah is open to everyone, every day, in any amount. If you want the details of zakat for your own family, please ask a qualified scholar. For children, the idea is simpler and warmer.
+And the boy said no. He wouldn't let anybody else have his share from the Prophet ﷺ.
 
-The part that surprises many mothers is that sadaqah is not only money. The Prophet ﷺ said, as recorded in Jami` at-Tirmidhi 1956: "Your smiling in the face of your brother is charity." The same hadith lists giving directions to someone who is lost and removing a stone or thorn from the road. In another narration (Tirmidhi 1970) he said, "Every good is charity."
+So he gave it to the boy ([Sahih al-Bukhari 2366](https://sunnah.com/bukhari:2366)).
 
-This changes everything for a child with an empty pocket. A four-year-old cannot give much money, but she can share her snack, help set the iftar table and smile at the new girl. She is already a giver.
+Nobody in the hadith says "don't be selfish" or "what will people think". He was asked a real question, and when he answered, his answer stood.
 
-And for the child who has a coin and wants to keep it, there is the Prophet's encouragement that even a tiny gift counts. Sahih al-Bukhari 1417 records: "Save yourself from Hell-fire even by giving half a date-fruit in charity." Half a date. Nobody is too small to give.
+Think of that when your five-year-old closes her fist around her Eid money and says, "But it's MY money."
 
-## Why Ramadan Is the Perfect Time to Start
+<div class="script">
+<b>Her:</b> "But it's MY money!"<br>
+<b>You:</b> "It is. You decide. I'm putting one in from me."<br>
+<b>Her:</b> "I don't want to."<br>
+<b>You:</b> "Okay. The jar's here if you change your mind."
+</div>
 
-Ramadan already slows the day down. Children see hungry adults, an iftar table, a neighbour who brings a plate. They are curious. "Why are we fasting?" leads quite naturally to "who doesn't have food all year?"
+Then really leave it. Don't sigh, and don't bring it up in front of Dada.
 
-Ramadan is also a month where good habits stick better than usual, because the whole house is doing something together. Giving feels like part of the rhythm, not an extra task.
+## What happens when children choose
 
-One important note before we plan. The aim is a child who gives **with a happy heart**, not a child who gives because she was told to or because she wants a sticker. The Quran describes the sincere givers like this (Quran 76:8-9): they give food to the needy, the orphan and the captive, saying, "We feed you only for the face [i.e., approval] of Allah. We wish not from you reward or gratitude." That is the heart we are growing, slowly, over years.
+Two studies made me sure about this.
 
-## Sadaqah by Age: What to Say and What to Do
+In the first, researchers asked three- and four-year-olds to give something to a sad puppet. Some children were simply told to hand it over. Some gave away a thing that was going in the trash anyway. And some had a hard choice: they could have kept it for themselves. Later every child met a second puppet and could share again. The ones who'd had the hard choice shared more ([Chernyak and Kushnir, 2013](https://doi.org/10.1177/0956797613482335)).
 
-| Age | What they understand | A simple thing to do | A sentence to say |
-|---|---|---|---|
-| 2–3 | Sharing and kind hands | Put one coin or a date in the jar at iftar | "We give a little because Allah loves kindness." |
-| 4–5 | "Some people need help" | Choose a snack to share; colour a kindness card | "Who could we make happy today?" |
-| 6–8 | Cause and effect, fairness | Pick a charity together; fill the jar weekly | "Your coins buy a meal. Shall we count how many?" |
-| 9–12 | Responsibility and planning | Give a share of their own pocket money; help pack food | "You decide how much. What feels right?" |
-| 13+ | Meaning, justice, leadership | Run a drive, volunteer, give secretly | "What is one problem near us you could help solve?" |
+The second one is very sweet. Toddlers under two were given a bowl of crackers, then asked to give some to a monkey puppet. People watching the videos scored how happy each child looked. They looked happier giving a cracker away than getting crackers, and happiest of all when the cracker came out of their *own* bowl ([Aknin, Hamlin and Dunn, 2012](https://doi.org/10.1371/journal.pone.0039211)).
 
-Treat this as a guide, not a checklist. A shy seven-year-old may do better with the toddler plan for a while, and that is fine.
+Only about twenty toddlers took part, and a puppet isn't a hungry family. Still, it goes against what I'd have guessed, which is that little ones only enjoy giving away things they didn't want.
 
-## The 4-Week Ramadan Giving Plan
+So the broken toy and the can nobody likes won't teach your child much. The Quran puts it far better: "Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love" ([Quran 3:92](https://quran.com/3/92)).
 
-Keep it small. One simple action a week is far better than a thirty-day schedule you abandon on day four.
+## What is sadaqah? A sentence for a small child
 
-### Week 1: Notice
+"Sadaqah is something good we give for Allah."
 
-Do nothing but notice. At iftar, ask: "Who is hungry today that we can think of?" Set up the sadaqah jar (instructions below) and let each child drop in their first coin. Talk about why you give, not how much.
+Then show them how wide that is. The Prophet ﷺ said smiling at your brother is charity. So is showing a lost person the way, and moving a stone or a thorn off the road ([Tirmidhi 1956](https://sunnah.com/tirmidhi:1956), graded hasan by Darussalam). He also told people to save themselves from the Fire even with half a date ([Sahih al-Bukhari 1417](https://sunnah.com/bukhari:1417)). I'd leave the Fire out for a little one and keep the half a date. Cut one in two at iftar and show them how small it is.
 
-### Week 2: Give Kindness
+Zakat is different. It's an obligation with its own rules, and an older child can learn that later. There's also zakat al-fitr at the end of Ramadan, which is given for children too: the Prophet ﷺ ordered it for young and old, before people went out to the Eid prayer ([Sahih al-Bukhari 1503](https://sunnah.com/bukhari:1503)). Tell your child, "Some of this one is from you." Ask your masjid for the amount and the deadline.
 
-This week the sadaqah is non-money. Each child picks one daily act: a smile, a helping hand, a kind word, tidying a shared room. Tell them that, according to the hadith we read above, even a smile is charity. At night, ask: "What was your sadaqah today?" No rewards. A warm "Mashallah, I saw that" is enough.
+## How to teach kids about sadaqah at each age
 
-### Week 3: Give Something Real
+| Age | What they can do | What you can say |
+|---|---|---|
+| 2 to 3 | Carry the plate of dates to a guest | "You gave Nani a date. Look at her face." |
+| 4 to 5 | Choose which snack goes in the food bag | "You pick. Which one would you like to get?" |
+| 6 to 8 | Put in some of their own money, help shop | "How much is yours to give this week? You say." |
+| 9 to 12 | Choose the cause and look up what it does | "Where do you think it's needed most?" |
+| 13 and up | Plan something, or give and tell nobody | "I don't need to know what it was." |
 
-Choose a real person or cause *together*. A neighbour, a food bank, the mosque's iftar fund, a local charity you trust. Let the children carry the bag, hand over the envelope or press the donate button themselves. Children remember what they did with their own hands.
+"You gave, look at her face" is there on purpose for the youngest. A two-year-old has no idea what poverty is, and she doesn't need it yet. She can see that Nani is pleased.
 
-### Week 4: Give Quietly
+## A 4-week giving plan for Ramadan
 
-Teach secret giving. The Quran says that giving openly is good, but giving privately to those in need is better (Quran 2:271), and that those who give "by night and by day, secretly and publicly" will have their reward with their Lord (Quran 2:274). Play a "secret sadaqah" game: each child does one kind thing and tells *no one*, not even you, until Eid.
+One thing a week. Ibn Abbas said the Prophet ﷺ was the most generous of people, and that he was at his most generous in Ramadan ([Sahih al-Bukhari 6](https://sunnah.com/bukhari:6)). Tell the children that on the first evening, and then begin small.
 
-Then, at Eid, count the jar together. Let each child say where they want their share to go. It is a lovely, emotional moment. Our guide to [making Eid special for kids](how-to-make-eid-special-for-kids.html) has ideas for what to do next.
+**Week 1: put the jar out and give first.** Let them see you drop something in on an ordinary day, without an announcement. Somebody will ask what you're doing.
 
-## Make a Sadaqah Jar in Ten Minutes
+**Week 2: give without money.** Each night at iftar, everyone says one good thing somebody *else* in the family did. It stops the boasting, and it makes them watch each other kindly for a change. For more of these, we have [30 Ramadan good deeds for kids](ramadan-good-deeds-for-kids.html).
 
-You do not need a craft shop. You need a jar, something to decorate it and a label.
+**Week 3: give something they'd have liked to keep.** Take them to the store with a small amount of money and the list from a food bank. Let them add one thing they love themselves. If the food bank takes cookies, the good cookies go in the bag. They carry it in.
 
-1. **Pick a jar or box.** A clean glass jar works, a plastic tub is safer for toddlers, and a tissue box is fine too.
-2. **Decorate it together.** Tear coloured tissue paper into small pieces and glue them on with a watered-down glue mix, or use stickers and a marker.
-3. **Add a label.** Write "Sadaqah" on a strip of paper and tape it on. Older children can add "For Allah's sake" or the name of the cause.
-4. **Cut a slot** in the lid (an adult job) so coins go in but little hands cannot take them back out.
-5. **Choose a spot** where you will see it daily, ideally next to the dates at iftar.
+**Week 4: give in secret.** Among the seven people Allah will shade on the Day when there's no other shade is someone who gives so secretly that his left hand doesn't know what his right hand gave ([Sahih al-Bukhari 1423](https://sunnah.com/bukhari:1423)). Children find the two hands very funny. Each person does one secret kind thing and isn't allowed to tell, not even on Eid. You'll have to put up with never finding out.
+
+If you begin in the middle of Ramadan, do weeks 1 and 3.
+
+## A sadaqah jar for kids in ten minutes
+
+1. Find a jar or a tub with a lid. Use plastic if there's a toddler about.
+2. Tear up colored tissue paper and stick it on with glue and a little water.
+3. Cut the slot in the lid yourself.
+4. Write "Sadaqah" on a strip of paper, and under it the name of the place it's going. "For the food bank on Mill Street" means more to a child than "for the poor".
+5. Stand it where you eat.
+
+Coins are a small choking risk for under-threes, so for them it's a date on a plate, or your hand over theirs.
 
 <div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=glass+jar+with+lid+for+kids+crafts&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Jars with lids for crafts</a></li><li><a href="https://www.amazon.com/s?k=tissue+paper+sheets+assorted+colors+craft&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Coloured tissue paper for decorating</a></li><li><a href="https://www.amazon.com/s?k=kids+save+spend+share+money+jars&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Save, spend and share jar sets for kids</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
 
-A small habit that helps: **the three-jar idea.** One jar to save, one to spend and one to share. Children see that sharing is a normal part of having money, not a punishment.
+If your children get regular pocket money, three jars marked save, spend and give work well all year. Let your child decide how much goes in the third one.
 
-<!-- owner: add real story -->
+On the night you empty it, tell them about the sheep. Aisha said the family had slaughtered one, and the Prophet ﷺ asked what was left of it. Only the shoulder, she said. He answered that all of it was left *except* the shoulder ([Tirmidhi 2470](https://sunnah.com/tirmidhi:2470), graded hasan by Darussalam). Ask your eight-year-old what he could have meant, and wait. The money that went out of the jar is the part you kept.
 
-## What to Say When It Gets Hard (Scripts That Work)
+## Please don't pay them for it
 
-Real children say real things. Here is what to say when they do.
+It's easy to add a star chart. I wouldn't, for this.
 
-<div class="script">
-<b>Child:</b> "But it's MY money!"<br>
-<b>You:</b> "It is your money, and you get to decide. I am not taking it. I am only asking if you would like to share a little. Even one coin is lovely."
-</div>
+When researchers gave 20-month-olds a reward for helping, those toddlers were *less* likely to help again afterward than ones who'd got praise or nothing at all ([Warneken and Tomasello, 2008](https://doi.org/10.1037/a0013860)). It's one study with very young children, and it was about helping, not money. But it fits what the Quran says about the people who feed the needy, the orphan and the captive: "We feed you only for the face [i.e., approval] of Allah. We wish not from you reward or gratitude" ([Quran 76:8-9](https://quran.com/76/8-9)).
 
-Notice what that does. It keeps ownership with the child, which is the thing she is protecting, and it still invites her to give.
+A quiet "I saw that, may Allah accept it from you" is plenty. Keep it off Instagram too. Once there's an audience, it's hard for a child to give without one.
 
-<div class="script">
-<b>Child:</b> "Why don't they just buy food?"<br>
-<b>You:</b> "Some families have lost their jobs or their homes, and they don't have enough money. We are lucky to have food, so we help. Allah loves people who help."
-</div>
+## When it doesn't go the way you pictured
 
-Keep the answer honest and short. You are not explaining poverty. You are showing a child that kindness is a response to need.
+**She gives everything, then sobs at bedtime.** Small children don't understand "gone". If the money's still in the jar, let her take some back. Next time offer two coins and ask which one is for giving.
 
-### A Quick Troubleshooting Table
+**He only does it when you're looking.** That's what being six is like. Week 4 is the cure, and it's slow.
 
-| What you see | What may be going on | Try this |
-|---|---|---|
-| Child refuses to put in a coin | Wants control over what is hers | Offer a choice: which cause, how much, which day |
-| Gives everything, then cries | Does not yet grasp "a little" | "Let's give one coin today and one tomorrow. Giving can last all month." |
-| Gives only to get praise | Wants attention and approval | Praise the effort privately, try secret sadaqah |
-| Counts the jar every hour | Excited, or anxious about losing it | Let them count once a week, together |
-| Siblings argue about whose coin is whose | Fairness and credit | Use one jar, everyone's name on a paper strip |
-| Bored by day 10 | The routine got stale | Change the action: kindness this week, a cause next week |
+**"Why don't they just buy food?"** Try: "Some people work hard and it still isn't enough. Some got sick, or lost their home. It could happen to anyone, so we help each other." Skip the sad photos. Stories about the helping work better at this age.
 
-## Practical Ideas for Giving That Children Love
+**Nobody has touched the jar since day 6.** Move it. Put it by the front door or next to the car keys, drop something in yourself and say nothing.
 
-- **A food bag.** Pack rice, dates, tinned beans and a card that the child decorates. Deliver it to your local food bank or mosque.
-- **Pay for iftar.** Let your child choose a meal for a worker or for a neighbour.
-- **A "toy lending" clear-out.** Children choose two toys in good condition to give away. Do not choose for them, and never take a favourite.
-- **Neighbour plates.** Bake something small and drop it round, ringing the bell and running is optional.
-- **Teens' project.** A teen can organise a small collection among friends, a charity bake sale or a community iftar volunteer shift.
-- **Skills, not stuff.** Reading to a younger cousin, helping a grandparent with the phone or watering a neighbour's plants are all sadaqah.
+**The siblings are keeping score.** One jar, no names on it.
 
-For more calm, low-prep ideas that fit around fasting, see our list of [Ramadan activities for Muslim kids](ramadan-activities-for-muslim-kids.html).
+## If you're the one who needs help this year
 
-## How Much Should Children Give?
+Then you're also teaching your child about sadaqah, from a harder side.
 
-There is no single number, and no fixed amount for a child. Some families encourage a small share of any money the child receives, such as a tenth, as a **family habit**, not a religious rule. That is a lovely tradition if it works for you. What matters most is that it comes from the child's own choice.
+A poor woman once came to Aisha with her two daughters, asking for something. There was one date in the house. Aisha gave it to her. She split it between the girls, ate none of it herself, and left. When the Prophet ﷺ heard about it, he spoke about daughters like these being a shield from the Fire for the one who is good to them ([Sahih al-Bukhari 1418](https://sunnah.com/bukhari:1418)).
 
-If you wonder whether any particular obligation applies to a child's money, please ask a qualified scholar. We keep to what we can say with confidence: giving, even a little, is loved, and every Muslim can do something. In Sahih al-Bukhari 1445, the Prophet ﷺ said, "Every Muslim has to give in charity", and when the people asked what someone should do if he had nothing, the answer showed that there is always a way to give, through work, help or good deeds.
+You can tell your children, "This month people are helping us, and we'll help with what we have." When people asked the Prophet ﷺ about someone with nothing to give, he named work, then helping a person in need, then simply doing good and keeping away from harm ([Sahih al-Bukhari 1445](https://sunnah.com/bukhari:1445)). Your family is on that list. And please go to the masjid or the food bank yourself. It's there for you too.
 
-## Common Mistakes
+If talk of hunger makes your child very anxious, or they start hiding food, go quiet on the subject for a while. Speak to your pediatrician or the school counselor if it goes on for more than a couple of weeks.
 
-- **Forcing it.** A child who gives under pressure is learning to resent giving. Invite, do not demand.
-- **Rewarding every coin.** If giving always earns a treat, the treat becomes the point. Keep rewards out of it.
-- **Showing off.** Posting your child's generosity online can plant a hunger for an audience. Keep it at home.
-- **Using scary images.** Young children do not need pictures of suffering to feel compassion. Use stories about helping instead.
-- **Comparing siblings.** "Look how much your brother gave" divides them. Praise each child's own effort.
-- **Giving only in Ramadan.** Keep the jar going afterwards, even once a week. A small steady habit does more than a big burst.
-- **Forgetting yourself.** Children copy what they see. Let them see you give, quietly and cheerfully.
+## Two quick questions
 
-## When It Is Harder
+### Does my child have to give from their own money?
+No, and I wouldn't insist. Giving their time, a toy they still like or a turn on the swing teaches the same thing. Questions about what's due on a child's savings are for a scholar you trust.
 
-Some families are the ones receiving help this Ramadan. If money is tight, say so gently: "We don't have extra coins this month, so our sadaqah is time and kindness." That is real sadaqah, and your children will learn something priceless about dignity and gratitude.
+### What about after Ramadan?
+Keep the jar where it is and make it Fridays only. Let the children decide on Eid where this month's money goes. [Making Eid special for kids](how-to-make-eid-special-for-kids.html) has a few ideas for that morning.
 
-If your child seems anxious about money, becomes distressed by stories of hunger or starts hoarding food or possessions out of fear, slow down and keep the talk light. A school counsellor or paediatrician can help if the worry is strong or lasts for weeks.
-
-And if you are tired as a mother, you are allowed a simpler plan. One jar, one kind deed a week. That is enough.
-
-## Quick Summary
-
-- Sadaqah is anything good given for Allah's sake: a coin, a smile, a helping hand.
-- Start tiny: one coin, one kind act, one real gift.
-- Let children choose how and where, and keep ownership with them.
-- Four weeks: notice, give kindness, give something real, give quietly.
-- Say less, show more. Your own giving is the lesson.
-
-## FAQ
-
-### At what age can I start teaching my child about sadaqah?
-From about two. A toddler can drop a coin in a jar or share a date. Keep it joyful and let understanding grow with age.
-
-### Is sadaqah only money?
-No. A smile, a kind word and helping someone are all charity, as in the hadith recorded in Jami` at-Tirmidhi 1956.
-
-### Should children give their own pocket money?
-It is a good habit if the child chooses it. Invite them, give a choice of amount and avoid pressure. For any ruling on a child's wealth, ask a qualified scholar.
-
-### What if my child wants to keep the coin?
-Respect it and try again another day. Offer small choices, like which cause or which day, so giving stays their decision.
-
-### How do I teach sadaqah without showing off?
-Practise secret sadaqah. (Day 22 on our list of [30 Ramadan good deeds](ramadan-good-deeds-for-kids.html) is the same idea.) Each child does one quiet good deed and tells nobody. Talk about it only at Eid, if they choose to.
-
-## Your One Step This Week
-
-Make the jar tonight. Decorate it with your children, put one coin in yourself and say: "Sadaqah is anything good we give for Allah's sake." That single sentence is the start.
-
-If you would like a ready-made good-deeds calendar to colour in, our [Ramadan Family Planner & Kids Activity Pack](ramadan-planner.html) has one, and you can sign up for the [free starter kit](free-starter-kit.html) for calm-parent tools. For the bigger picture, read [Ramadan with kids](ramadan-with-kids.html), plan your days with the [Ramadan planner for kids](ramadan-planner-for-kids.html), and if you want gentle, heart-first ideas for raising grateful children all year, our book [Hearts Before Habits](book.html) is made for you.
+For quiet afternoons while everyone's hungry, there are [Ramadan activities for Muslim kids](ramadan-activities-for-muslim-kids.html), and the rest of the month is in [Ramadan with kids](ramadan-with-kids.html). Our [Ramadan Family Planner](ramadan-planner.html) has a good-deeds calendar to color in, if your children like to see it on paper. And if you'd like to read about raising children from the heart outward, that's my book, [Hearts Before Habits](book.html).
