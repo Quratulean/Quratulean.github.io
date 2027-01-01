@@ -2,11 +2,16 @@
 Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, salah, Fajr, Quran at home, duas, Allah, burnout, phrases, sleep, Ramadan, fasting, praying-with-kids. Method: SERP reviews (no volume data; Semrush out of units). Sources: [sibling/teens/lying/Eid review](https://productivemuslim.com/productive-parenting-sibling-rivalry/), [screen-time review](https://www.getnafs.com/blog/screen-time-for-kids-islam/), [Ramadan activities review](https://rahmly.com/guides/ramadan-activities-for-kids/).
 
 
-## SEASONAL (top of the list, added 15 Dec 2026 by the seasonal planner)
-SEASONAL — write next (Last 10 nights + Laylat al-Qadr, publish by 10 Jan 2027): **"last 10 nights of Ramadan with kids"**, slug `last-10-nights-of-ramadan-with-kids`, cluster under `ramadan-with-kids`. Why: Laylat al-Qadr is only a section in `ramadan-with-kids` today; competitors are shop blogs and short lists; no calm-mom plan. Angle: what to tell kids by age, short duas, a realistic family night plan, tired-kids permission. Only verified hadith (tools/find_hadith.py); no claim about which night is Laylat al-Qadr beyond "seek it in the last ten, odd nights". Link to the planner and the countdown. Expected dates: last 10 nights start around 27-28 Feb 2027 (moon sighting).
+## SEASONAL (top of the list, updated 1 Jan 2027 by the seasonal planner)
+SEASONAL — write next (Ramadan at school + Eid day off, publish by 8 Jan 2027): **"ramadan letter to teacher"**, slug `ramadan-letter-to-teacher`, cluster under `ramadan-with-kids`. Ramadan is expected around Mon 8 Feb and Eid around Tue 9 or Wed 10 Mar (subject to moon sighting), so both fall in school time.
+- **Slot:** suggest Wed 6 Jan in `docs/week-plan.md`, moving the bedtime routine (evergreen) to a later date. Still 3 articles a week.
+- **Why:** parents need it before Ramadan. No article of ours covers it; the Eid page has two lines on school. Page 1 is council PDFs and sample letters from Muslim organisations, mostly without help for the parent.
+- **Angle:** short copy-and-paste messages (Ramadan note, child fasting some days, PE and lunch time, Eid day off), what to say to your child, what to do if the school says no.
+- **Care:** write our own letters, do not copy theirs. Schools and countries have different rules on fasting and absence: tell parents to check their school's policy. No ruling on when a child must fast; health questions to a doctor.
+- **Link to:** `teach-kids-to-fast-ramadan`, `raising-muslim-kids-in-the-west`, `how-to-make-eid-special-for-kids`, the $7 planner.
 
-REFRESH + RE-PIN (no new article): `how-to-make-eid-special-for-kids` (add the phrase "Eid activities for kids" as a section and keyword; publish refresh by 15 Jan, Eid al-Fitr ~9-10 Mar), `ramadan-with-kids` guide and the Ramadan cluster (Ramadan ~7-8 Feb; check internal links), `halal-lunchbox-ideas-for-kids` (school returns ~4 Jan). See docs/seasonal-plan.md.
-NEXT RUN (1 Mar): plan "dhul hijjah for kids" and "eid al adha for kids" (Dhul Hijjah ~7 May).
+REFRESH + RE-PIN (no new article): `last-10-nights-of-ramadan-with-kids` (published 25 Dec), `how-to-make-eid-special-for-kids` ("Eid activities for kids" section already added), `ramadan-activities-for-muslim-kids` (UK half term falls in Ramadan). See docs/seasonal-plan.md.
+LATER (write 8 Mar to 1 Apr): "dhul hijjah for kids" and "eid al adha for kids" (Dhul Hijjah expected around 7 May, subject to moon sighting).
 
 ## Gaps, ranked (value = fits audience pains + thin/commercial competition + planner/book tie-in)
 | # | Gap (article) | Why it's open | Slug | When |

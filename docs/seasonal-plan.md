@@ -1,26 +1,33 @@
-# Seasonal plan (updated 15 Dec 2026 by ip101-seasonal-planner)
+# Seasonal plan (updated 1 Jan 2027 by ip101-seasonal-planner)
 
-Pinterest and Google reward seasonal content published 45-60 days early. Islamic dates below are expected dates only and depend on moon sighting; re-checked every run (sources: Umm al-Qura-based calendars and UAE/Gulf news projections). Contested observances are left out on purpose.
+Pinterest and Google reward seasonal content published 45-60 days early. Islamic dates are expected dates only, subject to moon sighting, and are re-checked every run. Contested observances are left out on purpose. Pin ideas here are NOT in the queue; the owner decides.
 
-## Next 90 days (to 15 Mar 2027)
-| Event | Expected date | Prepare by | Article | Pins (ideas only, NOT in queue) | Email | Product |
+## Next 90 days (to 1 Apr 2027)
+| Event | Expected date | Prepare by | Article | Pins (ideas only) | Email | Product |
 |---|---|---|---|---|---|---|
-| **Winter break + back to school** (US/UK) | Break ~19 Dec to 3 Jan; school returns ~4 Jan | Now (short window) | Exists: `halal-lunchbox-ideas-for-kids`, `screen-free-activities-for-muslim-kids`. **Refresh + re-pin** | 1) "Winter break without screens: 40 ideas by age" -> screen-free article. 2) "Back to school: 40 halal lunchbox ideas" -> lunchbox article (free planner). 3) "The 2-page lunchbox planner" -> lunchbox article | From 17 Dec: one line on screen-free break ideas; from 31 Dec: lunchbox planner | None (free lunchbox planner feeds the list) |
-| **New Year reset** | 31 Dec to 10 Jan (Pinterest predicts the vision-board peak late Dec to early Jan) | Now | Exists: `ramadan-vision-board`, `no-time-for-ibadah-as-a-mom`. **Refresh + re-pin** | 1) "Muslim mom 2027 vision board" -> ramadan-vision-board. 2) "Your minimum day when you have no time" -> no-time-for-ibadah. 3) "2027 Goals and Habit Kit" -> goals-habit-kit.html | 24 Dec and 31 Dec: Goals and Habit Kit ($9) | Push Goals and Habit Kit ($9) until ~10 Jan, then drop it |
-| **Ramadan 1448 starts** | Around 7-8 Feb 2027 (subject to moon sighting) | **NOW (window 10-25 Dec)** | Cluster is complete (guide, planner, activities, routine, countdown, meal plan, recipes, crafts, decor, gifts, toddlers, fasting, sadaqah). **Refresh + re-pin**; check the guide links to every cluster post | 1) "Ramadan in 8 weeks: your 6-week prep plan" -> prepare-for-ramadan-with-kids. 2) "30 Ramadan activities by age" -> ramadan-activities-for-muslim-kids. 3) "A calm Ramadan day with kids (real schedule)" -> ramadan-family-routine. 4) "Ramadan countdown: 30 small joys" -> ramadan-countdown-for-kids. 5) "The $7 Ramadan planner" -> ramadan-planner.html | From 17 Dec: "Ramadan is about 7 weeks away" + planner. 14 Jan: "3 weeks left". 28 Jan: "10 days left" | **Push the Ramadan Planner ($7) hard now to 8 Feb.** About 1 pin in 3 can link to it. Owner task: an early-bird code (see below) |
-| **Last 10 nights + Laylat al-Qadr** | Around 27-28 Feb to 8-9 Mar 2027 (odd nights are sought; no night is fixed) | **10 Jan** (window 29 Dec to 13 Jan) | **Missing. Write next:** "last 10 nights of Ramadan with kids" (`last-10-nights-of-ramadan-with-kids`). Only a section exists in `ramadan-with-kids` | 1) "Last 10 nights with kids: a calm plan" -> new article. 2) "What to tell kids about Laylat al-Qadr" -> new article. 3) "5 short duas to teach kids for the last 10 nights" -> new article. 4) "Last 10 nights checklist (printable)" -> new article / planner | From 7 Jan: mention the new article. 11 Feb: "last 10 nights" tease | Planner has a last-10-nights page: link it inside the article |
-| **Eid al-Fitr** | Around 9-10 Mar 2027 (29 or 30 days of Ramadan) | **15 Jan** (window 8-23 Jan) | Exists: `how-to-make-eid-special-for-kids`. **Refresh + re-pin.** Searchers type "eid activities for kids"; that exact phrase is not in the article or keywords. Add an "Eid activities for kids" section and the keyword | 1) "Eid morning timeline for a calm mom" -> how-to-make-eid-special. 2) "Eid activities for kids by age" -> same article (after refresh). 3) "Eid gift ideas kids actually want" -> ramadan-gift-ideas-for-kids. 4) "Ramadan and Eid crafts" -> ramadan-crafts-for-kids | 21 Jan and 4 Feb: Eid article. 25 Feb: Eid plan | Book (*Hearts Before Habits*) as an Eid/after-Ramadan gift for moms from ~1 Mar; planner stays on until Ramadan starts |
-| **Dhul Hijjah first 10 days** | Around 7 May 2027 (Arafah ~15 May) | 8-23 Mar (next run, 1 Mar, will plan it) | Not yet. Candidate keyword: "dhul hijjah for kids" | Plan at next run | - | - |
-| **Eid al-Adha** | Around 16-17 May 2027 | 1-15 Mar (next run) | Candidate: "eid al adha for kids" | Plan at next run | - | - |
+| **Ramadan at school + Eid day off** | Ramadan starts on a school Monday; Eid is expected on a Tuesday or Wednesday | **Now** | **Missing. Write next:** "ramadan letter to teacher", slug `ramadan-letter-to-teacher` (brief in docs/content-gaps.md) | After the article is live: 1) "Does your child's teacher know it's Ramadan? Send this". 2) "Eid is on a school day. Ask for the day off like this" | From 14 Jan (only once live): "Copy this letter to your child's teacher" | $7 planner box in the article |
+| **Ramadan 1448** | Expected around Mon 8 Feb 2027 (subject to moon sighting) | Window has passed: promote now, no more general Ramadan articles beyond week-plan | Exists (full cluster). **Refresh + re-pin** | Enough Ramadan pins are already in the queue. Make sure the planner pins go out before 8 Feb | 7 Jan: "about a month left" + planner. 21 Jan: shopping list. 4 Feb: "starts in days" | **Push the Ramadan Planner ($7) until 8 Feb** |
+| **UK February half term** | Mon 15 to Fri 19 Feb in most English councils (schools vary); falls in Ramadan | Now | Exists: `ramadan-activities-for-muslim-kids`, `ramadan-crafts-for-kids`. **Re-pin**, no new article | 1) "Home all day, fasting, and the kids are bored? 30 ideas by age" -> ramadan-activities-for-muslim-kids | 11 Feb: one line on activities and crafts | None |
+| **Last 10 nights** | Expected from the evening of about 27 Feb (subject to moon sighting) | **Now (window 29 Dec to 13 Jan)** | Exists since 25 Dec: `last-10-nights-of-ramadan-with-kids`. **Re-pin**; no rewrite needed | 1) "4 mistakes parents make in the last 10 nights" -> same article. 2) "'But what if it's tonight and I'm asleep?' What to say" -> same article | From 18 Feb: the article. 25 Feb: reminder | Planner (it has a last-10-nights page), one line only |
+| **Eid al-Fitr** | Expected around Tue 9 Mar, or Wed 10 Mar (subject to moon sighting) | **8 to 23 Jan** | Exists: `how-to-make-eid-special-for-kids`. The "Eid activities for kids" refresh is **already done** (15 activities, keyword added). **Re-pin**. Eid outfits and prep article is planned for 4 Jan in week-plan | 1) "15 Eid activities for kids. Which 3 will yours pick?". 2) "5 Eid mistakes that leave parents worn out". 3) "Behind on Eid? Do only these 4 jobs". All -> how-to-make-eid-special-for-kids | 28 Jan: Eid prep. 25 Feb and 4 Mar: Eid plan | From about 1 Mar: the book as an Eid gift for parents |
+| **Easter school break** (UK) and US spring break | UK: about 26 Mar to 9 Apr in many councils. US: varies by district | 25 Jan to 9 Feb | Exists: `screen-free-activities-for-muslim-kids`. **Refresh + re-pin** (40 ideas by age) | Plan on 15 Jan or 1 Feb | From 18 Mar: screen-free ideas | None |
 
-Not planned on purpose: Mother's Day / Mothering Sunday (UK 7 Mar, US 9 May) because the Islamic view on marking it differs between scholars. Spring and summer break and Islamic New Year (around 6 Jun 2027) come in later runs.
+## Just outside 90 days (do not act yet)
+- **Dhul Hijjah first 10 days:** expected around 7 May (subject to moon sighting). Window 8 to 23 Mar. Candidate: "dhul hijjah for kids". No article yet.
+- **Eid al-Adha:** expected around 16-17 May (subject to moon sighting). Window 17 Mar to 1 Apr. Candidate: "eid al adha for kids". No article yet.
+- **Islamic New Year 1449:** expected around 6 Jun (subject to moon sighting; date from the 15 Dec check, not re-checked).
+- US/UK summer break and back to school: later runs.
 
-## Date checks this run (15 Dec 2026)
-- Ramadan 1448: most sources say 8 Feb 2027 (some say 7 Feb). Eid al-Fitr 9 or 10 Mar.
-- Dhul Hijjah 1448 starts ~7 May (Umm al-Qura); Arafah ~15 May; Eid al-Adha ~16 May (some sources 17 May).
-- 1 Muharram 1449 (Islamic New Year) ~6 Jun 2027.
-All subject to moon sighting.
+Not planned on purpose: Mother's Day / Mothering Sunday, because scholars differ on marking it.
+
+## Date checks this run (1 Jan 2027)
+- Ramadan 8 Feb and Eid al-Fitr 9 Mar: [Fiqh Council of North America announcement](https://fiqhcouncil.org/ramadan-2027-announcement/) (calculation-based). Communities that go by local sighting may differ by a day; a 30-day Ramadan puts Eid on 10 Mar.
+- Dhul Hijjah about 7 May, Eid al-Adha 16 or 17 May: [Khaleej Times](https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates).
+- UK term dates: several English council pages; each school sets its own.
 
 ## Done
-- Ramadan 2027 content cluster published 2-14 Dec 2026 (see articles.json).
-- Eid with kids article published 10 Dec 2026.
+- **New Year reset:** article live, pins queued. Stop pushing the Goals and Habit Kit ($9) about 10 Jan.
+- **Winter break / back to school (Jan):** winter break article published 25 Dec; lunchbox article live. School returns about 4 Jan.
+- **Last 10 nights article** published 25 Dec 2026 (was "write next" on 15 Dec).
+- **Eid page refresh** ("Eid activities for kids" section) done before 1 Jan 2027.
+- Ramadan 2027 content cluster published Dec 2026; Eid with kids article 10 Dec 2026.
