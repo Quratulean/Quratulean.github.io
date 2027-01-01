@@ -9,153 +9,120 @@ keywords: screen time for muslim kids, screen time rules by age, islamic screen 
 image: img/photos/screen-time-for-muslim-kids.jpg
 ---
 
-The adhan goes off on your phone. Your son doesn't look up. "Just let me finish this one," he says, and you know this one has no end, because the next one starts by itself. You say his name again. Then louder. By the time the tablet is on the shelf he is crying, you are shaking a little, and Maghrib feels like a punishment for both of you.
+Good rules about **screen time for Muslim kids** have a place in the day that doesn't move. Hang them on salah and sleep: screens come out after one prayer, go away before another, and spend the night in the kitchen. Under two, skip them apart from video calls. From two to four, an hour a day at the very most. After that I'd watch what the screen is pushing out more than I'd count minutes.
 
-If that was your living room last night, the trouble probably isn't your child's heart. **Screen time for Muslim kids** goes wrong when the rule lives inside a tired mother instead of inside the day. So this guide moves it. You'll get seven rules tied to salah and sleep, limits by age, the exact words for the hard minute, and a one-week reset if things have already slipped.
+And if switching off is the worst part of your evening, stop giving the two-minute warning. I know. I'll explain.
 
-## What Islam Gives Us Here (and What It Doesn't)
+## Why "two more minutes" makes it worse
 
-No verse or hadith sets a number of minutes for a tablet, and I won't pretend one does. What we have is better than a number. We have questions to ask.
+Researchers at the University of Washington asked families with children aged one to five to keep a diary of how screen time ended, every time, for two weeks. They expected the two-minute warning to help. It did the opposite: children who got one were *more* upset when the screen went off. The team suspected parents were only warning when they could see trouble coming, so they checked for that. "Every way we sliced it, the two-minute warning made it worse," said the lead author ([University of Washington, 2016](https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/)).
 
-**Where is the time going?** The Prophet ﷺ said there are two blessings many people lose: health, and free time for doing good ([Sahih al-Bukhari 6412](https://sunnah.com/bukhari:6412)). A child's free hour is a gift. It can hold a bike, a book, a cousin, a nap, or a cartoon.
+Here is what made endings easier:
 
-**What is going in?** Allah tells us that "the hearing, the sight and the heart - about all those [one] will be questioned" ([Quran 17:36](https://quran.com/17/36)). That is a tender thing to teach early: *your eyes and ears are an amanah, a trust.*
+- stopping at a natural end, like the end of an episode
+- having it as part of the routine, the same every day
+- the screen being unavailable, with nobody to blame for it
 
-**Who is in charge of it?** "All of you are guardians," the Prophet ﷺ said ([Sahih al-Bukhari 893](https://sunnah.com/bukhari:893)). Setting the limit is your job. It was never meant to be your child's, and no eight-year-old can out-argue an app built by grown-ups to keep them watching.
+Parents also said autoplay was behind a lot of their battles.
 
-If you want a ruling on a certain game, music or images of a certain kind, scholars differ; ask a qualified scholar you trust.
+It was a small study, with 28 families in the diary part, and they only looked at under-fives. But there was some comfort in it too. Just 22 percent of the endings went badly. It feels like all of them because those are the ones you're still thinking about at midnight.
 
-## How Much Screen Time for Muslim Kids, by Age?
+## The Prophet ﷺ let her watch until she'd had enough
 
-Two sources are worth knowing. The World Health Organization gives numbers for the youngest children: [no screen time for babies or one-year-olds, and no more than an hour a day at ages two to four, with less being better](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more). For older children, the American Academy of Pediatrics asks parents to [look well beyond the minutes](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/understanding-the-new-AAP-digital-media-guidelines/): the child, the content, whether the screen is being used to calm down, what it is crowding out, and how you talk about it.
+Some Abyssinian men were playing with their spears in the courtyard of the masjid. Aisha wanted to watch. The Prophet ﷺ stood and screened her with his cloak while she looked on, and she says she kept watching until *she* was satisfied. Then she tells the rest of us to keep in mind how a young girl who loves amusement should be treated ([Sahih al-Bukhari 5236](https://sunnah.com/bukhari:5236); the spears are in [5190](https://sunnah.com/bukhari:5190)).
 
-The table puts the two together with a Muslim family's day. The first two rows follow WHO. The rest are my starting points, not medical limits, so adjust them to your child.
+I notice two things. He didn't treat her wanting to be entertained as a problem. And he stood there with her.
 
-| Age | A sane starting point | What matters most |
+It doesn't mean unlimited tablets. Men with spears get tired and go home, and a video app never does. Many of them are designed to keep us watching for as long as possible. That's why the limit has to come from you.
+
+No verse or hadith gives a number of minutes, and I won't pretend there is one. We do have this: "the hearing, the sight and the heart - about all those [one] will be questioned" ([Quran 17:36](https://quran.com/17/36)). And the Prophet ﷺ named free time as one of two blessings that many people lose out on ([Sahih al-Bukhari 6412](https://sunnah.com/bukhari:6412)). Whether a certain game, music or cartoon is allowed is a question for a scholar you trust.
+
+## Screen time for Muslim kids, by age
+
+| Age | Where I'd start | What to watch for |
 |---|---|---|
-| Under 2 | None, apart from video calls with family | Your face, your voice, the floor |
-| 2–4 | Up to 1 hour, less is better | Watch together, one show, then off |
-| 5–7 | One set slot after homework or Asr | You choose it; no autoplay |
-| 8–10 | One slot on school days, a longer one at weekends | Shared room, no device in bed |
-| 11–13 | A weekly amount you agree together | No private accounts yet, phones charge in the kitchen |
-| 14+ | Their plan, your veto | Sleep, salah and honesty come first |
+| Under 2 | None, except video calls with family | Using it to get through every meal |
+| 2 to 4 | Up to 1 hour, less is better | Autoplay, and watching alone |
+| 5 to 7 | One slot a day, after Asr | Wandering from one video to the next |
+| 8 to 10 | One slot on school days, longer at weekends | Games with strangers in the chat |
+| 11 to 13 | An amount you agree together each week | Secret accounts, late nights |
+| 14 and up | Their plan, and you can say no | Sleep, missed prayers, mood |
 
-Is your child about to get their own phone? That needs its own conversation, and we have one: [a first phone and social media for Muslim teens](first-phone-social-media-for-teens.html).
+The first two rows follow the [World Health Organization](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more), though the video calls are my exception. The others are my own starting points. American pediatricians have moved away from one number for older children, and [their advice to parents](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx) is to look at quality, talk about what they see, and protect sleep, play and family time. They also suggest one shared family tablet over one each, which I like very much.
 
-## 7 Screen Rules That Don't Need You to Shout
+If a phone of their own is the question, read [first phone and social media for teens](first-phone-social-media-for-teens.html) before you buy anything.
 
-### 1. Salah comes before screens
+## The 7 rules
 
-Tie screens to a prayer instead of the clock. "The tablet comes out after Asr. It goes away at Maghrib." Asr and Maghrib can't be bargained with. Nobody can say you were unfair, because you didn't set the sun.
+### 1. Screens live between two prayers
 
-One caution. Don't make screens the *prize* for praying. "Pray and then you get the iPad" quietly teaches that salah is the price and the iPad is the treasure. Say it as an order of the day: first this, then that.
+"The tablet comes out after Asr and goes away at Maghrib." You didn't choose when the sun sets, so there's less to argue about. In winter that gap may be tiny and in summer it's huge, so for part of the year you'll want "after Asr, two episodes".
 
-### 2. One place, and it isn't the bedroom
+Don't make the tablet a prize for praying, though. "Pray and then you can have it" tells a child which of the two is the treat. I'd put it as plain order: "We pray, then it's screen time."
 
-Screens live in the room where people walk past. That one rule removes half the secrets and most of the late nights. At night every device sleeps on the kitchen counter. Yours too.
+### 2. Agree the last one before you press play
 
-### 3. End at an ending
+This is the study, turned into a house rule. "You can watch two. Which two?" Then turn autoplay off, so the second one really ends. For games with no end, use something you can both see: "When this match finishes."
 
-"Five more minutes" cuts a child off in the middle of something. "When this episode ends" doesn't. Before you press play, agree what the last thing is, and switch autoplay off, because autoplay is a machine for removing endings.
+### 3. Nothing sleeps in the bedroom
 
-### 4. The screen isn't the first answer to a big feeling
+Charge everything in the kitchen, yours included. When researchers put together 20 studies covering more than 125,000 children and teenagers (average age 14 and a half), those who used a device at bedtime had about twice the odds of getting too little sleep. The part that surprised me is that the ones who had a device there and *didn't* use it were sleeping worse too ([Carter and colleagues, 2016](https://doi.org/10.1001/jamapediatrics.2016.2341)). Those studies can't prove the phone was the cause. I'd still move the charger tonight, because it costs nothing. The hours each age needs are in [how much sleep does my child need](how-much-sleep-does-my-child-need.html).
 
-Every parent has handed over a phone in a waiting room. You're allowed. But if a screen is how your child *always* calms down, they get less practice at calming down. Keep three other things within reach: a lap, a cold drink of water, a box of crayons.
+### 4. Try something else first when they're upset
 
-### 5. Choose it before you open it
+Hand over a phone in a waiting room and nobody should judge you. It's the every-time habit I'd watch. A study followed about 400 children aged three to five for six months. In boys, and in very lively children, the more a device was used to calm them, the more easily upset they were a few months later ([Radesky and colleagues, 2023](https://doi.org/10.1001/jamapediatrics.2022.4793)). The link was small, and for lively children it ran both ways: harder days led to more screens as well. So try a lap, a drink of water or the back step first, and keep the phone for when you're truly stuck.
 
-Decide what you're going to watch, then open the app. Wandering is where the odd videos are. With under-eights, make a short list on paper of five things they may choose from. They still get to choose, and you've already checked.
+### 5. Choose, then open
 
-### 6. Mealtimes and the car belong to people
+Write a paper list of five things they're allowed to pick from, and stick it by the TV. "Can I watch something?" becomes "Which one?" You've checked them already, and nobody is scrolling.
 
-You don't need long talks. You need the ordinary gaps where a child suddenly says, "Mama, a boy at school said Muslims are weird." They won't say it to the back of a tablet.
+### 6. Meals and short car rides are screen-free
 
-### 7. The rule is for grown-ups as well
+You don't need to fill the quiet. It's in those dull ten minutes that a child says, "Mama, a boy said Muslims are weird." You want to be there for that one. Long journeys and airports are another matter. Take the tablet.
 
-This is the one that stings. Children don't copy our instructions, they copy our thumbs. Pick one hour when your own phone goes on the counter, and tell them why. "I'm on this too much. I'm working on it as well."
+### 7. Your phone has a bedtime too
 
-<div class="tip"><b>Try this tonight:</b> Put a basket on the kitchen counter. At Maghrib, your phone goes in first, in front of everyone. Don't announce a new rule. Just say, "I want to see your faces for an hour," and ask who'd like to put the next one in.</div>
+Pick one hour. Put yours on the counter first, and say, "I'm on this too much. I'm trying to fix it." It's the rule I'd expect to find hardest, and children do notice which rules are only for them.
 
-<div class="tip"><b>Small things that help (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=visual+timer+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A visual timer a five-year-old can read</a></li><li><a href="https://www.amazon.com/s?k=kids+alarm+clock+no+phone&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A plain alarm clock, so the phone can leave the bedroom</a></li><li><a href="https://www.amazon.com/s?k=family+charging+station+multiple+devices&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A family charging station for the kitchen</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+<div class="tip"><b>Small things that help (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=visual+timer+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A visual timer, for games that have no end</a></li><li><a href="https://www.amazon.com/s?k=kids+alarm+clock+no+phone&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A plain alarm clock, so the phone can leave the bedroom</a></li><li><a href="https://www.amazon.com/s?k=family+charging+station+multiple+devices&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A charging station for the kitchen</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
 
-## What to Say When They Won't Switch It Off
+## What to say when it's time to stop
 
-The fight is almost never at the start. It's in the sixty seconds when it ends. So go to them. Stand close, touch a shoulder, look at what they're looking at for a moment. Then speak.
+Don't call it from the kitchen. Go and sit down next to them for the last minute of the episode and watch it too. Ask who the blue one is. Then, when it ends:
 
-<div class="script"><b>Child:</b> "Just five more minutes!"<br><b>You:</b> "You're right in the middle of it, and stopping is annoying. This is the last one, and then it goes on the shelf. Do you want to press the button, or shall I?"</div>
+<div class="script"><b>You:</b> "That was the second one. Do you want to press the button or shall I?"<br><b>Child:</b> "One more! Please!"<br><b>You:</b> "I know, it's a good one. It'll be there tomorrow after Asr. Come and help me with the bread."</div>
 
-<div class="script"><b>Child:</b> "Everyone else is allowed!"<br><b>You:</b> "Maybe they are. I'm not cross with their mothers. In our house, screens stop at Maghrib. You can be fed up with me. I'll still be here."</div>
+For "everyone else is allowed":
 
-<div class="script"><b>Child:</b> "I'm bored. There's nothing to do!"<br><b>You:</b> "Bored is allowed. It usually passes in about ten minutes. I'm in the kitchen if you want a job or some company."</div>
+<div class="script">"Maybe they are. In our house it finishes at Maghrib. You can be annoyed with me, that's all right."</div>
 
-Then stop talking. A second explanation is an invitation to a debate. If you feel your own voice climbing, our seven steps for [how to stop yelling at your kids](how-to-stop-yelling-at-your-kids.html) are made for exactly this minute.
+Say it once. If you explain again, it turns into a debate, and they have more energy than you do. If your voice is going up, [how to stop yelling at your kids](how-to-stop-yelling-at-your-kids.html) is about that exact minute. Have something ready for afterwards as well. We keep a list of [screen-free activities](screen-free-activities-for-muslim-kids.html) for when your mind goes blank.
 
-For the empty half hour that follows, keep [these 40 screen-free activities](screen-free-activities-for-muslim-kids.html) on the fridge. You won't invent one while someone is crying.
+## If it's already out of hand
 
-## Is It Too Much? Look at What Got Crowded Out
+A new baby, a winter of colds, a hard few months. It creeps up. You don't need to throw the tablet away. Give it a week.
 
-Minutes tell you less than you'd think. Watch these instead.
+- **Days 1 and 2:** change nothing and write down when screens go on. You'll probably find one or two times of day that cause most of it.
+- **Day 3:** tell them. "I let this get too big. That's my fault, not yours. We're going to have screens after Asr, and then they go to bed in the kitchen."
+- **Days 4 to 6:** keep to it and expect noise. They're checking whether you mean it. Plan one real thing for the empty hour, even if it's only pancakes.
+- **Day 7:** ask what was hardest, and change one small thing because they said so.
 
-| What you notice | What it may mean | First thing to change |
-|---|---|---|
-| Hard to wake, tired by noon | Screens are eating sleep | Devices out of the bedroom tonight |
-| Rushes salah to get back | The screen is waiting mid-game | Start screens after salah, never before |
-| Dropped a hobby or friend | It has become the only fun | One outing a week, no phones |
-| Rage every time it ends | The ending is too sudden | Agree the last episode first |
-| Hides the screen when you walk in | Fear, shame or something unsafe | Calm talk, no shouting, check together |
+If you give in on day 5, and you might, start again on day 6 without a speech. You haven't ruined it.
 
-That last row matters. If your child has seen something frightening or sexual, or a stranger is messaging them, the first words they need are "You're not in trouble." Then read [body safety for Muslim kids](body-safety-for-muslim-kids.html) for what to do next.
+And if you're on your own, or working with a toddler under the desk, choose bedtime and one meal. Let the rest go for now.
 
-And sleep is worth guarding on its own. Our guide to [how much sleep a child needs](how-much-sleep-does-my-child-need.html) gives the hours by age.
+## When it's more than a screen problem
 
-## A One-Week Reset When Things Have Slipped
+Some signs are worth taking seriously: giving up friends or food or sleep, hitting when a device is taken, or snapping the screen shut when you walk in. If they've seen something frightening or sexual, or a stranger is writing to them, begin with "You're not in trouble." Our page on [body safety for Muslim kids](body-safety-for-muslim-kids.html) covers what to do next. If someone is asking your child for pictures or secrets, keep the messages and contact the police or your child-protection line.
 
-Illness, holidays, a new baby, a mother who simply needed an hour. It happens in every house. You don't need a dramatic ban. You need seven quiet days.
+Autistic children and children with ADHD may be using screens to cope with something you can't see. Ask the person who knows them, a therapist or doctor, before you make the rules stricter.
 
-1. **Day 1: Watch.** Change nothing. Note when screens come on and what was happening just before.
-2. **Day 2: Own it.** "I let screens get too big. That's on me, not you. We're going to make them smaller together."
-3. **Day 3: Move the chargers.** Everything sleeps in the kitchen, starting tonight.
-4. **Day 4: Autoplay off.** Do it on every app, with your child watching.
-5. **Day 5: Set the slot.** One slot, tied to a prayer. Write it on paper and stick it up.
-6. **Day 6: Fill the gap.** Plan one thing for the hour that used to be a screen. Dough. Football. A visit.
-7. **Day 7: Ask.** "What was hard? What was nice?" Change one thing because of what they said.
-
-Expect days three to five to be noisy. That isn't the plan failing. It's a child checking whether the wall is really a wall.
-
-"The most beloved deed to Allah is the most regular and constant even if it were little" ([Sahih al-Bukhari 6464](https://sunnah.com/bukhari:6464)). One small rule you keep in March beats ten you announce tonight.
-
-## Common Mistakes
-
-- **Taking it away for every offence.** If the tablet is the punishment for spilled milk, rude words and bad marks, it becomes the most precious thing in the house.
-- **Changing the rule by mood.** Two hours on a tired day and none on a cross day teaches children to study your face, not the rule.
-- **Calling it all haram to win the argument.** One day they'll check, and you'll have spent your trust on a cartoon.
-- **Thinking "Islamic" means unlimited.** A nasheed channel at 11 pm is still a screen at 11 pm.
-- **Expecting thanks.** They won't thank you this year. That's fine.
-
-## When It Is Harder
-
-Some of us are doing this alone, or working from home with a toddler on one hip, and the screen is the only other pair of hands. Please don't read this page as a charge sheet. Choose the two hours that matter most, bedtime and one meal, and let the rest be good enough for now.
-
-Children who are autistic or have ADHD may lean on screens for reasons a general guide can't see. A therapist who knows them will help you more than a stricter rule. And if your child becomes violent when a device ends, stops sleeping, eating or seeing friends, or someone online is asking for pictures or secrets, speak to your doctor, the school or your local child-protection line. That's a job for more than one tired parent.
-
-## FAQ
-
-### How much screen time should a Muslim child have?
-Islam doesn't set a number. For under-fives, the World Health Organization advises none before age two and at most an hour a day after that. For older children, protect salah, sleep, family and play first, then give screens a set slot in what's left.
+## Two questions I'd expect you to ask
 
 ### Is screen time haram for kids?
-A screen is a tool, so what matters is the content, the time and what it pushes out. For specific games, music or images, scholars differ; ask a qualified scholar.
+The screen itself is a tool. What's on it, how long it takes and what it pushes aside all matter. I wouldn't tell a child "it's all haram" to win an argument, because one day they'll look it up and wonder what else you exaggerated.
 
-### How do I stop the tantrum when screen time ends?
-Agree the last episode before you start, switch autoplay off, go close when it's ending and let your child press the button. Keep your words few. The crying usually shrinks once the ending is the same every day.
+### Do Islamic cartoons count?
+For what they teach, they're a better choice. For sleep and for sitting still, they're still a screen, and a nasheed channel at 11 pm is still 11 pm.
 
-### Should I use screens as a reward for praying?
-It works quickly and costs you later, because the screen becomes the treasure and salah the price. Keep prayer first in the order of the day, and praise your child warmly for coming to it.
-
-## Your One Step This Week
-
-Pick rule 2 or rule 3. Just one. Move the chargers to the kitchen, or turn autoplay off before tomorrow's cartoon. Then leave everything else alone until it feels boring.
-
-For the bigger picture of firm and kind together, start with our guide to [gentle parenting in Islam](gentle-parenting-in-islam.html). The [free Calm Parent Starter Kit](free-starter-kit.html) has a bedtime routine card that fills the hour screens used to take, and my book [Hearts Before Habits](book.html) has a part on raising children around screens and peer pressure.
-
-**Read next:** [How strict should Muslim parents be?](how-strict-should-muslim-parents-be.html)
+If you're trying to work out how firm to be in general, [how strict should Muslim parents be](how-strict-should-muslim-parents-be.html) goes well with this, and [gentle parenting in Islam](gentle-parenting-in-islam.html) is the bigger picture. The [free Calm Parent Starter Kit](free-starter-kit.html) has a bedtime routine card for the hour the tablet used to fill. My book, [Hearts Before Habits](book.html), has a part on raising children around screens and peer pressure.
