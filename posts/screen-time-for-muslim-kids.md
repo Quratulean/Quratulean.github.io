@@ -66,7 +66,7 @@ This is the study, turned into a house rule. "You can watch two. Which two?" The
 
 ### 3. Nothing sleeps in the bedroom
 
-Charge everything in the kitchen, yours included. When researchers put together 20 studies covering more than 125,000 children and teenagers (average age 14), those who used a device at bedtime had about twice the odds of getting too little sleep. The part that surprised me is that the ones who had a device there and *didn't* use it were sleeping worse too ([Carter and colleagues, 2016](https://doi.org/10.1001/jamapediatrics.2016.2341)). Those studies can't prove the phone was the cause. I'd still move the charger tonight, because it costs nothing. The hours each age needs are in [how much sleep does my child need](how-much-sleep-does-my-child-need.html).
+Charge everything in the kitchen, yours included. When researchers put together 20 studies covering more than 125,000 children and teenagers (average age 14 and a half), those who used a device at bedtime had about twice the odds of getting too little sleep. The part that surprised me is that the ones who had a device there and *didn't* use it were sleeping worse too ([Carter and colleagues, 2016](https://doi.org/10.1001/jamapediatrics.2016.2341)). Those studies can't prove the phone was the cause. I'd still move the charger tonight, because it costs nothing. The hours each age needs are in [how much sleep does my child need](how-much-sleep-does-my-child-need.html).
 
 ### 4. Try something else first when they're upset
 
