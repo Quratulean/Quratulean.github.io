@@ -9,165 +9,173 @@ keywords: daily duas for kids, dua before eating kids, sleeping dua children, du
 image: img/photos/daily-duas-for-kids.jpg
 ---
 
-At breakfast, your four-year-old reaches for her toast and you gently say, "What do we say first?" She grins and says, "Bismillah!" It is a tiny moment, but it is exactly how a Muslim child's heart gets trained: not by one big lesson, but by hundreds of small, loving reminders through the day.
+Start with Bismillah before food and add one new du'a a week. The list below has 12 **daily duas for kids**, already in the order I'd teach them, so the list is also your 12-week plan. Each one belongs to something your child does anyway, like eating, sneezing or getting in the car, and after a while the moment does the reminding for you.
 
-This guide gives you **12 daily duas for kids**: short, authentic supplications from the Quran and Sunnah, with meanings and simple ways to teach them without pressure. It is part of our hub guide [Islamic Parenting: The Complete Guide](islamic-parenting-guide.html).
+Don't print all twelve and stick them on the fridge tonight. I know it's tempting.
 
-*A note on accuracy:* below we give transliteration and meaning, with the source. For exact Arabic pronunciation, learn from a teacher or a trusted printed source and check any Arabic text before putting it on posters or printables.
+## A boy who learned one by listening
 
-<div class="tip"><b>Free for you:</b> 4 printable cards for calmer days, including a bedtime routine with du'as you can say with your child tonight. <a href="free-starter-kit.html"><b>Get the free Calm Parent Starter Kit &rarr;</b></a></div>
+Abdurrahman, the son of Abu Bakrah, once said to his father: I hear you making this du'a every morning. And then he recited it. O Allah, grant me health in my body. Grant me good hearing. Grant me good eyesight. He knew his father said it three times in the morning and three times in the evening.
 
-## Why Teach Duas Early?
+His father told him where it came from. He had heard the Prophet ﷺ say those words, and he liked to follow his practice ([Abu Dawud 5090](https://sunnah.com/abudawud:5090), graded hasan in its chain by al-Albani).
 
-The Prophet ﷺ said, "Du'a is worship" (Sunan at-Tirmidhi, graded hasan sahih). When children learn to talk to Allah in daily moments, they learn that He is near and that every part of life is connected to Him. The Prophet ﷺ taught the young Umar ibn Abi Salamah to say Bismillah when eating (Sahih al-Bukhari and Sahih Muslim). It is never too early to start.
+The narration doesn't mention a lesson or a chart. He'd heard it so many times that he could say it back, and then he got curious and asked.
 
-## The 12 Daily Duas
+So if you only have energy for one thing this month, say your own du'as loudly enough to be overheard. In the car. Over the sink. When the kettle's on and nobody seems to be listening.
 
-**1. Waking up**
-*Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.*
-"All praise is for Allah who gave us life after causing us to die, and to Him is the resurrection." (Sahih al-Bukhari)
-*Kid-friendly:* "Thank You Allah for a new day!"
-This is a lovely first du'a to say when you are learning [how to get kids up for Fajr](get-kids-up-for-fajr.html).
+## The 12-week plan at a glance
 
-**2. Before eating**
-*Bismillah.* "In the name of Allah." (Sahih al-Bukhari and Sahih Muslim)
-If you forget at the start: *Bismillahi awwalahu wa akhirahu*, "In the name of Allah at its beginning and its end." (Sunan Abi Dawud and Sunan at-Tirmidhi, graded hasan)
+| Week | The moment | First words |
+|---|---|---|
+| 1 | Before eating | Bismillah |
+| 2 | After eating | Alhamdulillah |
+| 3 | Going to sleep | Bismika Allahumma |
+| 4 | Waking up | Alhamdu lillahil-ladhi ahyana |
+| 5 | Sneezing | Alhamdulillah, and the replies |
+| 6 | Leaving the house | Bismillah, tawakkaltu |
+| 7 | In the car | Subhanal-ladhi |
+| 8 | Going into the bathroom | Allahumma inni a'udhu |
+| 9 | Homework and Quran time | Rabbi zidni 'ilma |
+| 10 | For Mama and Baba | Rabbir-hamhuma |
+| 11 | When something's scary | Hasbunallah |
+| 12 | After salah | Rabbana atina |
 
-**3. After eating**
-*Alhamdu lillahil-ladhi at'amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah.*
-"All praise is for Allah who fed me this and provided it for me without any power or strength from me." (Sunan Abi Dawud and Sunan at-Tirmidhi, graded hasan)
-*Kid-friendly:* "Alhamdulillah for my yummy food!"
+Food comes first because it gives you several tries a day. The longer ones come later, when your child has got used to learning them.
 
-At school, a little "Bismillah" note in the lunchbox keeps this habit going. See our [halal lunchbox ideas for kids](halal-lunchbox-ideas-for-kids.html).
+## The 12 daily duas for kids, with meanings
 
-**4. Entering the bathroom**
-*Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith.*
-"O Allah, I seek refuge in You from evil and evil ones." (Sahih al-Bukhari and Sahih Muslim)
+I've written the sounds in English letters to help you along. English letters can't carry Arabic properly, so please learn each one from a teacher or a reciter you trust, and check the Arabic before you put it on a poster.
 
-**5. Leaving home**
-*Bismillah, tawakkaltu 'alallah, wa la hawla wa la quwwata illa billah.*
-"In the name of Allah, I place my trust in Allah, and there is no might or power except with Allah." (Sunan Abi Dawud and Sunan at-Tirmidhi, graded hasan)
+### Week 1: Before eating
 
-**6. Getting into a car or travelling**
-*Subhanal-ladhi sakh-khara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun.*
-"Glory be to the One who has subjected this to us, and we could never have done it ourselves, and to our Lord we will return." (Quran 43:13–14; the Prophet ﷺ recited this when mounting his animal, Sahih Muslim)
+*Bismillah.* "In the name of Allah."
 
-**7. Sneezing**
-After a sneeze say *Alhamdulillah*. The one who hears says *Yarhamukallah* ("May Allah have mercy on you"), and the sneezer replies *Yahdikumullah wa yuslihu balakum* ("May Allah guide you and set right your affairs"). (Sahih al-Bukhari)
+Umar ibn Abi Salamah was a boy in the Prophet's ﷺ care, and his hand used to go all around the dish. The Prophet ﷺ told him to mention Allah's name, eat with his right hand, and eat from what was nearest to him. He says he ate that way from then on ([Sahih al-Bukhari 5376](https://sunnah.com/bukhari:5376)).
 
-**8. When you are upset or worried**
-*Hasbunallahu wa ni'mal-wakil.* "Allah is sufficient for us, and He is the best disposer of affairs." (Quran 3:173)
+Children love the rescue version, for when you're halfway through the pasta and remember: *Bismillahi fi awwalihi wa akhirihi*, "In the name of Allah at its beginning and its end" ([Tirmidhi 1858](https://sunnah.com/tirmidhi:1858), graded sahih by Darussalam).
 
-**9. When you learn something**
-*Rabbi zidni 'ilma.* "My Lord, increase me in knowledge." (Quran 20:114)
+### Week 2: After eating
 
-**10. For your parents**
-*Rabbir-hamhuma kama rabbayani saghira.* "My Lord, have mercy on them as they raised me when I was small." (Quran 17:24)
+*Alhamdulillah.* "All praise is for Allah."
 
-**11. Before sleeping**
-*Bismika Allahumma amutu wa ahya.* "In Your name, O Allah, I die and I live." (Sahih al-Bukhari)
-The Prophet ﷺ also recited the last three surahs of the Quran (Al-Ikhlas, Al-Falaq, An-Nas) and wiped over his body before sleep (Sahih al-Bukhari), and Ayat al-Kursi was taught as protection through the night (Sahih al-Bukhari).
+That one word is enough for a small child. Allah is pleased with a servant who praises Him for a bite of food or a drink ([Sahih Muslim 2734](https://sunnah.com/muslim:2734a)). An older child can learn the longer one:
 
-**12. A du'a for the heart**
-*Rabbana atina fid-dunya hasanah wa fil-akhirati hasanah wa qina 'adhaban-nar.*
-"Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire." (Quran 2:201)
+*Alhamdu lillahil-ladhi at'amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah.* "All praise is for Allah, who fed me this and gave it to me without any effort or power from me" ([Tirmidhi 3458](https://sunnah.com/tirmidhi:3458), graded hasan by Darussalam).
 
-## How to Teach Duas Without Pressure
+### Week 3: Going to sleep
 
-**Pick one at a time.** Choose one du'a for a week, such as Bismillah before eating, and ignore the rest. The "one habit at a time" rule wins.
+*Bismika Allahumma amutu wa ahya.* "In Your name, O Allah, I die and I live" ([Sahih al-Bukhari 6324](https://sunnah.com/bukhari:6324)).
 
-**Link it to a trigger.** Each du'a is tied to a moment: the spoon, the shoes, the pillow. The moment *is* the reminder.
+Some children hear "I die" in the dark and get worried. Tell them before you turn the light off: "Sleeping is a bit like being switched off. Allah looks after us, and He wakes us up."
 
-**Say it with them.** Children copy what they hear daily. Say it aloud, slowly and warmly.
+If they already know the last three surahs, add the sunnah they can *do*. Every night the Prophet ﷺ cupped his hands, recited Al-Ikhlas, Al-Falaq and An-Nas, blew into them and wiped over his body as far as he could reach, three times ([Sahih al-Bukhari 5017](https://sunnah.com/bukhari:5017)).
 
-**Use meaning.** Explain in one sentence: "We say Bismillah because Allah gave us this food."
+### Week 4: Waking up
 
-**Make it visible.** A small picture on the fridge or by the front door helps. Use our [printables](printables.html) or make your own.
+*Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur.* "All praise is for Allah, who gave us life after making us die, and to Him is the resurrection."
 
-**Sing it.** Short rhymes and melodies are very effective for memory.
+It's in the same hadith as the sleeping du'a, so the two make a pair. You say it in their ear while you open the curtain. If mornings are a battle in your house, [getting kids up for Fajr](get-kids-up-for-fajr.html) is the place to start, and this can wait a week.
 
-**Praise effort, not accuracy.** "I loved hearing your du'a today!"
+### Week 5: Sneezing
 
-<div class="tip"><b>Try this tonight:</b> After dinner, ask, "What do we say after eating?" and say it together. Do this every night for a week.</div>
+This one is a little play with two parts, and it's usually the favorite.
 
-## Duas by Age
+- The sneezer says *Alhamdulillah*.
+- Whoever hears it says *Yarhamukallah*, "May Allah have mercy on you."
+- The sneezer answers *Yahdikumullahu wa yuslihu balakum*, "May Allah guide you and put your affairs right."
 
-| Age | How to teach |
+([Sahih al-Bukhari 6224](https://sunnah.com/bukhari:6224).) Expect a lot of fake sneezing. Play along.
+
+### Week 6: Leaving the house
+
+*Bismillah, tawakkaltu 'alallah, wa la hawla wa la quwwata illa billah.* "In the name of Allah, I trust in Allah, and there is no might and no power except with Allah."
+
+The Prophet ﷺ said that the person who says this is told: you are guided, defended and protected ([Abu Dawud 5095](https://sunnah.com/abudawud:5095), graded sahih by al-Albani). On the first day of school, tell your child that part. Say it with your hand on the door handle, after the shoes, or you'll be saying it over a shoe argument.
+
+### Week 7: In the car
+
+*Subhanal-ladhi sakh-khara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun.* "Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it. And indeed we, to our Lord, will [surely] return" ([Quran 43:13-14](https://quran.com/43/13-14)).
+
+The Prophet ﷺ said these words on his camel, setting out on a journey ([Sahih Muslim 1342](https://sunnah.com/muslim:1342)). It's the longest one here, so let them have just the first two words for a while. Seat belts on, engine on, du'a, go.
+
+### Week 8: Going into the bathroom
+
+*Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith.* "O Allah, I seek refuge with You from evil and evil beings" ([Sahih al-Bukhari 142](https://sunnah.com/bukhari:142)).
+
+Say it at the door, before going in. I'd leave the subject of devils alone with a child who's already scared of the bathroom at night. "We're asking Allah to keep us safe" covers it.
+
+### Week 9: Homework and Quran time
+
+*Rabbi zidni 'ilma.* "My Lord, increase me in knowledge" ([Quran 20:114](https://quran.com/20/114)).
+
+Three words, and Allah told the Prophet ﷺ himself to say them. That helps a child who thinks only slow people need help.
+
+### Week 10: For Mama and Baba
+
+*Rabbir-hamhuma kama rabbayani saghira.* "My Lord, have mercy upon them as they brought me up [when I was] small" ([Quran 17:24](https://quran.com/17/24)).
+
+It feels odd to teach your child to pray for you. Teach it as the one *you* say for Nani and Dada, and let them hear you say it with the names in.
+
+### Week 11: When something's scary
+
+*Hasbunallahu wa ni'mal-wakil.* "Sufficient for us is Allah, and [He is] the best Disposer of affairs" ([Quran 3:173](https://quran.com/3/173)).
+
+There's a story to go with it. Ibrahim, peace be upon him, said this when he was thrown into the fire ([Sahih al-Bukhari 4563](https://sunnah.com/bukhari:4563)). Tell it in daylight, and have the words ready for the dentist, the thunder and the first day at a new school.
+
+### Week 12: After salah
+
+*Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina 'adhaban-nar.* "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire" ([Quran 2:201](https://quran.com/2/201)).
+
+Anas said this was the du'a the Prophet ﷺ made most often ([Sahih al-Bukhari 6389](https://sunnah.com/bukhari:6389)). If your child is learning to pray as well, [teaching salah by age](teaching-salah-by-age.html) shows what to expect when.
+
+## Five tricks that help a du'a stick
+
+1. **Say it at the moment, never at a desk.** The car du'a gets learned in the car.
+2. **Start it and stop.** You say "Bismika Allahumma..." and wait. Give it a good five seconds. Pulling a word out of memory is harder work than hearing it again, and that work is how it goes in.
+3. **Give it a tune.** In one experiment, 60 adults had 15 minutes to learn phrases in Hungarian, a language they didn't know. Those who sang the phrases back remembered them better than those who spoke them ([Ludke and colleagues, 2014](https://doi.org/10.3758/s13421-013-0342-5)). They were grown-ups and it was one short session, so it's a hint for us and no more. For the verses from the Quran, copy a reciter instead of making up a melody.
+4. **Put a picture where it happens.** A spoon by the table, a shoe by the door. Little ones can't read your lovely lettering. For a child who likes ticking things off, the good deeds checklist in our [free printables](printables.html) has "Said Bismillah before eating" on it.
+5. **Let them catch you out.** Start eating without Bismillah and wait for somebody to shout. Being the one who reminds Mama is worth more than a sticker.
+
+<div class="tip"><b>Free for you:</b> one of the cards in our starter kit is a calm bedtime routine with du'as on it, which is handy for weeks 3 and 4. <a href="free-starter-kit.html"><b>Get the free Calm Parent Starter Kit &rarr;</b></a></div>
+
+## When they get a word wrong
+
+The Prophet ﷺ once taught a companion, al-Bara ibn Azib, a long du'a for bedtime. Al-Bara said it back to him. Near the end he said "Your Messenger" where the words were "Your Prophet". The Prophet ﷺ said no, and gave him the right words again ([Sahih al-Bukhari 247](https://sunnah.com/bukhari:247)).
+
+I like this hadith for two reasons. The exact words mattered enough to fix. And what he heard was the correct phrase, once.
+
+So do that. Your child says it, you say the one word back properly, and dinner carries on. With a three-year-old I wouldn't even do that much. "Bismiyah" is fine for now.
+
+## When it falls apart around week 4
+
+It probably will. Somebody gets a fever, you go to your sister's, and it's been nine days.
+
+Don't go back to week 1. Pick up the last one they remember, do that for a few days, and move on. A 12-week plan that takes you five months has still taught twelve du'as.
+
+If your child says no, which three- and four-year-olds enjoy very much, say it yourself in a normal voice and start eating. Try "You say it or I say it?" the next time. I wouldn't hold back food, and I wouldn't make anyone repeat it while crying. If you can hear your own voice climbing, [how to stop yelling at your kids](how-to-stop-yelling-at-your-kids.html) is more use to you today than another du'a.
+
+And if they gabble it with a mouth full of rice? That counts as remembering. You can work on slowing down later, by saying it slowly yourself.
+
+## How many at what age
+
+| Age | What's reasonable |
 |---|---|
-| 1–3 | Say them aloud; let them echo "Bismillah" and "Alhamdulillah" |
-| 4–6 | Add one du'a per week; use pictures, songs and routines |
-| 7–9 | Teach meanings; let them lead du'a at meals or before travel |
-| 10+ | Encourage personal du'a in their own words, plus the Prophetic ones |
+| 1 to 3 | Hearing them all day, echoing Bismillah and Alhamdulillah |
+| 4 to 6 | One short du'a a week or two, with the meaning in one sentence |
+| 7 to 9 | The longer ones, and leading the family in the car |
+| 10 and up | The full list, and du'a in their own words |
 
-## Make Du'a for Your Children
+These are my guesses at a comfortable pace, and children who hear Arabic at home will often go faster. If your child finds it hard to remember or say words in every language, mention it to your pediatrician or a speech therapist. It's common, and early help is good help.
 
-The Prophet ﷺ said that the du'a of a parent for their child is among the du'as that are answered (Sunan at-Tirmidhi and Sunan Abi Dawud, graded hasan). Make your own du'a for them by name, especially in sujood and at night. And teach them that they can ask Allah for anything, in any language.
+## The ones you say for them
 
-## A 12-Week Plan to Learn One Du'a at a Time
+The Prophet ﷺ listed a father's du'a among the three that are answered without doubt ([Abu Dawud 1536](https://sunnah.com/abudawud:1536), graded hasan by al-Albani). He also warned us not to pray against our children, in case it lands at a moment when Allah grants what is asked ([Abu Dawud 1532](https://sunnah.com/abudawud:1532)). That's worth remembering at 7:40 in the morning when nobody has socks on.
 
-Twelve du'as feel like a lot. Twelve weeks feel easy. Here is a simple plan you can start this week:
+Two to keep by your prayer mat:
 
-- **Weeks 1–3:** Bismillah before eating, Alhamdulillah after eating, and the du'a before sleeping. These happen every single day, so they stick fast.
-- **Weeks 4–6:** Leaving and entering the home, and the du'a for entering the bathroom. Say them *with* your child at the door.
-- **Weeks 7–9:** The du'a for wearing clothes, for looking in the mirror and for seeing rain or hearing thunder. Link each one to a daily moment.
-- **Weeks 10–12:** Du'as for travel, for forgiveness and for parents. These need a calm moment, so use the car or bedtime.
+- "Our Lord, grant us from among our wives and offspring comfort to our eyes and make us a leader [i.e., example] for the righteous" ([Quran 25:74](https://quran.com/25/74)).
+- "My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication" ([Quran 14:40](https://quran.com/14/40)).
 
-Each week, say the du'a *with* your child, once, at the right moment. Do not quiz. At the end of the week, give a high-five and say, "Allah loves it when you remember Him."
+Then ask in your own language, by name, for whatever's really going on. Let your children hear some of it. They should know they can talk to Allah in the words they use for everything else, about the spelling test and the lost rabbit.
 
-## How to Make Du'as Stick: Five Simple Tricks
-
-1. **Attach it to something that already happens.** A du'a joined to a daily habit (meals, shoes, bed) needs no extra reminder.
-2. **Use a visual cue.** Put a small card on the fridge, the front door or beside the bed. Children read pictures faster than words.
-3. **Sing or chant it.** Rhythm helps young children memorise. A short melody turns a sentence into a game.
-4. **Tell the story behind it.** "The Prophet ﷺ taught us to say this when..." gives the du'a a purpose and a person to love.
-5. **Let them teach someone.** A child who explains the du'a to a younger sibling or a grandparent learns it twice as deeply.
-
-## What to Do When Your Child Forgets or Refuses
-
-Forgetting is normal. Refusing is also normal, especially around ages 3 and 4, when children love saying "no."
-
-- **Stay calm.** A du'a forced in anger teaches the wrong feeling. If you are unsure how to stay patient, read [How to Stop Yelling at Your Kids](how-to-stop-yelling-at-your-kids.html).
-- **Say it yourself, out loud, cheerfully.** Children copy what they see and hear.
-- **Give a choice.** "Do you want to say it, or shall we say it together?"
-- **Try again at the next natural moment.** There is no deadline.
-
-## Frequently Asked Questions
-
-### What is the best age to start teaching du'as?
-Children can listen to du'as from the first months of life, and many begin repeating short ones at around age 2 or 3. Start with the shortest, such as Bismillah, and let them join in at their own pace.
-
-### Does my child need to say the Arabic perfectly?
-No. Aim for gentle accuracy, not perfection. A teacher or a reliable recitation source can correct the pronunciation over time, so avoid correcting harshly in the moment.
-
-### Is it okay to make du'a in my own language too?
-Yes. Allah understands every language, and speaking to Him in words your child understands builds closeness. Teach the Arabic of the established du'as alongside the meaning in your own language.
-
-### How many du'as should my child know?
-There is no number. A few du'as said with love are better than many said without understanding.
-
-### Can I make du'a for my child out loud in front of them?
-Yes, and it is one of the most powerful things you can do. Children who hear their parents ask Allah to protect and guide them feel safe and loved.
-
-## Du'as from the Quran to Make for Your Children
-
-Alongside the short daily du'as your child learns, the Quran gives us words to ask Allah for *them*. You can say these quietly after prayer or at bedtime:
-
-- **Quran 25:74:** "Our Lord, grant us from among our spouses and offspring comfort to our eyes, and make us leaders for the righteous." A du'a for a peaceful, God-conscious family.
-- **Quran 14:40:** "My Lord, make me an establisher of prayer, and from my descendants. Our Lord, accept my supplication." The du'a of Ibrahim (AS), asking that prayer continues in his children.
-- **Quran 46:15:** "...and make righteous for me my offspring." A short request for children who walk the right path.
-
-Make these du'as in your own words as well. Many mothers find that asking Allah for their children each day softens their own heart, and the tone of the whole home.
-
-## Common Mistakes
-
-- **Teaching too many at once.** One at a time.
-- **Turning it into a test.** Gentle reminders beat quizzes.
-- **Skipping the meaning.** Understanding brings love.
-- **Forgetting your own example.** Say them yourself.
-- **Putting wrong Arabic on printables.** Check text with a teacher or a reliable source.
-
-## Your One Step This Week
-
-Choose *one* du'a (Bismillah before meals is perfect) and say it with your child at every meal this week.
-
-For a full set of du'as, routines and printable cards, see my book [Hearts Before Habits](book.html). To add duas to your prayer routine, read [Teaching Kids Salah by Age](teaching-salah-by-age.html), and for Ramadan-specific du'as see [Ramadan with Kids](ramadan-with-kids.html).
+This is one piece of a bigger picture, which is in our [Islamic parenting guide](islamic-parenting-guide.html). My book, [Hearts Before Habits](book.html), is there too if you want something slower to read. First, though, there's dinner, and one word to say before it.
