@@ -31,6 +31,7 @@ PINS = [
  dict(name='vision5', num='5', head='Ramadan vision board <em>mistakes</em>', sub='No. 4 is the one that brings guilt.', btn='See all 5', link=S+'ramadan-vision-board.html', title='5 Ramadan Vision Board Mistakes to Avoid With Your Family'),
  dict(name='shopputback', num='', head='Stop saying <em style="white-space:nowrap">“Put it back!”</em>', sub='Say this in the shop instead.', btn='Get the exact words', link=S+'ramadan-shopping-list-for-families.html', title='Stop Saying "Put It Back!" Say This on Your Ramadan Shop'),
  dict(name='decor8', num='8', head='Ramadan decorations <em>kids can make</em>', sub='No. 7 grows with every kind act.', btn='See all 8', link=S+'ramadan-decoration-ideas-for-kids.html', title='8 Ramadan Decorations Kids Can Make With You at Home'),
+ dict(name='eidoff', num='', head='Do you know how to ask for <em>Eid off?</em>', sub='Even when nobody knows the date yet.', btn='Copy the note', link=S+'ramadan-letter-to-teacher.html', title='Do You Know How to Ask School for Eid Off? Copy This Note'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

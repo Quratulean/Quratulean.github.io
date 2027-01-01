@@ -108,6 +108,8 @@ Label everything with the date and the name. Keep a list on the freezer door.
 
 During Ramadan itself, cook double on any day you have energy and freeze the extra. Future you will say thank you.
 
+<div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=freezer+containers+with+lids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Freezer boxes with lids</a></li><li><a href="https://www.amazon.com/s?k=freezer+labels+and+marker&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Freezer labels and a marker</a></li><li><a href="https://www.amazon.com/s?k=large+soup+pot+with+lid&tag=islamicparent-20" target="_blank" rel="sponsored noopener">A big pot for double batches</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
+
 ## Get the Kids Involved
 
 Children who help cook are far more likely to eat what is served, and they love feeling useful. Even a toddler can wash vegetables or tear lettuce.
