@@ -3,7 +3,7 @@ Our 16 articles cover: guide, gentle parenting, discipline, yelling, tantrums, s
 
 
 ## SEASONAL (top of the list, updated 1 Jan 2027 by the seasonal planner)
-SEASONAL — write next (Ramadan at school + Eid day off, publish by 8 Jan 2027): **"ramadan letter to teacher"**, slug `ramadan-letter-to-teacher`, cluster under `ramadan-with-kids`. Ramadan is expected around Mon 8 Feb and Eid around Tue 9 or Wed 10 Mar (subject to moon sighting), so both fall in school time.
+WRITTEN 2 Jan 2027 (Ramadan at school + Eid day off): ~~**"ramadan letter to teacher"**~~, slug `ramadan-letter-to-teacher`, cluster under `ramadan-with-kids`. Ramadan is expected around Mon 8 Feb and Eid around Tue 9 or Wed 10 Mar (subject to moon sighting), so both fall in school time.
 - **Slot:** suggest Wed 6 Jan in `docs/week-plan.md`, moving the bedtime routine (evergreen) to a later date. Still 3 articles a week.
 - **Why:** parents need it before Ramadan. No article of ours covers it; the Eid page has two lines on school. Page 1 is council PDFs and sample letters from Muslim organisations, mostly without help for the parent.
 - **Angle:** short copy-and-paste messages (Ramadan note, child fasting some days, PE and lunch time, Eid day off), what to say to your child, what to do if the school says no.
