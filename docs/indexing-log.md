@@ -70,7 +70,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-crafts-for-kids.html | indexed | 2026-12-14 | 2026-12-16 | |
 | /teach-kids-about-sadaqah-in-ramadan.html | indexed | 2026-12-15 | 2026-12-16 | |
 | /hospital-bag-checklist-for-muslim-moms.html | indexed | 2026-12-15 | 2026-12-16 | |
-| /free-salah-tracker.html | requested | 2026-12-30 | 2027-01-01 | discovered, not crawled; first requested 2026-12-16; re-request from 2027-01-13 |
+| /free-salah-tracker.html | requested | 2026-12-30 | 2027-01-02 | unknown to Google on last check; first requested 2026-12-16; re-request from 2027-01-13 |
 | /free-good-deeds-checklist.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /free-lunchbox-planner.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
 | /category-pregnancy-and-new-baby.html | indexed | 2026-12-16 | 2026-12-17 | was unknown to Google |
@@ -90,7 +90,7 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | /ramadan-good-deeds-for-kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new article |
 | /kids.html | indexed | 2026-12-28 | 2026-12-28 | was unknown to Google; new page |
 | /suhoor-ideas-for-picky-kids.html | indexed | 2026-12-28 | 2026-12-29 | was unknown to Google; new article |
-| /ramadan-shopping-list-for-families.html | requested | 2027-01-01 | 2027-01-01 | was unknown to Google; new article |
+| /ramadan-shopping-list-for-families.html | indexed | 2027-01-01 | 2027-01-02 | was unknown to Google; new article |
 
 ## Run log
 | Date | Requested | Newly indexed | Note |
@@ -120,3 +120,4 @@ Status: `pending` (never requested), `requested` (in Google's queue), `indexed` 
 | 2026-12-29 | 0 | 1 | Nothing to request (no new pages in the sitemap). Newly indexed: suhoor ideas for picky kids. Free salah tracker is the only page still waiting ('discovered, not crawled'); it was requested 13 days ago, so it can be requested again from 2026-12-30. |
 | 2026-12-30 | 1 | 0 | No new pages in the sitemap. Requested the free salah tracker again (first asked 14 days ago, still 'discovered, not crawled'); it worked first time. It is the only page still waiting. Quota not hit. |
 | 2027-01-01 | 1 | 0 | Requested the new Ramadan shopping list article (unknown to Google); it worked first time. Free salah tracker is still not on Google ('discovered, not crawled'; re-request from 2027-01-13). These 2 are the only pages waiting. Quota not hit. |
+| 2027-01-02 | 0 | 1 | Nothing to request (no new pages in the sitemap). Newly indexed: Ramadan shopping list, one day after the request. Free salah tracker is the only page still waiting (today it shows as 'unknown to Google'; re-request from 2027-01-13). The page itself opens fine and nothing on it blocks Google. |
