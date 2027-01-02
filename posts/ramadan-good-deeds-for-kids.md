@@ -9,179 +9,135 @@ keywords: ramadan good deeds for kids, ramadan kindness calendar for kids, good 
 image: img/photos/ramadan-good-deeds-for-kids.jpg
 ---
 
-It is 4:40 on a Tuesday afternoon in Ramadan. The house smells like onions and nobody is speaking kindly to anybody. Your daughter is hungry, your son has taken her marker, and you are staring at a beautiful 30-day calendar you printed in January with a small, tired voice in your head: *this was supposed to feel magical.*
+Here are 30 **Ramadan good deeds for kids**, one for each day, and every one is small enough for a hungry child to finish before iftar. Write them on slips, fold them into a jar, and let your child pull one a day. If 30 feels like too many, do three a week. In one school study, three a week was enough for other children to notice, and I'll get to that.
 
-Here is the good news. The best **Ramadan good deeds for kids** are not magical. They are small, they take five minutes, and they can be done by a cranky child with an empty stomach. This list gives you 30 of them, one for every day, grouped into four weeks so the month builds slowly instead of crashing on day six.
+First, though, a short story to tell them on the night you make the jar.
 
-## Why Good Deeds Fit Ramadan So Well
+## "Who fed a poor man today?"
 
-Ibn Abbas (may Allah be pleased with him) said that the Prophet ﷺ was the most generous of people, and that he was even more generous in Ramadan, when Jibril met him each night to review the Quran ([Sahih al-Bukhari 1902](https://sunnah.com/bukhari:1902)). That is the model: Ramadan is not only hunger and prayer. It is also a month when giving feels lighter.
+The Prophet ﷺ asked the people with him, "Who fasted among you today?"
 
-Children understand this better than we expect. A child cannot grasp every rule of fasting, but a child can grasp "today I made someone smile." The Prophet ﷺ is reported to have said, "Your smiling in the face of your brother is charity" ([Jami at-Tirmidhi 1956](https://sunnah.com/tirmidhi:1956)). If a smile counts, a seven-year-old's drawing for a neighbour certainly does.
+Abu Bakr said, "I did."
 
-One honest note: you will not do all 30. That is fine. A deed that is done with a willing heart on 18 days beats a perfect checklist that makes everyone dread the afternoon.
+Who followed a funeral today? "I did." Who fed a poor man today? "I did." Who visited someone sick? "I did."
 
-## How to Use These Ramadan Good Deeds for Kids (3 Rules)
+The Prophet ﷺ said that anyone in whom these come together will certainly enter Paradise ([Sahih Muslim 1028](https://sunnah.com/muslim:1028)).
 
-1. **Keep every deed under 15 minutes.** Fasting adults and tired kids need small wins.
-2. **Let the child choose.** Put the deeds on slips, and let each child pull one. Choice builds ownership, and ownership builds a habit that lasts past Eid.
-3. **Name it, then let it go.** Say one sentence ("That was kindness, and Allah sees it"), and do not turn it into a performance or a prize.
+What I love is how ordinary the list is. Somebody had died, somebody was hungry, somebody was ill in bed, and he'd gone to all of them on the same day. And as the story is told to us, he only mentioned it because he was asked.
 
-## The 30 Good Deeds, Week by Week
+You can borrow the question. At iftar, ask, "Did anybody near us need something today?" Then let the jar help them do something about it.
 
-### Week 1: Kindness at Home (Days 1 to 7)
+## Make the jar tonight
 
-Start where it is easiest, with the people your child sees every day.
+Cut paper into 30 strips. Write one deed on each. Fold them, drop them into any clean jar, and put it next to the dates so you can't forget it. Pull one slip a day at the same time. After Asr suits most children, because there's still time to do it before Maghrib.
 
-- **Day 1: Make the bed for someone else.** A younger sibling's, or a parent's. Leave a small note on the pillow.
-- **Day 2: Say "thank you" to the cook.** Every person who made food gets a thank-you before the first bite at iftar.
-- **Day 3: Set the iftar table.** Even a three-year-old can carry the spoons.
-- **Day 4: Give a compliment to each family member.** One true, specific sentence each: "You were patient with the baby today."
-- **Day 5: Tidy a space you did not mess up.** The shoe corner, the toy basket. A gift to the whole house.
-- **Day 6: Let a sibling go first.** First pick of the dates, first turn on the swing, first in line for the bathroom.
-- **Day 7: Make a "we love you" card for a parent.** Crayons are enough.
+Three rules keep it alive past the first week:
 
-<div class="tip"><b>Try this tonight:</b> Write the 30 deeds on small slips of paper, fold them and drop them in a jar. Tomorrow at suhoor or after Asr, let your child pull the first one. That is the whole system.</div>
-
-### Week 2: Kindness to Neighbours and Friends (Days 8 to 14)
-
-Now the circle widens a little.
-
-- **Day 8: Take a plate of dates or sweets next door.** Ring the bell, smile, say "Ramadan Mubarak," leave.
-- **Day 9: Draw a card for an elderly neighbour or relative.** Add a line of du'a: "May Allah give you a blessed Ramadan."
-- **Day 10: Say salaam first.** To three people today: a shopkeeper, a neighbour, a classmate.
-- **Day 11: Invite a friend to iftar** (or a video call, if they live far away).
-- **Day 12: Share a toy with a visitor.** Even the favourite one, for ten minutes.
-- **Day 13: Hold the door.** Practise it at the masjid, the shop and your own front door.
-- **Day 14: Call a grandparent.** Let your child ask one question: "What did you do when you were my age in Ramadan?"
-
-### Week 3: Giving What We Have (Days 15 to 21)
-
-By the middle of the month, children are ready to give something real.
-
-- **Day 15: Choose a toy to donate.** One they have outgrown, wrapped nicely. This is harder than it sounds, so praise the choice.
-- **Day 16: Put coins in the sadaqah jar.** Our guide to [teaching kids about sadaqah in Ramadan](teach-kids-about-sadaqah-in-ramadan.html) explains how to set one up in ten minutes.
-- **Day 17: Pack a bag of food for the food bank.** Let the child choose two items.
-- **Day 18: Help prepare iftar.** Washing dates, stirring, buttering. The Prophet ﷺ said that whoever gives a fasting person food to break the fast earns the same reward as the fasting person, without anything being reduced from that person's reward ([Jami at-Tirmidhi 807](https://sunnah.com/tirmidhi:807)).
-- **Day 19: Give extra to a delivery driver or a cleaner.** A bottle of water, a card, a thank-you, with a parent beside them.
-- **Day 20: Clear out your bookshelf for a school or masjid library.**
-- **Day 21: Make a du'a list for others.** Three people your child wants to pray for, by name.
-
-### Week 4: Quiet Deeds and Gratitude (Days 22 to 30)
-
-The last nights are for sincerity, so these are the deeds nobody has to see.
-
-- **Day 22: Do one secret good deed.** Tell nobody, not even Mama, until Eid.
-- **Day 23: Write three things you are grateful for** and read them aloud at iftar.
-- **Day 24: Forgive someone.** A sibling who broke a toy, a friend who said something unkind. Say "I forgive you" and mean it.
-- **Day 25: Say sorry first.** To a person you argued with this month.
-- **Day 26: Thank a teacher.** A note, a message, or a kind word at drop-off.
-- **Day 27: Pray for the whole family.** Each person makes one du'a out loud and the rest say "Ameen."
-- **Day 28: Pack the Eid gift for a child who may not get one.** Even small: a book, a pack of colours.
-- **Day 29: Clean the prayer area together.** Fold the mats, wipe the shelf.
-- **Day 30: Count the jar and decide where it goes.** Let the child pick the cause.
-
-If the moon sighting makes Ramadan 29 days, simply combine days 29 and 30. Nobody is keeping score.
-
-## Good Deeds by Age
-
-You know your children. This table is a starting point for choosing which slips go in whose pocket.
-
-| Age | What they can do well | Best deeds from the list | What to say |
-|---|---|---|---|
-| 3 to 4 | Small, physical, one-step jobs | 3, 5, 8, 12, 13 | "Can your hands help? Allah loves helping hands." |
-| 5 to 7 | Drawing, sharing, simple choices | 1, 4, 9, 15, 16, 23 | "Which one do you want to do today?" |
-| 8 to 10 | Planning and following through | 11, 17, 18, 20, 22, 28 | "You decide how. I will help with what you need." |
-| 11 to 13 | Quiet, independent, meaningful | 14, 19, 22, 24, 26, 30 | "What is a good deed only you could do?" |
-
-
-## Make the Good Deeds Jar (Ten Minutes)
-
-You do not need a craft shop. A clean jar, some paper and a pen are enough.
-
-1. Cut 30 strips of paper (a toddler can scribble on them while you write).
-2. Write one deed on each strip. Fold them, then drop them in.
-3. Decorate the outside with stickers or a scrap of fabric. Write "Ramadan Good Deeds" on the label.
-4. Keep the jar next to the dates, where everyone will see it.
-5. Draw one slip a day, at the same time each day, so it becomes part of the rhythm.
+- They can put a slip back once and pull another.
+- Nothing takes longer than fifteen minutes.
+- A missed day is just missed. Nobody does two tomorrow to make up for it.
 
 <div class="tip"><b>Where to find these (affiliate links):</b><ul><li><a href="https://www.amazon.com/s?k=glass+jar+with+lid+craft&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Jars with lids for crafts</a></li><li><a href="https://www.amazon.com/s?k=colored+paper+strips+for+kids+crafts&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Coloured paper strips</a></li><li><a href="https://www.amazon.com/s?k=washable+markers+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Washable markers</a></li><li><a href="https://www.amazon.com/s?k=ramadan+stickers+for+kids&tag=islamicparent-20" target="_blank" rel="sponsored noopener">Ramadan stickers</a></li></ul><small>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you. Check reviews and the age label before you buy.</small></div>
 
-## Or Turn the List Into a Good Deeds Chart
+## 30 Ramadan good deeds for kids, day by day
 
-Some children love a jar. Others need to *see* the month filling up. For them, make a Ramadan good deeds chart: one sheet of paper, six boxes across and five down.
+### Week 1: the people in your house
 
-1. Number the boxes 1 to 30 in the corners.
-2. Write a two- or three-word version of each deed: "Set table," "Call Nana," "Secret deed."
-3. Hang it at your child's eye height, not yours, with one crayon on a string.
-4. After each deed, they colour the box. An empty box stays empty, and nobody mentions it.
+- **Day 1.** Make somebody else's bed. Badly is fine.
+- **Day 2.** Thank whoever cooked, by name, before the first bite.
+- **Day 3.** Put the spoons and cups out for iftar.
+- **Day 4.** Tell each person one true nice thing. "You let me have the window seat."
+- **Day 5.** Tidy something you didn't mess up. The shoe pile is always available.
+- **Day 6.** Let your brother or sister go first. First date, first shower, first choice.
+- **Day 7.** Draw a card for Mama or Baba and hide it where they'll find it.
 
-| Your child | Make the chart like this |
-|---|---|
-| 3 to 5 | Draw a picture in each box, and use only the 10 easiest deeds |
-| 6 to 9 | Two or three words in each box, coloured in by them |
-| 10 and up | A blank chart they fill in after the deed, or keep private |
+### Week 2: the people near your house
 
-With more than one child, make one chart for the family rather than one each. A shared page can't have a loser.
+- **Day 8.** Take a little of your food next door. The Prophet ﷺ told Abu Dharr to add water to his broth so there'd be some to give his neighbor ([Sahih Muslim 2625](https://sunnah.com/muslim:2625b)). Extra water in the pot was enough.
+- **Day 9.** Draw a picture for an older neighbor or an auntie who lives alone.
+- **Day 10.** Say salaam first, three times today.
+- **Day 11.** Ask a friend to iftar, or call one who lives far away.
+- **Day 12.** Let a visitor play with your good toy. Ten minutes.
+- **Day 13.** Hold the door for the person behind you, and the person behind them.
+- **Day 14.** Call a grandparent and ask, "What did you eat for iftar when you were my age?"
 
-If you would rather colour in than cut and fold, our free [Daily Good Deeds checklist](free-good-deeds-checklist.html) is a printable that works beside the jar, and the [Ramadan Family Planner & Kids Activity Pack](ramadan-planner.html) includes a full good-deeds calendar.
+### Week 3: things you give
 
-## What to Say When Kids Resist
+- **Day 15.** Choose a toy to give away, one that still works.
+- **Day 16.** Put your own coins in the sadaqah jar. Here's [how to teach kids about sadaqah](teach-kids-about-sadaqah-in-ramadan.html) without forcing it.
+- **Day 17.** Pick two things at the store for the food bank.
+- **Day 18.** Help make iftar. Whoever gives a fasting person food to break the fast gets the same reward, and the fasting person loses nothing ([Jami at-Tirmidhi 807](https://sunnah.com/tirmidhi:807)). Tell them that while they stir.
+- **Day 19.** Give a cold drink to the delivery driver, with a grown-up at the door.
+- **Day 20.** Find three books you've outgrown for the masjid or school.
+- **Day 21.** Make du'a for three people by name. One of them shouldn't be family.
 
-Some days the slip says "give a compliment" and your child says "no." Here are two things to try.
+### Week 4: things nobody has to see
 
-<div class="script"><b>When your child refuses:</b><br>"You do not have to do it right now. Do you want to do it before iftar or after?"<br><br>That is all. You are offering a choice about <i>when</i>, not <i>whether</i>, and you are keeping your voice flat and warm.</div>
+- **Day 22.** Do one secret good thing. Tell no one until Eid, or ever.
+- **Day 23.** Say three things you're grateful for at iftar. Chips count.
+- **Day 24.** Let go of something small that someone did to you.
+- **Day 25.** Say sorry to someone. No "but" at the end.
+- **Day 26.** Thank a teacher. A note is better than a present.
+- **Day 27.** Everybody makes one du'a out loud, and everybody else says ameen.
+- **Day 28.** Wrap a small Eid gift for a child who might not get one.
+- **Day 29.** Fold the prayer mats and wipe the shelf.
+- **Day 30.** Empty the jar, read the slips again, and choose which one to keep doing.
 
-<div class="script"><b>When a sibling does a deed for show:</b><br>"I saw that. Now see if you can do one that nobody sees."<br><br>This quietly moves the goal from being praised to being sincere, without shaming a child who is simply proud.</div>
+Some Ramadans have 29 days, so do the last two together.
 
-### Quick Troubleshooting
+About day 24: it's for small things, like a snatched pen. If somebody has hurt or frightened your child, they don't owe that person forgiveness from a jar. They need to tell you.
 
-| What you see | What may be going on | Try this |
+## Which ones suit your child?
+
+| Age | Start with these days | Say |
 |---|---|---|
-| "I don't want to" every day | Feels like homework | Let them pick the slip and the time |
-| Does it, then demands a reward | Learned "good deed = prize" | Praise effort, skip prizes; celebrate together at Eid |
-| Forgets by day 8 | Routine has no anchor | Draw the slip at the same time daily, next to the dates |
-| Fights over who draws | Fairness | One child draws on odd days, the other on even |
-| Everyone is too tired | Hunger and late nights | Do the deed before iftar, or pick the smallest one |
+| 3 to 4 | 3, 5, 8, 13, 29 | "Can your hands help me?" |
+| 5 to 7 | 1, 2, 7, 9, 12, 16 | "Which one looks fun today?" |
+| 8 to 10 | 11, 14, 17, 18, 20, 28 | "You plan it. Tell me what you need." |
+| 11 to 13 | 19, 21, 22, 25, 26 | "Nobody has to know about this one." |
 
-## Common Mistakes
+For the little ones, fill the jar with five deeds and repeat them all month. They won't mind a bit.
 
-- **Making it a competition.** Whoever "wins" the most deeds is not the point.
-- **Doing it for the child.** If you write the card, it is your good deed, not theirs.
-- **Taking photos for social media.** Children learn sincerity from what we hide as much as what we show.
-- **Adding a deed on top of an already full day.** One deed can replace something else, not pile on.
-- **Using it as a punishment.** "No good deed today because you were naughty" teaches the wrong lesson.
+## Why three a week can be enough
 
-## When It Is Harder
+In Vancouver, researchers asked 9- to 11-year-olds in 19 classrooms to do one of two things for four weeks. Some did three kind acts a week, for anyone they liked. Others visited three places a week and wrote those down. The kind acts were things like vacuuming the floor, or giving away some of their lunch ([Layous and colleagues, 2012](https://doi.org/10.1371/journal.pone.0051380)).
 
-If a child is grieving, ill, or going through something heavy, the list can wait. Ramadan is about mercy, and mercy starts at home. Do the smallest deed on the list, or none, and keep a warm lap and a quiet du'a instead. If your child is consistently unwilling or distressed, speak to a trusted teacher, doctor or counsellor. You do not have to carry that alone.
+Both groups ended up a little happier, so I can't promise you that kindness did that. But when everyone circled the classmates they'd like to spend time with, the children who'd been doing kind things had gained more circles than the others.
 
-## Quick Summary
+Three a week, for four weeks. That's twelve slips, and a very tired family can manage twelve.
 
-- Pick 30 small deeds and put them in a jar. Draw one a day.
-- Keep each under 15 minutes, let children choose and skip the prizes.
-- Week 1 is home, week 2 is neighbours, week 3 is giving, week 4 is quiet deeds.
-- Miss a day? Draw two the next day or skip one. The heart matters more than the count.
+## "Be a helper" or "help me"? It depends on the spill
 
-## FAQ
+There's a popular tip that you should call children helpers instead of asking them to help. It has some truth in it. In one experiment, three- to six-year-olds who heard about "being a helper" did help more than those who heard about "helping" ([Bryan and colleagues, 2014](https://doi.org/10.1111/cdev.12244)).
 
-### What are good Ramadan deeds for kids?
-Small, specific acts of kindness: helping at iftar, sharing a toy, thanking a cook, giving coins to charity, writing a card for a neighbour, making du'a for others. Anything a child can finish in about 15 minutes counts.
+Then another team checked what happens when it goes wrong, using pretend jobs like pouring milk and spilling it. Four- and five-year-olds who'd been asked to "be helpers" felt worse about it, and were less keen to help afterward, than those who'd only been asked to help ([Foster-Hanson and colleagues, 2020](https://doi.org/10.1111/cdev.13147)).
 
-### How do I make a Ramadan good deeds calendar for kids?
-Write 30 deeds on slips of paper and put them in a jar, or draw 30 pockets on poster board with one deed in each. Draw or open one a day at the same time. The list above is ready to copy.
+It makes sense to me. If I'm a helper and I drop the jug, what am I now? So with little ones I'd keep it to the thing they did.
 
-### At what age can kids start doing good deeds in Ramadan?
-From about age three, with one-step jobs like carrying spoons or giving a hug. Older children can plan and carry out deeds with little help.
+<div class="script"><b>When the water goes everywhere:</b><br>"You were carrying that for Baba. Jugs are heavy. Get the towel, we'll do it together."</div>
 
-### Should kids get a reward for each good deed?
-We suggest not. A small shared celebration at Eid works better than daily prizes, because it keeps the focus on kindness instead of the reward.
+## When they pull a slip and say no
 
-### What if we miss a day?
-Skip it or double up the next day. Nothing is lost. The month is long, and a gentle rhythm matters more than a flawless record.
+They will, sooner or later.
 
-## Your One Step This Week
+<div class="script"><b>The flat no:</b><br>"Okay. Put it back and pull another one, or do it after iftar. You pick."</div>
 
-Tonight, write five deeds on five slips of paper and put them in a jar. Tomorrow, let your child draw one. Next week, add five more. You will be ready for Ramadan long before it begins. For the bigger picture, read [Ramadan with kids](ramadan-with-kids.html), and if you want a calmer routine around it, try our [Ramadan family routine](ramadan-family-routine.html) and the [free starter kit](free-starter-kit.html). My book, [Hearts Before Habits](book.html), goes deeper into raising children who do good because their hearts want to.
+<div class="script"><b>"What do I get?"</b><br>"From me, a thank you. Allah sees all of it, even the bits I miss."</div>
 
-**Read next:** [Teach kids about sadaqah in Ramadan](teach-kids-about-sadaqah-in-ramadan.html)
+<div class="script"><b>The child who announces every deed to the whole house:</b><br>"I saw. Now can you do one I'd never find out about?"</div>
+
+If two of them fight over the jar, it's odd days and even days, and the baby gets the 31st slip, which says "clap."
+
+Please don't use the jar when you're angry. "Go and pull a good deed" turns into a punishment very fast, and then the jar is finished. The same goes for filming it. A child who is asked to hand over the food again because the video didn't save learns who the food was really for.
+
+And on a day when everyone is coming apart, go smaller. The Prophet ﷺ said not to think little of any good deed, even meeting your brother with a cheerful face ([Sahih Muslim 2626](https://sunnah.com/muslim:2626)). Today's deed can be a smile at the person who took your marker.
+
+If your child seems low or angry for weeks, at school as well as at home, leave the jar on the shelf and talk to their doctor.
+
+## Would a chart be better?
+
+For some children, yes. Draw 30 boxes, write two or three words in each ("Call Nana," "Secret one"), and let them color the box afterward. I'd make one chart for the whole family. Separate charts get compared.
+
+Our [free good deeds checklist](free-good-deeds-checklist.html) covers one week if you want to test the idea, and the [Ramadan Family Planner](ramadan-planner.html) has a 30-day page to color. To see where this fits in the day, there's a [Ramadan family routine](ramadan-family-routine.html), and [Ramadan with kids](ramadan-with-kids.html) covers the whole month. My book, [Hearts Before Habits](book.html), is about raising children who do good when you aren't in the room.
+
+On the last night, tip the slips out and ask which one they'd keep. Put that one on the fridge for Shawwal and throw the others away.
