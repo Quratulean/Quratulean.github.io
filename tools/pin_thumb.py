@@ -37,6 +37,7 @@ PINS = [
  dict(name='raisevoice7', num='7', head='steps before you <em>raise your voice</em>', sub='From the Sunnah, on one free card.', btn='Get the free card', link=S+'free-starter-kit.html', title='7 Sunnah Steps Before You Raise Your Voice | Free Card'),
  dict(name='gift5', num='5', head='gift mistakes to avoid <em>this Ramadan</em>', sub='No. 1 is about fasting.', btn='See all 5', link=S+'ramadan-gift-ideas-for-kids.html', title='5 Ramadan Gift Mistakes to Avoid With Your Kids'),
  dict(name='begood', num='', head='Stop saying <em style="white-space:nowrap">“Be good!”</em>', sub='Give them 7 small deeds to try.', btn='Print the free checklist', link=S+'free-good-deeds-checklist.html', title='Stop Saying "Be Good!" Give Kids This Free Checklist'),
+ dict(name='teacher7', num='7', head='Ramadan notes to send the <em>teacher</em>', sub='No. 7 is for when school says no.', btn='See all 7', link=S+'ramadan-letter-to-teacher.html', title='7 Ramadan Notes to Send Your Child\'s Teacher (Copy Them)'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

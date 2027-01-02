@@ -32,6 +32,7 @@ PINS = [
  dict(name='shopputback', num='', head='Stop saying <em style="white-space:nowrap">“Put it back!”</em>', sub='Say this in the shop instead.', btn='Get the exact words', link=S+'ramadan-shopping-list-for-families.html', title='Stop Saying "Put It Back!" Say This on Your Ramadan Shop'),
  dict(name='decor8', num='8', head='Ramadan decorations <em>kids can make</em>', sub='No. 7 grows with every kind act.', btn='See all 8', link=S+'ramadan-decoration-ideas-for-kids.html', title='8 Ramadan Decorations Kids Can Make With You at Home'),
  dict(name='eid15', num='15', head='Eid activities for <em style="white-space:nowrap">kids at home</em>', sub='Which 3 will yours pick?', btn='See all 15', link=S+'how-to-make-eid-special-for-kids.html', title='15 Eid Activities for Kids at Home. Which 3 Will Yours Pick?'),
+ dict(name='eidoff', num='', head='Do you know how to ask for <em>Eid off?</em>', sub='Even when nobody knows the date yet.', btn='Copy the note', link=S+'ramadan-letter-to-teacher.html', title='Do You Know How to Ask School for Eid Off? Copy This Note'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
