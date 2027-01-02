@@ -35,6 +35,8 @@ PINS = [
  dict(name='gooddeeds7', num='7', head='good deeds kids can <em>tick off today</em>', sub='Which one would yours pick first?', btn='Get the free page', link=S+'free-good-deeds-checklist.html', title='7 Good Deeds Kids Can Tick Off Every Day | Free Printable'),
  dict(name='shop30', num='30', head='things to buy <em>before Ramadan</em>', sub='No. 24 is the one we all forget.', btn='See all 30', link=S+'ramadan-shopping-list-for-families.html', title='30 Things to Buy Before Ramadan, So You Can Rest in It'),
  dict(name='raisevoice7', num='7', head='steps before you <em>raise your voice</em>', sub='From the Sunnah, on one free card.', btn='Get the free card', link=S+'free-starter-kit.html', title='7 Sunnah Steps Before You Raise Your Voice | Free Card'),
+ dict(name='gift5', num='5', head='gift mistakes to avoid <em>this Ramadan</em>', sub='No. 1 is about fasting.', btn='See all 5', link=S+'ramadan-gift-ideas-for-kids.html', title='5 Ramadan Gift Mistakes to Avoid With Your Kids'),
+ dict(name='begood', num='', head='Stop saying <em style="white-space:nowrap">“Be good!”</em>', sub='Give them 7 small deeds to try.', btn='Print the free checklist', link=S+'free-good-deeds-checklist.html', title='Stop Saying "Be Good!" Give Kids This Free Checklist'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Lato:wght@700;900&display=swap" rel="stylesheet">'

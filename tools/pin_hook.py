@@ -32,6 +32,8 @@ PINS = [
  dict(name='prayedyet', kick='SALAH WITHOUT THE FIBS', head='Stop asking <em>“Have you prayed?”</em>', sub='Say this instead.', btn='Get the exact words', link=S+'teaching-salah-by-age.html', title='Stop Asking "Have You Prayed?" Say This to Your Child Instead'),
  dict(name='whereallah', kick='LITTLE KIDS, BIG QUESTIONS', head='“Mama, where <em>is Allah?”</em>', sub='Do you know what to say?', btn='Get gentle answers', link=S+'teach-kids-about-allah.html', title='"Mama, Where Is Allah?" Gentle Answers for Little Kids'),
  dict(name='howmanydates', kick='RAMADAN SHOPPING LIST', head='How many <em>dates</em> do you really need?', sub='We did the sums for a family of four.', btn='See the amounts', link=S+'ramadan-shopping-list-for-families.html', title='How Many Dates Do You Need for Ramadan? A Family of Four'),
+ dict(name='kissuncle', kick='BODY SAFETY FOR KIDS', head='“Go on, kiss <em style="white-space:nowrap">your uncle!”</em>', sub='She doesn’t want to. What do you say?', btn='Get the exact words', link=S+'body-safety-for-muslim-kids.html', title='"Go On, Kiss Your Uncle!" What to Say When She Says No'),
+ dict(name='last10ask', kick='THE LAST 10 NIGHTS', head='“What if it’s tonight and <em style="white-space:nowrap">I miss it?”</em>', sub='What to tell a worried child.', btn='Get the exact words', link=S+'last-10-nights-of-ramadan-with-kids.html', title='"What If It\'s Tonight and I Miss It?" What to Tell Your Child'),
 ]
 CHROME = r'C:/Program Files/Google/Chrome/Application/chrome.exe'
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;1,800&family=Lato:wght@700;900&display=swap" rel="stylesheet">'
